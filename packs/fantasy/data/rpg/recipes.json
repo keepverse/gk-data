@@ -1,0 +1,4 @@
+[
+  { "id": "recipe.tusk-ram", "name": "Tusk Ram", "text": "Six tusks on one beam.", "only": "asks for whole tusks", "makes": "base.tusk-ram", "needs": { "good.boar-tusk": 6 } },
+  { "id": "recipe.bramble-coat", "name": "Bramble Coat", "text": "Sewn with the thorns outside.", "only": "asks for hides no fire has touched", "makes": "base.bramble-coat", "needs": { "good.boar-hide": 6 } }
+]

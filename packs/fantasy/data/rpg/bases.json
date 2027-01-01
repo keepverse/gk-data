@@ -21,5 +21,7 @@
   { "id": "base.drum", "name": "Drum", "text": "One more body in your troops.", "only": "adds a body", "slot": "charm",
     "gifts": [{ "number": "troop:bodies", "op": "flat", "amount": 1 }] },
   { "id": "base.lens", "name": "Lens", "text": "Elemental Main skills return a turn sooner.", "only": "lets Sweep repeat and Lance freeze", "slot": "charm",
-    "gifts": [{ "number": "cooldown", "op": "flat", "amount": -1, "for": ["Element", "Main"] }] }
+    "gifts": [{ "number": "cooldown", "op": "flat", "amount": -1, "for": ["Element", "Main"] }] },
+  {"id": "base.tusk-ram", "name": "Tusk Ram", "text": "You learn the Boar's Run.", "only": "lets you run down a whole line", "slot": "charm", "made": true, "gifts": [{"action": "skill.boars-run"}]},
+  {"id": "base.bramble-coat", "name": "Bramble Coat", "text": "Whoever steps next to you bleeds.", "only": "hurts those who come close, and more when they are shoved", "slot": "armour", "made": true, "gifts": [{"number": "armour", "op": "flat", "amount": 3, "scale": "level"}, {"name": "Thorns", "trigger": "EnemyAdjacent", "effect": "ApplyStatus", "what": "status.bleeding", "at": "other", "limit": "none"}]}
 ]
