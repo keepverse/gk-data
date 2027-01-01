@@ -1,0 +1,12 @@
+[
+  { "id": "trait.steadfast", "name": "Steadfast", "text": "Hard to push, and never frozen.", "only": "stays where it is",
+    "gifts": [{ "number": "pushed", "op": "flat", "amount": -1 }, { "number": "stacks", "op": "flat", "amount": -1, "for": ["Frost"] }] },
+  { "id": "trait.swift", "name": "Swift", "text": "Acts sooner and moves 1 further.", "only": "gets there first",
+    "gifts": [{ "number": "speed", "op": "flat", "amount": 4 }, { "number": "move", "op": "flat", "amount": 1 }] },
+  { "id": "trait.regenerator", "name": "Regenerator", "text": "Heals 5% of its health at the start of each turn.", "only": "outlasts a slow fight",
+    "gifts": [{ "trigger": "ActivationStart", "effect": "Heal", "amount": 5, "at": "self" }] },
+  { "id": "trait.soul-eater", "name": "Soul Eater", "text": "Heals 15% of its health when it fells a body.", "only": "feeds on the fallen",
+    "gifts": [{ "trigger": "BodyFell", "effect": "Heal", "amount": 15, "at": "self" }] },
+  { "id": "trait.guardian", "name": "Guardian", "text": "Friends beside it take 15% less from hits.", "only": "covers whoever stands with it",
+    "gifts": [{ "number": "shelter", "op": "flat", "amount": 15 }] }
+]
