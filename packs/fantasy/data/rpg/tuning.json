@@ -9,28 +9,28 @@
   ],
   "start": { "armour": "base.coat", "stacks": ["species.swordsman", "species.bowman", "species.spearman"], "worth": 6.5 },
   "elite": {
-    "cost": 4, "levels": 2,
+    "cost": 3, "levels": 1,
     "names": ["Oda Kettle", "Brannoch", "Sister Vane", "Tamsin Rook", "Hask the Younger", "Mother Quill", "Perrin Ashdown", "The Lame Duke", "Ysolde Marr", "Crook-nose Bel", "Old Tam", "Ivo Redhand"]
   },
   "hit": { "leastShare": 0.25, "partingBlow": 50, "momentumHexes": 3 },
-  "push": { "impactCoef": 0.45, "impactSteps": 4, "maxHexes": 8, "status": "status.staggered" },
+  "push": { "impactCoef": 0.42, "impactSteps": 4, "maxHexes": 8, "status": "status.staggered" },
   "cooldown": { "main": 0, "quick": 1 },
   "rounds": 10,
   "chainReach": 2,
-  "mind": { "ownLoss": 1, "distance": 3, "alone": 60, "prepared": 0.8 },
+  "mind": { "ownLoss": 1, "distance": 3, "alone": 60, "outlook": 0.5, "prepared": 0.8 },
   "level": { "cap": 10, "xp": 100, "xpStep": 75, "points": 2, "nodes": 1 },
   "creation": { "points": 5, "max": 4 },
   "contract": {
     "xp": 80, "xpPerLevel": 20, "xpPerTwist": 20, "lossShare": 50,
-    "budget": -1.9, "budgetPerLevel": 1.8, "stackWorth": 16,
+    "budget": -1.9, "budgetPerLevel": 1.4, "stackWorth": 16,
     "actors": [{ "from": 1, "count": 2 }, { "from": 3, "count": 3 }, { "from": 8, "count": 4 }],
     "eliteFrom": 3, "eliteChance": 100, "championFrom": 7, "championChance": 50,
-    "mirrorFrom": 10, "mirrorCost": 2, "drops": 3, "dropsHeroFell": 2, "fabledWin": 3
+    "mirrorFrom": 10, "mirrorCost": 0, "drops": 3, "dropsHeroFell": 2, "fabledWin": 3
   },
   "offers": [
     { "id": "safe", "name": "Safe", "wild": { "stacks": 2, "worth": 90 }, "share": 80, "levels": -1, "budget": 1.8, "twists": [], "eliteSure": false, "least": "plain" },
-    { "id": "even", "name": "Even", "wild": { "stacks": 3, "worth": 140 }, "share": 120, "levels": 0, "budget": 0, "budgetPerLevel": 0, "twists": [6], "eliteSure": false, "least": "plain" },
-    { "id": "bold", "name": "Bold", "wild": { "stacks": 4, "worth": 180 }, "share": 150, "levels": 1, "budget": -2.5, "budgetPerLevel": 0.45, "twists": [4, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
+    { "id": "even", "name": "Even", "wild": { "stacks": 3, "worth": 140 }, "share": 120, "levels": 0, "budget": 1.2, "budgetPerLevel": 0, "twists": [6], "eliteSure": false, "least": "plain" },
+    { "id": "bold", "name": "Bold", "wild": { "stacks": 4, "worth": 180 }, "share": 150, "levels": 1, "budget": -1.9, "budgetPerLevel": 0.6, "twists": [4, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
   ],
   "drop": {
     "fabled": 2, "fabledPerLevel": 1, "wrought": 20, "wroughtPerLevel": 5, "sameWeapon": 50,

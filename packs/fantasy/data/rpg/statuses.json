@@ -8,5 +8,8 @@
     "gifts": [{ "number": "armour", "op": "more", "amount": -100 }, { "tag": "Reeling" }] },
   { "id": "status.ward", "name": "Ward", "text": "Absorbs damage until the end of next round.", "only": "is good for the bearer", "bad": false, "rounds": 1, "max": 1, "stacking": "stronger", "absorbs": true },
   { "id": "status.leaderless", "name": "Leaderless", "text": "Whoever led them has fallen. They obey a quarter less until the fight ends.", "only": "comes from a fallen leader", "bad": false, "rounds": 99, "max": 1, "stacking": "stronger",
-    "gifts": [{ "number": "control", "op": "more", "amount": -25 }] }
+    "gifts": [{ "number": "control", "op": "more", "amount": -25 }] },
+  {"id": "status.set-spears", "name": "Spears Set", "text": "Strikes everyone who steps next to it, at 50%, until its next turn.", "only": "waits for whoever comes", "bad": false, "max": 1, "stacking": "stronger", "untilTurn": true, "gifts": [{"name": "Spears", "trigger": "EnemyAdjacent", "effect": "Strike", "amount": 50, "at": "other"}]},
+  {"id": "status.pinned", "name": "Pinned", "text": "Moves 2 less in its next turn.", "only": "shortens one walk", "bad": true, "turns": 1, "max": 1, "stacking": "stronger", "gifts": [{"number": "move", "op": "flat", "amount": -2}]},
+  {"id": "status.covered", "name": "Covered", "text": "Hits on it land on the friend who covers it, while they stand side by side.", "only": "hands hits to someone else", "bad": false, "max": 1, "stacking": "stronger", "untilTurn": true, "redirects": true}
 ]
