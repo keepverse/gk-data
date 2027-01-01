@@ -5,7 +5,8 @@
     "bodies": "bodies", "mains": "Main actions", "pincer": "% pincer bonus", "stacks": "statuses held at once", "cost": "move cost", "shelter": "% protection for friends beside it",
     "momentum": "% damage per hex travelled", "shared": "% of damage passed to friends", "spill": "% of Ward and healing passed to troops", "march": "hexes marched before an order",
     "brawn": "% of health added to damage",
-    "flees": "% of health left when it runs"
+    "flees": "% of health left when it runs",
+    "control": "% control"
   },
   "phrases": {
     "gift.flat": "{0} {1}", "gift.increased": "{0}% increased {1}", "gift.reduced": "{0}% reduced {1}", "gift.more": "{0}% more {1}", "gift.less": "{0}% less {1}",
@@ -34,7 +35,10 @@
     "rounds": { "name": "Out of time", "text": "The last round ended with enemies still standing." },
     "battle": { "name": "Battle over", "text": "One side has nobody left." },
     "leaving": { "name": "Leaves the field", "text": "It goes over the rim alive, with the bodies it has left. Going over takes one step more than reaching the rim." },
-    "thwarted": { "name": "Thrown off", "text": "A prepared blow is lost when its owner freezes, and a charge also when its owner is moved from where it took aim." }
+    "thwarted": { "name": "Thrown off", "text": "A prepared blow is lost when its owner freezes, and a charge also when its owner is moved from where it took aim." },
+    "astray": { "name": "Goes its own way", "text": "It is not fully led, so now and then a turn is its own: it walks to the nearest enemy and strikes." },
+    "leaderless": { "name": "Leader fallen", "text": "Whoever led them lies dead." },
+    "unled": { "name": "Too little leadership", "text": "Some of its bodies have nobody who can lead them, so it obeys less." }
   },
   "titles": {
     "first": ["Smoke", "Trouble", "Silence", "Bad Water", "Lanterns", "Debts", "Crows", "A Quarrel", "Broken Bread", "Steel", "A Long Night", "Footprints"],

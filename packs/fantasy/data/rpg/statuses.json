@@ -6,5 +6,7 @@
   { "id": "status.charged", "name": "Charged", "text": "The next hit that is not Storm hits harder.", "only": "stores damage for someone else", "tag": "Storm", "bad": true, "turns": 2, "max": 1, "stacking": "stronger", "hitMore": 40, "hitMoreMax": 100 },
   { "id": "status.staggered", "name": "Staggered", "text": "No armour, and no parting blow, brace or riposte.", "only": "defeats armour", "bad": true, "turns": 1, "max": 1, "stacking": "stronger",
     "gifts": [{ "number": "armour", "op": "more", "amount": -100 }, { "tag": "Reeling" }] },
-  { "id": "status.ward", "name": "Ward", "text": "Absorbs damage until the end of next round.", "only": "is good for the bearer", "bad": false, "rounds": 1, "max": 1, "stacking": "stronger", "absorbs": true }
+  { "id": "status.ward", "name": "Ward", "text": "Absorbs damage until the end of next round.", "only": "is good for the bearer", "bad": false, "rounds": 1, "max": 1, "stacking": "stronger", "absorbs": true },
+  { "id": "status.leaderless", "name": "Leaderless", "text": "Whoever led them has fallen. They obey a quarter less until the fight ends.", "only": "comes from a fallen leader", "bad": false, "rounds": 99, "max": 1, "stacking": "stronger",
+    "gifts": [{ "number": "control", "op": "more", "amount": -25 }] }
 ]
