@@ -4,7 +4,8 @@
     "push": "push", "pushed": "hexes when pushed", "chains": "chain", "cooldown": "cooldown", "status": "status strength", "move": "move", "speed": "speed",
     "bodies": "bodies", "mains": "Main actions", "pincer": "% pincer bonus", "stacks": "statuses held at once", "cost": "move cost", "shelter": "% protection for friends beside it",
     "momentum": "% damage per hex travelled", "shared": "% of damage passed to friends", "spill": "% of Ward and healing passed to troops", "march": "hexes marched before an order",
-    "brawn": "% of health added to damage"
+    "brawn": "% of health added to damage",
+    "flees": "% of health left when it runs"
   },
   "phrases": {
     "gift.flat": "{0} {1}", "gift.increased": "{0}% increased {1}", "gift.reduced": "{0}% reduced {1}", "gift.more": "{0}% more {1}", "gift.less": "{0}% less {1}",
@@ -32,7 +33,9 @@
     "round": { "name": "Round", "text": "A new round starts and the order is drawn up by speed." },
     "rounds": { "name": "Out of time", "text": "The last round ended with enemies still standing." },
     "battle": { "name": "Battle over", "text": "One side has nobody left." },
-    "elite": { "name": "Elite", "text": "Twice the health, hits harder, hard to push, never frozen, and carries your reward." }
+    "elite": { "name": "Elite", "text": "Twice the health, hits harder, hard to push, never frozen, and carries your reward." },
+    "leaving": { "name": "Leaves the field", "text": "It goes over the rim alive, with the bodies it has left. Going over takes one step more than reaching the rim." },
+    "thwarted": { "name": "Thrown off", "text": "A prepared blow is lost when its owner freezes, and a charge also when its owner is moved from where it took aim." }
   },
   "titles": {
     "first": ["Smoke", "Trouble", "Silence", "Bad Water", "Lanterns", "Debts", "Crows", "A Quarrel", "Broken Bread", "Steel", "A Long Night", "Footprints"],
