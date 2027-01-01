@@ -3,7 +3,7 @@
     "edge": [1, 0.27, 0.03],
     "hide": [1, 0.20, 0.012],
     "gear": [1, 0.15, 0],
-    "drill": [1, 0.06, 0.028]
+    "drill": [1, 0.02, 0.037]
   },
   "scaling": {
     "warband": { "hp": "hide", "armour": "hide", "power": "drill" },
@@ -40,7 +40,7 @@
     "names": ["Oda Kettle", "Brannoch", "Sister Vane", "Tamsin Rook"]
   },
   "hit": { "leastShare": 0.25, "partingBlow": 50, "momentumHexes": 3 },
-  "push": { "impactCoef": 0.22, "impactSteps": 4, "maxHexes": 8, "status": "status.staggered" },
+  "push": { "impactCoef": 0.36, "impactSteps": 4, "maxHexes": 8, "status": "status.staggered" },
   "cooldown": { "main": 0, "quick": 1 },
   "rounds": 10,
   "chainReach": 2,
@@ -49,7 +49,7 @@
   "creation": { "points": 5, "max": 4 },
   "contract": {
     "xp": 80, "xpPerLevel": 20, "xpPerTwist": 20, "lossShare": 50,
-    "budget": 4, "budgetPerLevel": 1, "maxBodies": 5,
+    "budget": 4, "budgetPerLevel": 1.06, "maxBodies": 5,
     "actors": [{ "from": 1, "count": 2 }, { "from": 3, "count": 3 }, { "from": 7, "count": 4 }],
     "eliteFrom": 3, "eliteChance": 65, "championFrom": 7, "championChance": 50,
     "mirrorFrom": 10, "drops": 3, "dropsHeroFell": 2, "fabledWin": 3
