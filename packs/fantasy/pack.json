@@ -48,6 +48,12 @@
       "kind": "commanders",
       "consumer": "gk-core:FusionRpg.Server (DataCommanderDirectory)",
       "validator": "refused at server boot"
+    },
+    {
+      "path": "data/seed/display",
+      "kind": "display",
+      "consumer": "gk-web:fusion-rpg-web (wonderDisplayFold)",
+      "validator": "gk-web build"
     }
   ]
 }
