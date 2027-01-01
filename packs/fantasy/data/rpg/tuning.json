@@ -7,7 +7,7 @@
     "skill.strike", "skill.cinder-sweep", "skill.rime-lance", "skill.forked-spark", "skill.shoulder-charge",
     "skill.hookline", "skill.slipstep", "skill.stone-oath", "skill.rally", "skill.red-thread"
   ],
-  "start": { "armour": "base.coat", "stacks": ["species.swordsman", "species.bowman", "species.spearman"], "bodies": 3 },
+  "start": { "armour": "base.coat", "stacks": ["species.swordsman", "species.bowman", "species.spearman"], "worth": 6 },
   "elite": {
     "cost": 1,
     "names": ["Oda Kettle", "Brannoch", "Sister Vane", "Tamsin Rook"]
@@ -30,7 +30,7 @@
   "offers": [
     { "id": "safe", "name": "Safe", "levels": -1, "budget": 0, "twists": [], "eliteSure": false, "least": "plain" },
     { "id": "even", "name": "Even", "levels": 0, "budget": -0.3, "budgetPerLevel": 0.5, "twists": [6], "eliteSure": false, "least": "plain" },
-    { "id": "bold", "name": "Bold", "levels": 1, "budget": -5, "budgetPerLevel": 1.5, "twists": [4, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
+    { "id": "bold", "name": "Bold", "levels": 1, "budget": -5, "budgetPerLevel": 1.6, "twists": [4, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
   ],
   "drop": {
     "fabled": 2, "fabledPerLevel": 1, "wrought": 20, "wroughtPerLevel": 5, "sameWeapon": 50,
