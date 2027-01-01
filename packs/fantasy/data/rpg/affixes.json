@@ -4,10 +4,10 @@
   { "id": "affix.heavy-handed", "name": "Heavy-handed", "text": "Melee skills push 1 further.", "slots": ["weapon"], "gifts": [{ "number": "push", "op": "flat", "amount": 1, "for": ["Melee"], "need": { "might": 4 } }] },
   { "id": "affix.forking", "name": "Forking", "text": "Ranged skills chain to 1 more enemy.", "slots": ["weapon"], "gifts": [{ "number": "chains", "op": "flat", "amount": 1, "for": ["Ranged"], "need": { "wits": 4 } }] },
   { "id": "affix.farcast", "name": "Farcast", "text": "Ranged skills reach 1 further.", "slots": ["weapon"], "gifts": [{ "number": "range", "op": "flat", "amount": 1, "for": ["Ranged"], "need": { "finesse": 4 } }] },
-  { "id": "affix.leeching", "name": "Leeching", "text": "Every hit heals you for part of its damage.", "slots": ["weapon", "armour"], "gifts": [{ "trigger": "Hit", "effect": "Heal", "amount": [6, 8, 10, 12], "of": "damage", "at": "self", "limit": "none" }] },
+  { "id": "affix.leeching", "name": "Leeching", "text": "Every hit heals you for part of its damage.", "slots": ["weapon", "armour"], "gifts": [{ "trigger": "Hit", "effect": "Heal", "amount": [5, 6, 7, 8], "of": "damage", "at": "self", "limit": "none" }] },
   { "id": "affix.stout", "name": "Stout", "text": "More health.", "slots": ["armour", "charm"], "gifts": [{ "number": "hp", "op": "increased", "amount": [12, 18, 24, 30] }] },
-  { "id": "affix.plated", "name": "Plated", "text": "More armour.", "slots": ["armour"], "gifts": [{ "number": "armour", "op": "increased", "amount": [25, 35, 45, 55], "need": { "might": 3 } }] },
+  { "id": "affix.plated", "name": "Plated", "text": "More armour.", "slots": ["armour"], "gifts": [{ "number": "armour", "op": "increased", "amount": [25, 30, 35, 40], "need": { "might": 3 } }] },
   { "id": "affix.brisk", "name": "Brisk", "text": "Quick skills return a turn sooner.", "slots": ["armour", "charm"], "gifts": [{ "number": "cooldown", "op": "flat", "amount": -1, "for": ["Quick"], "need": { "finesse": 3 } }] },
   { "id": "affix.captains", "name": "Captain's", "text": "Stronger, tougher troops.", "slots": ["armour", "charm"],
-    "gifts": [{ "number": "troop:damage", "op": "increased", "amount": [10, 15, 20, 25], "need": { "command": 3 } }, { "number": "troop:hp", "op": "increased", "amount": [10, 15, 20, 25], "need": { "command": 3 } }] }
+    "gifts": [{ "number": "troop:damage", "op": "increased", "amount": [8, 12, 20, 28], "need": { "command": 3 } }, { "number": "troop:hp", "op": "increased", "amount": [8, 12, 20, 28], "need": { "command": 3 } }] }
 ]
