@@ -1,25 +1,25 @@
 [
-  { "id": "base.hook-axe", "name": "Hook-axe", "text": "Shoves with every Strike.", "slot": "weapon",
+  { "id": "base.hook-axe", "name": "Hook-axe", "text": "Shoves with every Strike.", "only": "shoves with every Strike", "slot": "weapon",
     "gifts": [
       { "number": "power", "op": "flat", "amount": 15, "scale": "gear" }, { "number": "range", "op": "flat", "amount": 1, "for": ["Strike"] },
       { "tag": "Melee", "for": ["Strike"] }, { "tag": "Iron", "for": ["Strike"] }, { "number": "push", "op": "flat", "amount": 1, "for": ["Strike"] }
     ] },
-  { "id": "base.long-bow", "name": "Long-bow", "text": "Strikes from 4 hexes away.", "slot": "weapon",
+  { "id": "base.long-bow", "name": "Long-bow", "text": "Strikes from 4 hexes away.", "only": "reaches 4", "slot": "weapon",
     "gifts": [
       { "number": "power", "op": "flat", "amount": 12, "scale": "gear" }, { "number": "range", "op": "flat", "amount": 4, "for": ["Strike"] },
       { "tag": "Ranged", "for": ["Strike"] }, { "tag": "Iron", "for": ["Strike"] }
     ] },
-  { "id": "base.ember-staff", "name": "Ember-staff", "text": "Strikes burn.", "slot": "weapon",
+  { "id": "base.ember-staff", "name": "Ember-staff", "text": "Strikes burn.", "only": "burns with Strike", "slot": "weapon",
     "gifts": [
       { "number": "power", "op": "flat", "amount": 12, "scale": "gear" }, { "number": "range", "op": "flat", "amount": 3, "for": ["Strike"] },
       { "tag": "Ranged", "for": ["Strike"] }, { "tag": "Fire", "for": ["Strike"] }, { "number": "status", "op": "increased", "amount": 25 }
     ] },
-  { "id": "base.plate", "name": "Plate", "text": "Twice the armour of a coat, and slow.", "slot": "armour",
+  { "id": "base.plate", "name": "Plate", "text": "Twice the armour of a coat, and slow.", "only": "doubles armour", "slot": "armour",
     "gifts": [{ "number": "armour", "op": "flat", "amount": 4, "scale": "hide" }, { "number": "speed", "op": "flat", "amount": -4 }] },
-  { "id": "base.coat", "name": "Coat", "text": "Light enough to run in.", "slot": "armour",
+  { "id": "base.coat", "name": "Coat", "text": "Light enough to run in.", "only": "adds Move", "slot": "armour",
     "gifts": [{ "number": "armour", "op": "flat", "amount": 2, "scale": "hide" }, { "number": "move", "op": "flat", "amount": 1 }] },
-  { "id": "base.drum", "name": "Drum", "text": "One more body in your troops.", "slot": "charm",
+  { "id": "base.drum", "name": "Drum", "text": "One more body in your troops.", "only": "adds a body", "slot": "charm",
     "gifts": [{ "number": "troop:bodies", "op": "flat", "amount": 1 }] },
-  { "id": "base.lens", "name": "Lens", "text": "Elemental Main skills return a turn sooner.", "slot": "charm",
+  { "id": "base.lens", "name": "Lens", "text": "Elemental Main skills return a turn sooner.", "only": "lets Sweep repeat and Lance freeze", "slot": "charm",
     "gifts": [{ "number": "cooldown", "op": "flat", "amount": -1, "for": ["Element", "Main"] }] }
 ]
