@@ -18,9 +18,9 @@
     "fact.strike": "Strike", "fact.strike.value": "{0} at range {1}", "fact.special": "Special", "fact.carries": "Carries", "fact.nodes": "Your nodes", "fact.about": "Nature",
     "fact.speed": "Speed", "fact.armour": "Armour", "fact.move": "Move",
     "note.impact": "Impact", "note.frozen": "Loses its next turn",
-    "camp.points": "You have {0} attribute points to spend.", "camp.nodes": "You can open {0} tree nodes.", "camp.won": "Contract done. {0} experience.",
-    "camp.lost": "That contract is lost. {0} experience for what you broke.", "camp.level": "You reached level {0}.", "camp.fabled": "A fabled item waits behind your next win.",
-    "camp.board": "Three new contracts are on the board.",
+    "camp.points": "You have {0} attribute points to spend.", "camp.nodes": "You can open {0} tree nodes.", "camp.won": "You won. {0} experience.",
+    "camp.lost": "You lost. {0} experience for what you broke.", "camp.level": "You reached level {0}.", "camp.fabled": "A fabled item waits behind your next win.",
+    "camp.board": "Three contracts are on the board.",
     "tree.centre": "You",
     "attribute.each": "{0} for each point"
   },
