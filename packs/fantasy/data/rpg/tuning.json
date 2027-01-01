@@ -56,7 +56,7 @@
     "stacks": [[-3, 1]]
   },
   "board": {
-    "stone": "ground.stone", "stones": [2, 3], "stoneWithin": 2,
+    "radius": 4, "stone": "ground.stone", "stones": [2, 3], "stoneWithin": 2,
     "grounds": ["ground.brush", "ground.ember", "ground.water", "ground.ice"],
     "first": [4, 6], "second": [3, 5], "secondWithin": 1, "tries": 20
   }
