@@ -9,7 +9,7 @@ repository's [MIT license](../../LICENSE). The client draws its own art, so the 
 ## Layout
 
 - `pack.json` — what the pack contains and who reads it. Programs find files only through it.
-- `data/rpg/` — the game itself. One file per kind of record (`units`, `skills`, `tree`, `bases`,
+- `data/rpg/` — the game itself. One file per kind of record (`species`, `skills`, `tree`, `bases`,
   `affixes`, `fabled`, …), with every shared number in `tuning.json` and every shared word in `words.json`.
 - `data/seed/` — names and starting saves that the older server needs to start.
 
