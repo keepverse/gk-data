@@ -8,30 +8,17 @@
   },
   "scaling": {
     "warband": { "hp": "hide", "armour": "hide", "power": "drill" },
-    "enemy": { "hp": "edge", "armour": "edge", "power": "fang" }
+    "enemy": { "hp": "edge", "armour": "edge", "power": "fang" },
+    "people": { "hp": "gear", "armour": "gear", "power": "gear" }
   },
   "base": { "taken": 1, "mains": 1, "pincer": 25 },
-  "hero": {
-    "gifts": [
-      { "tag": "Hero" },
-      { "number": "hp", "op": "flat", "amount": 55, "scale": "gear" },
-      { "number": "move", "op": "flat", "amount": 3 },
-      { "number": "speed", "op": "flat", "amount": 8 },
-      { "number": "bodies", "op": "flat", "amount": 1 }
-    ],
-    "skills": [
-      "skill.strike", "skill.cinder-sweep", "skill.rime-lance", "skill.forked-spark", "skill.shoulder-charge",
-      "skill.hookline", "skill.slipstep", "skill.stone-oath", "skill.rally", "skill.red-thread"
-    ],
-    "armour": "base.coat"
-  },
-  "troop": {
-    "gifts": [{ "tag": "Troop" }],
-    "bodies": 3
-  },
+  "learn": [
+    "skill.strike", "skill.cinder-sweep", "skill.rime-lance", "skill.forked-spark", "skill.shoulder-charge",
+    "skill.hookline", "skill.slipstep", "skill.stone-oath", "skill.rally", "skill.red-thread"
+  ],
+  "start": { "armour": "base.coat", "stacks": ["species.swordsman", "species.bowman", "species.spearman"], "bodies": 3 },
   "elite": {
     "gifts": [
-      { "tag": "Elite" },
       { "number": "hp", "op": "more", "amount": 100 },
       { "number": "power", "op": "more", "amount": 30 },
       { "number": "pushed", "op": "flat", "amount": -1 },
@@ -66,7 +53,7 @@
   },
   "starts": {
     "hero": [-3, 2],
-    "troop": [-3, 1]
+    "stacks": [[-3, 1]]
   },
   "board": {
     "stone": "ground.stone", "stones": [2, 3], "stoneWithin": 2,
