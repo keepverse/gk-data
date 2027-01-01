@@ -1,8 +1,8 @@
 [
   { "id": "opening.head-on", "name": "Head On", "text": "They come straight for you. Whoever is faster than you takes a place first, and strikes only after one of yours has acted.", "only": "lets you see all of them coming", "from": 1,
-    "melee": [[3, -2], [3, -4], [3, 0], [2, 2], [4, -1]], "ranged": [[5, -3], [5, -4], [5, -2]] },
+    "melee": [[3, -2], [3, -4], [3, 0], [2, 2], [4, -1], [3, -3], [3, -1], [3, 1]], "ranged": [[5, -3], [5, -4], [5, -2], [5, -1], [5, -5], [5, 0], [4, 0]] },
   { "id": "opening.dug-in", "name": "Dug In", "text": "They hold their ground, their shooters in Brush. They come when you are within 2 hexes, when one of them is hurt, or when round 4 begins.", "only": "lets you choose when it starts", "from": 1,
-    "melee": [[2, -1], [2, 1], [3, 0], [2, -3], [4, -1]], "ranged": [[3, -2], [3, -1], [3, -3]], "cover": "ground.brush", "hold": { "near": 2, "round": 4, "call": "Here they come" } },
+    "melee": [[2, -1], [2, 1], [3, 0], [2, -3], [4, -1], [2, 0], [2, -2], [2, 2]], "ranged": [[3, -2], [3, -1], [3, -3], [4, -2], [4, -3], [4, -4], [3, -4]], "cover": "ground.brush", "hold": { "near": 2, "round": 4, "call": "Here they come" } },
   { "id": "opening.both-sides", "name": "From Both Sides", "text": "They stand on two sides of you and close in.", "only": "starts with you in the middle", "from": 3,
-    "melee": [[0, -5], [0, 5], [1, -5], [1, 4], [-1, -4]], "ranged": [[3, 2], [3, -5], [2, -5]] }
+    "melee": [[0, -5], [0, 5], [1, -5], [1, 4], [-1, -4], [2, 3], [-1, 5], [1, -4]], "ranged": [[3, 2], [3, -5], [2, -5], [4, 1], [4, -5], [5, 0], [5, -5]] }
 ]

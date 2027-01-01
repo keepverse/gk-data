@@ -22,15 +22,15 @@
   "creation": { "points": 5, "max": 4 },
   "contract": {
     "xp": 80, "xpPerLevel": 20, "xpPerTwist": 20, "lossShare": 50,
-    "budget": 3.5, "budgetPerLevel": 1.8, "maxBodies": 14,
+    "budget": -1.9, "budgetPerLevel": 1.8, "stackWorth": 16,
     "actors": [{ "from": 1, "count": 2 }, { "from": 3, "count": 3 }, { "from": 8, "count": 4 }],
     "eliteFrom": 3, "eliteChance": 100, "championFrom": 7, "championChance": 50,
     "mirrorFrom": 10, "mirrorCost": 2, "drops": 3, "dropsHeroFell": 2, "fabledWin": 3
   },
   "offers": [
-    { "id": "safe", "name": "Safe", "wild": { "stacks": 2, "worth": 90 }, "levels": -1, "budget": 0, "twists": [], "eliteSure": false, "least": "plain" },
-    { "id": "even", "name": "Even", "wild": { "stacks": 3, "worth": 140 }, "levels": 0, "budget": 0, "budgetPerLevel": 0, "twists": [6], "eliteSure": false, "least": "plain" },
-    { "id": "bold", "name": "Bold", "wild": { "stacks": 4, "worth": 180 }, "levels": 1, "budget": -1.1, "budgetPerLevel": 0.45, "twists": [4, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
+    { "id": "safe", "name": "Safe", "wild": { "stacks": 2, "worth": 90 }, "share": 80, "levels": -1, "budget": 1.8, "twists": [], "eliteSure": false, "least": "plain" },
+    { "id": "even", "name": "Even", "wild": { "stacks": 3, "worth": 140 }, "share": 120, "levels": 0, "budget": 0, "budgetPerLevel": 0, "twists": [6], "eliteSure": false, "least": "plain" },
+    { "id": "bold", "name": "Bold", "wild": { "stacks": 4, "worth": 180 }, "share": 150, "levels": 1, "budget": -2.5, "budgetPerLevel": 0.45, "twists": [4, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
   ],
   "drop": {
     "fabled": 2, "fabledPerLevel": 1, "wrought": 20, "wroughtPerLevel": 5, "sameWeapon": 50,
@@ -39,7 +39,7 @@
   "control": { "least": 25, "late": 75, "wild": 50, "leaderless": "status.leaderless" },
   "starts": {
     "hero": [-5, 3],
-    "stacks": [[-4, 2]]
+    "stacks": [[-4, 2], [-4, 3], [-4, 1], [-4, 4], [-4, 0], [-4, 5], [-4, -1], [-4, -2]]
   },
   "board": {
     "radius": 5, "stone": "ground.stone", "stones": [2, 3], "stoneWithin": 2,
