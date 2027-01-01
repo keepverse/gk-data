@@ -3,5 +3,5 @@
   { "id": "twist.second-bell", "name": "Second Bell", "text": "One more stack arrives at round 3.", "only": "adds enemies late", "late": { "round": 3, "budget": 2 } },
   { "id": "twist.shared-blood", "name": "Shared Blood", "text": "40% of the damage an enemy takes goes to its friends instead.", "only": "rewards Area and defeats focus", "to": "enemy", "gifts": [{ "number": "shared", "op": "flat", "amount": 40 }] },
   { "id": "twist.still-air", "name": "Still Air", "text": "Cooldowns only count down when a body falls.", "only": "changes the price of skills", "to": "all", "gifts": [{ "tag": "Stilled" }] },
-  { "id": "twist.your-shadow", "name": "Your Shadow", "text": "The elite has your tree nodes.", "only": "makes you fight your own build", "mirror": true }
+  { "id": "twist.your-shadow", "name": "Your Shadow", "text": "The elite has your scores and your tree nodes.", "only": "makes you fight your own build", "mirror": true }
 ]
