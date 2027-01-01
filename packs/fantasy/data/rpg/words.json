@@ -15,7 +15,7 @@
     "number.chains": "{0} chain", "number.cooldown": "{0} cooldown", "number.status": "{0} status strength", "number.impact": "{0}: damage for each hex a wall or body cuts short", "number.tags": "{0} counts as",
     "number.headcount": "{0} bodies hit as hard as {1}", "number.ward": "{0} Ward", "number.heal": "{0} healing",
     "change.none": "none", "change.locked": "locked", "change.open": "open",
-    "fact.strike": "Strike", "fact.strike.value": "{0} at range {1}", "fact.special": "Special", "fact.carries": "Wears", "fact.nodes": "Your nodes", "fact.trait": "Trait", "fact.scores": "Points", "fact.about": "Nature",
+    "fact.strike": "Strike", "fact.strike.value": "{0} at range {1}", "fact.special": "Special", "fact.carries": "Wears", "fact.nodes": "Nodes", "fact.skills": "Skills", "fact.trait": "Trait", "fact.scores": "Points", "fact.about": "Nature",
     "fact.speed": "Speed", "fact.armour": "Armour", "fact.move": "Move",
     "note.impact": "Impact", "note.frozen": "Loses its next turn",
     "camp.points": "You have {0} attribute points to spend.", "camp.nodes": "You can open {0} tree nodes.", "camp.won": "Contract done. {0} experience.",

@@ -1,11 +1,11 @@
 [
   { "id": "species.korrin", "name": "Korrin", "text": "Stone-boned. Nothing can push or pull them, and their Impacts hit harder.", "only": "cannot be displaced",
-    "hp": 55, "armour": 0, "move": 3, "speed": 8, "blow": {"power": 10, "range": 1, "tags": ["Iron"]}, "cost": 1.5, "foe": {"from": 5}, "skills": ["skill.strike"],
+    "hp": 55, "armour": 0, "move": 3, "speed": 8, "blow": {"power": 10, "range": 1, "tags": ["Iron"]}, "cost": 2, "foe": {"from": 5}, "skills": ["skill.strike"],
     "share": {"might": 600, "vigour": 400}, "traits": ["trait.regenerator", "trait.guardian", "trait.soul-eater"],
     "gifts": [{"tag": "Rooted"}, {"number": "damage", "op": "more", "amount": 25, "for": ["Impact"]}],
     "mind": {"about": "throws others about", "damage": 1, "kill": 15, "lone": 5, "status": 0, "heal": 0, "friends": 2, "keep": 1} },
   { "id": "species.ashling", "name": "Ashling", "text": "Ember-blooded. When they fell a burning enemy, its hex becomes Ember and its Burning leaps to enemies beside it.", "only": "spreads fire by killing",
-    "hp": 55, "armour": 0, "move": 3, "speed": 8, "blow": {"power": 9, "range": 1, "tags": ["Fire"]}, "cost": 1.5, "foe": {"from": 6}, "skills": ["skill.strike"],
+    "hp": 55, "armour": 0, "move": 3, "speed": 8, "blow": {"power": 9, "range": 1, "tags": ["Fire"]}, "cost": 2, "foe": {"from": 6}, "skills": ["skill.strike"],
     "share": {"wits": 600, "might": 400}, "traits": ["trait.swift", "trait.soul-eater", "trait.steadfast"],
     "gifts": [
       {"trigger": "BodyFell", "effect": "MakeGround", "what": "ground.ember", "at": "other", "if": {"otherHad": "status.burning"}},
@@ -13,7 +13,7 @@
     ],
     "mind": {"about": "feeds the fire", "damage": 1, "kill": 20, "lone": 5, "status": 6, "heal": 0, "friends": 0, "keep": 2} },
   { "id": "species.fenner", "name": "Fenner", "text": "Marsh-born. They move further, wade Water freely, and gain Ward when they end on Water or Ice.", "only": "wants bad ground",
-    "hp": 55, "armour": 0, "move": 3, "speed": 8, "blow": {"power": 10, "range": 1, "tags": ["Iron"]}, "cost": 1.5, "foe": {"from": 4}, "skills": ["skill.strike"],
+    "hp": 55, "armour": 0, "move": 3, "speed": 8, "blow": {"power": 10, "range": 1, "tags": ["Iron"]}, "cost": 2, "foe": {"from": 4}, "skills": ["skill.strike"],
     "share": {"finesse": 600, "command": 400}, "traits": ["trait.swift", "trait.regenerator", "trait.steadfast"],
     "gifts": [
       {"number": "move", "op": "flat", "amount": 1},
