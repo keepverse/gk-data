@@ -1,46 +1,20 @@
 # fantasy pack
 
-Original-IP fantasy content pack. First consumer: the legion vertical slice
-(`docs/architecture/legion-build/adr-fantasy-legion-slice.md`,
-`tasks/fantasy-legion-slice-plan.md` in gk-workflow).
+The default content of Keepverse: one short loop — make a character, fight, loot, grow, fight harder —
+made of few records, each doing something no other record does.
 
-## Fixture (T0.2) — semantic attributes referenced from VCMI Castle base units
-
-Source: VCMI `config/creatures/castle.json` (base units only; upgraded variants out of
-scope) + `config/schemas/creature.json` field list. The VCMI tree in this workspace does
-**not** carry numeric creature stats (they are inherited from original game data files
-that are not shipped), so magnitudes are derived from the pack's own tier bands below —
-relative order only is referenced, no number is copied.
-
-| Tier | Pack unit | VCMI reference | Role | Size in VCMI data | Flying | Abilities (VCMI types) |
-|---|---|---|---|---|---|---|
-| 1 | fantasy.spearman | pikeman | melee | single | no | CHARGE_IMMUNITY |
-| 2 | fantasy.bowman | archer | ranged (shots 12) | single | no | SHOOTER |
-| 3 | fantasy.gryphon | griffin | melee | **doubleWide** | yes | FLYING, ADDITIONAL_RETALIATION val 1 |
-| 4 | fantasy.longswordsman | swordsman | melee | single | no | — |
-| 5 | fantasy.cleric | monk | ranged (shots 12) | single | no | SHOOTER |
-| 6 | fantasy.lancer | cavalier | melee | **doubleWide** | no | JOUSTING val 5 |
-| 7 | fantasy.seraph | angel | melee | single | yes | FLYING (+ MORALE/HATE/KING deferred) |
-
-Note on size: the owner decision for this slice was "double-wide as in the original";
-the original data marks **griffin and cavalier** double-wide and angel single, so the
-pack follows the data (the double-wide mechanism is built either way).
-
-## Ability inventory (T0.4)
-
-In-slice vocabulary lives in `data/seed/legion/_registry/ability-vocab.v1.json`
-(`legion.charge-immunity`, `legion.shooter`, `legion.flying`,
-`legion.extra-retaliation`, `legion.jousting`) — new registry data, append-only,
-consumed as passive-tree-shaped ability data (no ability engine is ported from VCMI).
-Deferred with reasons recorded in the vocab file: `MORALE`, `HATE`, `KING`;
-casters/spells and upgraded variants are outside the base-7 fixture.
+Everything here is original: names, rules text and numbers were written for this pack, under the
+repository's [MIT license](../../LICENSE). The client draws its own art, so the pack carries no images.
 
 ## Layout
 
-- `pack.json` — pack manifest (id, corpora, consumers, validators). The simulator loads
-  packs through this manifest (Wave 2), never through hardcoded paths.
-- `data/seed/legion/units.v1.json` — kind `legion-unit` (7 entries, identity + mechanism
-  semantics; magnitudes by tier band).
-- `data/seed/legion/actions.v1.json` — kind `legion-action` (`fantasy.basic-attack`).
-- `data/seed/legion/_registry/ability-vocab.v1.json` — ability vocabulary (append-only).
-- `data/seed/legion/_tuning/tier-bands.v1.json` — tier 1–7 magnitude bands.
+- `pack.json` — what the pack contains and who reads it. Programs find files only through it.
+- `data/rpg/` — the game itself. One file per kind of record (`units`, `skills`, `tree`, `bases`,
+  `affixes`, `fabled`, …), with every shared number in `tuning.json` and every shared word in `words.json`.
+- `data/seed/` — names and starting saves that the older server needs to start.
+
+## Adding a record
+
+Give it an `only` line: what it does that no other record does. The loader refuses a record that names
+something unknown, and the test `Every_record_plays_a_part_in_a_battle` in gk-core prints the battle
+where each one was first seen working.

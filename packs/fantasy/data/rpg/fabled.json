@@ -1,0 +1,13 @@
+[
+  { "id": "unique.the-long-quarrel", "name": "The Long Quarrel", "text": "Your melee skills are ranged too, and reach 2 further.", "only": "swings and charges from afar", "base": "base.long-bow",
+    "gifts": [{ "tag": "Ranged", "for": ["Melee"] }, { "number": "range", "op": "flat", "amount": 2, "for": ["Melee"] }] },
+  { "id": "unique.glass-anvil", "name": "Glass Anvil", "text": "Half damage, but melee skills push 2 further and Impacts hit four times as hard.", "only": "makes you aim enemies, not blows", "base": "base.hook-axe",
+    "gifts": [{ "number": "push", "op": "flat", "amount": 2, "for": ["Melee"] }, { "number": "damage", "op": "more", "amount": -50 }, { "number": "damage", "op": "more", "amount": 300, "for": ["Impact"] }] },
+  { "id": "unique.widows-kettle", "name": "Widow's Kettle", "text": "Burning heals you, 1 at a time. Every hex you leave becomes Ember.", "only": "lets you walk fire through them", "base": "base.coat",
+    "gifts": [
+      { "number": "taken", "op": "more", "amount": -200, "for": ["Fire", "Tick"] }, { "number": "stacks", "op": "flat", "amount": -2, "for": ["Fire"] },
+      { "trigger": "HexLeft", "effect": "MakeGround", "what": "ground.ember", "at": "hex", "limit": "none" }
+    ] },
+  { "id": "unique.the-empty-banner", "name": "The Empty Banner", "text": "You have no troops, and one more Main each turn. Rally makes you Strike instead.", "only": "makes you fight alone, twice", "base": "base.drum",
+    "gifts": [{ "number": "troop:bodies", "op": "more", "amount": -100 }, { "number": "mains", "op": "flat", "amount": 1 }, { "tag": "SelfOrder" }] }
+]

@@ -1,0 +1,41 @@
+{
+  "channels": {
+    "hp": "health", "armour": "armour", "power": "weapon power", "damage": "damage", "taken": "damage taken", "range": "range", "radius": "width",
+    "push": "push", "pushed": "hexes when pushed", "chains": "chain", "cooldown": "cooldown", "status": "status strength", "move": "move", "speed": "speed",
+    "bodies": "bodies", "mains": "Main actions", "pincer": "% pincer bonus", "stacks": "statuses held at once", "cost": "move cost", "shelter": "% protection for friends beside it",
+    "momentum": "% damage per hex travelled", "shared": "% of damage passed to friends", "spill": "% of Ward and healing passed to troops", "march": "hexes marched before an order",
+    "brawn": "% of health added to damage"
+  },
+  "phrases": {
+    "gift.flat": "{0} {1}", "gift.increased": "{0}% increased {1}", "gift.reduced": "{0}% reduced {1}", "gift.more": "{0}% more {1}", "gift.less": "{0}% less {1}",
+    "gift.scoped": "{0} {1}", "gift.troop": "troop {0}",
+    "number.health": "Health", "number.armour": "Armour", "number.move": "Move", "number.speed": "Speed", "number.mains": "Main actions", "number.pincer": "Pincer bonus",
+    "number.troop": "Troops: {0}", "number.bodies": "Bodies", "number.damage": "{0} damage", "number.range": "{0} range", "number.radius": "{0} width", "number.push": "{0} push",
+    "number.chains": "{0} chain", "number.cooldown": "{0} cooldown", "number.status": "{0} status strength", "number.impact": "{0}: damage for each hex a wall or body cuts short", "number.tags": "{0} counts as",
+    "number.headcount": "{0} bodies hit as hard as {1}", "number.ward": "{0} Ward", "number.heal": "{0} healing",
+    "change.none": "none", "change.locked": "locked", "change.open": "open",
+    "fact.strike": "Strike", "fact.strike.value": "{0} at range {1}", "fact.special": "Special", "fact.carries": "Carries", "fact.nodes": "Your nodes", "fact.about": "Nature",
+    "fact.speed": "Speed", "fact.armour": "Armour", "fact.move": "Move",
+    "note.impact": "Impact", "note.frozen": "Loses its next turn",
+    "camp.points": "You have {0} attribute points to spend.", "camp.nodes": "You can open {0} tree nodes.", "camp.won": "Contract done. {0} experience.",
+    "camp.lost": "That contract is lost. {0} experience for what you broke.", "camp.level": "You reached level {0}.", "camp.fabled": "A fabled item waits behind your next win.",
+    "camp.board": "Three new contracts are on the board.",
+    "tree.centre": "You",
+    "attribute.each": "{0} for each point"
+  },
+  "rules": {
+    "pincer": { "name": "Pincer", "text": "A friend stands on the other side of the target, so a melee hit lands harder." },
+    "momentum": { "name": "Run-up", "text": "Every hex travelled this turn makes the hit harder." },
+    "parting-blow": { "name": "Parting blow", "text": "Walking away from an enemy lets it Strike at half, once each round." },
+    "move": { "name": "Move", "text": "It walked or flew there." },
+    "turn": { "name": "Turn", "text": "The next actor in the order acts." },
+    "round": { "name": "Round", "text": "A new round starts and the order is drawn up by speed." },
+    "rounds": { "name": "Out of time", "text": "The last round ended with enemies still standing." },
+    "battle": { "name": "Battle over", "text": "One side has nobody left." },
+    "elite": { "name": "Elite", "text": "Twice the health, hits harder, hard to push, never frozen, and carries your reward." }
+  },
+  "titles": {
+    "first": ["Smoke", "Trouble", "Silence", "Bad Water", "Lanterns", "Debts", "Crows", "A Quarrel", "Broken Bread", "Steel", "A Long Night", "Footprints"],
+    "second": ["at Reed Crossing", "on the Mill Road", "under Gallow Hill", "at the Toll Bridge", "in the Salt Yard", "by the Drowned Chapel", "at Tanner's Gate", "in the Birch Hollow", "on Kettle Moor", "at the Old Quarry", "behind the Granary", "at Widow's Ford"]
+  }
+}

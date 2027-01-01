@@ -1,0 +1,15 @@
+[
+  { "id": "species.korrin", "name": "Korrin", "text": "Stone-boned. Nothing can push or pull you, and your Impacts hit harder.", "only": "cannot be displaced", "troop": "unit.swordsman",
+    "gifts": [{ "tag": "Rooted" }, { "number": "damage", "op": "more", "amount": 25, "for": ["Impact"] }] },
+  { "id": "species.ashling", "name": "Ashling", "text": "Ember-blooded. When you fell a burning enemy, its hex becomes Ember and its Burning leaps to enemies beside it.", "only": "spreads fire by killing", "troop": "unit.bowman",
+    "gifts": [
+      { "trigger": "BodyFell", "effect": "MakeGround", "what": "ground.ember", "at": "other", "if": { "otherHad": "status.burning" } },
+      { "trigger": "BodyFell", "effect": "CopyStatus", "what": "status.burning", "at": "aroundOther", "if": { "otherHad": "status.burning" } }
+    ] },
+  { "id": "species.fenner", "name": "Fenner", "text": "Marsh-born. You move further, wade Water freely, and gain Ward when you end on Water or Ice.", "only": "wants bad ground", "troop": "unit.spearman",
+    "gifts": [
+      { "number": "move", "op": "flat", "amount": 1 },
+      { "number": "cost", "op": "flat", "amount": -1, "for": ["Water"] },
+      { "trigger": "ActivationEnd", "effect": "ApplyStatus", "what": "status.ward", "amount": 6, "at": "self", "if": { "ground": ["ground.water", "ground.ice"] } }
+    ] }
+]
