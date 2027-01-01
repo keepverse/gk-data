@@ -2,7 +2,7 @@
   "schema": "keepverse.world-forge.templates.v1",
   "pack": "keepverse",
   "source": "dynamic-story-studio@studio-snapshot-20261231:srcs/world-forge/templates",
-  "license": "AGPL-3.0-only (Studio-authored template content; redistributed in private gk-data)",
+  "license": "AGPL-3.0-only (Studio-authored template content; redistributed in gk-data)",
   "files": {
     "char_template.json": {
       "bytes": 2809,

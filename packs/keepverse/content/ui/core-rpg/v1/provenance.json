@@ -2,7 +2,7 @@
   "schema": "keepverse.ui-pack.v1",
   "pack": "keepverse",
   "source": "dynamic-story-studio@studio-snapshot-20261231:srcs/story-teller/data/ui/core-rpg/v1",
-  "license": "AGPL-3.0-only (Story Teller authored UI pack; redistributed in private gk-data)",
+  "license": "AGPL-3.0-only (Story Teller authored UI pack; redistributed in gk-data)",
   "files": {
     "screens/character-sheet.json": {
       "bytes": 3853,
