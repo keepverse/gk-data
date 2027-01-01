@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "story.panel",
+  "title": "Story",
+  "layer": "panel",
+  "pause": true,
+  "frame": { "side": "full", "width": "100vw" },
+  "escapeAction": { "name": "ui.close" },
+  "data": [],
+  "root": {
+    "type": "panel",
+    "props": { "gap": "sm" },
+    "children": [
+      { "type": "text", "props": { "variant": "body", "text": "Story" } }
+    ]
+  }
+}

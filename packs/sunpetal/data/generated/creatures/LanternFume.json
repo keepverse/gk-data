@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Light",
+  "elementSecondary": null,
+  "gameTypeId": 1358,
+  "magnitudes": {
+    "combat.power.omni": 128,
+    "combat.shield.pen.omni": 160,
+    "resource.max.hp": 480,
+    "resource.max.hunger": 400,
+    "resource.max.qi": 1120,
+    "resource.max.spirit": 240,
+    "resource.max.stamina": 640,
+    "resource.regen.hp": 24,
+    "resource.regen.hunger": 24,
+    "resource.regen.qi": 64,
+    "resource.regen.spirit": 16,
+    "resource.regen.stamina": 40
+  },
+  "pTheta": 80,
+  "rangeCells": 5,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "LanternFume",
+  "theta": 0,
+  "traitPool": [
+    "distance-scaling-damage",
+    "infinite-piercing-laser",
+    "phototropic-empowerment"
+  ],
+  "variantCount": 3,
+  "variants": [
+    "blessed",
+    "mutated",
+    "normal"
+  ]
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:48:06Z",
+      "minorityValues": {
+        "aptitudePrimary": "Agility",
+        "elementPrimary": "air"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "ash-caster",
+      "shrine-plant",
+      "short-lived-bloom"
+    ],
+    "gameTypeId": 1275,
+    "posture": "Force",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "long",
+    "reason": "Its base thorn does only 40 damage, but the ultimate's guaranteed-by-accumulation 90-thorn fan barrage hits air and ground at once, making it a steady zone-control nuisance rather than anything higher.",
+    "side": "plant",
+    "speciesId": "DoomBlover",
+    "targetPreference": "indiscriminate",
+    "threatBand": "marauder",
+    "traits": [
+      "ash damage",
+      "ember-doubling",
+      "10-second lifespan",
+      "area-wide damage-over-time"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

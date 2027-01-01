@@ -1,0 +1,91 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 2,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "split",
+        "elementPrimary": "split",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:07:37Z",
+      "minorityValues": {
+        "aptitudePrimary": "Vigor",
+        "deployMode": "PlantAvatar"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Agility",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "footballer zombie",
+      "agile defence-bypasser"
+    ],
+    "gameTypeId": 228,
+    "posture": "Force",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "melee",
+    "reason": "It cannot be shovelled or moved, zombies never target it, it soaks every passing plant shell, and every 15 seconds it spawns another plant zombie — while its fertilizer fire-seals a defensive plant so it cannot act, and a broken seal converts that plant into another zombie fire-lotus — an unremovable zombie-production engine that a rung 1 nuisance badly understates.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "ZombieEndoFlame",
+    "targetPreference": "indiscriminate",
+    "threatBand": "nuisance",
+    "traits": [
+      "advances with nimble footwork rather than brute force",
+      "270 base toughness plus 1400 for its class; moderately fast",
+      "ignores plant blocking entirely, slipping past defences instead of smashing through them",
+      "weak only to Magnet-shroom plants, which suck his helmet away",
+      "his Introduction notes that rather than forcing his way through a defence he prefers to use his agility to go straight over it — and that, though he can slip past countless defences, he still cannot get past the unremarkable-looking lawnmower"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

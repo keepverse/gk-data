@@ -1,0 +1,1123 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-humanoid-torso-a",
+    "partition": "base-types/core-guard/humanoid/a",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "classes": 2,
+      "tags": 4,
+      "themes": 1,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.1",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.humanoid-torso-a-002",
+          "item.humanoid-torso-a-003",
+          "item.humanoid-torso-a-004",
+          "item.humanoid-torso-a-005",
+          "item.humanoid-torso-a-006",
+          "item.humanoid-torso-a-008",
+          "item.humanoid-torso-a-009",
+          "item.humanoid-torso-a-010",
+          "item.humanoid-torso-a-011",
+          "item.humanoid-torso-a-012",
+          "item.humanoid-torso-a-013",
+          "item.humanoid-torso-a-014",
+          "item.humanoid-torso-a-015",
+          "item.humanoid-torso-a-019",
+          "item.humanoid-torso-a-020",
+          "item.humanoid-torso-a-021",
+          "item.humanoid-torso-a-022",
+          "item.humanoid-torso-a-023",
+          "item.humanoid-torso-a-024",
+          "item.humanoid-torso-a-025",
+          "item.humanoid-torso-a-026",
+          "item.humanoid-torso-a-027",
+          "item.humanoid-torso-a-028"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.humanoid-torso-a-001",
+          "item.humanoid-torso-a-002",
+          "item.humanoid-torso-a-003",
+          "item.humanoid-torso-a-004",
+          "item.humanoid-torso-a-005",
+          "item.humanoid-torso-a-006",
+          "item.humanoid-torso-a-007",
+          "item.humanoid-torso-a-008",
+          "item.humanoid-torso-a-009",
+          "item.humanoid-torso-a-010",
+          "item.humanoid-torso-a-011",
+          "item.humanoid-torso-a-012",
+          "item.humanoid-torso-a-021",
+          "item.humanoid-torso-a-023",
+          "item.humanoid-torso-a-027",
+          "item.humanoid-torso-a-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.humanoid-torso-a-001",
+      "nameKey": "base.quilted-vest",
+      "name": "Quilted Vest",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.quilted-vest",
+      "flavorKey": "flavor.base.quilted-vest",
+      "flavor": "Stitched and padded for comfort. The quilting catches everything—wind, warmth, and worry.",
+      "tags": [
+        "light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-a-006"
+    },
+    {
+      "id": "item.humanoid-torso-a-002",
+      "nameKey": "base.spun-shirt",
+      "name": "Spun Shirt",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.spun-shirt",
+      "flavorKey": "flavor.base.spun-shirt",
+      "flavor": "Woven on a wheel and worn by someone before you. The seams know their job.",
+      "tags": [
+        "light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-a-007"
+    },
+    {
+      "id": "item.humanoid-torso-a-003",
+      "nameKey": "base.woven-jersey",
+      "name": "Woven Jersey",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.woven-jersey",
+      "flavorKey": "flavor.base.woven-jersey",
+      "flavor": "Knitted tight, worn soft. The weave holds the body together—literally and metaphorically.",
+      "tags": [
+        "light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-a-008"
+    },
+    {
+      "id": "item.humanoid-torso-a-004",
+      "nameKey": "base.secondhand-apron",
+      "name": "Secondhand Apron",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.secondhand-apron",
+      "flavorKey": "flavor.base.secondhand-apron",
+      "flavor": "Someone else's work garment. The stains are old; the wear is familiar.",
+      "tags": [
+        "light",
+        "organic",
+        "defensive",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-a-009"
+    },
+    {
+      "id": "item.humanoid-torso-a-005",
+      "nameKey": "base.insulated-smock",
+      "name": "Insulated Smock",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.insulated-smock",
+      "flavorKey": "flavor.base.insulated-smock",
+      "flavor": "Layered against cold and against harm. The insulation remembers every breath you have taken in it.",
+      "tags": [
+        "light",
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-a-010"
+    },
+    {
+      "id": "item.humanoid-torso-a-006",
+      "nameKey": "base.cured-windbreaker",
+      "name": "Cured Windbreaker",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.cured-windbreaker",
+      "flavorKey": "flavor.base.cured-windbreaker",
+      "flavor": "Treated leather blocks the gale and the worst of the storm. Your shoulders have memorized its shape.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-b-002"
+    },
+    {
+      "id": "item.humanoid-torso-a-007",
+      "nameKey": "base.boiled-raincoat",
+      "name": "Boiled Raincoat",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.boiled-raincoat",
+      "flavorKey": "flavor.base.boiled-raincoat",
+      "flavor": "Leather treated to shed water and wounds alike. It heals its own cracks before they reach you.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-b-004"
+    },
+    {
+      "id": "item.humanoid-torso-a-008",
+      "nameKey": "base.tanned-lifejacket",
+      "name": "Tanned Lifejacket",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "trivial"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.tanned-lifejacket",
+      "flavorKey": "flavor.base.tanned-lifejacket",
+      "flavor": "Originally built to keep you afloat. Now it keeps you standing.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-b-006"
+    },
+    {
+      "id": "item.humanoid-torso-a-009",
+      "nameKey": "base.supple-jumpsuit",
+      "name": "Supple Jumpsuit",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.supple-jumpsuit",
+      "flavorKey": "flavor.base.supple-jumpsuit",
+      "flavor": "Leather soft enough to move in, stiff enough to stand against. One piece covers everything.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-b-008"
+    },
+    {
+      "id": "item.humanoid-torso-a-010",
+      "nameKey": "base.threadbare-harness",
+      "name": "Threadbare Harness",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.threadbare-harness",
+      "flavorKey": "flavor.base.threadbare-harness",
+      "flavor": "Worn leather straps, repurposed and buckled. Thin enough to feel your breath, strong enough to catch your fall.",
+      "tags": [
+        "medium",
+        "organic",
+        "defensive",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-b-009"
+    },
+    {
+      "id": "item.humanoid-torso-a-011",
+      "nameKey": "base.frayed-crate",
+      "name": "Frayed Crate",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.frayed-crate",
+      "flavorKey": "flavor.base.frayed-crate",
+      "flavor": "Wood slats wrapped in fabric and tied to your middle. Ridiculous, but it holds together.",
+      "tags": [
+        "medium",
+        "mineral",
+        "defensive",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-a-021"
+    },
+    {
+      "id": "item.humanoid-torso-a-012",
+      "nameKey": "base.hemmed-cage",
+      "name": "Hemmed Cage",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.hemmed-cage",
+      "flavorKey": "flavor.base.hemmed-cage",
+      "flavor": "A cage for the chest, padded at the seams. Built to trap harm before it reaches you.",
+      "tags": [
+        "medium",
+        "mineral",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-a-023"
+    },
+    {
+      "id": "item.humanoid-torso-a-013",
+      "nameKey": "base.reinforced-breastplate",
+      "name": "Reinforced Breastplate",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "trivial"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.reinforced-breastplate",
+      "flavorKey": "flavor.base.reinforced-breastplate",
+      "flavor": "A heavy slab of layered steel designed to protect the vital organs from direct impact. It is the standard foundation for any frontline defender.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-torso-a-014",
+      "nameKey": "base.plated-cuirass",
+      "name": "Plated Cuirass",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.plated-cuirass",
+      "flavorKey": "flavor.base.reinforced-breastplate",
+      "flavor": "A heavy slab of layered steel designed to absorb the brunt of a direct impact. It sits firmly against the chest to protect the vital organs of the vanguard.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-torso-a-015",
+      "nameKey": "base.steel-hauberk",
+      "name": "Steel Hauberk",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.steel-hauberk",
+      "flavorKey": "flavor.base.reinforced-breastplate",
+      "flavor": "A heavy slab of layered steel designed to deflect direct kinetic impact away from the vital organs. It is the foundation upon which a defender's resolve is built.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-torso-a-016",
+      "nameKey": "base.heavy-breastplate",
+      "name": "Heavy Breastplate",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "medium"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.heavy-breastplate",
+      "flavorKey": "flavor.base.reinforced-breastplate",
+      "flavor": "A heavy slab of layered steel designed to deflect direct strikes away from the vital organs. It sits snugly against the chest to ensure maximum mobility for the defender.",
+      "tags": [
+        "metal",
+        "heavy",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-torso-a-017",
+      "nameKey": "base.heavy-plated-cuirass",
+      "name": "Heavy Cuirass",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.heavy-plated-cuirass",
+      "flavorKey": "flavor.base.reinforced-breastplate",
+      "flavor": "A heavy slab of layered steel designed to deflect direct blows away from the vital organs. It sits firmly against the chest to provide a stable foundation for heavy armor.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-torso-a-018",
+      "nameKey": "base.reinforced-cuirass",
+      "name": "Reinforced Cuirass",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.reinforced-cuirass",
+      "flavorKey": "flavor.base.reinforced-cuirass",
+      "flavor": "A heavy, layered breastplate designed to absorb the brunt of a direct impact. It sits snugly against the chest to provide maximum stability for the wearer.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-torso-a-019",
+      "nameKey": "base.bulwark-chestguard",
+      "name": "Bulwark Chestguard",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.bulwark-chestguard",
+      "flavorKey": "flavor.base.reinforced-breastplate",
+      "flavor": "A heavy slab of layered steel designed to deflect direct strikes away from the vital organs. It sits firmly against the chest, providing a rigid barrier against blunt force.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-torso-a-020",
+      "nameKey": "base.layered-bastion-vest",
+      "name": "Bastion Plate",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.layered-bastion-vest",
+      "flavorKey": "flavor.base.reinforced-breastplate",
+      "flavor": "A heavy slab of layered steel designed to absorb the brunt of a direct impact. It sits snugly against the chest to distribute weight across the shoulders.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-torso-a-021",
+      "nameKey": "base.laminated-pectoral",
+      "name": "Laminated Pectoral",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.laminated-pectoral",
+      "flavorKey": "flavor.base.laminated-pectoral",
+      "flavor": "Thick layers of treated hide and hardened resin designed to absorb heavy kinetic impact. It sits snugly against the chest to stabilize the wearer's core.",
+      "tags": [
+        "medium",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-b-011"
+    },
+    {
+      "id": "item.humanoid-torso-a-022",
+      "nameKey": "base.plated-carapace",
+      "name": "Plated Carapace",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.plated-carapace",
+      "flavorKey": "flavor.base.plated-carapace",
+      "flavor": "A heavy, interlocking shell designed to distribute the impact of heavy blows across the wearer's chest.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-torso-a-023",
+      "nameKey": "base.reinforced-chestplate",
+      "name": "Reinforced Chestplate",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.reinforced-chestplate",
+      "flavorKey": "flavor.base.laminated-pectoral",
+      "flavor": "Thick layers of treated hide and hardened resin designed to absorb heavy impacts to the chest.",
+      "tags": [
+        "medium",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-b-002"
+    },
+    {
+      "id": "item.humanoid-torso-a-024",
+      "nameKey": "base.reinforced-shell",
+      "name": "Reinforced Shell",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.reinforced-shell",
+      "flavorKey": "flavor.base.plated-carapace",
+      "flavor": "A heavy, segmented shell designed to distribute impact across the torso. It provides a rigid barrier against crushing blows.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-torso-a-025",
+      "nameKey": "base.heavy-aegis-plate",
+      "name": "Aegis Plate",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "trivial"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.heavy-aegis-plate",
+      "flavorKey": "flavor.base.plated-carapace",
+      "flavor": "A rigid, segmented shell designed to distribute impact across the torso. It provides a solid foundation for heavy defensive layering.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-torso-a-026",
+      "nameKey": "base.heavy-plate-vest",
+      "name": "Iron Plate",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.heavy-plate-vest",
+      "flavorKey": "flavor.base.plated-carapace",
+      "flavor": "A heavy, segmented shell designed to distribute impact across the torso. It provides a rigid barrier against crushing blows.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-torso-a-027",
+      "nameKey": "base.hardened-breastplate",
+      "name": "Hardened Breastplate",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.hardened-breastplate",
+      "flavorKey": "flavor.base.laminated-pectoral",
+      "flavor": "Thick layers of treated hide and hardened resin designed to absorb the impact of heavy blows. It sits snugly against the chest to distribute weight evenly.",
+      "tags": [
+        "medium",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-b-004"
+    },
+    {
+      "id": "item.humanoid-torso-a-028",
+      "nameKey": "base.plated-breastplate",
+      "name": "Plated Breastplate",
+      "frame": "humanoid",
+      "role": "core-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.plated-breastplate",
+      "flavorKey": "flavor.base.laminated-pectoral",
+      "flavor": "Thick layers of treated leather and hardened resin designed to absorb the impact of blunt strikes. It sits snugly against the chest to provide a stable foundation for heavy armor.",
+      "tags": [
+        "medium",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.humanoid-torso-b-006"
+    }
+  ]
+}

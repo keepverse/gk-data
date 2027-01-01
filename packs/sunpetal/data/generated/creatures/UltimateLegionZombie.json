@@ -1,0 +1,47 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Dark",
+  "elementSecondary": null,
+  "gameTypeId": 243,
+  "magnitudes": {
+    "combat.block.strength.omni": 648,
+    "combat.defense.omni": 3413,
+    "combat.parry.strength.omni": 648,
+    "combat.shield.capacity.omni": 3888,
+    "combat.shield.toughness.omni": 259,
+    "progression.bonus.arm1": 3456,
+    "progression.bonus.defense": 12672,
+    "progression.bonus.maxHp": 8064,
+    "resource.max.hp": 23904,
+    "resource.max.hunger": 17856,
+    "resource.max.qi": 8640,
+    "resource.max.spirit": 4320,
+    "resource.max.stamina": 14112,
+    "resource.regen.hp": 30,
+    "resource.regen.hunger": 648,
+    "resource.regen.qi": 576,
+    "resource.regen.spirit": 288,
+    "resource.regen.stamina": 893
+  },
+  "pTheta": 1440,
+  "rangeCells": 3,
+  "rank": "Heirloom",
+  "rarity": "Heirloom",
+  "side": "zombie",
+  "speciesId": "UltimateLegionZombie",
+  "theta": 40,
+  "traitPool": [
+    "coordinated_strike",
+    "damage_threshold_immunity",
+    "emergency_regeneration",
+    "pack_tactics"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "normal"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "callsMade": 39,
+  "completed": [
+    "BoatImp",
+    "CherryPuff",
+    "CaltropKelp_water",
+    "CherryNut",
+    "LanternChomper",
+    "HypnoSplit",
+    "Firekelp",
+    "LotusBamboo",
+    "ThreeNut",
+    "Squashkelp",
+    "TorchWood",
+    "Tanglekelp",
+    "UltimateCannon"
+  ],
+  "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+  "failed": [],
+  "failureReasons": {},
+  "pid": 80132,
+  "preflight": {
+    "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+    "lockHash": "e8be857e76a6b1e10678048157daa4ad86771ca73cefda32e43ccad34101ef1b",
+    "modelId": "opencode/space-bunny-free",
+    "skipModel": false,
+    "writtenUtc": "2026-10-02T20:19:58Z"
+  },
+  "promptVersions": {
+    "aptitude-primary": 1,
+    "aptitude-secondary": 1,
+    "deployment": 1,
+    "element-primary": 1,
+    "element-secondary": 1,
+    "identity": 1,
+    "kit-shape": 1,
+    "threat-audit": 1
+  },
+  "runId": "20261003T190852.074785-5MZ07P",
+  "selector": {
+    "kind": "species",
+    "pipeline": "identity",
+    "species": [
+      "BoatImp",
+      "CaltropKelp_water",
+      "CherryNut",
+      "CherryPuff",
+      "Firekelp",
+      "HypnoSplit",
+      "LanternChomper",
+      "LotusBamboo",
+      "Squashkelp",
+      "Tanglekelp",
+      "ThreeNut",
+      "TorchWood",
+      "UltimateCannon"
+    ]
+  },
+  "skipped": [],
+  "startedUtc": "2026-10-03T19:08:52Z",
+  "state": "completed",
+  "updatedUtc": "2026-10-03T19:12:30Z"
+}

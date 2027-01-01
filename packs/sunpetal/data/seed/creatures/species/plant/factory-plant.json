@@ -1,0 +1,87 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:57:51Z",
+      "minorityValues": {
+        "attackTempo": "flurry"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "Bulwark",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "ice",
+    "elementSecondary": "none",
+    "family": [
+      "factory-plant",
+      "pumpkin",
+      "drone-operator"
+    ],
+    "gameTypeId": 1110,
+    "posture": "Bastion",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "long",
+    "reason": "A 4000-toughness plant whose only offence is a 60-damage-per-second anti-air drone plus a 60-damage cactus spawned once every thirty seconds is a durable specialist, not a harbinger.",
+    "side": "plant",
+    "speciesId": "SuperPumpkin",
+    "targetPreference": "elite",
+    "threatBand": "harbinger",
+    "traits": [
+      "summons-airborne-cactus-drones",
+      "air-only-targeting",
+      "50-bite-thorns-reflect",
+      "periodic-floating-cactus-spawn",
+      "industrial-4000-toughness"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

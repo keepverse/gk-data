@@ -1,0 +1,86 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 3,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 2,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:22:32Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Ferocity",
+    "aptitudeSecondary": "none",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "miniature ultimate catapult",
+      "low dense-planted garlic lobber"
+    ],
+    "gameTypeId": 952,
+    "posture": "Bastion",
+    "pure": true,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "short",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateMelonPuff",
+    "targetPreference": "swarm",
+    "threatBand": "raider",
+    "traits": [
+      "a subspecies of the Ultimate Catapult, converted onto a mini puff-shroom base",
+      "low and plantable in dense clusters",
+      "60 damage every 2 seconds, sharing the Ultimate Catapult's rapid-fire and scatter chances",
+      "its shells do not splash; on hit each splits into a mini garlic cabbage, a mini garlic kernel (1/4 chance mini garlic butter), and a mini garlic watermelon slice",
+      "every split shell applies 1 garlic value and gains (5x garlic value) bonus damage",
+      "linked trait 'Little War': co-planted with an Ultimate Frosty Mini Puff-shroom, its shells split an extra time, apply a cold status and 5 freeze value, and mini garlic butter gains the Swift Ice Spike's kit"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ]
+  }
+]

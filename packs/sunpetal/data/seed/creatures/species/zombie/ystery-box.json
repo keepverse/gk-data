@@ -1,0 +1,96 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 2,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T18:31:29Z",
+      "minorityValues": {
+        "rarity": "fused"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "ystery-box",
+      "summoner",
+      "summon-archetype",
+      "cooldown-gated",
+      "roll-based",
+      "fragile-body"
+    ],
+    "gameTypeId": 105,
+    "posture": "Bastion",
+    "pure": true,
+    "rank": "grafted",
+    "rarity": "grafted",
+    "reach": "short",
+    "reason": "A 640-toughness box that recycles into a random zombie whose health can roll as low as 0.2x is a low, uncertain-tier presence — consistent with a pest.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "RandomZombie",
+    "targetPreference": "indiscriminate",
+    "threatBand": "pest",
+    "traits": [
+      "unknown-summon-pool",
+      "random-multiplier-health",
+      "dice-roll-contents",
+      "fragile-body-exit",
+      "armor-break-exit",
+      "shared-cooldown-family",
+      "rare-1%-trait-roll",
+      "hidden-identity"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ],
+    "verdict": "agree"
+  }
+]

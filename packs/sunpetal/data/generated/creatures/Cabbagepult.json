@@ -1,0 +1,39 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 26,
+  "magnitudes": {
+    "combat.power.omni": 90,
+    "combat.shield.pen.omni": 112,
+    "resource.max.hp": 1122,
+    "resource.max.hunger": 936,
+    "resource.max.qi": 2356,
+    "resource.max.spirit": 1084,
+    "resource.max.stamina": 1496,
+    "resource.regen.hp": 20,
+    "resource.regen.hunger": 56,
+    "resource.regen.qi": 163,
+    "resource.regen.spirit": 37,
+    "resource.regen.stamina": 93
+  },
+  "pTheta": 187,
+  "rangeCells": 5,
+  "rank": "Sprout",
+  "rarity": "Sprout",
+  "side": "plant",
+  "speciesId": "Cabbagepult",
+  "theta": 4,
+  "traitPool": [
+    "armor-piercing",
+    "periodic bombardment",
+    "vegetable-based"
+  ],
+  "variantCount": 1,
+  "variants": [
+    "normal"
+  ]
+}

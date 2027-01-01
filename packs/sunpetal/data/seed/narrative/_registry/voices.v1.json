@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "voices": [
+    {
+      "id": "formal",
+      "description": "measured, complete sentences, titles and courtesy",
+      "negative": "NOT cold: formality is manner, not distance."
+    },
+    {
+      "id": "blunt",
+      "description": "short, direct, no softening",
+      "negative": "NOT rude for its own sake."
+    },
+    {
+      "id": "playful",
+      "description": "light, teasing, fond of wordplay",
+      "negative": "NOT mocking the player."
+    },
+    {
+      "id": "grim",
+      "description": "spare and dark, expects the worst",
+      "negative": "NOT despairing: grim creatures still act."
+    },
+    {
+      "id": "sly",
+      "description": "indirect, suggestive, leaves things unsaid",
+      "negative": "NOT lying by default."
+    },
+    {
+      "id": "gentle",
+      "description": "warm, patient, careful with others",
+      "negative": "NOT weak: gentleness is not submission."
+    },
+    {
+      "id": "none",
+      "description": "no register fits",
+      "negative": "NOT a register: the identity draft is refused and re-asked."
+    }
+  ]
+}

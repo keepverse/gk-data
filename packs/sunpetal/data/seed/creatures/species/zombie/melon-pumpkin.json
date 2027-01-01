@@ -1,0 +1,96 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 2,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "elementSecondary": "declared-null",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:33:42Z",
+      "minorityValues": {
+        "aptitudePrimary": "Focus",
+        "attackTempo": "slow",
+        "rarity": "cultivated"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "none",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "melon-pumpkin",
+      "squash-summoner"
+    ],
+    "gameTypeId": 133,
+    "posture": "Force",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "melee",
+    "reason": "A 4000-toughness shell that only farms mini squashes at a fraction of its producer's damage is a support engine rather than a tyrant-tier threat to zombies.",
+    "resourceProfile": [
+      "hp",
+      "hp"
+    ],
+    "side": "zombie",
+    "speciesId": "SqualourZombie",
+    "targetPreference": "structure",
+    "threatBand": "scourge",
+    "traits": [
+      "detachable-head-crush",
+      "summons-squash-per-crushed-plant",
+      "capped-at-three-summons",
+      "escalates-to-fire-squash-at-three",
+      "full-health-revival-when-no-plants-crushed",
+      "cat-companion-bond",
+      "fast-mover",
+      "heavy-toughness-1500"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

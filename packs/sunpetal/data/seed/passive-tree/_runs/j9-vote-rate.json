@@ -1,0 +1,161 @@
+[
+  {
+    "speciesId": "AbyssSwordStar",
+    "elapsedSeconds": 9.7,
+    "resolvedCell": {
+      "aptitude": "Pierce",
+      "element": "air",
+      "status": "nerve.afflicted"
+    },
+    "favourUnresolvedReason": null,
+    "nodeKeyRefusedReason": null,
+    "outcomeCounts": {},
+    "markedNodeCount": 0,
+    "codexSummary": "You will rain down a storm of relentless, seeking blades that shred through defenses and leave your enemies paralyzed with dread.",
+    "codexUnresolvedReason": null,
+    "codexAttempts": 1,
+    "metadataWritten": true,
+    "failureRecordWritten": false
+  },
+  {
+    "speciesId": "AcientSunNut",
+    "elapsedSeconds": 24.9,
+    "resolvedCell": {
+      "aptitude": "Onslaught",
+      "element": "air",
+      "status": "cold"
+    },
+    "favourUnresolvedReason": null,
+    "nodeKeyRefusedReason": null,
+    "outcomeCounts": {
+      "escalated": 1
+    },
+    "markedNodeCount": 0,
+    "codexSummary": "You will transform every blow you take into a freezing gale that shatters your enemies with relentless, biting force.",
+    "codexUnresolvedReason": null,
+    "codexAttempts": 1,
+    "metadataWritten": true,
+    "failureRecordWritten": false
+  },
+  {
+    "speciesId": "AllPeater",
+    "elapsedSeconds": 36.0,
+    "resolvedCell": {
+      "aptitude": "Agility",
+      "element": "air",
+      "status": "nerve.unsettled"
+    },
+    "favourUnresolvedReason": null,
+    "nodeKeyRefusedReason": null,
+    "outcomeCounts": {
+      "accepted": 2
+    },
+    "markedNodeCount": 2,
+    "codexSummary": "You will master the art of shifting from wide-reaching barrages to pinpoint strikes, ensuring no enemy escapes your chaotic storm.",
+    "codexUnresolvedReason": null,
+    "codexAttempts": 1,
+    "metadataWritten": true,
+    "failureRecordWritten": false
+  },
+  {
+    "speciesId": "Apple",
+    "elapsedSeconds": 14.0,
+    "resolvedCell": {
+      "aptitude": "Bulwark",
+      "element": "earth",
+      "status": "hypno"
+    },
+    "favourUnresolvedReason": null,
+    "nodeKeyRefusedReason": null,
+    "outcomeCounts": {},
+    "markedNodeCount": 0,
+    "codexSummary": "Investing in this lineage allows you to weave a protective shell around your companions, turning your vitality into a sturdy wall.",
+    "codexUnresolvedReason": null,
+    "codexAttempts": 2,
+    "metadataWritten": true,
+    "failureRecordWritten": false
+  },
+  {
+    "speciesId": "ArmedGargantuar",
+    "elapsedSeconds": 59.8,
+    "resolvedCell": {
+      "aptitude": "Fortitude",
+      "element": "ice",
+      "status": "ember"
+    },
+    "favourUnresolvedReason": null,
+    "nodeKeyRefusedReason": null,
+    "outcomeCounts": {
+      "accepted": 1,
+      "escalated": 2
+    },
+    "markedNodeCount": 1,
+    "codexSummary": "You will become an unshakeable bastion that turns freezing blows into explosive bursts of heat to crush your foes.",
+    "codexUnresolvedReason": null,
+    "codexAttempts": 1,
+    "metadataWritten": true,
+    "failureRecordWritten": false
+  },
+  {
+    "speciesId": "ArmoredImpZombie",
+    "elapsedSeconds": 75.2,
+    "resolvedCell": {
+      "aptitude": "Vigor",
+      "element": "light",
+      "status": "cold"
+    },
+    "favourUnresolvedReason": null,
+    "nodeKeyRefusedReason": null,
+    "outcomeCounts": {
+      "accepted": 4
+    },
+    "markedNodeCount": 3,
+    "codexSummary": "By nurturing this lineage, you transform your massive protector into a frozen bulwark that grows tougher and more radiant as it endures.",
+    "codexUnresolvedReason": null,
+    "codexAttempts": 4,
+    "metadataWritten": true,
+    "failureRecordWritten": false
+  },
+  {
+    "speciesId": "AshThreePeater",
+    "elapsedSeconds": 192.4,
+    "resolvedCell": {
+      "aptitude": "Composure",
+      "element": "earth",
+      "status": "charm_pulse"
+    },
+    "favourUnresolvedReason": null,
+    "nodeKeyRefusedReason": null,
+    "outcomeCounts": {
+      "escalated": 1,
+      "accepted": 14
+    },
+    "markedNodeCount": 8,
+    "codexSummary": "By embracing this stillness, you will find yourself unshakable in the face of chaos and capable of lulling your enemies into a trance.",
+    "codexUnresolvedReason": null,
+    "codexAttempts": 2,
+    "metadataWritten": true,
+    "failureRecordWritten": false
+  },
+  {
+    "speciesId": "BalloonZombie",
+    "elapsedSeconds": 204.4,
+    "resolvedCell": {
+      "aptitude": "Fortitude",
+      "element": "dark",
+      "status": "nerve.shaken"
+    },
+    "favourUnresolvedReason": null,
+    "nodeKeyRefusedReason": null,
+    "outcomeCounts": {
+      "accepted": 12,
+      "escalated": 1
+    },
+    "markedNodeCount": 6,
+    "codexSummary": "Investing in this lineage grants you the resilience to endure heavy blows while leaving your enemies paralyzed with pure terror.",
+    "codexUnresolvedReason": null,
+    "codexAttempts": 1,
+    "metadataWritten": true,
+    "failureRecordWritten": false
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:04:50Z",
+      "minorityValues": {
+        "aptitudePrimary": "Pierce",
+        "attackTempo": "steady",
+        "elementPrimary": "fire"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Vigor",
+    "aptitudeSecondary": "none",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "pot-carrier",
+      "cherry-lineage hybrid",
+      "support plant",
+      "basic fusion (roof)"
+    ],
+    "gameTypeId": 1243,
+    "posture": "Force",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "long",
+    "reason": "每 0.75 秒一发 1000 伤害、带十字形无衰减溅射的爆炸樱桃，配合 1700 韧性，可在数秒内摧毁整片防线，第六级威胁名副其实。",
+    "resourceProfile": [
+      "hp"
+    ],
+    "side": "plant",
+    "speciesId": "CherryPot",
+    "targetPreference": "indiscriminate",
+    "threatBand": "marauder",
+    "traits": [
+      "explosion-immune carrier (shrugs off cherry blast damage)",
+      "self-restoration on explosion (heals 20 HP when hit by a cherry explosion)",
+      "cherry attack-speed buffer (+50% attack speed to cherry shooters)",
+      "non-stacking buff duration",
+      "low-profile rooftop/vessel body",
+      "plantable on bare ground"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

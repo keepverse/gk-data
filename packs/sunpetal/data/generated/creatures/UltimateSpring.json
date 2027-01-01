@@ -1,0 +1,43 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 3000,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Fire",
+  "elementSecondary": null,
+  "gameTypeId": 940,
+  "magnitudes": {
+    "combat.block.shred.omni": 388,
+    "combat.parry.shred.omni": 388,
+    "combat.power.omni": 259,
+    "resource.max.hp": 6468,
+    "resource.max.hunger": 5390,
+    "resource.max.qi": 24578,
+    "resource.max.spirit": 11534,
+    "resource.max.stamina": 10565,
+    "resource.regen.hp": 113,
+    "resource.regen.hunger": 323,
+    "resource.regen.qi": 1487,
+    "resource.regen.spirit": 593,
+    "resource.regen.stamina": 539
+  },
+  "pTheta": 1078,
+  "rangeCells": 3,
+  "rank": "Chimeric",
+  "rarity": "Chimeric",
+  "side": "plant",
+  "speciesId": "UltimateSpring",
+  "theta": 31,
+  "traitPool": [
+    "area-denial",
+    "armor-piercing",
+    "charge-up-scaling",
+    "cloning-reproduction",
+    "elemental-catalyst"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "blessed",
+    "mutated"
+  ]
+}

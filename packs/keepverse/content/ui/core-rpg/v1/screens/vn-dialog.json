@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "vn.dialog",
+  "title": "Story",
+  "layer": "modal",
+  "pause": true,
+  "frame": { "size": "bottom", "width": "min(900px, 94vw)" },
+  "data": ["narrative"],
+  "root": {
+    "type": "dialog",
+    "props": {
+      "portrait": { "bind": "narrative.speaker.portrait" },
+      "speaker": { "bind": "narrative.speaker.name" },
+      "body": { "bind": "narrative.text" },
+      "options": { "bind": "narrative.choices" },
+      "onChoose": { "name": "ui.emit", "args": { "event": "narrative.choose", "choiceId": { "bind": "$event.id" } } },
+      "onContinue": { "name": "ui.close" }
+    }
+  }
+}

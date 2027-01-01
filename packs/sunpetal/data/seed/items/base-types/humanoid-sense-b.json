@@ -1,0 +1,1127 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-types/sense/humanoid/b",
+    "partition": "base-types/sense/humanoid/b",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.3",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.humanoid-face-b-002",
+          "item.humanoid-face-b-004",
+          "item.humanoid-face-b-006",
+          "item.humanoid-face-b-008",
+          "item.humanoid-face-b-010",
+          "item.humanoid-face-b-012",
+          "item.humanoid-face-b-013",
+          "item.humanoid-face-b-014",
+          "item.humanoid-face-b-015",
+          "item.humanoid-face-b-016",
+          "item.humanoid-face-b-017",
+          "item.humanoid-face-b-018",
+          "item.humanoid-face-b-019",
+          "item.humanoid-face-b-020",
+          "item.humanoid-face-b-021",
+          "item.humanoid-face-b-022",
+          "item.humanoid-face-b-023",
+          "item.humanoid-face-b-024",
+          "item.humanoid-face-b-025",
+          "item.humanoid-face-b-026",
+          "item.humanoid-face-b-027",
+          "item.humanoid-face-b-028"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.humanoid-face-b-001",
+          "item.humanoid-face-b-002",
+          "item.humanoid-face-b-004",
+          "item.humanoid-face-b-006",
+          "item.humanoid-face-b-007",
+          "item.humanoid-face-b-009",
+          "item.humanoid-face-b-011",
+          "item.humanoid-face-b-013",
+          "item.humanoid-face-b-014",
+          "item.humanoid-face-b-015",
+          "item.humanoid-face-b-016",
+          "item.humanoid-face-b-017",
+          "item.humanoid-face-b-018",
+          "item.humanoid-face-b-019",
+          "item.humanoid-face-b-020",
+          "item.humanoid-face-b-021",
+          "item.humanoid-face-b-022",
+          "item.humanoid-face-b-024",
+          "item.humanoid-face-b-025",
+          "item.humanoid-face-b-026",
+          "item.humanoid-face-b-027",
+          "item.humanoid-face-b-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.humanoid-face-b-001",
+      "nameKey": "base.overlapping-mouthguard",
+      "name": "Overlapping Mouthguard",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.overlapping-mouthguard",
+      "flavorKey": "flavor.base.overlapping-mouthguard",
+      "flavor": "Segmented plates let it bend without losing grip on the jaw.",
+      "tags": [
+        "medium-heavy",
+        "mineral",
+        "offensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-003"
+    },
+    {
+      "id": "item.humanoid-face-b-002",
+      "nameKey": "base.netted-visor",
+      "name": "Netted Visor",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.netted-visor",
+      "flavorKey": "flavor.base.netted-visor",
+      "flavor": "Wire mesh catches the light as it catches the gaze.",
+      "tags": [
+        "medium",
+        "metal",
+        "defensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-005"
+    },
+    {
+      "id": "item.humanoid-face-b-003",
+      "nameKey": "base.shingled-windshield",
+      "name": "Shingled Windshield",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.shingled-windshield",
+      "flavorKey": "flavor.base.shingled-windshield",
+      "flavor": "Angled panes of reinforced material, each one shedding blows meant for the head.",
+      "tags": [
+        "heavy",
+        "mineral",
+        "defensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-face-b-004",
+      "nameKey": "base.articulated-mask",
+      "name": "Articulated Mask",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.articulated-mask",
+      "flavorKey": "flavor.base.articulated-mask",
+      "flavor": "Jointed sections follow the jaw's motion, never binding, never slipping.",
+      "tags": [
+        "medium-light",
+        "metal",
+        "utility",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-008"
+    },
+    {
+      "id": "item.humanoid-face-b-005",
+      "nameKey": "base.jointed-respirator",
+      "name": "Jointed Respirator",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.jointed-respirator",
+      "flavorKey": "flavor.base.jointed-respirator",
+      "flavor": "Hinged apertures draw air while keeping debris and worse out.",
+      "tags": [
+        "heavy",
+        "metal",
+        "utility",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-face-b-006",
+      "nameKey": "base.laced-brow",
+      "name": "Laced Brow",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.laced-brow",
+      "flavorKey": "flavor.base.laced-brow",
+      "flavor": "Crisscrossed strapping spreads each impact across the forehead plate.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-010"
+    },
+    {
+      "id": "item.humanoid-face-b-007",
+      "nameKey": "base.splinted-scope",
+      "name": "Splinted Scope",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.splinted-scope",
+      "flavorKey": "flavor.base.splinted-scope",
+      "flavor": "Reinforced ribs run the length of the viewing tube, bristling like a sea urchin.",
+      "tags": [
+        "medium-heavy",
+        "mineral",
+        "offensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-012"
+    },
+    {
+      "id": "item.humanoid-face-b-008",
+      "nameKey": "base.corrugated-face",
+      "name": "Corrugated Face",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.corrugated-face",
+      "flavorKey": "flavor.base.corrugated-face",
+      "flavor": "Ridged metal flexes and springs back without crumpling.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-face-b-009",
+      "nameKey": "base.tiled-blinder",
+      "name": "Tiled Blinder",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.tiled-blinder",
+      "flavorKey": "flavor.base.tiled-blinder",
+      "flavor": "Overlapping tiles of reinforced material, each one blocking sight and strike alike.",
+      "tags": [
+        "medium-light",
+        "mineral",
+        "defensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-023"
+    },
+    {
+      "id": "item.humanoid-face-b-010",
+      "nameKey": "base.stapled-visor",
+      "name": "Stapled Visor",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.stapled-visor",
+      "flavorKey": "flavor.base.stapled-visor",
+      "flavor": "Piecemeal construction — salvaged materials riveted together with military precision.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "offensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-face-b-011",
+      "nameKey": "base.interlocked-mouthguard",
+      "name": "Interlocked Mouthguard",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.interlocked-mouthguard",
+      "flavorKey": "flavor.base.interlocked-mouthguard",
+      "flavor": "Each segment locks into the next, a seamless shell that has taken ten thousand hits.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "defensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-003"
+    },
+    {
+      "id": "item.humanoid-face-b-012",
+      "nameKey": "base.clattering-windshield",
+      "name": "Clattering Windshield",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "high"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.clattering-windshield",
+      "flavorKey": "flavor.base.clattering-windshield",
+      "flavor": "Heavy plates sound the alarm before a foe even lands the blow.",
+      "tags": [
+        "heavy",
+        "metal",
+        "offensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-face-b-013",
+      "nameKey": "base.polished-monocle",
+      "name": "Polished Monocle",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.polished-monocle",
+      "flavorKey": "flavor.base.polished-monocle",
+      "flavor": "A singular, high-clarity lens set within a rigid frame to sharpen the wearer's perception of the immediate surroundings.",
+      "tags": [
+        "light",
+        "crafted-only"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-001"
+    },
+    {
+      "id": "item.humanoid-face-b-014",
+      "nameKey": "base.silver-rimmed-lens",
+      "name": "Silver-Rimmed Lens",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "cloth",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.silver-rimmed-lens",
+      "flavorKey": "flavor.base.polished-monocle",
+      "flavor": "A singular, high-clarity lens mounted to a delicate frame, designed to sharpen the wearer's perception of subtle movements.",
+      "tags": [
+        "light",
+        "arcane",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-028"
+    },
+    {
+      "id": "item.humanoid-face-b-015",
+      "nameKey": "base.crystal-lens",
+      "name": "Crystal Lens",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.crystal-lens",
+      "flavorKey": "flavor.base.polished-monocle",
+      "flavor": "A singular, high-clarity lens mounted to a fine metal frame. It is designed to sharpen the wearer's perception of subtle movements.",
+      "tags": [
+        "light",
+        "metal",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-002"
+    },
+    {
+      "id": "item.humanoid-face-b-016",
+      "nameKey": "base.silver-eyeglass",
+      "name": "Silver Eyeglass",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.silver-eyeglass",
+      "flavorKey": "flavor.base.polished-monocle",
+      "flavor": "A singular, high-clarity lens mounted to a rigid frame, designed to sharpen the wearer's perception of subtle movements.",
+      "tags": [
+        "light",
+        "crafted-only"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-004"
+    },
+    {
+      "id": "item.humanoid-face-b-017",
+      "nameKey": "base.etched-monocle",
+      "name": "Etched Monocle",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.etched-monocle",
+      "flavorKey": "flavor.base.etched-monocle",
+      "flavor": "A singular, polished lens set within a delicate metal frame. It focuses the senses upon the minute details of a target's movement.",
+      "tags": [
+        "light",
+        "metal",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-006"
+    },
+    {
+      "id": "item.humanoid-face-b-018",
+      "nameKey": "base.glass-lens",
+      "name": "Glass Lens",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "cloth",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.glass-lens",
+      "flavorKey": "flavor.base.polished-monocle",
+      "flavor": "A singular, crystal-clear lens mounted to a fine metal frame. It focuses the wearer's perception onto a single point of interest.",
+      "tags": [
+        "light",
+        "metal",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-013"
+    },
+    {
+      "id": "item.humanoid-face-b-019",
+      "nameKey": "base.glass-eyelet",
+      "name": "Glass Eyelet",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.glass-eyelet",
+      "flavorKey": "flavor.base.polished-monocle",
+      "flavor": "A singular, high-clarity lens mounted to a rigid frame. It focuses the wearer's perception toward minute details and subtle movements.",
+      "tags": [
+        "light",
+        "crafted-only"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-007"
+    },
+    {
+      "id": "item.humanoid-face-b-020",
+      "nameKey": "base.silver-spectacles",
+      "name": "Silver Spectacle",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.silver-spectacles",
+      "flavorKey": "flavor.base.polished-monocle",
+      "flavor": "A singular, high-clarity lens mounted to a fine frame, designed to sharpen the focus of the wearer's primary sensory input.",
+      "tags": [
+        "light",
+        "crafted-only"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-009"
+    },
+    {
+      "id": "item.humanoid-face-b-021",
+      "nameKey": "base.lensed-cowl",
+      "name": "Lensed Cowl",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.lensed-cowl",
+      "flavorKey": "flavor.base.lensed-cowl",
+      "flavor": "A heavy leather hood fitted with a series of rotating glass apertures for adjusting focus.",
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-011"
+    },
+    {
+      "id": "item.humanoid-face-b-022",
+      "nameKey": "base.glass-visor",
+      "name": "Glass Visor",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.glass-visor",
+      "flavorKey": "flavor.base.lensed-cowl",
+      "flavor": "A heavy leather hood fitted with a series of rotating glass lenses to sharpen the wearer's perception.",
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-001"
+    },
+    {
+      "id": "item.humanoid-face-b-023",
+      "nameKey": "base.gilded-periscope",
+      "name": "Gilded Periscope",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.gilded-periscope",
+      "flavorKey": "flavor.base.gilded-periscope",
+      "flavor": "A brass-mounted ocular lens that extends from the brow to provide a heightened perspective of the battlefield.",
+      "tags": [
+        "metal",
+        "utility",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-face-b-024",
+      "nameKey": "base.prismatic-visage",
+      "name": "Prismatic Visage",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.prismatic-visage",
+      "flavorKey": "flavor.base.lensed-cowl",
+      "flavor": "A heavy leather hood fitted with a series of rotating glass prisms to filter light and sharpen focus.",
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-002"
+    },
+    {
+      "id": "item.humanoid-face-b-025",
+      "nameKey": "base.crystal-monocle",
+      "name": "Crystal Monocle",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.crystal-monocle",
+      "flavorKey": "flavor.base.lensed-cowl",
+      "flavor": "A heavy leather hood fitted with various magnifying crystals to sharpen the wearer's perception of the world.",
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-004"
+    },
+    {
+      "id": "item.humanoid-face-b-026",
+      "nameKey": "base.prism-visage",
+      "name": "Prism Visage",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.prism-visage",
+      "flavorKey": "flavor.base.lensed-cowl",
+      "flavor": "A heavy hood fitted with a series of rotating crystalline lenses for filtering light and motion.",
+      "tags": [
+        "medium",
+        "crafted-only"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-006"
+    },
+    {
+      "id": "item.humanoid-face-b-027",
+      "nameKey": "base.prism-mask",
+      "name": "Prism Mask",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.keen-edge",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.prism-mask",
+      "flavorKey": "flavor.base.lensed-cowl",
+      "flavor": "A heavy leather hood fitted with various magnifying crystals and adjustable shutters to sharpen the wearer's perception.",
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-007"
+    },
+    {
+      "id": "item.humanoid-face-b-028",
+      "nameKey": "base.prism-visor",
+      "name": "Prism Visor",
+      "frame": "humanoid",
+      "role": "sense",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.prism-visor",
+      "flavorKey": "flavor.base.lensed-cowl",
+      "flavor": "A heavy leather hood fitted with a series of rotating glass apertures to filter light and focus sight.",
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-evasion"
+        }
+      ],
+      "successorOf": "item.humanoid-face-b-009"
+    }
+  ]
+}

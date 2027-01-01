@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "balanced",
+  "description": "Preset khởi điểm: nhịp cân bằng, trigger cách nhau tối thiểu 10s, digest tối thiểu 5s, tối đa 4 trigger + 6 digest/5 phút. Số liệu là điểm bắt đầu tunable bằng playtest, không phải cam kết production.",
+  "thresholds": {
+    "pressurePeak": 70,
+    "visitSteps": 2,
+    "quietMs": 120000
+  },
+  "budget": {
+    "windowMs": 300000,
+    "maxTriggerStory": 4,
+    "minTriggerGapMs": 10000,
+    "maxDigest": 6,
+    "minDigestGapMs": 5000
+  },
+  "categoryWeights": {
+    "combat": 1.2,
+    "hero": 1.1,
+    "visit": 1.0,
+    "dialog": 1.0,
+    "world": 1.0,
+    "turn": 0.8,
+    "save": 0.7,
+    "fallback": 1.0,
+    "pacing": 0.5,
+    "travel": 0.7
+  },
+  "categoryCooldowns": {
+    "combat": 30000,
+    "hero": 60000,
+    "visit": 30000,
+    "dialog": 20000,
+    "world": 30000,
+    "turn": 60000,
+    "save": 300000,
+    "fallback": 120000
+  },
+  "ruleWeights": {
+    "combat.battle_result": 1.2
+  },
+  "disabledRules": [],
+  "chanceMultiplier": 1.0
+}

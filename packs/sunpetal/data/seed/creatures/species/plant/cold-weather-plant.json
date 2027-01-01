@@ -1,0 +1,93 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:58:53Z",
+      "minorityValues": {
+        "aptitudePrimary": "Onslaught",
+        "attackTempo": "ponderous",
+        "rarity": "grafted"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Composure",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "ice",
+    "elementSecondary": "none",
+    "family": [
+      "cold-weather plant",
+      "projectile attacker",
+      "support caster",
+      "freezing effector",
+      "snow-and-ice hybrid"
+    ],
+    "gameTypeId": 40,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "melee",
+    "reason": "A ring of seven 600-damage snowballs that also chills and freezes is a 4200-damage burst with crowd control, well past a rung-4 raider.",
+    "side": "plant",
+    "speciesId": "Thorns",
+    "targetPreference": "indiscriminate",
+    "threatBand": "raider",
+    "traits": [
+      "fires hail/snowball volleys",
+      "black snowball: 600×7 damage",
+      "applies Cold status level 1 with 20 freeze value",
+      "inflicts Attack-Freeze on a 3×3 area of plants (friendly-fire debuff)",
+      "immune to Freeze and Ice-Freeze",
+      "offensive AND supportive: chills zombies to empower allies",
+      "dual-payload snowball split (white = plant-side debuff, black = zombie-side damage)"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "corrupted"
+    ],
+    "verdict": "too-low"
+  }
+]

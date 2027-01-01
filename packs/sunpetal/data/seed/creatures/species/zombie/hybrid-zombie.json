@@ -1,0 +1,92 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:35Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable",
+      "CaptureOnly"
+    ],
+    "aptitudePrimary": "Fortitude",
+    "aptitudeSecondary": "Pierce",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "dark",
+    "elementSecondary": "none",
+    "family": [
+      "hybrid zombie",
+      "armored charger",
+      "black olive-tallnut hybrid"
+    ],
+    "gameTypeId": 204,
+    "posture": "Force",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "melee",
+    "reason": "With 15000 toughness plus a bite that shuts off healing and triples damage taken, it is a genuinely oppressive single-target bruiser, though its modest 100 base damage keeps it short of the top rungs.",
+    "resourceProfile": [
+      "hp",
+      "stamina",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "BlackFootball",
+    "targetPreference": "frontline",
+    "threatBand": "tyrant",
+    "traits": [
+      "body combines a black olive with tall-nut armor",
+      "forged in darkness, boasts 15000 toughness",
+      "bites shut off a plant's healing",
+      "bitten plants take triple damage",
+      "charges without fear",
+      "100 damage per bite"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

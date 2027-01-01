@@ -1,0 +1,969 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "valueNotes": [
+    {
+      "key": "outcomeOrdinal.bad",
+      "source": "outcomeOrdinal",
+      "value": "bad",
+      "note": "The outcome harms the party.",
+      "negative": "NOT a punishment: it is the unfavourable end of a real spread."
+    },
+    {
+      "key": "outcomeOrdinal.good",
+      "source": "outcomeOrdinal",
+      "value": "good",
+      "note": "The outcome helps the party.",
+      "negative": "NOT a magnitude: how much is the outcome's own effects."
+    },
+    {
+      "key": "outcomeOrdinal.mixed",
+      "source": "outcomeOrdinal",
+      "value": "mixed",
+      "note": "The outcome both helps and costs.",
+      "negative": "NOT a failure: a mixed outcome is a real trade."
+    },
+    {
+      "key": "outcomeOrdinal.nothing",
+      "source": "outcomeOrdinal",
+      "value": "nothing",
+      "note": "Nothing happens yet; legal only on a `story` event.",
+      "negative": "NOT an empty outcome: the flavour still lands."
+    },
+    {
+      "key": "outcomeOrdinal.none",
+      "source": "outcomeOrdinal",
+      "value": "none",
+      "note": "You cannot tell whether this outcome helps or harms: the draft is refused and re-asked.",
+      "negative": "NOT a legal answer."
+    },
+    {
+      "key": "dropBand.exceptional",
+      "source": "dropBand",
+      "value": "exceptional",
+      "note": "Drawn least often.",
+      "negative": "NOT a loot quality."
+    },
+    {
+      "key": "dropBand.frequent",
+      "source": "dropBand",
+      "value": "frequent",
+      "note": "Drawn often.",
+      "negative": "NOT a loot quality."
+    },
+    {
+      "key": "dropBand.occasional",
+      "source": "dropBand",
+      "value": "occasional",
+      "note": "Drawn sometimes.",
+      "negative": "NOT a loot quality."
+    },
+    {
+      "key": "dropBand.seldom",
+      "source": "dropBand",
+      "value": "seldom",
+      "note": "Drawn rarely.",
+      "negative": "NOT a loot quality."
+    },
+    {
+      "key": "dropBand.staple",
+      "source": "dropBand",
+      "value": "staple",
+      "note": "Drawn most often.",
+      "negative": "NOT a loot quality: it is how often this outcome is drawn."
+    },
+    {
+      "key": "dropBand.none",
+      "source": "dropBand",
+      "value": "none",
+      "note": "A certain outcome; legal only when the choice has exactly one outcome.",
+      "negative": "NOT a band."
+    },
+    {
+      "key": "eventKind.curio",
+      "source": "eventKind",
+      "value": "curio",
+      "note": "`curio` of `eventKind`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "eventKind.encounter-event",
+      "source": "eventKind",
+      "value": "encounter-event",
+      "note": "`encounter-event` of `eventKind`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "eventKind.shrine",
+      "source": "eventKind",
+      "value": "shrine",
+      "note": "`shrine` of `eventKind`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "eventKind.trap",
+      "source": "eventKind",
+      "value": "trap",
+      "note": "`trap` of `eventKind`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "eventKind.bargain",
+      "source": "eventKind",
+      "value": "bargain",
+      "note": "`bargain` of `eventKind`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "eventKind.story",
+      "source": "eventKind",
+      "value": "story",
+      "note": "`story` of `eventKind`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "eventKind.none",
+      "source": "eventKind",
+      "value": "none",
+      "note": "No event kind.",
+      "negative": "NOT a seventh kind."
+    },
+    {
+      "key": "atomFamily.atom.arm-hardening",
+      "source": "atomFamily",
+      "value": "atom.arm-hardening",
+      "note": "`atom.arm-hardening` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.arm-op",
+      "source": "atomFamily",
+      "value": "atom.arm-op",
+      "note": "`atom.arm-op` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.arm-plate",
+      "source": "atomFamily",
+      "value": "atom.arm-plate",
+      "note": "`atom.arm-plate` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.arm-riveting",
+      "source": "atomFamily",
+      "value": "atom.arm-riveting",
+      "note": "`atom.arm-riveting` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.arm-welding",
+      "source": "atomFamily",
+      "value": "atom.arm-welding",
+      "note": "`atom.arm-welding` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.blighting",
+      "source": "atomFamily",
+      "value": "atom.blighting",
+      "note": "`atom.blighting` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.bloodletting",
+      "source": "atomFamily",
+      "value": "atom.bloodletting",
+      "note": "`atom.bloodletting` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.bonding",
+      "source": "atomFamily",
+      "value": "atom.bonding",
+      "note": "`atom.bonding` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.bulwark",
+      "source": "atomFamily",
+      "value": "atom.bulwark",
+      "note": "`atom.bulwark` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.buttering",
+      "source": "atomFamily",
+      "value": "atom.buttering",
+      "note": "`atom.buttering` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.carapace",
+      "source": "atomFamily",
+      "value": "atom.carapace",
+      "note": "`atom.carapace` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.chilling",
+      "source": "atomFamily",
+      "value": "atom.chilling",
+      "note": "`atom.chilling` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.cruelty",
+      "source": "atomFamily",
+      "value": "atom.cruelty",
+      "note": "`atom.cruelty` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.elemental-defense",
+      "source": "atomFamily",
+      "value": "atom.elemental-defense",
+      "note": "`atom.elemental-defense` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.elemental-power",
+      "source": "atomFamily",
+      "value": "atom.elemental-power",
+      "note": "`atom.elemental-power` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-bastion",
+      "source": "atomFamily",
+      "value": "atom.enhance-bastion",
+      "note": "`atom.enhance-bastion` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-edge",
+      "source": "atomFamily",
+      "value": "atom.enhance-edge",
+      "note": "`atom.enhance-edge` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-fortify",
+      "source": "atomFamily",
+      "value": "atom.enhance-fortify",
+      "note": "`atom.enhance-fortify` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-girth",
+      "source": "atomFamily",
+      "value": "atom.enhance-girth",
+      "note": "`atom.enhance-girth` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-might",
+      "source": "atomFamily",
+      "value": "atom.enhance-might",
+      "note": "`atom.enhance-might` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-prowess",
+      "source": "atomFamily",
+      "value": "atom.enhance-prowess",
+      "note": "`atom.enhance-prowess` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-recovery",
+      "source": "atomFamily",
+      "value": "atom.enhance-recovery",
+      "note": "`atom.enhance-recovery` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-resilience",
+      "source": "atomFamily",
+      "value": "atom.enhance-resilience",
+      "note": "`atom.enhance-resilience` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-savagery",
+      "source": "atomFamily",
+      "value": "atom.enhance-savagery",
+      "note": "`atom.enhance-savagery` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-swift",
+      "source": "atomFamily",
+      "value": "atom.enhance-swift",
+      "note": "`atom.enhance-swift` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-vigor",
+      "source": "atomFamily",
+      "value": "atom.enhance-vigor",
+      "note": "`atom.enhance-vigor` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-vitality",
+      "source": "atomFamily",
+      "value": "atom.enhance-vitality",
+      "note": "`atom.enhance-vitality` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.enhance-zenith",
+      "source": "atomFamily",
+      "value": "atom.enhance-zenith",
+      "note": "`atom.enhance-zenith` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.entangling",
+      "source": "atomFamily",
+      "value": "atom.entangling",
+      "note": "`atom.entangling` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.evasion",
+      "source": "atomFamily",
+      "value": "atom.evasion",
+      "note": "`atom.evasion` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.evd-flinch",
+      "source": "atomFamily",
+      "value": "atom.evd-flinch",
+      "note": "`atom.evd-flinch` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.evd-harden",
+      "source": "atomFamily",
+      "value": "atom.evd-harden",
+      "note": "`atom.evd-harden` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.evd-seal",
+      "source": "atomFamily",
+      "value": "atom.evd-seal",
+      "note": "`atom.evd-seal` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.evd-shift",
+      "source": "atomFamily",
+      "value": "atom.evd-shift",
+      "note": "`atom.evd-shift` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.ferocity",
+      "source": "atomFamily",
+      "value": "atom.ferocity",
+      "note": "`atom.ferocity` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.flourishing",
+      "source": "atomFamily",
+      "value": "atom.flourishing",
+      "note": "`atom.flourishing` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.fortitude",
+      "source": "atomFamily",
+      "value": "atom.fortitude",
+      "note": "`atom.fortitude` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.freezing",
+      "source": "atomFamily",
+      "value": "atom.freezing",
+      "note": "`atom.freezing` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.keen-edge",
+      "source": "atomFamily",
+      "value": "atom.keen-edge",
+      "note": "`atom.keen-edge` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.life-graft",
+      "source": "atomFamily",
+      "value": "atom.life-graft",
+      "note": "`atom.life-graft` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.life-surge",
+      "source": "atomFamily",
+      "value": "atom.life-surge",
+      "note": "`atom.life-surge` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.marking",
+      "source": "atomFamily",
+      "value": "atom.marking",
+      "note": "`atom.marking` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.mending",
+      "source": "atomFamily",
+      "value": "atom.mending",
+      "note": "`atom.mending` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.mesmerizing",
+      "source": "atomFamily",
+      "value": "atom.mesmerizing",
+      "note": "`atom.mesmerizing` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.might",
+      "source": "atomFamily",
+      "value": "atom.might",
+      "note": "`atom.might` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.padding",
+      "source": "atomFamily",
+      "value": "atom.padding",
+      "note": "`atom.padding` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.plating",
+      "source": "atomFamily",
+      "value": "atom.plating",
+      "note": "`atom.plating` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.prec-focus",
+      "source": "atomFamily",
+      "value": "atom.prec-focus",
+      "note": "`atom.prec-focus` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.precision",
+      "source": "atomFamily",
+      "value": "atom.precision",
+      "note": "`atom.precision` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.quickening",
+      "source": "atomFamily",
+      "value": "atom.quickening",
+      "note": "`atom.quickening` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.resilience",
+      "source": "atomFamily",
+      "value": "atom.resilience",
+      "note": "`atom.resilience` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.rotting",
+      "source": "atomFamily",
+      "value": "atom.rotting",
+      "note": "`atom.rotting` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.savagery",
+      "source": "atomFamily",
+      "value": "atom.savagery",
+      "note": "`atom.savagery` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.shield-capacity",
+      "source": "atomFamily",
+      "value": "atom.shield-capacity",
+      "note": "`atom.shield-capacity` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.shield-pen",
+      "source": "atomFamily",
+      "value": "atom.shield-pen",
+      "note": "`atom.shield-pen` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.shield-regen",
+      "source": "atomFamily",
+      "value": "atom.shield-regen",
+      "note": "`atom.shield-regen` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.shield-toughness",
+      "source": "atomFamily",
+      "value": "atom.shield-toughness",
+      "note": "`atom.shield-toughness` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.shld-breach",
+      "source": "atomFamily",
+      "value": "atom.shld-breach",
+      "note": "`atom.shld-breach` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.shld-cycle",
+      "source": "atomFamily",
+      "value": "atom.shld-cycle",
+      "note": "`atom.shld-cycle` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.shld-surge",
+      "source": "atomFamily",
+      "value": "atom.shld-surge",
+      "note": "`atom.shld-surge` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.sparking",
+      "source": "atomFamily",
+      "value": "atom.sparking",
+      "note": "`atom.sparking` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.sporing",
+      "source": "atomFamily",
+      "value": "atom.sporing",
+      "note": "`atom.sporing` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.stoicism",
+      "source": "atomFamily",
+      "value": "atom.stoicism",
+      "note": "`atom.stoicism` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.tempo-haste",
+      "source": "atomFamily",
+      "value": "atom.tempo-haste",
+      "note": "`atom.tempo-haste` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.tempo-pulse",
+      "source": "atomFamily",
+      "value": "atom.tempo-pulse",
+      "note": "`atom.tempo-pulse` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.tempo-stampede",
+      "source": "atomFamily",
+      "value": "atom.tempo-stampede",
+      "note": "`atom.tempo-stampede` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.tempo-surge",
+      "source": "atomFamily",
+      "value": "atom.tempo-surge",
+      "note": "`atom.tempo-surge` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.tempo-wildgrowth",
+      "source": "atomFamily",
+      "value": "atom.tempo-wildgrowth",
+      "note": "`atom.tempo-wildgrowth` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.tempo-yield",
+      "source": "atomFamily",
+      "value": "atom.tempo-yield",
+      "note": "`atom.tempo-yield` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.venomous",
+      "source": "atomFamily",
+      "value": "atom.venomous",
+      "note": "`atom.venomous` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.vitality",
+      "source": "atomFamily",
+      "value": "atom.vitality",
+      "note": "`atom.vitality` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.ward-harden",
+      "source": "atomFamily",
+      "value": "atom.ward-harden",
+      "note": "`atom.ward-harden` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.warding",
+      "source": "atomFamily",
+      "value": "atom.warding",
+      "note": "`atom.warding` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.atom.withering",
+      "source": "atomFamily",
+      "value": "atom.withering",
+      "note": "`atom.withering` of `atomFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "atomFamily.none",
+      "source": "atomFamily",
+      "value": "none",
+      "note": "No effect of this kind fits; the outcome carries fewer effects.",
+      "negative": "NOT a hidden effect."
+    },
+    {
+      "key": "powerBand.extreme",
+      "source": "powerBand",
+      "value": "extreme",
+      "note": "`extreme` of `powerBand`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "powerBand.high",
+      "source": "powerBand",
+      "value": "high",
+      "note": "`high` of `powerBand`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "powerBand.low",
+      "source": "powerBand",
+      "value": "low",
+      "note": "`low` of `powerBand`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "powerBand.medium",
+      "source": "powerBand",
+      "value": "medium",
+      "note": "`medium` of `powerBand`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "powerBand.trivial",
+      "source": "powerBand",
+      "value": "trivial",
+      "note": "`trivial` of `powerBand`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "powerBand.none",
+      "source": "powerBand",
+      "value": "none",
+      "note": "No power band fits this effect; the outcome carries the effect at its own band.",
+      "negative": "NOT a zero band."
+    },
+    {
+      "key": "conditionArgFamily.dangerBand",
+      "source": "conditionArgFamily",
+      "value": "dangerBand",
+      "note": "`dangerBand` of `conditionArgFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "conditionArgFamily.disposition",
+      "source": "conditionArgFamily",
+      "value": "disposition",
+      "note": "`disposition` of `conditionArgFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "conditionArgFamily.characterState",
+      "source": "conditionArgFamily",
+      "value": "characterState",
+      "note": "`characterState` of `conditionArgFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "conditionArgFamily.storyFlag",
+      "source": "conditionArgFamily",
+      "value": "storyFlag",
+      "note": "`storyFlag` of `conditionArgFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "conditionArgFamily.levelGate",
+      "source": "conditionArgFamily",
+      "value": "levelGate",
+      "note": "`levelGate` of `conditionArgFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "conditionArgFamily.roleId",
+      "source": "conditionArgFamily",
+      "value": "roleId",
+      "note": "`roleId` of `conditionArgFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "conditionArgFamily.none",
+      "source": "conditionArgFamily",
+      "value": "none",
+      "note": "No condition argument: the slot has no gate beyond its kind's own.",
+      "negative": "NOT 'unknown'."
+    },
+    {
+      "key": "requirementFamily.source",
+      "source": "requirementFamily",
+      "value": "source",
+      "note": "`source` of `requirementFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "requirementFamily.side",
+      "source": "requirementFamily",
+      "value": "side",
+      "note": "`side` of `requirementFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "requirementFamily.element",
+      "source": "requirementFamily",
+      "value": "element",
+      "note": "`element` of `requirementFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "requirementFamily.characterRole",
+      "source": "requirementFamily",
+      "value": "characterRole",
+      "note": "`characterRole` of `requirementFamily`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "requirementFamily.none",
+      "source": "requirementFamily",
+      "value": "none",
+      "note": "No requirement: the role accepts any filler.",
+      "negative": "NOT a wildcard value."
+    },
+    {
+      "key": "relationFact.met",
+      "source": "relationFact",
+      "value": "met",
+      "note": "`met` of `relationFact`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "relationFact.helped",
+      "source": "relationFact",
+      "value": "helped",
+      "note": "`helped` of `relationFact`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "relationFact.refused",
+      "source": "relationFact",
+      "value": "refused",
+      "note": "`refused` of `relationFact`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "relationFact.betrayed",
+      "source": "relationFact",
+      "value": "betrayed",
+      "note": "`betrayed` of `relationFact`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "relationFact.spared",
+      "source": "relationFact",
+      "value": "spared",
+      "note": "`spared` of `relationFact`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "relationFact.none",
+      "source": "relationFact",
+      "value": "none",
+      "note": "No relation change.",
+      "negative": "NOT a neutral fact."
+    },
+    {
+      "key": "choiceGate.intrinsic",
+      "source": "choiceGate",
+      "value": "intrinsic",
+      "note": "`intrinsic` of `choiceGate`.",
+      "negative": "NOT out of this closed list."
+    },
+    {
+      "key": "choiceGate.none",
+      "source": "choiceGate",
+      "value": "none",
+      "note": "No gate: the choice is always offered.",
+      "negative": "NOT an unconditional consequence."
+    }
+  ],
+  "sources": {
+    "atomFamily": [
+      "atom.arm-hardening",
+      "atom.arm-op",
+      "atom.arm-plate",
+      "atom.arm-riveting",
+      "atom.arm-welding",
+      "atom.blighting",
+      "atom.bloodletting",
+      "atom.bonding",
+      "atom.bulwark",
+      "atom.buttering",
+      "atom.carapace",
+      "atom.chilling",
+      "atom.cruelty",
+      "atom.elemental-defense",
+      "atom.elemental-power",
+      "atom.enhance-bastion",
+      "atom.enhance-edge",
+      "atom.enhance-fortify",
+      "atom.enhance-girth",
+      "atom.enhance-might",
+      "atom.enhance-prowess",
+      "atom.enhance-recovery",
+      "atom.enhance-resilience",
+      "atom.enhance-savagery",
+      "atom.enhance-swift",
+      "atom.enhance-vigor",
+      "atom.enhance-vitality",
+      "atom.enhance-zenith",
+      "atom.entangling",
+      "atom.evasion",
+      "atom.evd-flinch",
+      "atom.evd-harden",
+      "atom.evd-seal",
+      "atom.evd-shift",
+      "atom.ferocity",
+      "atom.flourishing",
+      "atom.fortitude",
+      "atom.freezing",
+      "atom.keen-edge",
+      "atom.life-graft",
+      "atom.life-surge",
+      "atom.marking",
+      "atom.mending",
+      "atom.mesmerizing",
+      "atom.might",
+      "atom.padding",
+      "atom.plating",
+      "atom.prec-focus",
+      "atom.precision",
+      "atom.quickening",
+      "atom.resilience",
+      "atom.rotting",
+      "atom.savagery",
+      "atom.shield-capacity",
+      "atom.shield-pen",
+      "atom.shield-regen",
+      "atom.shield-toughness",
+      "atom.shld-breach",
+      "atom.shld-cycle",
+      "atom.shld-surge",
+      "atom.sparking",
+      "atom.sporing",
+      "atom.stoicism",
+      "atom.tempo-haste",
+      "atom.tempo-pulse",
+      "atom.tempo-stampede",
+      "atom.tempo-surge",
+      "atom.tempo-wildgrowth",
+      "atom.tempo-yield",
+      "atom.venomous",
+      "atom.vitality",
+      "atom.ward-harden",
+      "atom.warding",
+      "atom.withering"
+    ],
+    "choiceGate": [
+      "intrinsic"
+    ],
+    "conditionArgFamily": [
+      "dangerBand",
+      "disposition",
+      "characterState",
+      "storyFlag",
+      "levelGate",
+      "roleId"
+    ],
+    "dropBand": [
+      "exceptional",
+      "frequent",
+      "occasional",
+      "seldom",
+      "staple"
+    ],
+    "eventKind": [
+      "curio",
+      "encounter-event",
+      "shrine",
+      "trap",
+      "bargain",
+      "story"
+    ],
+    "outcomeOrdinal": [
+      "bad",
+      "good",
+      "mixed",
+      "nothing"
+    ],
+    "powerBand": [
+      "extreme",
+      "high",
+      "low",
+      "medium",
+      "trivial"
+    ],
+    "relationFact": [
+      "met",
+      "helped",
+      "refused",
+      "betrayed",
+      "spared"
+    ],
+    "requirementFamily": [
+      "source",
+      "side",
+      "element",
+      "characterRole"
+    ]
+  }
+}

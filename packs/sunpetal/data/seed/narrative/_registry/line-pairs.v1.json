@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "bandsFrom": "data/seed/dungeon/_registry/disposition.v1.json",
+  "leads": [
+    "lead_summoner",
+    "lead_companion",
+    "lead_antagonist"
+  ],
+  "linePairs": [
+    {
+      "id": "independent",
+      "pairs": [
+        {
+          "context": "greet",
+          "bands": [
+            "eager",
+            "open",
+            "wary",
+            "hostile"
+          ]
+        },
+        {
+          "context": "farewell",
+          "bands": [
+            "eager",
+            "open",
+            "wary",
+            "hostile"
+          ]
+        },
+        {
+          "context": "thanks",
+          "bands": [
+            "eager",
+            "open"
+          ]
+        },
+        {
+          "context": "refused",
+          "bands": [
+            "wary",
+            "hostile"
+          ]
+        },
+        {
+          "context": "spared",
+          "bands": [
+            "wary",
+            "hostile"
+          ]
+        },
+        {
+          "context": "betrayed",
+          "bands": [
+            "eager",
+            "open"
+          ]
+        },
+        {
+          "context": "joins",
+          "bands": [
+            "eager"
+          ]
+        },
+        {
+          "context": "taunt",
+          "bands": [
+            "hostile"
+          ]
+        },
+        {
+          "context": "rumor",
+          "bands": [
+            "eager",
+            "open",
+            "wary"
+          ]
+        }
+      ],
+      "description": "An independent character's required (context, band) pairs.",
+      "negative": "NOT personal history: no `thanks`/`refused`/`betrayed` pair for an antagonist."
+    },
+    {
+      "id": "ally",
+      "pairs": [
+        {
+          "context": "greet",
+          "bands": [
+            "eager",
+            "open",
+            "wary",
+            "hostile"
+          ]
+        },
+        {
+          "context": "farewell",
+          "bands": [
+            "eager",
+            "open",
+            "wary",
+            "hostile"
+          ]
+        },
+        {
+          "context": "thanks",
+          "bands": [
+            "eager",
+            "open"
+          ]
+        },
+        {
+          "context": "refused",
+          "bands": [
+            "wary",
+            "hostile"
+          ]
+        },
+        {
+          "context": "rumor",
+          "bands": [
+            "eager",
+            "open",
+            "wary"
+          ]
+        },
+        {
+          "context": "return-won",
+          "bands": [
+            "eager",
+            "open"
+          ]
+        },
+        {
+          "context": "return-wiped",
+          "bands": [
+            "eager",
+            "open"
+          ]
+        },
+        {
+          "context": "return-lost",
+          "bands": [
+            "eager",
+            "open"
+          ]
+        },
+        {
+          "context": "return-quiet",
+          "bands": [
+            "eager",
+            "open"
+          ]
+        }
+      ],
+      "description": "An ally's required pairs, including the four homecoming contexts.",
+      "negative": "NOT an antagonist's pairs: an ally has no `doctrine` and no `taunt`."
+    },
+    {
+      "id": "antagonist",
+      "pairs": [
+        {
+          "context": "greet",
+          "bands": [
+            "wary",
+            "hostile"
+          ]
+        },
+        {
+          "context": "farewell",
+          "bands": [
+            "wary",
+            "hostile"
+          ]
+        },
+        {
+          "context": "taunt",
+          "bands": [
+            "wary",
+            "hostile"
+          ]
+        },
+        {
+          "context": "doctrine",
+          "bands": [
+            "hostile"
+          ]
+        }
+      ],
+      "description": "An antagonist's required pairs — relation and world-fact only.",
+      "negative": "NOT personal history (R13 rule 3): no thanks, refused, spared, betrayed or joins."
+    },
+    {
+      "id": "player",
+      "pairs": [],
+      "description": "The summoner speaks only in spine scenes.",
+      "negative": "NOT a character: the player has no line pairs."
+    }
+  ]
+}

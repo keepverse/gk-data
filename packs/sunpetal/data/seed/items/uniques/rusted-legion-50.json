@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "kind": "unique",
+  "_meta": {
+    "batch": "uniques-1c",
+    "partition": "uniques/rusted-legion/50",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-uniques.md \u00a73.6-3.7"
+  },
+  "entries": [
+    {
+      "id": "unique.rusted-legion-50-001",
+      "nameKey": "unique.conscripted-cleaver",
+      "name": "Conscripted Cleaver",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-main-hand-b-001",
+      "rarity": "fused",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.mesmerizing",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.might",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.ferocity",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A below-average blade every fight it does not land its one trick. The raw-stat half (might low, ferocity narrow) is deliberately unremarkable next to a straight cultivated-rarity roll; the hypnotic broadcast is the entire reason to carry it."
+      },
+      "tags": [
+        "heavy",
+        "metal",
+        "utility",
+        "mechanical"
+      ],
+      "notes": "Compound name: adjective 'Conscripted' from themeAdjectivePools['rusted-legion'], base noun 'Cleaver' reused from nounPools['armament-primary.humanoid'] (the base type's own head noun \u2014 a compound-pattern unique is free to reuse it, the adjective is what makes it a different name). Control axis via atom.mesmerizing (status.apply, status hypno) \u2014 SHIPPED and a working UnityCc row per g-affliction.json's own note, unlike the kelp/ember/scalding branches this theme's sibling set avoided for the same reason. No element param anywhere, per the theme's avoid-elemental-magic rule.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.rusted-legion-50-002",
+      "nameKey": "unique.keg-of-requisition",
+      "name": "Keg of Requisition",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-torso-b-001",
+      "rarity": "fused",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.cleansing",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.fortitude",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.vitality",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One cleanse proc and a low fortitude line is a modest stat sheet at this rung; the value is in never carrying a status into the next exchange, not in the numbers."
+      },
+      "tags": [
+        "heavy",
+        "metal",
+        "utility",
+        "mechanical"
+      ],
+      "notes": "Of-construct name: base 'Keg' reused from nounPools['core-guard.humanoid'] (the base type's own noun), concept 'Requisition' from conceptPools['rusted-legion']. Utility axis via atom.cleansing (status.clear, OnDamageTaken) \u2014 SHIPPED, no Unity-branch gap, per g-sustain.json. No element param.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.rusted-legion-50-003",
+      "nameKey": "unique.scavenged-shrug",
+      "name": "Scavenged Shrug",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-shoulders-a-001",
+      "rarity": "chimeric",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.econ-muster",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.might",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.might",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "drawback",
+        "severityBand": "moderate",
+        "family": "atom.warded",
+        "note": "This shoulder piece was never issued proper plating: it forgoes the shield atom.warded would otherwise grant at this slot, at moderate severity, to pay for the muster tally instead."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "notes": "Compound name: adjective 'Scavenged' from themeAdjectivePools['rusted-legion'], base noun 'Shrug' reused from nounPools['ward-array.humanoid'] (the base type's own noun). Economy axis via atom.econ-muster (resource.economy, OnSpawn, currency points) \u2014 the same family sets/rusted-legion.json's own 2-piece capability uses on 'Ranked Garrison', reused here on a fixed unique core rather than a set threshold: fixed core atoms are never drawn from the role pool (ssot-uniques.md \u00a73.5 rung 2), so econ-muster's own roles list (girdle/jewel-major/jewel-minor only) does not gate it here. No element param.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.rusted-legion-50-004",
+      "nameKey": "unique.lanyard-of-the-roster",
+      "name": "Lanyard of the Roster",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-neck-b-001",
+      "rarity": "chimeric",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.dooming",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.ferocity",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.might",
+        "variance": "wide"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The everyday stat line (ferocity low, might wide) is meant to read as ordinary next to a straight roll; the item is a below-average stat stick every fight but the one time its wearer dies."
+      },
+      "tags": [
+        "heavy",
+        "offensive",
+        "signature"
+      ],
+      "notes": "Of-construct name: base 'Lanyard' reused from nounPools['jewel-major.humanoid'] (the base type's own noun), concept 'Roster' from conceptPools['rusted-legion'], with 'the' per the pattern's optional article. Offense axis via atom.dooming (board.action, op doom, OnDeath) \u2014 SHIPPED, the single biggest blast in the shipped board.action set (atom-family-library.md \u00a73.5); held at 'high' rather than the family's own pool-default 'extreme' band, since a unique's fixed core is sized directly by its author (seed-contract.md \u00a710), not drawn against a tier window. Tagged 'signature' as this partition's flagship. No element param.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.rusted-legion-50-005",
+      "nameKey": "unique.weary-mask",
+      "name": "Weary Mask",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-face-a-001",
+      "rarity": "chimeric",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.regeneration",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.fortitude",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.vitality",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A single periodic heal and a low fortitude line, narrowed further by the variance slot \u2014 the wearer outlasts a fight rather than shrugging any one hit off it."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "defensive"
+      ],
+      "notes": "Compound name: adjective 'Weary' from themeAdjectivePools['rusted-legion'], base noun 'Mask' reused from nounPools['sense.humanoid'] (the base type's own noun). Survivability axis via atom.regeneration (resource.delta, OnTimer) \u2014 SHIPPED, no gap, per g-sustain.json. No element param.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.rusted-legion-50-006",
+      "nameKey": "unique.tread-of-drill",
+      "name": "Tread of Drill",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-feet-a-001",
+      "rarity": "fused",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.gravemaking",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.fortitude",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.vitality",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A chance-based grave and a low fortitude line; the payoff is the ground it denies, not a bigger number on the wearer."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "notes": "Of-construct name: base 'Tread' reused from nounPools['footing.humanoid'] (the base type's own noun), concept 'Drill' from conceptPools['rusted-legion'] \u2014 marching discipline as the control fiction. Control axis via atom.gravemaking (grid.spawn, gridItemType Grave, OnDeath) \u2014 LIVE-proven per atom-family-library.md \u00a73.5; a grave underfoot is area denial, which is why this sits on the control axis even though the family's own file tags it 'utility'. No element param.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.rusted-legion-50-007",
+      "nameKey": "unique.surplusward",
+      "name": "Surplusward",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-bandolier-b-001",
+      "rarity": "fused",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.sust-freshgraft",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.fortitude",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.mending",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "drawback",
+        "severityBand": "slight",
+        "family": "atom.might",
+        "note": "The dispenser was built to purge, not to punch: it carries no offensive line at all, a slight cost against what a straight cultivated-rarity roll on this slot would otherwise give."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "notes": "Fusion name: the whole-token atomic seed 'Surplusward' from uniqueSetSeedPools['rusted-legion'], used exactly as the exemplar's own 'Thornmantle' uses a seed word \u2014 never decomposed into 'surplus' + 'ward'. Utility axis via atom.sust-freshgraft (status.clear, OnSpawn) \u2014 SHIPPED, a self-cleanse the instant the wearer deploys, per g-sustain.json. No element param.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.rusted-legion-50-008",
+      "nameKey": "unique.whistle-of-duty",
+      "name": "Whistle of Duty",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-horn-a-001",
+      "rarity": "chimeric",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.econ-bounty",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A single on-kill ledger tick and a low vitality line; the item pays out in a currency, not in the fight itself."
+      },
+      "tags": [
+        "light",
+        "mechanical",
+        "utility"
+      ],
+      "notes": "Of-construct name: base 'Whistle' reused from nounPools['retinue.humanoid'] (the base type's own noun), concept 'Duty' from conceptPools['rusted-legion']. Economy axis via atom.econ-bounty (resource.economy, OnDeath, currency points) \u2014 RUNTIME HONESTY: the write path is real and tested (g-economy.json's own capPerMatch finding against AtomKindRegistry/AtomRunner), but the 'points' currency has no confirmed downstream consumer yet, the same gap that family's own entry states. No element param.",
+      "acquisition": "source-locked",
+      "enabled": false
+    }
+  ]
+}

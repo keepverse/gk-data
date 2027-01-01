@@ -1,0 +1,90 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 2,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "split",
+        "elementPrimary": "split",
+        "elementSecondary": "declared-null",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:33:42Z",
+      "minorityValues": {
+        "rarity": "fused"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Composure",
+    "aptitudeSecondary": "Agility",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "frost zombie",
+      "cold undead",
+      "snowman construct"
+    ],
+    "gameTypeId": 47,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "grafted",
+    "rarity": "grafted",
+    "reach": "short",
+    "reason": "A 1350-toughness zombie that freezes a 3x3 plant area, moves at medium-fast speed, and may carry a puzzle gift box is a genuine scourge-tier threat to a lawn.",
+    "resourceProfile": [
+      "hp",
+      "stamina"
+    ],
+    "side": "zombie",
+    "speciesId": "SnowZombie",
+    "targetPreference": "swarm",
+    "threatBand": "scourge",
+    "traits": [
+      "freezing aura",
+      "3x3 plant freeze",
+      "delayed direction reversal",
+      "puzzle gift box drop when evolved"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ],
+    "verdict": "agree"
+  }
+]

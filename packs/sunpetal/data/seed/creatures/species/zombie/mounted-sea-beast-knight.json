@@ -1,0 +1,89 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:35Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Agility",
+    "aptitudeSecondary": "none",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "ice",
+    "elementSecondary": "none",
+    "family": [
+      "mounted sea-beast knight",
+      "aquatic leaper"
+    ],
+    "gameTypeId": 27,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "melee",
+    "reason": "At 720 toughness with extreme speed and a three-tile leap that ignores tall plants before it turns and flees, it is a genuine mid-tier lane-bypassing raider.",
+    "resourceProfile": [
+      "hp",
+      "stamina"
+    ],
+    "side": "zombie",
+    "speciesId": "SnowDolphinrider",
+    "targetPreference": "indiscriminate",
+    "threatBand": "raider",
+    "traits": [
+      "rides a beluga whale that leaps about 3 tiles over plants",
+      "immune to tall-plant blocking",
+      "loses the whale on its first jump and then retreats backwards",
+      "extremely fast while mounted, slow once dismounted",
+      "one of a themed knight set alongside the dolphin and snowman knights"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated",
+      "shiny"
+    ],
+    "verdict": "agree"
+  }
+]

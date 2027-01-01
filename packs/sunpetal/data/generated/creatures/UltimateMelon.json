@@ -1,0 +1,43 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 914,
+  "magnitudes": {
+    "combat.block.shred.omni": 277,
+    "combat.parry.shred.omni": 277,
+    "combat.power.omni": 343,
+    "combat.shield.pen.omni": 198,
+    "resource.max.hp": 1980,
+    "resource.max.hunger": 1650,
+    "resource.max.qi": 2772,
+    "resource.max.spirit": 990,
+    "resource.max.stamina": 4026,
+    "resource.regen.hp": 99,
+    "resource.regen.hunger": 99,
+    "resource.regen.qi": 171,
+    "resource.regen.spirit": 66,
+    "resource.regen.stamina": 166
+  },
+  "pTheta": 330,
+  "rangeCells": 3,
+  "rank": "Chimeric",
+  "rarity": "Chimeric",
+  "side": "plant",
+  "speciesId": "UltimateMelon",
+  "theta": 9,
+  "traitPool": [
+    "multi-shot-chaining",
+    "splitting-projectile",
+    "unlimited-stat-scaling",
+    "value-scaling-splatter"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "blessed",
+    "mutated"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "_meta": { "schemaVersion": 1, "kind": "legion-ability-vocab", "partition": "legion" },
+  "abilities": {
+    "legion.charge-immunity": {
+      "sourceType": "CHARGE_IMMUNITY",
+      "effect": "Cavalry/jousting charge bonuses do not apply against this stack."
+    },
+    "legion.shooter": {
+      "sourceType": "SHOOTER",
+      "effect": "Basic attack uses ranged delivery (range from action envelope); shots budget from tier band."
+    },
+    "legion.flying": {
+      "sourceType": "FLYING",
+      "effect": "Movement ignores intervening occupancy/terrain blocking; cannot land on an occupied hex."
+    },
+    "legion.extra-retaliation": {
+      "sourceType": "ADDITIONAL_RETALIATION",
+      "effect": "Retaliates val additional times per round beyond the base one melee retaliation."
+    },
+    "legion.jousting": {
+      "sourceType": "JOUSTING",
+      "effect": "Melee damage bonus scaled by hexes travelled before the attack (val percent per hex), resolved inside the Keepverse calculator inputs; negated by legion.charge-immunity."
+    }
+  },
+  "deferred": {
+    "MORALE": "Deferred: morale system is not in the slice (ADR fantasy-legion-slice).",
+    "HATE": "Deferred: creature hatred needs target creature kinds the slice does not ship.",
+    "KING": "Deferred: tier/vassal crown rule for upgraded angel variants only; base-7 fixture does not use it."
+  }
+}

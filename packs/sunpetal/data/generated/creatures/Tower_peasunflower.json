@@ -1,0 +1,39 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Light",
+  "elementSecondary": "Earth",
+  "gameTypeId": 350,
+  "magnitudes": {
+    "resource.max.hp": 480,
+    "resource.max.hunger": 400,
+    "resource.max.qi": 960,
+    "resource.max.spirit": 560,
+    "resource.max.stamina": 640,
+    "resource.regen.hp": 2,
+    "resource.regen.hunger": 24,
+    "resource.regen.qi": 72,
+    "resource.regen.spirit": 16,
+    "resource.regen.stamina": 40
+  },
+  "pTheta": 80,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "Tower_peasunflower",
+  "theta": 0,
+  "traitPool": [
+    "homing capability",
+    "resource-drop mechanic",
+    "sun-generating ammunition"
+  ],
+  "variantCount": 3,
+  "variants": [
+    "blessed",
+    "mutated",
+    "normal"
+  ]
+}

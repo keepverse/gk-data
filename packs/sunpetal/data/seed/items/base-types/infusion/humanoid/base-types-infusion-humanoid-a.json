@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-infusion-humanoid-a",
+    "partition": "base-types/infusion/humanoid/a",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.1",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.humanoid-bandolier-a-002",
+          "item.humanoid-bandolier-a-003",
+          "item.humanoid-bandolier-a-005",
+          "item.humanoid-bandolier-a-006",
+          "item.humanoid-bandolier-a-008",
+          "item.humanoid-bandolier-a-009",
+          "item.humanoid-bandolier-a-010",
+          "item.humanoid-bandolier-a-012"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.humanoid-bandolier-a-001",
+          "item.humanoid-bandolier-a-002",
+          "item.humanoid-bandolier-a-003",
+          "item.humanoid-bandolier-a-004",
+          "item.humanoid-bandolier-a-005",
+          "item.humanoid-bandolier-a-006",
+          "item.humanoid-bandolier-a-007",
+          "item.humanoid-bandolier-a-008",
+          "item.humanoid-bandolier-a-009",
+          "item.humanoid-bandolier-a-012"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.humanoid-bandolier-a-001",
+      "nameKey": "base.quilted-flask",
+      "name": "Quilted Flask",
+      "frame": "humanoid",
+      "role": "infusion",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.freezing",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.quilted-flask",
+      "flavorKey": "flavor.base.quilted-flask",
+      "flavor": "Cold keeps the poison from settling.",
+      "tags": [
+        "light",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-bandolier-a-005"
+    },
+    {
+      "id": "item.humanoid-bandolier-a-002",
+      "nameKey": "base.spun-canteen",
+      "name": "Spun Canteen",
+      "frame": "humanoid",
+      "role": "infusion",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.venomous",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.spun-canteen",
+      "flavorKey": "flavor.base.spun-canteen",
+      "flavor": "Holds what grows in dark places.",
+      "tags": [
+        "light",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-bandolier-a-006"
+    },
+    {
+      "id": "item.humanoid-bandolier-a-003",
+      "nameKey": "base.threadbare-bottle",
+      "name": "Threadbare Bottle",
+      "frame": "humanoid",
+      "role": "infusion",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.affliction",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.threadbare-bottle",
+      "flavorKey": "flavor.base.threadbare-bottle",
+      "flavor": "What was fresh in the bottle spoiled years ago.",
+      "tags": [
+        "light",
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-bandolier-a-007"
+    },
+    {
+      "id": "item.humanoid-bandolier-a-004",
+      "nameKey": "base.secondhand-sprayer",
+      "name": "Secondhand Sprayer",
+      "frame": "humanoid",
+      "role": "infusion",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mesmerizing",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.secondhand-sprayer",
+      "flavorKey": "flavor.base.secondhand-sprayer",
+      "flavor": "Used for lawns before the change. Now it carries different things.",
+      "tags": [
+        "light",
+        "utility",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-bandolier-b-003"
+    },
+    {
+      "id": "item.humanoid-bandolier-a-005",
+      "nameKey": "base.insulated-tumbler",
+      "name": "Insulated Tumbler",
+      "frame": "humanoid",
+      "role": "infusion",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.chilling",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.insulated-tumbler",
+      "flavorKey": "flavor.base.insulated-tumbler",
+      "flavor": "Keeps the venom's bite from spreading.",
+      "tags": [
+        "medium-light",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-bandolier-a-008"
+    },
+    {
+      "id": "item.humanoid-bandolier-a-006",
+      "nameKey": "base.treated-tin",
+      "name": "Treated Tin",
+      "frame": "humanoid",
+      "role": "infusion",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.buttering",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.treated-tin",
+      "flavorKey": "flavor.base.treated-tin",
+      "flavor": "Metal coating protects what slips from inside.",
+      "tags": [
+        "medium-light",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-bandolier-a-009"
+    },
+    {
+      "id": "item.humanoid-bandolier-a-007",
+      "nameKey": "base.reinforced-packet",
+      "name": "Reinforced Packet",
+      "frame": "humanoid",
+      "role": "infusion",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.buttering",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.reinforced-packet",
+      "flavorKey": "flavor.base.reinforced-packet",
+      "flavor": "Each pouch stitched to hold what kills plants.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-bandolier-a-012"
+    },
+    {
+      "id": "item.humanoid-bandolier-a-008",
+      "nameKey": "base.curved-cartridge",
+      "name": "Curved Cartridge",
+      "frame": "humanoid",
+      "role": "infusion",
+      "class": "scale",
+      "band": "a",
+      "implicit": {
+        "family": "atom.freezing",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.curved-cartridge",
+      "flavorKey": "flavor.base.curved-cartridge",
+      "flavor": "Pressure-locked tubes keep rot contained until impact.",
+      "tags": [
+        "medium-heavy",
+        "necrotic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-bandolier-a-010"
+    },
+    {
+      "id": "item.humanoid-bandolier-a-009",
+      "nameKey": "base.plated-canister",
+      "name": "Plated Canister",
+      "frame": "humanoid",
+      "role": "infusion",
+      "class": "scale",
+      "band": "a",
+      "implicit": {
+        "family": "atom.chilling",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.plated-canister",
+      "flavorKey": "flavor.base.plated-canister",
+      "flavor": "Metal plates keep the spark from leaking before it jumps.",
+      "tags": [
+        "medium-heavy",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-bandolier-a-011"
+    },
+    {
+      "id": "item.humanoid-bandolier-a-010",
+      "nameKey": "base.riveted-jug",
+      "name": "Riveted Jug",
+      "frame": "humanoid",
+      "role": "infusion",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.venomous",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.riveted-jug",
+      "flavorKey": "flavor.base.riveted-jug",
+      "flavor": "Heavy container for a heavier dose. Barely wearable.",
+      "tags": [
+        "heavy",
+        "metal",
+        "offensive",
+        "vendor-stocked"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-bandolier-a-011",
+      "nameKey": "base.anchored-holster",
+      "name": "Anchored Holster",
+      "frame": "humanoid",
+      "role": "infusion",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mesmerizing",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.anchored-holster",
+      "flavorKey": "flavor.base.anchored-holster",
+      "flavor": "Pinned and weighted so nothing spills, no matter how you move.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-bandolier-a-012",
+      "nameKey": "base.steeled-cooler",
+      "name": "Steeled Cooler",
+      "frame": "humanoid",
+      "role": "infusion",
+      "class": "scale",
+      "band": "a",
+      "implicit": {
+        "family": "atom.bonding",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.steeled-cooler",
+      "flavorKey": "flavor.base.steeled-cooler",
+      "flavor": "Cold enough to keep the spores sleeping. Hot enough to wake them on contact.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-bandolier-b-009"
+    }
+  ]
+}

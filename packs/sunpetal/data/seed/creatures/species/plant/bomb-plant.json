@@ -1,0 +1,89 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:00:58Z",
+      "minorityValues": {
+        "attackTempo": "slow"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "none",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "blocked_reason": "",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "bomb-plant",
+      "mine-trapper",
+      "burrowing-explosive"
+    ],
+    "gameTypeId": 1296,
+    "posture": "Force",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "melee",
+    "reason": "Its danger is one ordinary Potato Mine detonation on death or after three finds — the rest of its value is sun, money and card income, which is economy rather than lethality well short of a scourge.",
+    "side": "plant",
+    "speciesId": "TreasureMine",
+    "targetPreference": "indiscriminate",
+    "threatBand": "scourge",
+    "traits": [
+      "treasure-hunting",
+      "economy-yield",
+      "self-detonating",
+      "burrow-digger",
+      "low-profile",
+      "tile-amplified"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "corrupted"
+    ],
+    "verdict": "too-high"
+  }
+]

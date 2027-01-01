@@ -1,0 +1,41 @@
+{
+  "acquisition": "CaptureOnly",
+  "attackIntervalMs": 3000,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Dark",
+  "elementSecondary": null,
+  "gameTypeId": 330,
+  "magnitudes": {
+    "combat.defense.omni": 2264,
+    "progression.bonus.defense": 7546,
+    "progression.bonus.maxHp": 6037,
+    "resource.max.hp": 11427,
+    "resource.max.hunger": 15954,
+    "resource.max.qi": 6468,
+    "resource.max.spirit": 3234,
+    "resource.max.stamina": 8624,
+    "resource.regen.hp": 275,
+    "resource.regen.hunger": 711,
+    "resource.regen.qi": 431,
+    "resource.regen.spirit": 216,
+    "resource.regen.stamina": 539
+  },
+  "pTheta": 1078,
+  "rangeCells": 3,
+  "rank": "Heirloom",
+  "rarity": "Heirloom",
+  "side": "zombie",
+  "speciesId": "EternalZombie_a",
+  "theta": 31,
+  "traitPool": [
+    "Explosive Death-Burst",
+    "Vegetation-Wither",
+    "Yin-Energy Accumulation"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "ancient",
+    "cursed"
+  ]
+}

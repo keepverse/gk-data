@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "kind": "unique",
+  "_meta": {
+    "partition": "uniques/umbral-swarm/90",
+    "contractVersion": 1,
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "batch": "uniques-1c",
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-uniques.md#3.7",
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    }
+  },
+  "entries": [
+    {
+      "id": "unique.umbral-swarm-90-001",
+      "nameKey": "unique.tidefall",
+      "name": "Tidefall",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-main-hand-b-012",
+      "rarity": "sunwoven",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.terraforming",
+          "powerBand": "high",
+          "params": {
+            "boxType": "Dirt"
+          }
+        },
+        {
+          "family": "atom.ferocity",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.might",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "It threshes ground, not flesh. Whatever edge the crowbar once had went into prying the world open instead \u2014 nothing that comes out swinging is coming from this."
+      },
+      "iconKey": "icon.unique.tidefall",
+      "flavorKey": "flavor.unique.tidefall",
+      "flavor": "It was built for opening doors that were never meant to open. Now it opens the ground itself, and the ground it leaves behind never grows anything again \u2014 just more room for the tide behind it to fill.",
+      "tags": [
+        "heavy",
+        "metal",
+        "utility",
+        "mechanical",
+        "signature"
+      ],
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.umbral-swarm-90-002",
+      "nameKey": "unique.furnace-of-the-shadow",
+      "name": "Furnace of the Shadow",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-torso-b-006",
+      "rarity": "almanac",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.midas",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.mending",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.vitality",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "drawback",
+        "severityBand": "moderate",
+        "family": "atom.fortitude",
+        "note": "The plating that should ring the wearer's ribs went instead toward counting coin. Anything that leans on this cage for raw endurance leans on far less than the bars suggest."
+      },
+      "iconKey": "icon.unique.furnace-of-the-shadow",
+      "flavorKey": "flavor.unique.furnace-of-the-shadow",
+      "flavor": "It burns nothing you can see. Whatever passes through its bars leaves something behind \u2014 a coin, a scrap, a share of what the swarm stripped on the way past \u2014 and the furnace never once asks whose it was.",
+      "tags": [
+        "heavy",
+        "metal",
+        "utility",
+        "sturdy",
+        "signature"
+      ],
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.umbral-swarm-90-003",
+      "nameKey": "unique.umbral-shell",
+      "name": "Umbral Shell",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-shoulders-b-006",
+      "rarity": "sunwoven",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.retribution",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.might",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.warded",
+        "variance": "wide"
+      },
+      "counterPressure": {
+        "kind": "conditional",
+        "condition": "below-half-health",
+        "note": "The shell answers only once its wearer is already bleeding. A first hit finds nothing waiting to bounce back \u2014 the dark has to be provoked before it bites."
+      },
+      "iconKey": "icon.unique.umbral-shell",
+      "flavorKey": "flavor.unique.umbral-shell",
+      "flavor": "Netting meant to catch scrap now catches blows instead, and returns every one of them with the weight of however many are pressed in behind it. Nobody who strikes it learns how many that was.",
+      "tags": [
+        "heavy",
+        "metal",
+        "offensive",
+        "mechanical",
+        "signature"
+      ],
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.umbral-swarm-90-004",
+      "nameKey": "unique.dogtag-of-the-throng",
+      "name": "Dogtag of the Throng",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-neck-a-002",
+      "rarity": "almanac",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.lifesteal",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "It only ever answers for the one wearing it. Whatever it steals back off a hit never reaches anyone standing beside them, and the tag itself carries barely a name's weight of protection on its own."
+      },
+      "iconKey": "icon.unique.dogtag-of-the-throng",
+      "flavorKey": "flavor.unique.dogtag-of-the-throng",
+      "flavor": "A name written in someone else's hand, on a tag stamped from the same mould as ten thousand others. Wear it and the throng does not treat you as one of the ten thousand \u2014 it treats you as all of them, briefly, whenever it costs you blood to be.",
+      "tags": [
+        "light",
+        "metal",
+        "defensive",
+        "signature"
+      ],
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.umbral-swarm-90-005",
+      "nameKey": "unique.facelessmark",
+      "name": "Facelessmark",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-face-a-009",
+      "rarity": "sunwoven",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.mesmerizing",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.might",
+          "powerBand": "trivial"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.ferocity",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "conditional",
+        "condition": "front-row",
+        "note": "The mark only takes on whatever is close enough to look back. Fall behind the front line and the gaze finds nothing worth confusing."
+      },
+      "iconKey": "icon.unique.facelessmark",
+      "flavorKey": "flavor.unique.facelessmark",
+      "flavor": "The cloth hides nothing of what looks back through it, because there was never a face under there worth hiding. Whatever meets that gap in the strips forgets, for a moment, which side of the line it was standing on.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "fragile",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.umbral-swarm-90-006",
+      "nameKey": "unique.creepmass",
+      "name": "Creepmass",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-feet-b-011",
+      "rarity": "almanac",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.gravedigging",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.regeneration",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "drawback",
+        "severityBand": "slight",
+        "family": "atom.might",
+        "note": "Every stride that clears the ground beneath it borrows a little from the strength that should be landing in the swing. A tread built to walk through graves has less left over for a fight."
+      },
+      "iconKey": "icon.unique.creepmass",
+      "flavorKey": "flavor.unique.creepmass",
+      "flavor": "Stamped out in bulk for someone's army, it was never meant to carry a name. Every plate it presses into the dirt opens the ground a little further, until the soil remembers how many have walked here and gives the rest of them room.",
+      "tags": [
+        "heavy",
+        "metal",
+        "utility",
+        "undead",
+        "signature"
+      ],
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.umbral-swarm-90-007",
+      "nameKey": "unique.jerrycan-of-the-nightfall",
+      "name": "Jerrycan of the Nightfall",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-bandolier-b-009",
+      "rarity": "sunwoven",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.sunbloom",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.rotting",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.venomous",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "What drips from it is meant for spending, not for fighting. Barely enough rot rides along to be called a threat at all \u2014 the real yield is whatever the wearer cashes in afterward."
+      },
+      "iconKey": "icon.unique.jerrycan-of-the-nightfall",
+      "flavorKey": "flavor.unique.jerrycan-of-the-nightfall",
+      "flavor": "The metal does not give, but whatever is sealed inside keeps working anyway, souring by the hour until sundown, when it is worth the most to whoever is still carrying it. Nobody has asked what it was before it was this.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.umbral-swarm-90-008",
+      "nameKey": "unique.klaxon-of-the-hive",
+      "name": "Klaxon of the Hive",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-horn-a-009",
+      "rarity": "almanac",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.summoner",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.might",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.volley",
+        "variance": "wide"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "Sound it and the hive answers for you. The horn itself carries almost nothing extra for the one still holding it once the call has gone out."
+      },
+      "iconKey": "icon.unique.klaxon-of-the-hive",
+      "flavorKey": "flavor.unique.klaxon-of-the-hive",
+      "flavor": "Amplified past anything it was built to carry, its one note opens paths beneath the ground before it even finishes ringing. Whoever falls holding it does not stop the call \u2014 the hive was never listening for a single voice.",
+      "tags": [
+        "medium",
+        "necrotic",
+        "offensive",
+        "undead",
+        "signature"
+      ],
+      "acquisition": "deterministic"
+    }
+  ]
+}

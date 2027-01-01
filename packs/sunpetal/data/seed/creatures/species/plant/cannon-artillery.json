@@ -1,0 +1,94 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 3,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "elementSecondary": "declared-null",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:30:51Z",
+      "minorityValues": {
+        "aptitudePrimary": "Fortitude",
+        "elementPrimary": "earth"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Fortitude",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "cannon-artillery",
+      "two-slot-plant",
+      "corn-line"
+    ],
+    "gameTypeId": 1120,
+    "posture": "Force",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "short",
+    "reason": "它不造成任何伤害，却能把本格非飞行僵尸速度减半并每 3 秒定身 1 秒，单格即可长期拖住整行僵尸，远超pest 级别。",
+    "resourceProfile": [
+      "hp",
+      "stamina"
+    ],
+    "side": "plant",
+    "speciesId": "CobCannon",
+    "targetPreference": "swarm",
+    "threatBand": "scourge",
+    "traits": [
+      "manual-click-aim",
+      "splash-impact-1.5-radius",
+      "giant-caliber-massive-damage",
+      "requires-two-adjacent-kernel-pults",
+      "slow-reload-with-chambering-delay",
+      "ashen-scorch-damage"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "corrupted"
+    ],
+    "verdict": "too-low"
+  }
+]

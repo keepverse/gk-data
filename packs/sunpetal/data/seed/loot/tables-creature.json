@@ -1,0 +1,1334 @@
+{
+  "tables": [
+    {
+      "tableId": "drop.creature.rung-chaff",
+      "sourceAllow": [
+        "web"
+      ],
+      "revision": 1,
+      "note": "species-gear-chain T30 (creature-drop-tables E1): one kill table per rung. mats: the rung's own shard (generic) + one substrate, one essence, one catalyst (commons), all per-million weights. rare: a 5% equipment gate against nothing \u2014 flat across rungs, no rung curve invented (rung\u2192yield is T31's creature-yield.v1.json).",
+      "groups": [
+        {
+          "groupKey": "mats",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.chaff",
+              "weight": 500000
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.humanoid.crude",
+              "weight": 250000
+            },
+            {
+              "entryKind": "material",
+              "ref": "essence.fire",
+              "weight": 150000
+            },
+            {
+              "entryKind": "material",
+              "ref": "catalyst.forge",
+              "weight": 100000
+            }
+          ]
+        },
+        {
+          "groupKey": "rare",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "equipment",
+              "frame": "humanoid",
+              "role": "armament-primary",
+              "weight": 50000,
+              "affixChannel": "drop"
+            }
+          ]
+        },
+        {
+          "groupKey": "species-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 1,
+              "weight": 25000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 2,
+              "weight": 25000
+            }
+          ]
+        },
+        {
+          "groupKey": "family-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 1,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 2,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 3,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 4,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 5,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 6,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 7,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 8,
+              "weight": 6250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tableId": "drop.creature.rung-sprout",
+      "sourceAllow": [
+        "web"
+      ],
+      "revision": 1,
+      "note": "species-gear-chain T30 (creature-drop-tables E1): one kill table per rung. mats: the rung's own shard (generic) + one substrate, one essence, one catalyst (commons), all per-million weights. rare: a 5% equipment gate against nothing \u2014 flat across rungs, no rung curve invented (rung\u2192yield is T31's creature-yield.v1.json).",
+      "groups": [
+        {
+          "groupKey": "mats",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.sprout",
+              "weight": 500000
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.humanoid.sound",
+              "weight": 250000
+            },
+            {
+              "entryKind": "material",
+              "ref": "essence.ice",
+              "weight": 150000
+            },
+            {
+              "entryKind": "material",
+              "ref": "catalyst.temper",
+              "weight": 100000
+            }
+          ]
+        },
+        {
+          "groupKey": "rare",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "equipment",
+              "frame": "humanoid",
+              "role": "armament-primary",
+              "weight": 50000,
+              "affixChannel": "drop"
+            }
+          ]
+        },
+        {
+          "groupKey": "species-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 1,
+              "weight": 25000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 2,
+              "weight": 25000
+            }
+          ]
+        },
+        {
+          "groupKey": "family-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 1,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 2,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 3,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 4,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 5,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 6,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 7,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 8,
+              "weight": 6250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tableId": "drop.creature.rung-grafted",
+      "sourceAllow": [
+        "web"
+      ],
+      "revision": 1,
+      "note": "species-gear-chain T30 (creature-drop-tables E1): one kill table per rung. mats: the rung's own shard (generic) + one substrate, one essence, one catalyst (commons), all per-million weights. rare: a 5% equipment gate against nothing \u2014 flat across rungs, no rung curve invented (rung\u2192yield is T31's creature-yield.v1.json).",
+      "groups": [
+        {
+          "groupKey": "mats",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.grafted",
+              "weight": 500000
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.plant.crude",
+              "weight": 250000
+            },
+            {
+              "entryKind": "material",
+              "ref": "essence.air",
+              "weight": 150000
+            },
+            {
+              "entryKind": "material",
+              "ref": "catalyst.flux",
+              "weight": 100000
+            }
+          ]
+        },
+        {
+          "groupKey": "rare",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "equipment",
+              "frame": "humanoid",
+              "role": "armament-primary",
+              "weight": 50000,
+              "affixChannel": "drop"
+            }
+          ]
+        },
+        {
+          "groupKey": "species-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 1,
+              "weight": 25000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 2,
+              "weight": 25000
+            }
+          ]
+        },
+        {
+          "groupKey": "family-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 1,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 2,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 3,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 4,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 5,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 6,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 7,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 8,
+              "weight": 6250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tableId": "drop.creature.rung-cultivated",
+      "sourceAllow": [
+        "web"
+      ],
+      "revision": 1,
+      "note": "species-gear-chain T30 (creature-drop-tables E1): one kill table per rung. mats: the rung's own shard (generic) + one substrate, one essence, one catalyst (commons), all per-million weights. rare: a 5% equipment gate against nothing \u2014 flat across rungs, no rung curve invented (rung\u2192yield is T31's creature-yield.v1.json).",
+      "groups": [
+        {
+          "groupKey": "mats",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.cultivated",
+              "weight": 500000
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.plant.sound",
+              "weight": 250000
+            },
+            {
+              "entryKind": "material",
+              "ref": "essence.earth",
+              "weight": 150000
+            },
+            {
+              "entryKind": "material",
+              "ref": "catalyst.forge",
+              "weight": 100000
+            }
+          ]
+        },
+        {
+          "groupKey": "rare",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "equipment",
+              "frame": "humanoid",
+              "role": "armament-primary",
+              "weight": 50000,
+              "affixChannel": "drop"
+            }
+          ]
+        },
+        {
+          "groupKey": "species-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 1,
+              "weight": 25000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 2,
+              "weight": 25000
+            }
+          ]
+        },
+        {
+          "groupKey": "family-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 1,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 2,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 3,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 4,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 5,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 6,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 7,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 8,
+              "weight": 6250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tableId": "drop.creature.rung-fused",
+      "sourceAllow": [
+        "web"
+      ],
+      "revision": 1,
+      "note": "species-gear-chain T30 (creature-drop-tables E1): one kill table per rung. mats: the rung's own shard (generic) + one substrate, one essence, one catalyst (commons), all per-million weights. rare: a 5% equipment gate against nothing \u2014 flat across rungs, no rung curve invented (rung\u2192yield is T31's creature-yield.v1.json).",
+      "groups": [
+        {
+          "groupKey": "mats",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.fused",
+              "weight": 500000
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.humanoid.fine",
+              "weight": 250000
+            },
+            {
+              "entryKind": "material",
+              "ref": "essence.light",
+              "weight": 150000
+            },
+            {
+              "entryKind": "material",
+              "ref": "catalyst.temper",
+              "weight": 100000
+            }
+          ]
+        },
+        {
+          "groupKey": "rare",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "equipment",
+              "frame": "humanoid",
+              "role": "armament-primary",
+              "weight": 50000,
+              "affixChannel": "drop"
+            }
+          ]
+        },
+        {
+          "groupKey": "species-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 1,
+              "weight": 25000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 2,
+              "weight": 25000
+            }
+          ]
+        },
+        {
+          "groupKey": "family-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 1,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 2,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 3,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 4,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 5,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 6,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 7,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 8,
+              "weight": 6250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tableId": "drop.creature.rung-chimeric",
+      "sourceAllow": [
+        "web"
+      ],
+      "revision": 1,
+      "note": "species-gear-chain T30 (creature-drop-tables E1): one kill table per rung. mats: the rung's own shard (generic) + one substrate, one essence, one catalyst (commons), all per-million weights. rare: a 5% equipment gate against nothing \u2014 flat across rungs, no rung curve invented (rung\u2192yield is T31's creature-yield.v1.json).",
+      "groups": [
+        {
+          "groupKey": "mats",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.chimeric",
+              "weight": 500000
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.humanoid.prime",
+              "weight": 250000
+            },
+            {
+              "entryKind": "material",
+              "ref": "essence.dark",
+              "weight": 150000
+            },
+            {
+              "entryKind": "material",
+              "ref": "catalyst.flux",
+              "weight": 100000
+            }
+          ]
+        },
+        {
+          "groupKey": "rare",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "equipment",
+              "frame": "humanoid",
+              "role": "armament-primary",
+              "weight": 50000,
+              "affixChannel": "drop"
+            }
+          ]
+        },
+        {
+          "groupKey": "species-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 1,
+              "weight": 25000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 2,
+              "weight": 25000
+            }
+          ]
+        },
+        {
+          "groupKey": "family-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 1,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 2,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 3,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 4,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 5,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 6,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 7,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 8,
+              "weight": 6250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tableId": "drop.creature.rung-heirloom",
+      "sourceAllow": [
+        "web"
+      ],
+      "revision": 1,
+      "note": "species-gear-chain T30 (creature-drop-tables E1): one kill table per rung. mats: the rung's own shard (generic) + one substrate, one essence, one catalyst (commons), all per-million weights. rare: a 5% equipment gate against nothing \u2014 flat across rungs, no rung curve invented (rung\u2192yield is T31's creature-yield.v1.json).",
+      "groups": [
+        {
+          "groupKey": "mats",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.heirloom",
+              "weight": 500000
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.plant.fine",
+              "weight": 250000
+            },
+            {
+              "entryKind": "material",
+              "ref": "essence.fire",
+              "weight": 150000
+            },
+            {
+              "entryKind": "material",
+              "ref": "catalyst.forge",
+              "weight": 100000
+            }
+          ]
+        },
+        {
+          "groupKey": "rare",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "equipment",
+              "frame": "humanoid",
+              "role": "armament-primary",
+              "weight": 50000,
+              "affixChannel": "drop"
+            }
+          ]
+        },
+        {
+          "groupKey": "species-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 1,
+              "weight": 25000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 2,
+              "weight": 25000
+            }
+          ]
+        },
+        {
+          "groupKey": "family-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 1,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 2,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 3,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 4,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 5,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 6,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 7,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 8,
+              "weight": 6250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tableId": "drop.creature.rung-firstseed",
+      "sourceAllow": [
+        "web"
+      ],
+      "revision": 1,
+      "note": "species-gear-chain T30 (creature-drop-tables E1): one kill table per rung. mats: the rung's own shard (generic) + one substrate, one essence, one catalyst (commons), all per-million weights. rare: a 5% equipment gate against nothing \u2014 flat across rungs, no rung curve invented (rung\u2192yield is T31's creature-yield.v1.json).",
+      "groups": [
+        {
+          "groupKey": "mats",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.firstseed",
+              "weight": 500000
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.plant.prime",
+              "weight": 250000
+            },
+            {
+              "entryKind": "material",
+              "ref": "essence.ice",
+              "weight": 150000
+            },
+            {
+              "entryKind": "material",
+              "ref": "catalyst.temper",
+              "weight": 100000
+            }
+          ]
+        },
+        {
+          "groupKey": "rare",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "equipment",
+              "frame": "humanoid",
+              "role": "armament-primary",
+              "weight": 50000,
+              "affixChannel": "drop"
+            }
+          ]
+        },
+        {
+          "groupKey": "species-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 1,
+              "weight": 25000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 2,
+              "weight": 25000
+            }
+          ]
+        },
+        {
+          "groupKey": "family-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 1,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 2,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 3,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 4,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 5,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 6,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 7,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 8,
+              "weight": 6250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tableId": "drop.creature.rung-sunwoven",
+      "sourceAllow": [
+        "web"
+      ],
+      "revision": 1,
+      "note": "species-gear-chain T30 (creature-drop-tables E1): one kill table per rung. mats: the rung's own shard (generic) + one substrate, one essence, one catalyst (commons), all per-million weights. rare: a 5% equipment gate against nothing \u2014 flat across rungs, no rung curve invented (rung\u2192yield is T31's creature-yield.v1.json).",
+      "groups": [
+        {
+          "groupKey": "mats",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.sunwoven",
+              "weight": 500000
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.humanoid.crude",
+              "weight": 250000
+            },
+            {
+              "entryKind": "material",
+              "ref": "essence.air",
+              "weight": 150000
+            },
+            {
+              "entryKind": "material",
+              "ref": "catalyst.flux",
+              "weight": 100000
+            }
+          ]
+        },
+        {
+          "groupKey": "rare",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "equipment",
+              "frame": "humanoid",
+              "role": "armament-primary",
+              "weight": 50000,
+              "affixChannel": "drop"
+            }
+          ]
+        },
+        {
+          "groupKey": "species-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 1,
+              "weight": 25000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 2,
+              "weight": 25000
+            }
+          ]
+        },
+        {
+          "groupKey": "family-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 1,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 2,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 3,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 4,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 5,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 6,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 7,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 8,
+              "weight": 6250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tableId": "drop.creature.rung-almanac",
+      "sourceAllow": [
+        "web"
+      ],
+      "revision": 1,
+      "note": "species-gear-chain T30 (creature-drop-tables E1): one kill table per rung. mats: the rung's own shard (generic) + one substrate, one essence, one catalyst (commons), all per-million weights. rare: a 5% equipment gate against nothing \u2014 flat across rungs, no rung curve invented (rung\u2192yield is T31's creature-yield.v1.json).",
+      "groups": [
+        {
+          "groupKey": "mats",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.almanac",
+              "weight": 500000
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.plant.crude",
+              "weight": 250000
+            },
+            {
+              "entryKind": "material",
+              "ref": "essence.earth",
+              "weight": 150000
+            },
+            {
+              "entryKind": "material",
+              "ref": "catalyst.forge",
+              "weight": 100000
+            }
+          ]
+        },
+        {
+          "groupKey": "rare",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "equipment",
+              "frame": "humanoid",
+              "role": "armament-primary",
+              "weight": 50000,
+              "affixChannel": "drop"
+            }
+          ]
+        },
+        {
+          "groupKey": "species-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 1,
+              "weight": 25000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "species",
+              "trophySlot": 2,
+              "weight": 25000
+            }
+          ]
+        },
+        {
+          "groupKey": "family-trophy",
+          "rolls": 1,
+          "entries": [
+            {
+              "entryKind": "nothing",
+              "weight": 950000
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 1,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 2,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 3,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 4,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 5,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 6,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 7,
+              "weight": 6250
+            },
+            {
+              "entryKind": "material",
+              "trophyScope": "family",
+              "trophySlot": 8,
+              "weight": 6250
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

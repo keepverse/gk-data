@@ -1,0 +1,90 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 3,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "deterministic-fallback",
+        "aptitudeSecondary": "declared-null",
+        "attackTempo": "unresolved",
+        "deployMode": "unresolved",
+        "elementPrimary": "high",
+        "elementSecondary": "declared-null",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:27:40Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "CaptureOnly"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "none",
+    "attackTempo": "unresolved",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "armoured-nut",
+      "cherry-bomb-nut"
+    ],
+    "gameTypeId": 1003,
+    "posture": "Force",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "long",
+    "reason": "Its own output is limited to a defensive kit —4000 toughness, immunity to cherry explosions and 200 healing when hit by them — with only a single cherry bomb on death, which is well short of tyrant-tier danger.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "CherryNut",
+    "targetPreference": "indiscriminate",
+    "threatBand": "tyrant",
+    "traits": [
+      "cherry-blast-immune",
+      "cherry-blast-healing",
+      "death-detonation",
+      "embedded-cherry-bomb",
+      "heavy-armour"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

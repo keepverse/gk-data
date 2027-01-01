@@ -1,0 +1,913 @@
+{
+  "treeId": "butter",
+  "category": "status",
+  "gateQuantity": "status_applied.butter",
+  "shapeArchetype": "late-crown",
+  "tiers": 10,
+  "branches": 2,
+  "nodesPerTier": [
+    2,
+    2,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    6,
+    6
+  ],
+  "catalogVersion": 1,
+  "enabled": true,
+  "name": "Viscous Resilience",
+  "description": "This path rewards those who turn their own physical density into a self-mending shield that grows stronger as it absorbs the weight of incoming strikes.",
+  "nodes": [
+    {
+      "id": "skill.butter-off-t1-n0",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 1,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.ferocity"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1215,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Churned Edge",
+      "flavor": "The friction of the slide leaves a searing heat in its wake."
+    },
+    {
+      "id": "skill.butter-off-t3-n0",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 3,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.buttering"
+      ],
+      "budgetShareMilli": 27,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Greased Edge",
+      "flavor": "The blade slides through armor as if it were warm fat."
+    },
+    {
+      "id": "skill.butter-off-t3-n1",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 3,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.buttering",
+        "atom.ferocity"
+      ],
+      "budgetShareMilli": 28,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1890,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Lard-Slicked Momentum",
+      "flavor": "The friction of battle dissolves into a seamless, sliding rush."
+    },
+    {
+      "id": "skill.butter-off-t4-n0",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 4,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.tempo-surge"
+      ],
+      "budgetShareMilli": 36,
+      "atoms": [],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Accelerated Viscosity",
+      "flavor": "The friction of the world yields to a more fluid momentum."
+    },
+    {
+      "id": "skill.butter-off-t4-n1",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 4,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.ferocity"
+      ],
+      "budgetShareMilli": 37,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 2498,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Rendered Might",
+      "flavor": "The heavy, viscous weight of the harvest provides a foundation for overwhelming force."
+    },
+    {
+      "id": "skill.butter-off-t5-n0",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 5,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.buttering"
+      ],
+      "budgetShareMilli": 45,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Lubricated Cadence",
+      "flavor": "The friction of combat yields to a rhythmic, sliding momentum."
+    },
+    {
+      "id": "skill.butter-off-t5-n1",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 5,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.savagery",
+        "atom.tempo-haste"
+      ],
+      "budgetShareMilli": 46,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3105,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Slippery Onslaught",
+      "flavor": "The more they struggle, the faster you slide through them."
+    },
+    {
+      "id": "skill.butter-off-t6-n0",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 6,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.buttering",
+        "atom.tempo-surge"
+      ],
+      "budgetShareMilli": 54,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Glazed Velocity",
+      "flavor": "A coating of pure momentum that turns every movement into a slide."
+    },
+    {
+      "id": "skill.butter-off-t7-n0",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 7,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.buttering",
+        "atom.tempo-yield"
+      ],
+      "budgetShareMilli": 63,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Churned Yield",
+      "flavor": "The friction of the struggle is lost to the slickness of the harvest."
+    },
+    {
+      "id": "skill.butter-off-t7-n1",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 7,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.buttering",
+        "atom.tempo-yield"
+      ],
+      "budgetShareMilli": 64,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Churned Luster",
+      "flavor": "The friction of movement leaves a shimmering, slippery residue that feeds the harvest."
+    },
+    {
+      "id": "skill.butter-off-t8-n0",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 8,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.buttering"
+      ],
+      "budgetShareMilli": 72,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Slicked Advance",
+      "flavor": "The friction of combat dissolves into a seamless, sliding momentum."
+    },
+    {
+      "id": "skill.butter-off-t9-n1",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 9,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.buttering"
+      ],
+      "budgetShareMilli": 54,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Churned Overrun",
+      "flavor": "The friction of the slide becomes a violent, unstoppable surge."
+    },
+    {
+      "id": "skill.butter-off-t10-n0",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 10,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.buttering",
+        "atom.tempo-surge"
+      ],
+      "budgetShareMilli": 60,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Slicked Trajectory",
+      "flavor": "The friction of combat dissolves into a seamless, oily glide."
+    },
+    {
+      "id": "skill.butter-off-t10-n1",
+      "treeId": "butter",
+      "branch": "Off",
+      "tier": 10,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.buttering",
+        "atom.tempo-surge"
+      ],
+      "budgetShareMilli": 60,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "nodeClass"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Slicked Momentum",
+      "flavor": "The friction of combat dissolves into a seamless, oily flow."
+    },
+    {
+      "id": "skill.butter-def-t3-n0",
+      "treeId": "butter",
+      "branch": "Def",
+      "tier": 3,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.arm-hardening"
+      ],
+      "budgetShareMilli": 27,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 432,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Nullification",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Rendered Layer",
+      "flavor": "A thick, viscous coating that absorbs impact and replenishes the spirit."
+    },
+    {
+      "id": "skill.butter-def-t4-n1",
+      "treeId": "butter",
+      "branch": "Def",
+      "tier": 4,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.arm-hardening"
+      ],
+      "budgetShareMilli": 37,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 592,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Rendered Bastion",
+      "flavor": "A thick, unyielding layer that absorbs the impact of the world."
+    }
+  ],
+  "verdict": "Fail",
+  "totalUnspentBudgetShareMilli": 1272,
+  "bound": [
+    {
+      "nodeId": "skill.butter-off-t1-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1215,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-off-t3-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-off-t3-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1890,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-off-t4-n0",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.butter-off-t4-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 2498,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-off-t5-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-off-t5-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3105,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-off-t6-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-off-t7-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-off-t7-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-off-t8-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-off-t9-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-off-t10-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-off-t10-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "butter",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-def-t3-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 432,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.butter-def-t4-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 592,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    }
+  ],
+  "refused": [
+    {
+      "nodeId": "skill.butter-off-t2-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.keen-edge\u0027 atom \u0027atom.keen-edge.t1\u0027 channel is a pool reference (\u0027pool.element-crit-rate\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.butter-off-t6-n1",
+      "unspentBudgetShareMilli": 55,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.swiftness\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-off-t8-n1",
+      "unspentBudgetShareMilli": 73,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-attune\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-off-t9-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-overflow\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-off-t9-n2",
+      "unspentBudgetShareMilli": 56,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-overflow\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-off-t10-n2",
+      "unspentBudgetShareMilli": 62,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-overflow\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-def-t1-n0",
+      "unspentBudgetShareMilli": 18,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-callus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-def-t2-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-grit\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-def-t3-n1",
+      "unspentBudgetShareMilli": 28,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-grit\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-def-t4-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.butter-def-t5-n0",
+      "unspentBudgetShareMilli": 45,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-surge\u0027 atom \u0027atom.shld-surge.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.butter-def-t5-n1",
+      "unspentBudgetShareMilli": 46,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-callus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-def-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-husk\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-def-t6-n1",
+      "unspentBudgetShareMilli": 55,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-grit\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-def-t7-n0",
+      "unspentBudgetShareMilli": 63,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.butter-def-t7-n1",
+      "unspentBudgetShareMilli": 64,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-callus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-def-t8-n0",
+      "unspentBudgetShareMilli": 72,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.butter-def-t8-n1",
+      "unspentBudgetShareMilli": 73,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.butter-def-t9-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-callus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.butter-def-t9-n1",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.butter-def-t9-n2",
+      "unspentBudgetShareMilli": 56,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-surge\u0027 atom \u0027atom.shld-surge.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.butter-def-t10-n0",
+      "unspentBudgetShareMilli": 60,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-surge\u0027 atom \u0027atom.shld-surge.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.butter-def-t10-n1",
+      "unspentBudgetShareMilli": 60,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-surge\u0027 atom \u0027atom.shld-surge.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.butter-def-t10-n2",
+      "unspentBudgetShareMilli": 62,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-surge\u0027 atom \u0027atom.shld-surge.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    }
+  ]
+}

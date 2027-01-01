@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 1,
+  "kind": "atom",
+  "entries": [
+    {
+      "family": "atom.arm-hardening",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Bastion T1",
+      "params": {
+        "channel": "defense",
+        "op": "more",
+        "amount": {
+          "min": 7,
+          "max": 15,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-hardening",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Bastion T2",
+      "params": {
+        "channel": "defense",
+        "op": "more",
+        "amount": {
+          "min": 13,
+          "max": 25,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-hardening",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Bastion T3",
+      "params": {
+        "channel": "defense",
+        "op": "more",
+        "amount": {
+          "min": 22,
+          "max": 44,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-hardening",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Bastion T4",
+      "params": {
+        "channel": "defense",
+        "op": "more",
+        "amount": {
+          "min": 39,
+          "max": 77,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-hardening",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Bastion T5",
+      "params": {
+        "channel": "defense",
+        "op": "more",
+        "amount": {
+          "min": 68,
+          "max": 136,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-op",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Offhand Reinforcement T1",
+      "params": {
+        "channel": "arm2Max",
+        "op": "more",
+        "amount": {
+          "min": 23,
+          "max": 45,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "sturdy": "1",
+        "metal": "1"
+      }
+    },
+    {
+      "family": "atom.arm-op",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Offhand Reinforcement T2",
+      "params": {
+        "channel": "arm2Max",
+        "op": "more",
+        "amount": {
+          "min": 40,
+          "max": 80,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "sturdy": "1",
+        "metal": "1"
+      }
+    },
+    {
+      "family": "atom.arm-op",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Offhand Reinforcement T3",
+      "params": {
+        "channel": "arm2Max",
+        "op": "more",
+        "amount": {
+          "min": 70,
+          "max": 140,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "sturdy": "1",
+        "metal": "1"
+      }
+    },
+    {
+      "family": "atom.arm-op",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Offhand Reinforcement T4",
+      "params": {
+        "channel": "arm2Max",
+        "op": "more",
+        "amount": {
+          "min": 123,
+          "max": 245,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "sturdy": "1",
+        "metal": "1"
+      }
+    },
+    {
+      "family": "atom.arm-op",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Offhand Reinforcement T5",
+      "params": {
+        "channel": "arm2Max",
+        "op": "more",
+        "amount": {
+          "min": 216,
+          "max": 428,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "sturdy": "1",
+        "metal": "1"
+      }
+    },
+    {
+      "family": "atom.arm-plate",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Plate Reinforcement T1",
+      "params": {
+        "channel": "arm1Max",
+        "op": "more",
+        "amount": {
+          "min": 23,
+          "max": 45,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "metal": "1",
+        "sturdy": "1"
+      }
+    },
+    {
+      "family": "atom.arm-plate",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Plate Reinforcement T2",
+      "params": {
+        "channel": "arm1Max",
+        "op": "more",
+        "amount": {
+          "min": 40,
+          "max": 80,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "metal": "1",
+        "sturdy": "1"
+      }
+    },
+    {
+      "family": "atom.arm-plate",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Plate Reinforcement T3",
+      "params": {
+        "channel": "arm1Max",
+        "op": "more",
+        "amount": {
+          "min": 70,
+          "max": 140,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "metal": "1",
+        "sturdy": "1"
+      }
+    },
+    {
+      "family": "atom.arm-plate",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Plate Reinforcement T4",
+      "params": {
+        "channel": "arm1Max",
+        "op": "more",
+        "amount": {
+          "min": 123,
+          "max": 245,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "metal": "1",
+        "sturdy": "1"
+      }
+    },
+    {
+      "family": "atom.arm-plate",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Plate Reinforcement T5",
+      "params": {
+        "channel": "arm1Max",
+        "op": "more",
+        "amount": {
+          "min": 216,
+          "max": 428,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "metal": "1",
+        "sturdy": "1"
+      }
+    },
+    {
+      "family": "atom.arm-riveting",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Reinforced Plating T1",
+      "params": {
+        "channel": "arm1Max",
+        "op": "increased",
+        "amount": {
+          "min": 13,
+          "max": 27,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-riveting",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Reinforced Plating T2",
+      "params": {
+        "channel": "arm1Max",
+        "op": "increased",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-riveting",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Reinforced Plating T3",
+      "params": {
+        "channel": "arm1Max",
+        "op": "increased",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-riveting",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Reinforced Plating T4",
+      "params": {
+        "channel": "arm1Max",
+        "op": "increased",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-riveting",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Reinforced Plating T5",
+      "params": {
+        "channel": "arm1Max",
+        "op": "increased",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-welding",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Reinforced Carapace T1",
+      "params": {
+        "channel": "arm2Max",
+        "op": "increased",
+        "amount": {
+          "min": 13,
+          "max": 27,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-welding",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Reinforced Carapace T2",
+      "params": {
+        "channel": "arm2Max",
+        "op": "increased",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-welding",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Reinforced Carapace T3",
+      "params": {
+        "channel": "arm2Max",
+        "op": "increased",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-welding",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Reinforced Carapace T4",
+      "params": {
+        "channel": "arm2Max",
+        "op": "increased",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.arm-welding",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Reinforced Carapace T5",
+      "params": {
+        "channel": "arm2Max",
+        "op": "increased",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.carapace",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Carapace T1",
+      "params": {
+        "channel": "arm2Max",
+        "op": "flat",
+        "amount": {
+          "min": 1,
+          "max": 1,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.carapace",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Carapace T2",
+      "params": {
+        "channel": "arm2Max",
+        "op": "flat",
+        "amount": {
+          "min": 1,
+          "max": 3,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.carapace",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Carapace T3",
+      "params": {
+        "channel": "arm2Max",
+        "op": "flat",
+        "amount": {
+          "min": 3,
+          "max": 5,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.carapace",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Carapace T4",
+      "params": {
+        "channel": "arm2Max",
+        "op": "flat",
+        "amount": {
+          "min": 5,
+          "max": 9,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.carapace",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Carapace T5",
+      "params": {
+        "channel": "arm2Max",
+        "op": "flat",
+        "amount": {
+          "min": 8,
+          "max": 16,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.plating",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Plating T1",
+      "params": {
+        "channel": "arm1Max",
+        "op": "flat",
+        "amount": {
+          "min": 1,
+          "max": 1,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.plating",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Plating T2",
+      "params": {
+        "channel": "arm1Max",
+        "op": "flat",
+        "amount": {
+          "min": 1,
+          "max": 3,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.plating",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Plating T3",
+      "params": {
+        "channel": "arm1Max",
+        "op": "flat",
+        "amount": {
+          "min": 3,
+          "max": 5,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.plating",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Plating T4",
+      "params": {
+        "channel": "arm1Max",
+        "op": "flat",
+        "amount": {
+          "min": 5,
+          "max": 9,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.plating",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Plating T5",
+      "params": {
+        "channel": "arm1Max",
+        "op": "flat",
+        "amount": {
+          "min": 8,
+          "max": 16,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.resilience",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Resilience T1",
+      "params": {
+        "channel": "defense",
+        "op": "increased",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.resilience",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Resilience T2",
+      "params": {
+        "channel": "defense",
+        "op": "increased",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.resilience",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Resilience T3",
+      "params": {
+        "channel": "defense",
+        "op": "increased",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.resilience",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Resilience T4",
+      "params": {
+        "channel": "defense",
+        "op": "increased",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.resilience",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Resilience T5",
+      "params": {
+        "channel": "defense",
+        "op": "increased",
+        "amount": {
+          "min": 219,
+          "max": 435,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.warding",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Warding T1",
+      "params": {
+        "channel": "defense",
+        "op": "flat",
+        "amount": {
+          "min": 1,
+          "max": 1,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.warding",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Warding T2",
+      "params": {
+        "channel": "defense",
+        "op": "flat",
+        "amount": {
+          "min": 1,
+          "max": 3,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.warding",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Warding T3",
+      "params": {
+        "channel": "defense",
+        "op": "flat",
+        "amount": {
+          "min": 3,
+          "max": 5,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.warding",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Warding T4",
+      "params": {
+        "channel": "defense",
+        "op": "flat",
+        "amount": {
+          "min": 5,
+          "max": 9,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.warding",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Warding T5",
+      "params": {
+        "channel": "defense",
+        "op": "flat",
+        "amount": {
+          "min": 8,
+          "max": 16,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-armour.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:35Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "CaptureOnly"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "Fortitude",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "scholar-gunner",
+      "explosives-lecturer"
+    ],
+    "gameTypeId": 301,
+    "posture": "Force",
+    "pure": true,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "long",
+    "reason": "A tier-2 elite zombie combining 6000 toughness with four 1000-damage explosive cherry rounds every 1.5s is a top-tier sustained threat that matches rung 7.",
+    "resourceProfile": [
+      "hp"
+    ],
+    "side": "zombie",
+    "speciesId": "GatlingPaper_b",
+    "targetPreference": "indiscriminate",
+    "threatBand": "tyrant",
+    "traits": [
+      "fires four explosive cherry rounds every 1.5s while he still has his newspaper",
+      "1000-damage explosive bullets plus a 400-damage bite",
+      "6000 toughness split across two tiers",
+      "level-2 zombie that fires even when not enraged",
+      "famous Zombie International University explosives lecturer"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated",
+      "corrupted"
+    ],
+    "verdict": "agree"
+  }
+]

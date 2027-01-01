@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "teaches": [
+    {
+      "value": "expedition-dispatch",
+      "teachingOrder": 1,
+      "loop": "2. Idle expeditions — core forever",
+      "carriers": [
+        "spine",
+        "storylet"
+      ],
+      "requires": "host `expedition.return`",
+      "teachingLine": "Send the squad out, come back later, collect what it brought.",
+      "negative": "NOT the expedition tiers' numbers: how to send, wait and collect."
+    },
+    {
+      "value": "talk-verbs",
+      "teachingOrder": 2,
+      "loop": "7. Quests and events",
+      "carriers": [
+        "spine",
+        "storylet"
+      ],
+      "requires": "a `persuade` or `threaten` slot",
+      "teachingLine": "Talk choices let you push a scene with words instead of a fight.",
+      "negative": "NOT a promise that talking wins: what the talk choices are."
+    },
+    {
+      "value": "offer-cost",
+      "teachingOrder": 3,
+      "loop": "7. Quests and events",
+      "carriers": [
+        "storylet"
+      ],
+      "requires": "an `offer` slot",
+      "teachingLine": "An offer spends a stock the runtime prices for you.",
+      "negative": "NOT a price: the seed never writes one."
+    },
+    {
+      "value": "bring-option",
+      "teachingOrder": 4,
+      "loop": "7. Quests and events",
+      "carriers": [
+        "storylet"
+      ],
+      "requires": "a `bring` slot",
+      "teachingLine": "The right companion in the party opens a choice nobody else can take.",
+      "negative": "NOT a party-building guide: that a companion opens the option."
+    },
+    {
+      "value": "relation-bands",
+      "teachingOrder": 5,
+      "loop": "7. Quests and events",
+      "carriers": [
+        "spine",
+        "storylet"
+      ],
+      "requires": "a `relation.shift` consequence",
+      "teachingLine": "What you choose moves a character along one relation ladder.",
+      "negative": "NOT a loyalty number: the ladder's steps are tuning."
+    },
+    {
+      "value": "quest-log",
+      "teachingOrder": 6,
+      "loop": "7. Quests and events",
+      "carriers": [
+        "spine",
+        "storylet"
+      ],
+      "requires": "a `quest.offer` consequence",
+      "teachingLine": "Offered quests are kept for you and can be dropped for free.",
+      "negative": "NOT a quest's goal: where offered quests are kept."
+    },
+    {
+      "value": "delve-extract",
+      "teachingOrder": 7,
+      "loop": "6. Dungeon crawler — the Delve",
+      "carriers": [
+        "spine",
+        "storylet"
+      ],
+      "requires": "a `delve.*` host",
+      "teachingLine": "Extracting banks the haul; a wipe loses everything you carried in.",
+      "negative": "NOT a difficulty warning: what extracting saves."
+    },
+    {
+      "value": "world-command",
+      "teachingOrder": 8,
+      "loop": "4. World map — adventure",
+      "carriers": [
+        "spine"
+      ],
+      "requires": "—",
+      "teachingLine": "End Turn commits every order you gave at once.",
+      "negative": "NOT a strategy: that orders commit together."
+    },
+    {
+      "value": "fusion",
+      "teachingOrder": 9,
+      "loop": "B. Creature summon and fusion",
+      "carriers": [
+        "spine"
+      ],
+      "requires": "—",
+      "teachingLine": "Duplicates and essence fuse into stronger forms.",
+      "negative": "NOT a recipe list: that fusing is possible."
+    },
+    {
+      "value": "counter-doctrine",
+      "teachingOrder": 10,
+      "loop": "3. Farming, hunting, and defending the empire",
+      "carriers": [
+        "spine",
+        "storylet"
+      ],
+      "requires": "a `doctrine.setback` consequence or a `doctrine-studying` eligibility",
+      "teachingLine": "The antagonist adapts to how you fight, and a raid sets its study back.",
+      "negative": "NOT a threat level: that it adapts and can be set back."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:01:57Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "Onslaught",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "kernel-caster",
+      "gravity-manipulator",
+      "projectile-absorber"
+    ],
+    "gameTypeId": 943,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "long",
+    "reason": "Base output is only 300 every two seconds, and while its singularity is a strong slow that eats incoming bullets, its collapse damage scales entirely with whatever friendly fire happens to be flying around — mid-tier utility and burst rather than a fourth-tier threat.",
+    "side": "plant",
+    "speciesId": "UltimateCorn",
+    "targetPreference": "indiscriminate",
+    "threatBand": "raider",
+    "traits": [
+      "black-hole-seed-launcher",
+      "bullet-devouring-sink",
+      "slow-field-aura",
+      "ashen-collapse-blast",
+      "cherry-pellet-ammo",
+      "time-space corn hybrid",
+      "tiered-ability-perks"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

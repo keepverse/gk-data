@@ -1,0 +1,550 @@
+{
+  "treeId": "ember",
+  "category": "status",
+  "gateQuantity": "status_applied.ember",
+  "shapeArchetype": "broad-and-flat",
+  "tiers": 10,
+  "branches": 2,
+  "nodesPerTier": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "catalogVersion": 1,
+  "enabled": true,
+  "name": "Molten Shell",
+  "description": "This path rewards players who turn incoming strikes into a source of strength by fusing their outer layers into a dense, heat-driven fortification.",
+  "nodes": [
+    {
+      "id": "skill.ember-off-t5-n1",
+      "treeId": "ember",
+      "branch": "Off",
+      "tier": 5,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.ferocity"
+      ],
+      "budgetShareMilli": 46,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3105,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Ignited Ferocity",
+      "flavor": "The heat of the strike feeds the hunger of the soul."
+    },
+    {
+      "id": "skill.ember-def-t1-n0",
+      "treeId": "ember",
+      "branch": "Def",
+      "tier": 1,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.fortitude"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Deeply Anchored",
+      "flavor": "The roots reach for the core, anchoring the spirit against the storm."
+    },
+    {
+      "id": "skill.ember-def-t1-n1",
+      "treeId": "ember",
+      "branch": "Def",
+      "tier": 1,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.vitality"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Verdant Constitution",
+      "flavor": "The warmth of the ember feeds the marrow, thickening the blood with life."
+    },
+    {
+      "id": "skill.ember-def-t2-n0",
+      "treeId": "ember",
+      "branch": "Def",
+      "tier": 2,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.arm-hardening"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 288,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Bastion Bark",
+      "flavor": "Layers of hardened resin provide a foundation against the coming heat."
+    },
+    {
+      "id": "skill.ember-def-t3-n0",
+      "treeId": "ember",
+      "branch": "Def",
+      "tier": 3,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.arm-hardening",
+        "atom.arm-welding"
+      ],
+      "budgetShareMilli": 27,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 432,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Cinderous Carapace",
+      "flavor": "Layers of hardened ash form a protective shell around the core."
+    },
+    {
+      "id": "skill.ember-def-t5-n1",
+      "treeId": "ember",
+      "branch": "Def",
+      "tier": 5,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.arm-hardening",
+        "atom.carapace",
+        "atom.plating"
+      ],
+      "budgetShareMilli": 46,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 736,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Calcified Bark",
+      "flavor": "Layers of ancient resin harden into an impenetrable shell."
+    },
+    {
+      "id": "skill.ember-def-t6-n1",
+      "treeId": "ember",
+      "branch": "Def",
+      "tier": 6,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.vitality"
+      ],
+      "budgetShareMilli": 55,
+      "atoms": [],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Emberheart Vitality",
+      "flavor": "The warmth of the core sustains the spirit even as the shell cracks."
+    },
+    {
+      "id": "skill.ember-def-t7-n1",
+      "treeId": "ember",
+      "branch": "Def",
+      "tier": 7,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.arm-hardening",
+        "atom.arm-welding"
+      ],
+      "budgetShareMilli": 64,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1024,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Obsidian Suture",
+      "flavor": "Layers of cooling slag bind the spirit to the shell."
+    }
+  ],
+  "verdict": "Fail",
+  "totalUnspentBudgetShareMilli": 1726,
+  "bound": [
+    {
+      "nodeId": "skill.ember-off-t5-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3105,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.ember-def-t1-n0",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.ember-def-t1-n1",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.ember-def-t2-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 288,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.ember-def-t3-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 432,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.ember-def-t5-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 736,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.ember-def-t6-n1",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.ember-def-t7-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1024,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    }
+  ],
+  "refused": [
+    {
+      "nodeId": "skill.ember-off-t1-n0",
+      "unspentBudgetShareMilli": 9,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.searing-strike\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t1-n1",
+      "unspentBudgetShareMilli": 9,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.searing-strike\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t2-n0",
+      "unspentBudgetShareMilli": 18,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.searing-strike\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t2-n1",
+      "unspentBudgetShareMilli": 18,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.searing-strike\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t3-n0",
+      "unspentBudgetShareMilli": 27,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-surge\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t3-n1",
+      "unspentBudgetShareMilli": 28,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.searing-strike\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t4-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-overflow\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t4-n1",
+      "unspentBudgetShareMilli": 37,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.searing-strike\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t5-n0",
+      "unspentBudgetShareMilli": 45,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-attune\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-focus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t6-n1",
+      "unspentBudgetShareMilli": 55,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.searing-strike\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t7-n0",
+      "unspentBudgetShareMilli": 63,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-surge\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t7-n1",
+      "unspentBudgetShareMilli": 64,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-overflow\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t8-n0",
+      "unspentBudgetShareMilli": 72,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-surfeit\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t8-n1",
+      "unspentBudgetShareMilli": 73,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-override\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t9-n0",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-overflow\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t9-n1",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-attune\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t10-n0",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-pierce\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-off-t10-n1",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-focus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-def-t2-n1",
+      "unspentBudgetShareMilli": 18,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-toughness\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-def-t3-n1",
+      "unspentBudgetShareMilli": 28,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-toughness\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-def-t4-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-surge\u0027 atom \u0027atom.shld-surge.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ember-def-t4-n1",
+      "unspentBudgetShareMilli": 37,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-grit\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-def-t5-n0",
+      "unspentBudgetShareMilli": 45,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ember-def-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ember-def-t7-n0",
+      "unspentBudgetShareMilli": 63,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-brace\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ember-def-t8-n0",
+      "unspentBudgetShareMilli": 72,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-surge\u0027 atom \u0027atom.shld-surge.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ember-def-t8-n1",
+      "unspentBudgetShareMilli": 73,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-surge\u0027 atom \u0027atom.shld-surge.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ember-def-t9-n0",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ember-def-t9-n1",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-harden\u0027 atom \u0027atom.ward-harden.t1\u0027 channel is a pool reference (\u0027pool.element-defense\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ember-def-t10-n0",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-regen\u0027 atom \u0027atom.shield-regen.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ember-def-t10-n1",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-flux\u0027 does not exist in the shipped seed content"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "deterministic-fallback",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:55:26Z",
+      "minorityValues": {
+        "aptitudePrimary": "Bulwark",
+        "elementPrimary": "ice"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Bulwark",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "air",
+    "elementSecondary": "none",
+    "family": [
+      "stone-statue construct"
+    ],
+    "gameTypeId": 65,
+    "posture": "Force",
+    "pure": false,
+    "rank": "grafted",
+    "rarity": "grafted",
+    "reach": "melee",
+    "reason": "It never moves or attacks itself, but funnels 500 toughness into a 沙滩舞王僵尸 on expiry, which is a modest mid-tier threat.",
+    "side": "zombie",
+    "speciesId": "StoneDancer",
+    "targetPreference": "indiscriminate",
+    "threatBand": "marauder",
+    "traits": [
+      "immobile",
+      "high-toughness",
+      "timer-driven summoner",
+      "self-destructing on expiry",
+      "spawns copies of the Beach Dance King"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated",
+      "corrupted",
+      "cursed",
+      "shiny"
+    ],
+    "verdict": "agree"
+  }
+]

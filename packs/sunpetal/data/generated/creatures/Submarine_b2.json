@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 900,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Earth",
+  "elementSecondary": "Fire",
+  "gameTypeId": 312,
+  "magnitudes": {
+    "combat.block.shred.omni": 1071,
+    "combat.parry.shred.omni": 1071,
+    "combat.power.omni": 714,
+    "resource.max.hp": 7650,
+    "resource.max.hunger": 6376,
+    "resource.max.qi": 7650,
+    "resource.max.spirit": 5738,
+    "resource.max.stamina": 18615,
+    "resource.regen.hp": 276,
+    "resource.regen.hunger": 383,
+    "resource.regen.qi": 510,
+    "resource.regen.spirit": 256,
+    "resource.regen.stamina": 825
+  },
+  "pTheta": 1275,
+  "rangeCells": 3,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "zombie",
+  "speciesId": "Submarine_b2",
+  "theta": 36,
+  "traitPool": [
+    "ramming-momentum",
+    "tactical-disruption",
+    "turbo-propulsion"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "normal"
+  ]
+}

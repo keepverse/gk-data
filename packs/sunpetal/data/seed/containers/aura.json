@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "kind": "container",
+  "entries": [
+    { "id": "world-buff.aura-might", "kind": "world-buff", "prefixRolls": 0, "suffixRolls": 0,
+      "atoms": [ { "seq": 1, "atom": "atom.aura-might.t1" } ] },
+
+    { "id": "world-buff.aura-fortitude", "kind": "world-buff", "prefixRolls": 0, "suffixRolls": 0,
+      "atoms": [ { "seq": 1, "atom": "atom.aura-fortitude.t1" } ] },
+
+    { "id": "world-buff.aura-vigor", "kind": "world-buff", "prefixRolls": 0, "suffixRolls": 0,
+      "atoms": [ { "seq": 1, "atom": "atom.aura-vigor.t1" } ] },
+
+    { "id": "world-buff.aura-onslaught", "kind": "world-buff", "prefixRolls": 0, "suffixRolls": 0,
+      "atoms": [
+        { "seq": 1, "atom": "atom.aura-onslaught.block-break.t1" },
+        { "seq": 2, "atom": "atom.aura-onslaught.parry-break.t1" }
+      ] },
+
+    { "id": "world-buff.aura-agility", "kind": "world-buff", "prefixRolls": 0, "suffixRolls": 0,
+      "atoms": [ { "seq": 1, "atom": "atom.aura-agility.t1" } ] },
+
+    { "id": "world-buff.aura-composure", "kind": "world-buff", "prefixRolls": 0, "suffixRolls": 0,
+      "atoms": [
+        { "seq": 1, "atom": "atom.aura-composure.crit-resist.t1" },
+        { "seq": 2, "atom": "atom.aura-composure.crit-resist-damage.t1" }
+      ] },
+
+    { "id": "world-buff.aura-pierce", "kind": "world-buff", "prefixRolls": 0, "suffixRolls": 0,
+      "atoms": [ { "seq": 1, "atom": "atom.aura-pierce.t1" } ] },
+
+    { "id": "world-buff.aura-bulwark", "kind": "world-buff", "prefixRolls": 0, "suffixRolls": 0,
+      "atoms": [
+        { "seq": 1, "atom": "atom.aura-bulwark.block-rate.t1" },
+        { "seq": 2, "atom": "atom.aura-bulwark.parry-rate.t1" }
+      ] },
+
+    { "id": "world-buff.aura-retribution", "kind": "world-buff", "prefixRolls": 0, "suffixRolls": 0,
+      "atoms": [ { "seq": 1, "atom": "atom.aura-retribution.t1" } ] },
+
+    { "id": "world-buff.aura-precision", "kind": "world-buff", "prefixRolls": 0, "suffixRolls": 0,
+      "atoms": [ { "seq": 1, "atom": "atom.aura-precision.t1" } ] },
+
+    { "id": "world-buff.aura-ferocity", "kind": "world-buff", "prefixRolls": 0, "suffixRolls": 0,
+      "atoms": [
+        { "seq": 1, "atom": "atom.aura-ferocity.crit-rate.t1" },
+        { "seq": 2, "atom": "atom.aura-ferocity.crit-damage.t1" }
+      ] },
+
+    { "id": "world-buff.aura-focus", "kind": "world-buff", "prefixRolls": 0, "suffixRolls": 0,
+      "atoms": [],
+      "tags": { "note": "Focus reverses onto the commander's own action cooldowns (spec-aura-content.md S4.1) -- does not compose through the grant/contest channel shape, so this container is deliberately empty: it binds and does nothing, honestly, rather than being skipped or faked." } }
+  ]
+}

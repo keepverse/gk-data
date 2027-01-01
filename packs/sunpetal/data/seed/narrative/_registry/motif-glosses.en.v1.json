@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "locale": "en",
+  "source": {
+    "registry": "data/seed/creatures/_registry/motifs.v1.json",
+    "registryVersion": 1
+  },
+  "glosses": {}
+}

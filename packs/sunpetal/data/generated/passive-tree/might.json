@@ -1,0 +1,1810 @@
+{
+  "treeId": "might",
+  "category": "primary",
+  "gateQuantity": "aptitude.Might@Commander",
+  "shapeArchetype": "broad-and-flat",
+  "tiers": 10,
+  "branches": 2,
+  "nodesPerTier": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "catalogVersion": 1,
+  "enabled": true,
+  "name": "Unyielding Marrow",
+  "description": "Transform your very essence into an immovable fortress of stone and iron to endure the heaviest struggles.",
+  "nodes": [
+    {
+      "id": "skill.might-off-t1-n0",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 1,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.might"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 608,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "aptitude"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Primal Surge",
+      "flavor": "The weight of the blow grows with every heartbeat."
+    },
+    {
+      "id": "skill.might-off-t1-n1",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 1,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 608,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 608,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "posture"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Overwhelming Might",
+      "flavor": "The sheer weight of the blow leaves no room for recovery."
+    },
+    {
+      "id": "skill.might-off-t2-n0",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 2,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.might",
+        "atom.savagery"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1215,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1215,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "posture"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Primal Surge",
+      "flavor": "The rhythm of the hunt accelerates with every strike."
+    },
+    {
+      "id": "skill.might-off-t2-n1",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 2,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1215,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1215,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1215,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "aptitude"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Apex Predator",
+      "flavor": "The scent of iron and adrenaline sharpens the instinct to strike."
+    },
+    {
+      "id": "skill.might-off-t3-n0",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 3,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "budgetShareMilli": 27,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1823,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1823,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1823,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "aptitude"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Apex Predator",
+      "flavor": "The weight of the strike is matched only by the hunger that follows."
+    },
+    {
+      "id": "skill.might-off-t3-n1",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 3,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "budgetShareMilli": 28,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1890,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1890,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1890,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "aptitude"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Apex Predator",
+      "flavor": "The weight of the blow is matched only by the hunger for the next."
+    },
+    {
+      "id": "skill.might-off-t4-n0",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 4,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.might",
+        "atom.tempo-surge"
+      ],
+      "budgetShareMilli": 36,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 2430,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "posture"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Weight of Intent",
+      "flavor": "The momentum of a strike is measured not by its speed, but by the inevitability of its impact."
+    },
+    {
+      "id": "skill.might-off-t4-n1",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 4,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "budgetShareMilli": 37,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 2498,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 2498,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 2498,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "aptitude"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Savage Momentum",
+      "flavor": "The more the blood flows, the harder the blow lands."
+    },
+    {
+      "id": "skill.might-off-t5-n0",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 5,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "budgetShareMilli": 45,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3038,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3038,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "posture"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Heavy Impact",
+      "flavor": "The weight of the strike is felt long after the contact."
+    },
+    {
+      "id": "skill.might-off-t5-n1",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 5,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "budgetShareMilli": 46,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3105,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3105,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3105,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "aptitude"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Apex Predator",
+      "flavor": "The weight of the strike is matched only by the hunger of the wielder."
+    },
+    {
+      "id": "skill.might-off-t6-n1",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 6,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "budgetShareMilli": 55,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3713,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3713,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3713,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "aptitude"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Apex Predator",
+      "flavor": "The scent of iron and adrenaline sharpens the instinct to strike before the prey can even scream."
+    },
+    {
+      "id": "skill.might-off-t7-n1",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 7,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "budgetShareMilli": 64,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4320,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4320,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4320,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "aptitude"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Apex Predator",
+      "flavor": "The weight of the blow is matched only by the hunger that drove it."
+    },
+    {
+      "id": "skill.might-off-t8-n0",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 8,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "budgetShareMilli": 72,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4860,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4860,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4860,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "aptitude"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Sunder-Might",
+      "flavor": "The weight of the blow is measured not by the arm, but by the inevitability of the impact."
+    },
+    {
+      "id": "skill.might-off-t8-n1",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 8,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "budgetShareMilli": 73,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4928,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4928,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4928,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "posture"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Apex Predator",
+      "flavor": "The weight of the blow is matched only by the hunger for the next."
+    },
+    {
+      "id": "skill.might-off-t9-n0",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 9,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.tempo-stampede",
+        "atom.tempo-surge"
+      ],
+      "budgetShareMilli": 82,
+      "atoms": [],
+      "excludeProps": [
+        "posture"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Vanguard\u0027s Momentum",
+      "flavor": "The weight of the charge becomes the edge of the blade."
+    },
+    {
+      "id": "skill.might-off-t9-n1",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 9,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "budgetShareMilli": 82,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 5535,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 5535,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "aptitude"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Apex of Ruin",
+      "flavor": "The weight of the blow is measured by the devastation it leaves behind."
+    },
+    {
+      "id": "skill.might-off-t10-n0",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 10,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "budgetShareMilli": 91,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 6143,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 6143,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Weight of Intent",
+      "flavor": "The momentum of the strike is measured by the conviction behind it."
+    },
+    {
+      "id": "skill.might-off-t10-n1",
+      "treeId": "might",
+      "branch": "Off",
+      "tier": 10,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.quickening",
+        "atom.tempo-surge"
+      ],
+      "budgetShareMilli": 91,
+      "atoms": [],
+      "excludeProps": [
+        "posture"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Accelerated Momentum",
+      "flavor": "The rhythm of the strike dictates the rhythm of the soul."
+    },
+    {
+      "id": "skill.might-def-t1-n0",
+      "treeId": "might",
+      "branch": "Def",
+      "tier": 1,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.fortitude"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Deep Rooted",
+      "flavor": "The weight of the earth settles into the marrow, turning bone to stone."
+    },
+    {
+      "id": "skill.might-def-t1-n1",
+      "treeId": "might",
+      "branch": "Def",
+      "tier": 1,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.fortitude",
+        "atom.plating"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [],
+      "excludeProps": [
+        "posture"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Layered Bastion",
+      "flavor": "The weight of the shell becomes a second skin, unyielding and thick."
+    },
+    {
+      "id": "skill.might-def-t2-n0",
+      "treeId": "might",
+      "branch": "Def",
+      "tier": 2,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.resilience",
+        "atom.vitality"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 288,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "aptitude"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Thickened Marrow",
+      "flavor": "The very structure of the bone adapts to the weight of the struggle."
+    },
+    {
+      "id": "skill.might-def-t2-n1",
+      "treeId": "might",
+      "branch": "Def",
+      "tier": 2,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.arm-hardening"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 288,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Verdant Marrow",
+      "flavor": "The very essence of life hardens into a structural foundation."
+    },
+    {
+      "id": "skill.might-def-t3-n1",
+      "treeId": "might",
+      "branch": "Def",
+      "tier": 3,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.fortitude"
+      ],
+      "budgetShareMilli": 28,
+      "atoms": [],
+      "excludeProps": [
+        "tier"
+      ],
+      "exclusionForm": "Nullification",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Deep Rooting",
+      "flavor": "The weight of existence anchors the spirit to the marrow."
+    },
+    {
+      "id": "skill.might-def-t4-n1",
+      "treeId": "might",
+      "branch": "Def",
+      "tier": 4,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.fortitude"
+      ],
+      "budgetShareMilli": 37,
+      "atoms": [],
+      "excludeProps": [
+        "tier"
+      ],
+      "exclusionForm": "Nullification",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Deep Rooting",
+      "flavor": "The more the soil is disturbed, the deeper the roots take hold."
+    },
+    {
+      "id": "skill.might-def-t5-n1",
+      "treeId": "might",
+      "branch": "Def",
+      "tier": 5,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.vitality"
+      ],
+      "budgetShareMilli": 46,
+      "atoms": [],
+      "excludeProps": [
+        "tier"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Vessel of the Unyielding",
+      "flavor": "A hollowed shell that grows thicker with every blow endured."
+    },
+    {
+      "id": "skill.might-def-t7-n1",
+      "treeId": "might",
+      "branch": "Def",
+      "tier": 7,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.fortitude",
+        "atom.resilience",
+        "atom.vitality"
+      ],
+      "budgetShareMilli": 64,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1024,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "aptitude"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Deepening Marrow",
+      "flavor": "The very essence of the self thickens, turning bone and spirit into an unyielding foundation."
+    }
+  ],
+  "verdict": "Fail",
+  "totalUnspentBudgetShareMilli": 888,
+  "bound": [
+    {
+      "nodeId": "skill.might-off-t1-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 608,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t1-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 608,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 608,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t2-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1215,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1215,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t2-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1215,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1215,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1215,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t3-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1823,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1823,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1823,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t3-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1890,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1890,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1890,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t4-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 2430,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t4-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 2498,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 2498,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 2498,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t5-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3038,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3038,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t5-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3105,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3105,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3105,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t6-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3713,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3713,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 3713,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t7-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4320,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4320,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4320,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t8-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4860,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4860,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4860,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t8-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4928,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4928,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4928,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t9-n0",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.might-off-t9-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 5535,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 5535,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t10-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 6143,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 6143,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-off-t10-n1",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.might-def-t1-n0",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.might-def-t1-n1",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.might-def-t2-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 288,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-def-t2-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 288,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.might-def-t3-n1",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.might-def-t4-n1",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.might-def-t5-n1",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.might-def-t7-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 1024,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    }
+  ],
+  "refused": [
+    {
+      "nodeId": "skill.might-off-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.swiftness\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.might-off-t7-n0",
+      "unspentBudgetShareMilli": 63,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-attune\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.might-def-t3-n0",
+      "unspentBudgetShareMilli": 27,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-grit\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.might-def-t4-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.might-def-t5-n0",
+      "unspentBudgetShareMilli": 45,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.might-def-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-regen\u0027 atom \u0027atom.shield-regen.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.might-def-t6-n1",
+      "unspentBudgetShareMilli": 55,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-harden\u0027 atom \u0027atom.ward-harden.t1\u0027 channel is a pool reference (\u0027pool.element-defense\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.might-def-t7-n0",
+      "unspentBudgetShareMilli": 63,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-capacity\u0027 atom \u0027atom.shield-capacity.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.might-def-t8-n0",
+      "unspentBudgetShareMilli": 72,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.evd-harden\u0027 atom \u0027atom.evd-harden.t1\u0027 channel is a pool reference (\u0027pool.element-crit-resist\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.might-def-t8-n1",
+      "unspentBudgetShareMilli": 73,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-brace\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.might-def-t9-n0",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-harden\u0027 atom \u0027atom.ward-harden.t1\u0027 channel is a pool reference (\u0027pool.element-defense\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.might-def-t9-n1",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-surge\u0027 atom \u0027atom.shld-surge.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.might-def-t10-n0",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.might-def-t10-n1",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-husk\u0027 does not exist in the shipped seed content"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Air",
+  "elementSecondary": null,
+  "gameTypeId": 1023,
+  "magnitudes": {
+    "resource.max.hp": 1122,
+    "resource.max.hunger": 935,
+    "resource.max.qi": 5610,
+    "resource.max.spirit": 2618,
+    "resource.max.stamina": 1496,
+    "resource.regen.hp": 4,
+    "resource.regen.hunger": 56,
+    "resource.regen.qi": 337,
+    "resource.regen.spirit": 131,
+    "resource.regen.stamina": 94
+  },
+  "pTheta": 187,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "HypnoFume",
+  "theta": 4,
+  "traitPool": [
+    "conditional-status-infliction",
+    "miasmatic-charm",
+    "parasitic-conversion"
+  ],
+  "variantCount": 3,
+  "variants": [
+    "cursed",
+    "mutated",
+    "normal"
+  ]
+}

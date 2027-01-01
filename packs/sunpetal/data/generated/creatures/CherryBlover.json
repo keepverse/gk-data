@@ -1,0 +1,38 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Fire",
+  "elementSecondary": "Air",
+  "gameTypeId": 1244,
+  "magnitudes": {
+    "resource.max.hp": 3960,
+    "resource.max.hunger": 8580,
+    "resource.max.qi": 1980,
+    "resource.max.spirit": 990,
+    "resource.max.stamina": 2640,
+    "resource.regen.hp": 264,
+    "resource.regen.hunger": 495,
+    "resource.regen.qi": 132,
+    "resource.regen.spirit": 66,
+    "resource.regen.stamina": 165
+  },
+  "pTheta": 330,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "CherryBlover",
+  "theta": 9,
+  "traitPool": [
+    "aerial-mobility",
+    "clover-hybridization",
+    "impact-detonation"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

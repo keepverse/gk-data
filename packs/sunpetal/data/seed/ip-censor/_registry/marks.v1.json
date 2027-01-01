@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "mark": "crazy-dave",
+      "category": "franchise-mark",
+      "scope": [
+        "player-name",
+        "player-prose"
+      ],
+      "remediation": "authored",
+      "aliases": [
+        {
+          "text": "crazy-dave"
+        },
+        {
+          "text": "crazy dave"
+        }
+      ],
+      "admission": {
+        "stage": "reconfirm",
+        "evidence": "census",
+        "source": "census 2026-09-19 (npc-story-events R8/R9)",
+        "confirmedBy": "owner",
+        "confirmedOn": "2026-09-19"
+      }
+    },
+    {
+      "mark": "dr-zomboss",
+      "category": "franchise-mark",
+      "scope": [
+        "player-name",
+        "player-prose"
+      ],
+      "remediation": "authored",
+      "aliases": [
+        {
+          "text": "dr-zomboss"
+        },
+        {
+          "text": "dr. zomboss"
+        },
+        {
+          "text": "zomboss"
+        }
+      ],
+      "admission": {
+        "stage": "reconfirm",
+        "evidence": "census",
+        "source": "census 2026-09-19 (npc-story-events R8/R9)",
+        "confirmedBy": "owner",
+        "confirmedOn": "2026-09-19"
+      }
+    },
+    {
+      "mark": "overwatch",
+      "category": "franchise-mark",
+      "scope": [
+        "generator-prompt",
+        "player-name",
+        "player-prose"
+      ],
+      "remediation": "generator-owned",
+      "aliases": [
+        {
+          "text": "overwatch"
+        }
+      ],
+      "admission": {
+        "stage": "reconfirm",
+        "evidence": "census",
+        "source": "census 2026-09-19 (ip-censor-map release-blocking fix IC-4.1)",
+        "confirmedBy": "owner",
+        "confirmedOn": "2026-09-19"
+      }
+    },
+    {
+      "mark": "penny",
+      "category": "franchise-mark",
+      "scope": [
+        "player-name",
+        "player-prose"
+      ],
+      "remediation": "authored",
+      "aliases": [
+        {
+          "text": "penny"
+        }
+      ],
+      "admission": {
+        "stage": "reconfirm",
+        "evidence": "census",
+        "source": "census 2026-09-19 (npc-story-events R8/R9)",
+        "confirmedBy": "owner",
+        "confirmedOn": "2026-09-19"
+      }
+    },
+    {
+      "mark": "pvz",
+      "category": "franchise-mark",
+      "scope": [
+        "player-name",
+        "player-prose"
+      ],
+      "remediation": "authored",
+      "aliases": [
+        {
+          "text": "pvz",
+          "scope": [
+            "player-name",
+            "player-prose"
+          ]
+        },
+        {
+          "text": "plants vs. zombies"
+        },
+        {
+          "text": "plants vs zombies"
+        },
+        {
+          "text": "plant vs zombie"
+        },
+        {
+          "text": "plants versus zombies"
+        }
+      ],
+      "admission": {
+        "stage": "reconfirm",
+        "evidence": "census",
+        "source": "census 2026-09-19 (owner ruling IC-1b)",
+        "confirmedBy": "owner",
+        "confirmedOn": "2026-09-19"
+      }
+    }
+  ]
+}

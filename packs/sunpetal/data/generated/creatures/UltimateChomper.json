@@ -1,0 +1,49 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Fire",
+  "elementSecondary": null,
+  "gameTypeId": 903,
+  "magnitudes": {
+    "combat.block.strength.omni": 1339,
+    "combat.defense.omni": 803,
+    "combat.parry.strength.omni": 1339,
+    "combat.shield.capacity.omni": 29071,
+    "combat.shield.regen.omni": 344,
+    "combat.shield.toughness.omni": 1301,
+    "progression.bonus.arm1": 7140,
+    "progression.bonus.arm2": 3060,
+    "progression.bonus.defense": 5355,
+    "progression.bonus.maxHp": 4590,
+    "resource.max.hp": 33150,
+    "resource.max.hunger": 20655,
+    "resource.max.qi": 7650,
+    "resource.max.spirit": 3826,
+    "resource.max.stamina": 22440,
+    "resource.regen.hp": 51,
+    "resource.regen.hunger": 829,
+    "resource.regen.qi": 510,
+    "resource.regen.spirit": 256,
+    "resource.regen.stamina": 1210
+  },
+  "pTheta": 1275,
+  "rangeCells": 3,
+  "rank": "Chimeric",
+  "rarity": "Chimeric",
+  "side": "plant",
+  "speciesId": "UltimateChomper",
+  "theta": 36,
+  "traitPool": [
+    "cherry-reactive",
+    "devouring-mechanic",
+    "high-resilience",
+    "immortal-surge"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "blessed",
+    "mutated"
+  ]
+}

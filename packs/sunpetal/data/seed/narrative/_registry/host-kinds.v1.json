@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "hostKinds": [
+    {
+      "id": "delve.curio",
+      "place": "delve",
+      "roomKind": "curio",
+      "admits": [
+        "curio"
+      ],
+      "climateNeutral": false,
+      "climateSource": "room",
+      "climates": [],
+      "description": "A delve place that can show a storylet, admitting curio.",
+      "negative": "NOT a room-kind list: the room kind is joined for Delve rows only and is `none` elsewhere. NOT a climate source of its own: a `room` row takes the room's climate and a `none` row takes none."
+    },
+    {
+      "id": "delve.shrine",
+      "place": "delve",
+      "roomKind": "shrine",
+      "admits": [
+        "shrine"
+      ],
+      "climateNeutral": false,
+      "climateSource": "room",
+      "climates": [],
+      "description": "A delve place that can show a storylet, admitting shrine.",
+      "negative": "NOT a room-kind list: the room kind is joined for Delve rows only and is `none` elsewhere. NOT a climate source of its own: a `room` row takes the room's climate and a `none` row takes none."
+    },
+    {
+      "id": "delve.trap",
+      "place": "delve",
+      "roomKind": "trap",
+      "admits": [
+        "trap"
+      ],
+      "climateNeutral": false,
+      "climateSource": "room",
+      "climates": [],
+      "description": "A delve place that can show a storylet, admitting trap.",
+      "negative": "NOT a room-kind list: the room kind is joined for Delve rows only and is `none` elsewhere. NOT a climate source of its own: a `room` row takes the room's climate and a `none` row takes none."
+    },
+    {
+      "id": "delve.merchant",
+      "place": "delve",
+      "roomKind": "merchant",
+      "admits": [
+        "bargain"
+      ],
+      "climateNeutral": true,
+      "climateSource": "none",
+      "climates": [],
+      "description": "A delve place that can show a storylet, admitting bargain.",
+      "negative": "NOT a room-kind list: the room kind is joined for Delve rows only and is `none` elsewhere. NOT a climate source of its own: a `room` row takes the room's climate and a `none` row takes none."
+    },
+    {
+      "id": "delve.wild",
+      "place": "delve",
+      "roomKind": "wild",
+      "admits": [
+        "story"
+      ],
+      "climateNeutral": false,
+      "climateSource": "room",
+      "climates": [],
+      "description": "A delve place that can show a storylet, admitting story.",
+      "negative": "NOT a room-kind list: the room kind is joined for Delve rows only and is `none` elsewhere. NOT a climate source of its own: a `room` row takes the room's climate and a `none` row takes none."
+    },
+    {
+      "id": "delve.rest",
+      "place": "delve",
+      "roomKind": "rest",
+      "admits": [
+        "encounter-event"
+      ],
+      "climateNeutral": true,
+      "climateSource": "none",
+      "climates": [],
+      "description": "A delve place that can show a storylet, admitting encounter-event.",
+      "negative": "NOT a room-kind list: the room kind is joined for Delve rows only and is `none` elsewhere. NOT a climate source of its own: a `room` row takes the room's climate and a `none` row takes none."
+    },
+    {
+      "id": "delve.unknown",
+      "place": "delve",
+      "roomKind": "unknown",
+      "admits": [
+        "curio",
+        "shrine",
+        "trap",
+        "encounter-event",
+        "bargain",
+        "story"
+      ],
+      "climateNeutral": true,
+      "climateSource": "none",
+      "climates": [],
+      "description": "A delve place that can show a storylet, admitting curio, shrine, trap, encounter-event, bargain, story.",
+      "negative": "NOT a room-kind list: the room kind is joined for Delve rows only and is `none` elsewhere. NOT a climate source of its own: a `room` row takes the room's climate and a `none` row takes none."
+    },
+    {
+      "id": "sanctum.hub",
+      "place": "homeworld",
+      "roomKind": "none",
+      "admits": [
+        "story"
+      ],
+      "climateNeutral": true,
+      "climateSource": "none",
+      "climates": [],
+      "description": "A homeworld place that can show a storylet, admitting story.",
+      "negative": "NOT a room-kind list: the room kind is joined for Delve rows only and is `none` elsewhere. NOT a climate source of its own: a `room` row takes the room's climate and a `none` row takes none."
+    },
+    {
+      "id": "world.shrine",
+      "place": "world",
+      "roomKind": "none",
+      "admits": [
+        "shrine",
+        "story"
+      ],
+      "climateNeutral": false,
+      "climateSource": "sector",
+      "climates": [
+        "fire",
+        "ice",
+        "air",
+        "earth",
+        "light",
+        "dark",
+        "none"
+      ],
+      "description": "A world place that can show a storylet, admitting shrine, story.",
+      "negative": "NOT the sector-type registry (retired, R20): a world row reads the sector's own climate. NOT a subset: all seven values are legal at every world host."
+    },
+    {
+      "id": "world.anomaly",
+      "place": "world",
+      "roomKind": "none",
+      "admits": [
+        "curio",
+        "trap",
+        "encounter-event",
+        "story"
+      ],
+      "climateNeutral": false,
+      "climateSource": "sector",
+      "climates": [
+        "fire",
+        "ice",
+        "air",
+        "earth",
+        "light",
+        "dark",
+        "none"
+      ],
+      "description": "A world place that can show a storylet, admitting curio, trap, encounter-event, story.",
+      "negative": "NOT the sector-type registry (retired, R20): a world row reads the sector's own climate. NOT a subset: all seven values are legal at every world host."
+    },
+    {
+      "id": "world.tear",
+      "place": "world",
+      "roomKind": "none",
+      "admits": [
+        "encounter-event",
+        "trap"
+      ],
+      "climateNeutral": false,
+      "climateSource": "sector",
+      "climates": [
+        "fire",
+        "ice",
+        "air",
+        "earth",
+        "light",
+        "dark",
+        "none"
+      ],
+      "description": "A world place that can show a storylet, admitting encounter-event, trap.",
+      "negative": "NOT the sector-type registry (retired, R20): a world row reads the sector's own climate. NOT a subset: all seven values are legal at every world host."
+    },
+    {
+      "id": "world.vault",
+      "place": "world",
+      "roomKind": "none",
+      "admits": [
+        "curio",
+        "trap",
+        "story"
+      ],
+      "climateNeutral": false,
+      "climateSource": "sector",
+      "climates": [
+        "fire",
+        "ice",
+        "air",
+        "earth",
+        "light",
+        "dark",
+        "none"
+      ],
+      "description": "A world place that can show a storylet, admitting curio, trap, story.",
+      "negative": "NOT the sector-type registry (retired, R20): a world row reads the sector's own climate. NOT a subset: all seven values are legal at every world host."
+    },
+    {
+      "id": "world.market",
+      "place": "world",
+      "roomKind": "none",
+      "admits": [
+        "bargain"
+      ],
+      "climateNeutral": false,
+      "climateSource": "sector",
+      "climates": [
+        "fire",
+        "ice",
+        "air",
+        "earth",
+        "light",
+        "dark",
+        "none"
+      ],
+      "description": "A world place that can show a storylet, admitting bargain.",
+      "negative": "NOT the sector-type registry (retired, R20): a world row reads the sector's own climate. NOT a subset: all seven values are legal at every world host."
+    },
+    {
+      "id": "world.wildland",
+      "place": "world",
+      "roomKind": "none",
+      "admits": [
+        "story",
+        "encounter-event"
+      ],
+      "climateNeutral": false,
+      "climateSource": "sector",
+      "climates": [
+        "fire",
+        "ice",
+        "air",
+        "earth",
+        "light",
+        "dark",
+        "none"
+      ],
+      "description": "A world place that can show a storylet, admitting story, encounter-event.",
+      "negative": "NOT the sector-type registry (retired, R20): a world row reads the sector's own climate. NOT a subset: all seven values are legal at every world host."
+    },
+    {
+      "id": "world.petition",
+      "place": "world",
+      "roomKind": "none",
+      "admits": [
+        "story",
+        "bargain"
+      ],
+      "climateNeutral": false,
+      "climateSource": "sector",
+      "climates": [
+        "fire",
+        "ice",
+        "air",
+        "earth",
+        "light",
+        "dark",
+        "none"
+      ],
+      "description": "A world place that can show a storylet, admitting story, bargain.",
+      "negative": "NOT the sector-type registry (retired, R20): a world row reads the sector's own climate. NOT a subset: all seven values are legal at every world host."
+    },
+    {
+      "id": "expedition.return",
+      "place": "expedition",
+      "roomKind": "none",
+      "admits": [
+        "story",
+        "curio"
+      ],
+      "climateNeutral": true,
+      "climateSource": "none",
+      "climates": [],
+      "description": "A expedition place that can show a storylet, admitting story, curio.",
+      "negative": "NOT a room-kind list: the room kind is joined for Delve rows only and is `none` elsewhere. NOT a climate source of its own: a `room` row takes the room's climate and a `none` row takes none."
+    }
+  ]
+}

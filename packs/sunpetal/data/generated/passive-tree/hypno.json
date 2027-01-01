@@ -1,0 +1,1045 @@
+{
+  "treeId": "hypno",
+  "category": "status",
+  "gateQuantity": "status_applied.hypno",
+  "shapeArchetype": "broad-and-flat",
+  "tiers": 10,
+  "branches": 2,
+  "nodesPerTier": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "catalogVersion": 1,
+  "enabled": true,
+  "name": "The Unyielding Slumber",
+  "description": "This path rewards a patient fighter who turns a heavy, rhythmic stillness into a protective veil that absorbs the impact of the waking world.",
+  "nodes": [
+    {
+      "id": "skill.hypno-off-t1-n1",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 1,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Trance Induction",
+      "flavor": "The rhythm of the gaze dictates the rhythm of the strike."
+    },
+    {
+      "id": "skill.hypno-off-t2-n0",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 2,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Lulling Gaze",
+      "flavor": "The eyes find rest in the rhythm of the sway, losing all sense of the target\u0027s distance."
+    },
+    {
+      "id": "skill.hypno-off-t2-n1",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 2,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Lulling Spore",
+      "flavor": "The air grows heavy with a sweet, numbing dust."
+    },
+    {
+      "id": "skill.hypno-off-t3-n1",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 3,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.mesmerizing",
+        "atom.tempo-surge"
+      ],
+      "budgetShareMilli": 28,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Drowsy Pollen",
+      "flavor": "A heavy, sweet mist that slows the mind before the strike."
+    },
+    {
+      "id": "skill.hypno-off-t4-n1",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 4,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 37,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Vivid Reverie",
+      "flavor": "The mind unravels as the focus sharpens, turning vision into a rhythmic trance."
+    },
+    {
+      "id": "skill.hypno-off-t5-n0",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 5,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 45,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Soporific Harvest",
+      "flavor": "The rhythm of the trance dictates the bounty of the bloom."
+    },
+    {
+      "id": "skill.hypno-off-t6-n0",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 6,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 54,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Stupefying Gaze",
+      "flavor": "The eyes do not merely see; they command the very rhythm of the soul."
+    },
+    {
+      "id": "skill.hypno-off-t7-n0",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 7,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.mesmerizing",
+        "atom.tempo-surge"
+      ],
+      "budgetShareMilli": 63,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Languid Momentum",
+      "flavor": "The rhythm of the trance dictates the pace of the slaughter."
+    },
+    {
+      "id": "skill.hypno-off-t7-n1",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 7,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 64,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Obsessive Rhythms",
+      "flavor": "The rhythm of the trance dictates the speed of the strike."
+    },
+    {
+      "id": "skill.hypno-off-t8-n0",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 8,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 72,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Vitreous Trance",
+      "flavor": "The mind fractures under the weight of a thousand unblinking eyes."
+    },
+    {
+      "id": "skill.hypno-off-t8-n1",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 8,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 73,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Verdant Trance",
+      "flavor": "The rhythm of the bloom dictates the rhythm of the mind."
+    },
+    {
+      "id": "skill.hypno-off-t9-n0",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 9,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 82,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Echoing Reverie",
+      "flavor": "The rhythm of the trance repeats, leaving ghosts of the first strike to follow the second."
+    },
+    {
+      "id": "skill.hypno-off-t9-n1",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 9,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 82,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Hypnotic Affliction",
+      "flavor": "The gaze does not merely stun; it leaves a lingering rot in the mind."
+    },
+    {
+      "id": "skill.hypno-off-t10-n0",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 10,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 91,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Soporific Verdict",
+      "flavor": "The gaze does not merely stun; it marks the soul for inevitable reclamation."
+    },
+    {
+      "id": "skill.hypno-off-t10-n1",
+      "treeId": "hypno",
+      "branch": "Off",
+      "tier": 10,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.mesmerizing"
+      ],
+      "budgetShareMilli": 91,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Terminal Trance",
+      "flavor": "The rhythm of the mind becomes the rhythm of the end."
+    },
+    {
+      "id": "skill.hypno-def-t1-n0",
+      "treeId": "hypno",
+      "branch": "Def",
+      "tier": 1,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.warding"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 144,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "tier"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Languid Constitution",
+      "flavor": "The mind drifts, and the body follows, settling into a heavy, unshakeable stillness."
+    },
+    {
+      "id": "skill.hypno-def-t2-n1",
+      "treeId": "hypno",
+      "branch": "Def",
+      "tier": 2,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.fortitude"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [],
+      "excludeProps": [
+        "posture"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Slumbering Stance",
+      "flavor": "A heavy, unshakeable stillness that absorbs the impact of the waking world."
+    },
+    {
+      "id": "skill.hypno-def-t3-n0",
+      "treeId": "hypno",
+      "branch": "Def",
+      "tier": 3,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.warding"
+      ],
+      "budgetShareMilli": 27,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 432,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Slumbering Grit",
+      "flavor": "A heavy, lethargic resilience that settles into the marrow."
+    },
+    {
+      "id": "skill.hypno-def-t4-n0",
+      "treeId": "hypno",
+      "branch": "Def",
+      "tier": 4,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.mending"
+      ],
+      "budgetShareMilli": 36,
+      "atoms": [],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Dormant Seam",
+      "flavor": "The skin knits itself together in the quiet moments between breaths."
+    },
+    {
+      "id": "skill.hypno-def-t5-n1",
+      "treeId": "hypno",
+      "branch": "Def",
+      "tier": 5,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.resilience"
+      ],
+      "budgetShareMilli": 46,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 736,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Drowsy Carapace",
+      "flavor": "A thick, numbing layer of pollen settles over the skin, making every impact feel distant and dull."
+    },
+    {
+      "id": "skill.hypno-def-t6-n1",
+      "treeId": "hypno",
+      "branch": "Def",
+      "tier": 6,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.resilience"
+      ],
+      "budgetShareMilli": 55,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 880,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Drowsy Hardening",
+      "flavor": "The weight of a heavy gaze settles upon the skin like thick, protective resin."
+    }
+  ],
+  "verdict": "Fail",
+  "totalUnspentBudgetShareMilli": 982,
+  "bound": [
+    {
+      "nodeId": "skill.hypno-off-t1-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t2-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t2-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t3-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t4-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t5-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t6-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t7-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t7-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t8-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t8-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t9-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t9-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t10-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-off-t10-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "hypno",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-def-t1-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 144,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-def-t2-n1",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.hypno-def-t3-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 432,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-def-t4-n0",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.hypno-def-t5-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 736,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.hypno-def-t6-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 880,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    }
+  ],
+  "refused": [
+    {
+      "nodeId": "skill.hypno-off-t1-n0",
+      "unspentBudgetShareMilli": 9,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.cruelty\u0027 atom \u0027atom.cruelty.t1\u0027 channel is a pool reference (\u0027pool.element-crit-damage\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.hypno-off-t3-n0",
+      "unspentBudgetShareMilli": 27,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.precision\u0027 atom \u0027atom.precision.t1\u0027 channel is a pool reference (\u0027pool.element-accuracy\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.hypno-off-t4-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.prec-focus\u0027 atom \u0027atom.prec-focus.t1\u0027 channel is a pool reference (\u0027pool.element-accuracy\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.hypno-off-t5-n1",
+      "unspentBudgetShareMilli": 46,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.prec-focus\u0027 atom \u0027atom.prec-focus.t1\u0027 channel is a pool reference (\u0027pool.element-accuracy\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.hypno-off-t6-n1",
+      "unspentBudgetShareMilli": 55,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.precision\u0027 atom \u0027atom.precision.t1\u0027 channel is a pool reference (\u0027pool.element-accuracy\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.hypno-def-t1-n1",
+      "unspentBudgetShareMilli": 9,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-capacity\u0027 atom \u0027atom.shield-capacity.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.hypno-def-t2-n0",
+      "unspentBudgetShareMilli": 18,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-capacity\u0027 atom \u0027atom.shield-capacity.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.hypno-def-t3-n1",
+      "unspentBudgetShareMilli": 28,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-toughness\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.hypno-def-t4-n1",
+      "unspentBudgetShareMilli": 37,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.evd-harden\u0027 atom \u0027atom.evd-harden.t1\u0027 channel is a pool reference (\u0027pool.element-crit-resist\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.hypno-def-t5-n0",
+      "unspentBudgetShareMilli": 45,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-link\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.hypno-def-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-flux\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.hypno-def-t7-n0",
+      "unspentBudgetShareMilli": 63,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-callus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.hypno-def-t7-n1",
+      "unspentBudgetShareMilli": 64,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-grit\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.hypno-def-t8-n0",
+      "unspentBudgetShareMilli": 72,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-harden\u0027 atom \u0027atom.ward-harden.t1\u0027 channel is a pool reference (\u0027pool.element-defense\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.hypno-def-t8-n1",
+      "unspentBudgetShareMilli": 73,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-brace\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.hypno-def-t9-n0",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.hypno-def-t9-n1",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.hypno-def-t10-n0",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.hypno-def-t10-n1",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-surge\u0027 atom \u0027atom.shld-surge.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    }
+  ]
+}

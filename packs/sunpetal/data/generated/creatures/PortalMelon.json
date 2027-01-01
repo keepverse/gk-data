@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Air",
+  "elementSecondary": null,
+  "gameTypeId": 1316,
+  "magnitudes": {
+    "combat.block.shred.omni": 396,
+    "combat.parry.shred.omni": 396,
+    "combat.power.omni": 264,
+    "resource.max.hp": 1980,
+    "resource.max.hunger": 1650,
+    "resource.max.qi": 1980,
+    "resource.max.spirit": 990,
+    "resource.max.stamina": 4620,
+    "resource.regen.hp": 99,
+    "resource.regen.hunger": 99,
+    "resource.regen.qi": 132,
+    "resource.regen.spirit": 66,
+    "resource.regen.stamina": 165
+  },
+  "pTheta": 330,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "PortalMelon",
+  "theta": 9,
+  "traitPool": [
+    "non-decaying projectile",
+    "splash-damage teleportation",
+    "status-effect contagion"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "blessed",
+    "mutated"
+  ]
+}

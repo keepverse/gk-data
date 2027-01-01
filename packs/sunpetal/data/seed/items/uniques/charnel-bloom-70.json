@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "kind": "unique",
+  "_meta": {
+    "batch": "uniques-1c",
+    "partition": "uniques/charnel-bloom/70",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-uniques.md#3.7"
+  },
+  "entries": [
+    {
+      "id": "unique.charnel-bloom-70-001",
+      "nameKey": "unique.carrion-spitter",
+      "name": "Carrion Spitter",
+      "frame": "plant",
+      "baseType": "item.plant-muzzle-a-004",
+      "rarity": "firstseed",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.venomous",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.bloodletting",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.ferocity",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "Both fixed atoms are on-hit affliction capabilities (poison, leech), not a raw attack stat; the muzzle carries no Flat/Increased/More atk line at all, so it sits well under a rolled rare's raw-stat baseline."
+      },
+      "tags": [
+        "medium",
+        "organic",
+        "rooted",
+        "offensive",
+        "signature"
+      ],
+      "iconKey": "icon.unique.carrion-spitter",
+      "flavorKey": "flavor.unique.carrion-spitter",
+      "flavor": "It doesn't wait for the battlefield to finish. It roots in mid-fight and blooms before the body is cold.",
+      "acquisition": "source-locked"
+    },
+    {
+      "id": "unique.charnel-bloom-70-002",
+      "nameKey": "unique.vest-of-the-ossuary",
+      "name": "Vest of the Ossuary",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-torso-a-007",
+      "rarity": "heirloom",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.fortitude",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.regeneration",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.mending",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One Increased-maxHp line at medium plus a low, timer-gated regeneration tick; a rolled heirloom rare stacks two to three defensive lines in the same tier window, so this stays under that raw-stat ceiling on its own stat sheet."
+      },
+      "tags": [
+        "heavy",
+        "necrotic",
+        "undead",
+        "defensive",
+        "signature"
+      ],
+      "iconKey": "icon.unique.vest-of-the-ossuary",
+      "flavorKey": "flavor.unique.vest-of-the-ossuary",
+      "flavor": "Stitched from grave-linen and stiffened with what the linen used to hold.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.charnel-bloom-70-003",
+      "nameKey": "unique.mournvine",
+      "name": "Mournvine",
+      "frame": "plant",
+      "baseType": "item.plant-sheath-a-005",
+      "rarity": "heirloom",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.entangling",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.withering",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.stalwart",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "Both fixed atoms are status-application capabilities (root, wither) rather than a defense or health stat line; the sheath carries no stat.modify atom at all."
+      },
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "iconKey": "icon.unique.mournvine",
+      "flavorKey": "flavor.unique.mournvine",
+      "flavor": "It grows toward whatever screamed last.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.charnel-bloom-70-004",
+      "nameKey": "unique.flowering-pollen",
+      "name": "Flowering Pollen",
+      "frame": "plant",
+      "baseType": "item.plant-pollen-a-006",
+      "rarity": "firstseed",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.gravedigging",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.econ-bounty",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.cleansing",
+        "variance": "wide"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A board-state trigger and an on-death bounty payout are both capability atoms, never a raw stat channel, so the necklace carries zero raw-stat affix-equivalent to weigh against the rung baseline."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "iconKey": "icon.unique.flowering-pollen",
+      "flavorKey": "flavor.unique.flowering-pollen",
+      "flavor": "Breathe it in and the battlefield smells like a garden for exactly one second.",
+      "acquisition": "source-locked"
+    },
+    {
+      "id": "unique.charnel-bloom-70-005",
+      "nameKey": "unique.mask-of-the-wake",
+      "name": "Mask of the Wake",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-face-b-008",
+      "rarity": "heirloom",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.midas",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.econ-toll",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.econ-graze",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "Both fixed lines pay currency on a trigger; neither is a stat.modify channel, so there is no raw-stat line for the 60% ceiling to even measure."
+      },
+      "tags": [
+        "light",
+        "necrotic",
+        "undead",
+        "utility",
+        "signature"
+      ],
+      "iconKey": "icon.unique.mask-of-the-wake",
+      "flavorKey": "flavor.unique.mask-of-the-wake",
+      "flavor": "Worn to the vigil, kept after everyone else went home.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.charnel-bloom-70-006",
+      "nameKey": "unique.blighted-taproot",
+      "name": "Blighted Taproot",
+      "frame": "plant",
+      "baseType": "item.plant-roots-a-009",
+      "rarity": "heirloom",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.might",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.searing-strike",
+          "powerBand": "medium",
+          "params": {
+            "element": "dark"
+          }
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.evasion",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The one raw-stat line (Flat atk, low) is deliberately the smaller of the two fixed atoms; the dark on-hit rider is a triggered capability and does not count toward the raw-stat sum."
+      },
+      "tags": [
+        "medium",
+        "organic",
+        "rooted",
+        "offensive",
+        "signature"
+      ],
+      "iconKey": "icon.unique.blighted-taproot",
+      "flavorKey": "flavor.unique.blighted-taproot",
+      "flavor": "It doesn't grip the soil so much as remember what's buried in it.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.charnel-bloom-70-007",
+      "nameKey": "unique.bloodgarland",
+      "name": "Bloodgarland",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-bandolier-a-010",
+      "rarity": "heirloom",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.mending",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.cleansing",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.immunity",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A low Flat-hp tick and a damage-taken cleanse trigger; neither is an Increased/More maxHp line, so the bandolier's raw-stat total stays well under a rolled rare's baseline."
+      },
+      "tags": [
+        "medium-light",
+        "necrotic",
+        "undead",
+        "defensive",
+        "signature"
+      ],
+      "iconKey": "icon.unique.bloodgarland",
+      "flavorKey": "flavor.unique.bloodgarland",
+      "flavor": "A wreath meant for a grave, repurposed for a body that isn't ready for one yet.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.charnel-bloom-70-008",
+      "nameKey": "unique.runner-of-the-barrow",
+      "name": "Runner of the Barrow",
+      "frame": "plant",
+      "baseType": "item.plant-runner-a-011",
+      "rarity": "heirloom",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.mesmerizing",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.freezing",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.quickening",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "Both fixed atoms are status-application capabilities (hypnosis, freeze); the runner carries no raw stat line at all."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "iconKey": "icon.unique.runner-of-the-barrow",
+      "flavorKey": "flavor.unique.runner-of-the-barrow",
+      "flavor": "Send it ahead. It already knows where the ground gives way.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.charnel-bloom-70-009",
+      "nameKey": "unique.charnel-bloom-70-009",
+      "iconKey": "icon.unique.charnel-bloom-70-009",
+      "flavorKey": "flavor.unique.charnel-bloom-70-009",
+      "frame": "plant",
+      "powerAxis": "control",
+      "rarity": "firstseed",
+      "acquisition": "drop",
+      "name": "Charneled Bloom",
+      "flavor": "A pulsating, violet petal that rhythmically constricts the air around it. Those caught in its scent find their limbs turning to heavy, unyielding wood.",
+      "baseType": "item.plant-pollen-a-012",
+      "fixedAtoms": [
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.savagery",
+          "powerBand": "high"
+        }
+      ],
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The bloom withers rapidly when exposed to intense, direct sunlight."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "defensive",
+        "signature"
+      ]
+    },
+    {
+      "id": "unique.charnel-bloom-70-010",
+      "nameKey": "unique.charnel-bloom-70-010",
+      "iconKey": "icon.unique.charnel-bloom-70-010",
+      "flavorKey": "flavor.unique.charnel-bloom-70-010",
+      "frame": "humanoid",
+      "powerAxis": "control",
+      "rarity": "firstseed",
+      "acquisition": "drop",
+      "name": "Charnel Bloom",
+      "flavor": "A pulsing, fleshy orb that beats in rhythm with the heartbeat of those it ensnares. It whispers of eternal stillness to the frantic mind.",
+      "baseType": "item.humanoid-face-a-001",
+      "fixedAtoms": [
+        {
+          "family": "atom.ferocity",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.resilience",
+          "powerBand": "low"
+        }
+      ],
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The psychic weight of the bloom drains the user's own vitality to sustain its grip."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "defensive",
+        "signature"
+      ]
+    },
+    {
+      "id": "unique.charnel-bloom-70-011",
+      "nameKey": "unique.charnel-bloom-70-011",
+      "iconKey": "icon.unique.charnel-bloom-70-011",
+      "flavorKey": "flavor.unique.charnel-bloom-70-011",
+      "frame": "plant",
+      "powerAxis": "economy",
+      "rarity": "firstseed",
+      "acquisition": "drop",
+      "name": "Gilded Thistle",
+      "flavor": "Every petal is a crystallized coin, blooming only when fed upon the wealth of the fallen. Its thorns drip with a liquid gold that intoxicates the greedy.",
+      "baseType": "item.plant-muzzle-a-011",
+      "fixedAtoms": [
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.mending",
+          "powerBand": "high"
+        }
+      ],
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The bloom withers and loses its luster if it is not constantly replenished with precious metals."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "offensive",
+        "signature"
+      ]
+    },
+    {
+      "id": "unique.charnel-bloom-70-012",
+      "nameKey": "unique.charnel-bloom-70-012",
+      "iconKey": "icon.unique.charnel-bloom-70-012",
+      "flavorKey": "flavor.unique.charnel-bloom-70-012",
+      "frame": "humanoid",
+      "powerAxis": "economy",
+      "rarity": "firstseed",
+      "acquisition": "drop",
+      "name": "Gilded Siphon",
+      "flavor": "A heavy, ornate buckler etched with veins of pure gold that pulse in rhythm with the market's ebb and flow. It seems to drink the very essence of prosperity from the air around it.",
+      "baseType": "item.humanoid-torso-a-012",
+      "fixedAtoms": [
+        {
+          "family": "atom.mending",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.resilience",
+          "powerBand": "medium"
+        }
+      ],
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The weight of accumulated wealth makes the wielder sluggish in the heat of battle."
+      },
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive",
+        "signature"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1161 @@
+{
+  "_provenance": {
+    "confidence": {},
+    "minorityValues": {},
+    "model": "google/gemma-4-26b-a4b-qat",
+    "planHash": "ced2f3f2bdee42b36cd7935b9104870987eccd6900109874c69707ee34c7339a",
+    "promptVersion": "mixed",
+    "promptVersionByNode": {
+      "skill.apple-def-t1-n0": "tree-language/3",
+      "skill.apple-def-t1-n1": "",
+      "skill.apple-def-t10-n0": "tree-language/3",
+      "skill.apple-def-t10-n1": "",
+      "skill.apple-def-t2-n0": "tree-language/3",
+      "skill.apple-def-t2-n1": "",
+      "skill.apple-def-t3-n0": "",
+      "skill.apple-def-t3-n1": "",
+      "skill.apple-def-t4-n0": "",
+      "skill.apple-def-t4-n1": "",
+      "skill.apple-def-t5-n0": "",
+      "skill.apple-def-t5-n1": "tree-language/3",
+      "skill.apple-def-t6-n0": "tree-language/3",
+      "skill.apple-def-t6-n1": "",
+      "skill.apple-def-t7-n0": "tree-language/3",
+      "skill.apple-def-t7-n1": "",
+      "skill.apple-def-t8-n0": "",
+      "skill.apple-def-t8-n1": "",
+      "skill.apple-def-t9-n0": "",
+      "skill.apple-def-t9-n1": "",
+      "skill.apple-off-t1-n0": "",
+      "skill.apple-off-t1-n1": "",
+      "skill.apple-off-t10-n0": "",
+      "skill.apple-off-t10-n1": "tree-language/3",
+      "skill.apple-off-t2-n0": "",
+      "skill.apple-off-t2-n1": "",
+      "skill.apple-off-t3-n0": "",
+      "skill.apple-off-t3-n1": "tree-language/3",
+      "skill.apple-off-t4-n0": "",
+      "skill.apple-off-t4-n1": "",
+      "skill.apple-off-t5-n0": "",
+      "skill.apple-off-t5-n1": "tree-language/3",
+      "skill.apple-off-t6-n0": "tree-language/3",
+      "skill.apple-off-t6-n1": "",
+      "skill.apple-off-t7-n0": "",
+      "skill.apple-off-t7-n1": "tree-language/3",
+      "skill.apple-off-t8-n0": "",
+      "skill.apple-off-t8-n1": "",
+      "skill.apple-off-t9-n0": "tree-language/3",
+      "skill.apple-off-t9-n1": ""
+    }
+  },
+  "nodes": [
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.carapace",
+        "atom.resilience"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "A layer of tough, fibrous skin that absorbs the brunt of the impact.",
+      "id": "skill.apple-def-t1-n0",
+      "name": "Pithy Skin",
+      "nameKey": "tree.node.pithy-skin",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.power",
+        "element": "earth",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "hypno",
+        "trigger": "OnTimer"
+      },
+      "rationale": "",
+      "tier": 1
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.fortitude",
+        "atom.vitality"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while tier is active — tier wins.",
+        "propertyKeys": [
+          "tier"
+        ]
+      },
+      "flavor": "The core of the fruit hardens, turning life-sustaining sugars into a dense, protective fiber.",
+      "id": "skill.apple-def-t1-n1",
+      "name": "Heartwood Core",
+      "nameKey": "tree.node.heartwood-core",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 1
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.warding"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "A viscous, sugary resin that fills the gaps between the rind and the core.",
+      "id": "skill.apple-def-t10-n0",
+      "name": "Pectin Sealant",
+      "nameKey": "tree.node.pectin-sealant",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "progression.realm",
+        "element": "earth",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "hypno",
+        "trigger": "OnMatchEnd"
+      },
+      "rationale": "",
+      "tier": 10
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomAttachPoint holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomAttachPoint"
+        ]
+      },
+      "flavor": "The rhythmic pulse of the orchard ensures no drop of essence is wasted, cycling vitality back into the protective layers.",
+      "id": "skill.apple-def-t10-n1",
+      "name": "Circulatory Sap",
+      "nameKey": "tree.node.circulatory-sap-3",
+      "nodeClass": "mechanism",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 10
+    },
+    {
+      "affinity": [
+        "likely"
+      ],
+      "affixIds": [
+        "atom.vitality"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "Layers of dense, fibrous wood weave together to form a natural defensive shell.",
+      "id": "skill.apple-def-t2-n0",
+      "name": "Bark-Woven Bastion",
+      "nameKey": "tree.node.bark-woven-bastion",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.reflect.damage",
+        "element": "earth",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "hypno",
+        "trigger": "OnActivate"
+      },
+      "rationale": "",
+      "tier": 2
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.shield-capacity",
+        "atom.shield-toughness"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while branch is active — branch wins.",
+        "propertyKeys": [
+          "branch"
+        ]
+      },
+      "flavor": "A thick, protective layer that grows where the fruit is most vulnerable.",
+      "id": "skill.apple-def-t2-n1",
+      "name": "Pithy Shell",
+      "nameKey": "tree.node.pithy-shell",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 2
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.fortitude",
+        "atom.vitality"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The essence of the tree sinks deep into the earth, anchoring the spirit to the physical form.",
+      "id": "skill.apple-def-t3-n0",
+      "name": "Deep Rooting",
+      "nameKey": "tree.node.deep-rooting-12",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.plating"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "Layers of bark-like skin swell to absorb the brunt of an impact.",
+      "id": "skill.apple-def-t3-n1",
+      "name": "Thickened Rind",
+      "nameKey": "tree.node.thickened-rind-2",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.shield-regen",
+        "atom.shld-cycle"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The cracks in the bark weep a thick, translucent resin that hardens instantly upon contact with air.",
+      "id": "skill.apple-def-t4-n0",
+      "name": "Sap-Filled Gaps",
+      "nameKey": "tree.node.sap-filled-gaps",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 4
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.vitality"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The skin of the tree thickens, drawing nutrients from the very earth to reinforce its core.",
+      "id": "skill.apple-def-t4-n1",
+      "name": "Deep Bark",
+      "nameKey": "tree.node.deep-bark",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 4
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.mending",
+        "atom.ward-harden"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomAttachPoint holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomAttachPoint"
+        ]
+      },
+      "flavor": "Where the skin meets the core, the sap begins to knit.",
+      "id": "skill.apple-def-t5-n0",
+      "name": "Grafted Seam",
+      "nameKey": "tree.node.grafted-seam",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 5
+    },
+    {
+      "affinity": [
+        "likely"
+      ],
+      "affixIds": [
+        "atom.arm-hardening"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "A layer of toughened fiber that resists the bite of the blade.",
+      "id": "skill.apple-def-t5-n1",
+      "name": "Calloused Surface",
+      "nameKey": "tree.node.calloused-surface",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.shield.toughness",
+        "element": "earth",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "hypno",
+        "trigger": "OnSpawn"
+      },
+      "rationale": "",
+      "tier": 5
+    },
+    {
+      "affinity": [
+        "likely"
+      ],
+      "affixIds": [
+        "atom.plating"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The skin thickens and weeps a restorative resin upon impact.",
+      "id": "skill.apple-def-t6-n0",
+      "name": "Osmotic Bark",
+      "nameKey": "tree.node.osmotic-bark",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "loadout.slots",
+        "element": "earth",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "hypno",
+        "trigger": "OnSunCollect"
+      },
+      "rationale": "",
+      "tier": 6
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.fortitude",
+        "atom.vitality"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The heart of the fruit becomes as dense as seasoned timber.",
+      "id": "skill.apple-def-t6-n1",
+      "name": "Hardened Core",
+      "nameKey": "tree.node.hardened-core",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 6
+    },
+    {
+      "affinity": [
+        "occasional",
+        "core"
+      ],
+      "affixIds": [
+        "atom.life-graft",
+        "atom.mending"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The skin thickens where the sap pools, knitting wounds with a stubborn, fibrous intent.",
+      "id": "skill.apple-def-t7-n0",
+      "name": "Grafted Rind",
+      "nameKey": "tree.node.grafted-rind",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "progression.bonus.arm1",
+        "element": "earth",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "hypno",
+        "trigger": "OnWave"
+      },
+      "rationale": "",
+      "tier": 7
+    },
+    {
+      "affinity": [
+        "likely",
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.fortitude",
+        "atom.resilience",
+        "atom.vitality"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while branch is active — branch wins.",
+        "propertyKeys": [
+          "branch"
+        ]
+      },
+      "flavor": "The heart of the orchard remains unyielding, drawing strength from every season passed.",
+      "id": "skill.apple-def-t7-n1",
+      "name": "Perennial Core",
+      "nameKey": "tree.node.perennial-core",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 7
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.shield-capacity"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomAttachPoint holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomAttachPoint"
+        ]
+      },
+      "flavor": "A dense, fibrous layer that absorbs the impact of the world, turning kinetic force into structural integrity.",
+      "id": "skill.apple-def-t8-n0",
+      "name": "Pithy Bulwark",
+      "nameKey": "tree.node.pithy-bulwark",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 8
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.warded",
+        "atom.warding"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomTrigger holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomTrigger"
+        ]
+      },
+      "flavor": "The rhythmic pressure of lifeblood within the stem forces the protective layers to expand and contract in a protective cadence.",
+      "id": "skill.apple-def-t8-n1",
+      "name": "Pulsing Sap",
+      "nameKey": "tree.node.pulsing-sap-2",
+      "nodeClass": "mechanism",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 8
+    },
+    {
+      "affinity": [
+        "core",
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.shield-regen",
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The core thickens with a rhythmic pulse, recycling the very essence of impact into a protective swell.",
+      "id": "skill.apple-def-t9-n0",
+      "name": "Sap-Fed Reservoir",
+      "nameKey": "tree.node.sap-fed-reservoir-2",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 9
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The weight of the harvest provides a foundation that refuses to break.",
+      "id": "skill.apple-def-t9-n1",
+      "name": "Cider Press",
+      "nameKey": "tree.node.cider-press",
+      "nodeClass": "mechanism",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 9
+    },
+    {
+      "affinity": [
+        "likely"
+      ],
+      "affixIds": [
+        "atom.ferocity"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While aptitude holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "aptitude"
+        ]
+      },
+      "flavor": "The weight of the harvest is felt in the fury of the strike.",
+      "id": "skill.apple-off-t1-n0",
+      "name": "Crimson Rip",
+      "nameKey": "tree.node.crimson-rip",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 1
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The orchard yields more than just fruit when the soil is soaked in aggression.",
+      "id": "skill.apple-off-t1-n1",
+      "name": "Wild Harvest",
+      "nameKey": "tree.node.wild-harvest",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 1
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.elpw-overflow",
+        "atom.elpw-surfeit"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The juice runs thick and heavy, overflowing the vessel to saturate the very air.",
+      "id": "skill.apple-off-t10-n0",
+      "name": "Overripe Essence",
+      "nameKey": "tree.node.overripe-essence",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 10
+    },
+    {
+      "affinity": [
+        "occasional",
+        "core"
+      ],
+      "affixIds": [
+        "atom.sporing",
+        "atom.tempo-yield"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "A cloud of spores that accelerates the inevitable decay.",
+      "id": "skill.apple-off-t10-n1",
+      "name": "Pollen Drift",
+      "nameKey": "tree.node.pollen-drift",
+      "nodeClass": "mechanism",
+      "nodeKey": "n1",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.penetration",
+        "element": "earth",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "hypno",
+        "trigger": "OnSunCollect"
+      },
+      "rationale": "",
+      "tier": 10
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While branch holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "branch"
+        ]
+      },
+      "flavor": "The eye tracks the rhythm of the blade, finding the gap in the pulse.",
+      "id": "skill.apple-off-t2-n0",
+      "name": "Crimson Sight",
+      "nameKey": "tree.node.crimson-sight",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 2
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.precision"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The edge of a blade, honed by the weight of a falling fruit.",
+      "id": "skill.apple-off-t2-n1",
+      "name": "Sharpened Orchard",
+      "nameKey": "tree.node.sharpened-orchard",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 2
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.keen-edge",
+        "atom.precision"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The weight of the harvest is felt in the sharpness of the blade.",
+      "id": "skill.apple-off-t3-n0",
+      "name": "Orchard's Edge",
+      "nameKey": "tree.node.orchard-s-edge",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "occasional",
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The weight of the harvest falls heavy upon the foe.",
+      "id": "skill.apple-off-t3-n1",
+      "name": "Crushing Core",
+      "nameKey": "tree.node.crushing-core",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.block.rate",
+        "element": "earth",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "hypno",
+        "trigger": "OnMatchEnd"
+      },
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.elpw-attune"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The juice of the fruit carries the essence of the storm.",
+      "id": "skill.apple-off-t4-n0",
+      "name": "Sap-Infused Conduit",
+      "nameKey": "tree.node.sap-infused-conduit",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 4
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.precision"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "A razor-thin slice of fruit that finds the gap in any armor.",
+      "id": "skill.apple-off-t4-n1",
+      "name": "Pomme de Guerre",
+      "nameKey": "tree.node.pomme-de-guerre",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 4
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.elpw-overflow",
+        "atom.elpw-surfeit"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The weight of excess becomes a weapon of its own.",
+      "id": "skill.apple-off-t5-n0",
+      "name": "Overripe Burst",
+      "nameKey": "tree.node.overripe-burst",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 5
+    },
+    {
+      "affinity": [
+        "core",
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The weight of the harvest is felt in every strike.",
+      "id": "skill.apple-off-t5-n1",
+      "name": "Crimson Ripening",
+      "nameKey": "tree.node.crimson-ripening",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.crit.rate",
+        "element": "earth",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "hypno",
+        "trigger": "OnTimer"
+      },
+      "rationale": "",
+      "tier": 5
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.quickening",
+        "atom.tempo-surge"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The fruit swells with unnatural speed, bursting before it can even fall.",
+      "id": "skill.apple-off-t6-n0",
+      "name": "Accelerated Ripening",
+      "nameKey": "tree.node.accelerated-ripening",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.crit.resist",
+        "element": "earth",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "hypno",
+        "trigger": "OnWave"
+      },
+      "rationale": "",
+      "tier": 6
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While branch holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "branch"
+        ]
+      },
+      "flavor": "The juice of the fruit runs thick with the scent of the hunt.",
+      "id": "skill.apple-off-t6-n1",
+      "name": "Feral Harvest",
+      "nameKey": "tree.node.feral-harvest",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 6
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.econ-bounty",
+        "atom.tempo-yield"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The harvest is not merely gathered; it is multiplied by the very act of reaping.",
+      "id": "skill.apple-off-t7-n0",
+      "name": "Bountiful Orchard",
+      "nameKey": "tree.node.bountiful-orchard",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 7
+    },
+    {
+      "affinity": [
+        "core",
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The weight of the fruit is matched only by the violence of its fall.",
+      "id": "skill.apple-off-t7-n1",
+      "name": "Overripe Harvest",
+      "nameKey": "tree.node.overripe-harvest",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.dodge",
+        "element": "earth",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "hypno",
+        "trigger": "OnDamageTaken"
+      },
+      "rationale": "",
+      "tier": 7
+    },
+    {
+      "affinity": [
+        "likely"
+      ],
+      "affixIds": [
+        "atom.elpw-focus"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The pressure of excess energy forces a violent release of elemental potency.",
+      "id": "skill.apple-off-t8-n0",
+      "name": "Overripe Surge",
+      "nameKey": "tree.node.overripe-surge",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 8
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.elpw-attune",
+        "atom.elpw-focus"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The very essence of the orchard flows through the veins of the world, turning raw energy into a focused conduit.",
+      "id": "skill.apple-off-t8-n1",
+      "name": "Primal Sap",
+      "nameKey": "tree.node.primal-sap",
+      "nodeClass": "mechanism",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 8
+    },
+    {
+      "affinity": [
+        "likely"
+      ],
+      "affixIds": [
+        "atom.flourishing"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The scent of decay precedes the inevitable spread.",
+      "id": "skill.apple-off-t9-n0",
+      "name": "Fungal Bloom",
+      "nameKey": "tree.node.fungal-bloom",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.parry.rate",
+        "element": "earth",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "hypno",
+        "trigger": "OnMatchEnd"
+      },
+      "rationale": "",
+      "tier": 9
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.elpw-attune",
+        "atom.elpw-pierce"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While element holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "element"
+        ]
+      },
+      "flavor": "A sharp, decisive cut that channels the essence of the orchard into a singular, piercing intent.",
+      "id": "skill.apple-off-t9-n1",
+      "name": "Pruning Edge",
+      "nameKey": "tree.node.pruning-edge",
+      "nodeClass": "mechanism",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 9
+    }
+  ],
+  "schemaVersion": 1,
+  "treeId": "Apple"
+}

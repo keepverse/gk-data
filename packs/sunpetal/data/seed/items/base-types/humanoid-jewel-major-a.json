@@ -1,0 +1,1051 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-humanoid-neck-a",
+    "partition": "base-types/jewel-major/humanoid/a",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "classes": 2,
+      "tags": 4,
+      "themes": 1,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.4",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.humanoid-neck-a-002",
+          "item.humanoid-neck-a-004",
+          "item.humanoid-neck-a-006",
+          "item.humanoid-neck-a-008",
+          "item.humanoid-neck-a-010",
+          "item.humanoid-neck-a-012"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.humanoid-neck-a-001",
+      "nameKey": "base.notarised-lanyard",
+      "name": "Notarised Lanyard",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "seal",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.notarised-lanyard",
+      "flavorKey": "flavor.base.notarised-lanyard",
+      "flavor": "A strap and a tag, each stamp a promise. The bureaucracy of survival.",
+      "tags": [
+        "light",
+        "metal",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-002",
+      "nameKey": "base.signed-dogtag",
+      "name": "Signed Dogtag",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "seal",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.signed-dogtag",
+      "flavorKey": "flavor.base.signed-dogtag",
+      "flavor": "A name written in someone else's hand. Proof you belonged to something once.",
+      "tags": [
+        "light",
+        "metal",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-003",
+      "nameKey": "base.certified-brooch",
+      "name": "Certified Brooch",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "signet",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.certified-brooch",
+      "flavorKey": "flavor.base.certified-brooch",
+      "flavor": "Stamped and sealed. Whoever wore this was trusted to do something specific.",
+      "tags": [
+        "light",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-004",
+      "nameKey": "base.official-locket",
+      "name": "Official Locket",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "seal",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.official-locket",
+      "flavorKey": "flavor.base.official-locket",
+      "flavor": "It opens and closes. The hinges remember something you need to keep safe.",
+      "tags": [
+        "light",
+        "metal",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-005",
+      "nameKey": "base.engraved-pendant",
+      "name": "Engraved Pendant",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "signet",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.engraved-pendant",
+      "flavorKey": "flavor.base.engraved-pendant",
+      "flavor": "Marks cut into metal, each line deliberate. What did you want the world to know?",
+      "tags": [
+        "light",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-006",
+      "nameKey": "base.plain-choker",
+      "name": "Plain Choker",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "signet",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.plain-choker",
+      "flavorKey": "flavor.base.plain-choker",
+      "flavor": "Pulled tight and tied. No ornament. No pretense. Just grip.",
+      "tags": [
+        "light",
+        "organic",
+        "defensive",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-007",
+      "nameKey": "base.modest-scarf",
+      "name": "Modest Scarf",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "seal",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.modest-scarf",
+      "flavorKey": "flavor.base.modest-scarf",
+      "flavor": "Fabric wrapped without fuss. It keeps the cold and the questions off your neck.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-008",
+      "nameKey": "base.punched-muffler",
+      "name": "Punched Muffler",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "signet",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.punched-muffler",
+      "flavorKey": "flavor.base.punched-muffler",
+      "flavor": "Holes in the fabric, each one a blow it has already taken. Ready for another.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-009",
+      "nameKey": "base.impressed-necklace",
+      "name": "Impressed Necklace",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "signet",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.impressed-necklace",
+      "flavorKey": "flavor.base.impressed-necklace",
+      "flavor": "Something pressed its form into the metal and never let go. The mark stays.",
+      "tags": [
+        "medium-light",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-010",
+      "nameKey": "base.unassuming-clasp",
+      "name": "Unassuming Clasp",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "seal",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.unassuming-clasp",
+      "flavorKey": "flavor.base.unassuming-clasp",
+      "flavor": "Small enough to miss, strong enough to hold. A fastener with no purpose but to endure.",
+      "tags": [
+        "light",
+        "metal",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-011",
+      "nameKey": "base.filed-collar",
+      "name": "Filed Collar",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "seal",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.filed-collar",
+      "flavorKey": "flavor.base.filed-collar",
+      "flavor": "Edges worn smooth by work, then sharpened again. Something is always being prepared.",
+      "tags": [
+        "medium-light",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-012",
+      "nameKey": "base.unadorned-torc",
+      "name": "Unadorned Torc",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "signet",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.unadorned-torc",
+      "flavorKey": "flavor.base.unadorned-torc",
+      "flavor": "An ancient ring worn as a collar. No decoration survives what it has carried.",
+      "tags": [
+        "medium",
+        "metal",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-013",
+      "nameKey": "base.gilded-gorget",
+      "name": "Gilded Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.gilded-gorget",
+      "flavorKey": "flavor.base.gilded-gorget",
+      "flavor": "A rigid, polished collar designed to sit high against the throat, catching the light with every movement.",
+      "tags": [
+        "metal",
+        "heavy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-014",
+      "nameKey": "base.golden-gorget",
+      "name": "Golden Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.golden-gorget",
+      "flavorKey": "flavor.base.gilded-gorget",
+      "flavor": "A rigid, polished collar designed to protect the throat while catching the light of a high court.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-015",
+      "nameKey": "base.aureate-gorget",
+      "name": "Aureate Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.aureate-gorget",
+      "flavorKey": "flavor.base.gilded-gorget",
+      "flavor": "A rigid, polished collar designed to protect the throat while signaling high status. Its surface is primed for intricate engravings.",
+      "tags": [
+        "metal",
+        "heavy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-016",
+      "nameKey": "base.etched-gorget",
+      "name": "Etched Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.etched-gorget",
+      "flavorKey": "flavor.base.etched-gorget",
+      "flavor": "A rigid, polished collar designed to sit high against the throat, serving as a canvas for ceremonial inscriptions.",
+      "tags": [
+        "metal",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-017",
+      "nameKey": "base.gilded-collar",
+      "name": "Gilded Collar",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.gilded-collar",
+      "flavorKey": "flavor.base.gilded-gorget",
+      "flavor": "A rigid, polished collar designed to protect the throat while signaling high status. Its surface is primed to catch the light of a grand hall.",
+      "tags": [
+        "metal",
+        "heavy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-018",
+      "nameKey": "base.ornate-gorget",
+      "name": "Ornate Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.ornate-gorget",
+      "flavorKey": "flavor.base.gilded-gorget",
+      "flavor": "A heavy, polished collar designed to protect the throat while signaling high status. Its surface is primed for intricate engravings.",
+      "tags": [
+        "metal",
+        "heavy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-019",
+      "nameKey": "base.sunlit-gorget",
+      "name": "Sunlit Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.sunlit-gorget",
+      "flavorKey": "flavor.base.gilded-gorget",
+      "flavor": "A polished piece of neck armor that catches the light with every movement.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-020",
+      "nameKey": "base.radiant-gorget",
+      "name": "Radiant Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.midas",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.radiant-gorget",
+      "flavorKey": "flavor.base.gilded-gorget",
+      "flavor": "A rigid, polished collar designed to protect the throat while signaling high status. Its surface is primed for intricate engravings.",
+      "tags": [
+        "metal",
+        "heavy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-021",
+      "nameKey": "base.engraved-gorget",
+      "name": "Engraved Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.engraved-gorget",
+      "flavorKey": "flavor.base.etched-gorget",
+      "flavor": "A rigid collar of polished metal designed to protect the throat while serving as a canvas for ceremonial engravings.",
+      "tags": [
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-022",
+      "nameKey": "base.polished-gorget",
+      "name": "Polished Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.polished-gorget",
+      "flavorKey": "flavor.base.polished-gorget",
+      "flavor": "A rigid, high-collared plate designed to protect the throat while serving as a canvas for ceremonial inscriptions.",
+      "tags": [
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-023",
+      "nameKey": "base.polished-torc",
+      "name": "Polished Torc",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.polished-torc",
+      "flavorKey": "flavor.base.polished-torc",
+      "flavor": "A heavy, seamless ring of precious metal designed to rest firmly against the throat.",
+      "tags": [
+        "metal",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-024",
+      "nameKey": "base.braided-gorget",
+      "name": "Braided Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.braided-gorget",
+      "flavorKey": "flavor.base.braided-gorget",
+      "flavor": "A thick, reinforced band of woven metal fibers designed to protect the throat while maintaining mobility. It serves as a sturdy foundation for ceremonial insignias.",
+      "tags": [
+        "metal",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-025",
+      "nameKey": "base.burnished-gorget",
+      "name": "Burnished Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.burnished-gorget",
+      "flavorKey": "flavor.base.polished-gorget",
+      "flavor": "A rigid, high-standing collar designed to protect the throat while signaling status. Its surface is buffed to a mirror sheen.",
+      "tags": [
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-026",
+      "nameKey": "base.ceremonial-gorget",
+      "name": "Ceremonial Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.ceremonial-gorget",
+      "flavorKey": "flavor.base.ceremonial-gorget",
+      "flavor": "A polished metal collar designed to protect the throat during high-status rituals. Its weight is balanced to sit firmly against the collarbone.",
+      "tags": [
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-027",
+      "nameKey": "base.ceremonial-torc",
+      "name": "Ceremonial Torc",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.ceremonial-torc",
+      "flavorKey": "flavor.base.ceremonial-torc",
+      "flavor": "A heavy, polished band designed to rest firmly against the throat. It serves as a formal mark of status for those within the high courts.",
+      "tags": [
+        "metal",
+        "heavy",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-neck-a-028",
+      "nameKey": "base.lustrous-gorget",
+      "name": "Lustrous Gorget",
+      "frame": "humanoid",
+      "role": "jewel-major",
+      "class": "torc",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.lustrous-gorget",
+      "flavorKey": "flavor.base.polished-gorget",
+      "flavor": "A rigid, high-standing collar designed to protect the throat while serving as a canvas for ceremonial engravings.",
+      "tags": [
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 2,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "split",
+        "deployMode": "split",
+        "elementPrimary": "high",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:45:59Z",
+      "minorityValues": {
+        "attackTempo": "quick",
+        "deployMode": "PlantAvatar",
+        "rarity": "fused"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "none",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "doom-shroom variant",
+      "barrel-converting fusion mushroom"
+    ],
+    "gameTypeId": 1239,
+    "posture": "Force",
+    "pure": true,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "melee",
+    "reason": "A 1350-toughness vehicle that only crashes once into a plant and then ejects its imp driver is a single-use ramming tool with modest staying power, which reads as a mid-tier threat rather than a sixth-rung scourge.",
+    "side": "plant",
+    "speciesId": "BucketDoom",
+    "targetPreference": "structure",
+    "threatBand": "tyrant",
+    "traits": [
+      "empowered doom-shroom blast dealing 3240 ash damage",
+      "converts its own blast ash into iron barrels",
+      "drops one barrel per zombie killed",
+      "built from a magnetic doom-shroom base grafted onto an iron barrel"
+    ],
+    "variants": [
+      "normal",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 1217,
+  "magnitudes": {
+    "combat.block.shred.omni": 119,
+    "combat.parry.shred.omni": 119,
+    "combat.power.omni": 449,
+    "combat.shield.pen.omni": 462,
+    "resource.max.hp": 1980,
+    "resource.max.hunger": 1650,
+    "resource.max.qi": 3828,
+    "resource.max.spirit": 990,
+    "resource.max.stamina": 3234,
+    "resource.regen.hp": 99,
+    "resource.regen.hunger": 99,
+    "resource.regen.qi": 225,
+    "resource.regen.spirit": 66,
+    "resource.regen.stamina": 166
+  },
+  "pTheta": 330,
+  "rangeCells": 5,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "SpruceShulk",
+  "theta": 9,
+  "traitPool": [
+    "Continuous shredding",
+    "Spruce-leaf fragmentation",
+    "Steel-wood projectiles"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

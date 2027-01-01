@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "kind": "power-trigger-frequency",
+  "_meta": {
+    "owner": "docs/architecture/effect-atom/spec-power-vector.md E9 (power tables); seeded by summoner-convergence ST4.5c",
+    "whatThisIs": "How often each atom trigger fires, in fires per battle-minute — the frequency half of CostFunction.Conditionality. A triggered atom's price is multiplied by chance/1000 x perMinute/60 x icd x targets, so a trigger with no row here prices EVERY atom carrying it at zero.",
+    "whyItIsSeedData": "tunables-ssot.md: a number a balance pass would change is data, never a code constant. Before this file the five rows existed only in PowerTables.Authored(), and RpgStore.GetPowerTables falls back to those defaults ONLY when power_coefficient is empty — so the moment the coefficients seed imported one row, the frequency table came back empty and every triggered atom in the game (items included) priced at zero, silently. Values here are taken VERBATIM from PowerTables.Authored() so seeding them retunes nothing.",
+    "howToRebalance": "Edit perMinute and run the normal seed import (the `power` folder is swept by SeedScanner.AtomFolders). perMinute is a balance number: a faster trigger is worth proportionally more power.",
+    "counts": { "entries": 5 }
+  },
+  "entries": [
+    {
+      "trigger": "OnDamageDealt",
+      "perMinute": 60,
+      "note": "The nominal one-per-second baseline Conditionality normalises against, so an on-hit atom is worth 1.0."
+    },
+    {
+      "trigger": "OnDamageTaken",
+      "perMinute": 40,
+      "note": "Verbatim from PowerTables.Authored()."
+    },
+    {
+      "trigger": "OnSpawn",
+      "perMinute": 4,
+      "note": "Verbatim from PowerTables.Authored()."
+    },
+    {
+      "trigger": "OnDeath",
+      "perMinute": 6,
+      "note": "Verbatim from PowerTables.Authored()."
+    },
+    {
+      "trigger": "OnTimer",
+      "perMinute": 12,
+      "note": "Verbatim from PowerTables.Authored()."
+    }
+  ]
+}

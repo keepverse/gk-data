@@ -1,0 +1,82 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T19:14:32Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Focus",
+    "aptitudeSecondary": "Focus",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "light",
+    "elementSecondary": "ice",
+    "family": [
+      "armoured-vessel",
+      "naval-warship"
+    ],
+    "gameTypeId": 314,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "melee",
+    "reason": "A 12000-toughness, crushing, extreme-speed warship that doubles nearby zombie speed is the apex of the water lane and easily calamity-tier.",
+    "side": "zombie",
+    "speciesId": "Submarine_c2",
+    "targetPreference": "indiscriminate",
+    "threatBand": "cataclysm",
+    "traits": [
+      "crushing-ram",
+      "burst-acceleration",
+      "formation-hastener",
+      "deep-dive"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ],
+    "verdict": "agree"
+  }
+]

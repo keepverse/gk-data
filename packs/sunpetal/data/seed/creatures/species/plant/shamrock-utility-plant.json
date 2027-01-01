@@ -1,0 +1,86 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:06Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Focus",
+    "aptitudeSecondary": "none",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "air",
+    "elementSecondary": "none",
+    "family": [
+      "shamrock utility plant",
+      "basic support plant"
+    ],
+    "gameTypeId": 22,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "sprout",
+    "rarity": "sprout",
+    "reach": "siege",
+    "reason": "It deals no damage at all — its whole effect is clearing fog for 30 seconds and pushing away Balloon Zombies and Zomppelins — which is a minor battlefield nuisance rather than a lasting threat.",
+    "resourceProfile": [
+      "hp",
+      "spirit"
+    ],
+    "side": "plant",
+    "speciesId": "Blover",
+    "targetPreference": "swarm",
+    "threatBand": "nuisance",
+    "traits": [
+      "clears battlefield fog for 30 seconds on spawn",
+      "blows away every Balloon Zombie on screen",
+      "pushes back Zomppelins",
+      "no direct damage output",
+      "shares its fog-clearing effect with all shamrock-type plants"
+    ],
+    "variants": [
+      "normal"
+    ],
+    "verdict": "agree"
+  }
+]

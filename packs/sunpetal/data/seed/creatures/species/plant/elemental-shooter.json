@@ -1,0 +1,89 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:45:59Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Pierce",
+    "aptitudeSecondary": "Onslaught",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "elemental-shooter",
+      "fire-archer"
+    ],
+    "gameTypeId": 5000,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "siege",
+    "reason": "A piercing fire pea into every row each 3-second cycle, plus four screen-wide fire-pepper bursts and six extra peas on both entry and death, is real field-covering pressure consistent with a mid-high raider — though180 damage per cycle alone would not push it toward tyrant.",
+    "resourceProfile": [
+      "hp",
+      "stamina"
+    ],
+    "side": "plant",
+    "speciesId": "FlyingThreePeater_sp",
+    "targetPreference": "indiscriminate",
+    "threatBand": "raider",
+    "traits": [
+      "phoenix-crowned",
+      "flying",
+      "piercing-flame-pea",
+      "burn-status-on-hit",
+      "whole-lawn-coverage",
+      "entry-and-death-pepper-bursts"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "corrupted"
+    ],
+    "verdict": "agree"
+  }
+]

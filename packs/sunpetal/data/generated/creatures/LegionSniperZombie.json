@@ -1,0 +1,39 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Dark",
+  "elementSecondary": "Light",
+  "gameTypeId": 246,
+  "magnitudes": {
+    "resource.max.hp": 6468,
+    "resource.max.hunger": 5390,
+    "resource.max.qi": 12936,
+    "resource.max.spirit": 7546,
+    "resource.max.stamina": 8624,
+    "resource.regen.hp": 23,
+    "resource.regen.hunger": 323,
+    "resource.regen.qi": 970,
+    "resource.regen.spirit": 216,
+    "resource.regen.stamina": 539
+  },
+  "pTheta": 1078,
+  "rangeCells": 5,
+  "rank": "Heirloom",
+  "rarity": "Heirloom",
+  "side": "zombie",
+  "speciesId": "LegionSniperZombie",
+  "theta": 31,
+  "traitPool": [
+    "executioner-mechanic",
+    "immunity-to-crowd-control",
+    "long-range-sniper",
+    "stealth-ambush"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "normal"
+  ]
+}

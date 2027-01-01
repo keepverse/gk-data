@@ -1,0 +1,1129 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-plant-manipulator-b",
+    "partition": "base-types/manipulator/plant/b",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.3",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.plant-leaves-b-001",
+          "item.plant-leaves-b-002",
+          "item.plant-leaves-b-003",
+          "item.plant-leaves-b-004",
+          "item.plant-leaves-b-005",
+          "item.plant-leaves-b-006",
+          "item.plant-leaves-b-008",
+          "item.plant-leaves-b-009",
+          "item.plant-leaves-b-011",
+          "item.plant-leaves-b-012",
+          "item.plant-leaves-b-013",
+          "item.plant-leaves-b-014",
+          "item.plant-leaves-b-015",
+          "item.plant-leaves-b-017",
+          "item.plant-leaves-b-018",
+          "item.plant-leaves-b-019",
+          "item.plant-leaves-b-020",
+          "item.plant-leaves-b-021",
+          "item.plant-leaves-b-023",
+          "item.plant-leaves-b-024",
+          "item.plant-leaves-b-025",
+          "item.plant-leaves-b-026",
+          "item.plant-leaves-b-027"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.plant-leaves-b-013",
+          "item.plant-leaves-b-014",
+          "item.plant-leaves-b-015",
+          "item.plant-leaves-b-016",
+          "item.plant-leaves-b-017",
+          "item.plant-leaves-b-018",
+          "item.plant-leaves-b-019",
+          "item.plant-leaves-b-020",
+          "item.plant-leaves-b-021",
+          "item.plant-leaves-b-022",
+          "item.plant-leaves-b-023",
+          "item.plant-leaves-b-024",
+          "item.plant-leaves-b-025",
+          "item.plant-leaves-b-026",
+          "item.plant-leaves-b-027",
+          "item.plant-leaves-b-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.plant-leaves-b-001",
+      "nameKey": "base.dense-midrib",
+      "name": "Dense Midrib",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.dense-midrib",
+      "flavorKey": "flavor.base.dense-midrib",
+      "flavor": "The vein itself becomes the weapon — weight concentrated where a leaf channels water.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-leaves-b-002",
+      "nameKey": "base.petrified-paddle",
+      "name": "Petrified Paddle",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.petrified-paddle",
+      "flavorKey": "flavor.base.petrified-paddle",
+      "flavor": "Hardened to stone, it remembers being soft and growing in the sun.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-leaves-b-003",
+      "nameKey": "base.obdurate-pad",
+      "name": "Obdurate Pad",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.obdurate-pad",
+      "flavorKey": "flavor.base.obdurate-pad",
+      "flavor": "Resistant, immovable, and shaped to take a blow before it is given.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-leaves-b-004",
+      "nameKey": "base.ancient-cladode",
+      "name": "Ancient Cladode",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.ancient-cladode",
+      "flavorKey": "flavor.base.ancient-cladode",
+      "flavor": "A flattened stem branch that has outlasted three forests — it falls with the weight of ages.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-leaves-b-005",
+      "nameKey": "base.oaken-frond",
+      "name": "Oaken Frond",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.oaken-frond",
+      "flavorKey": "flavor.base.oaken-frond",
+      "flavor": "Oak-hard and deeply veined, it strikes with the grip of old growth.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-leaves-b-006",
+      "nameKey": "base.stony-whorl",
+      "name": "Stony Whorl",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.stony-whorl",
+      "flavorKey": "flavor.base.stony-whorl",
+      "flavor": "Leaves arranged in a circle, each one hardened like stone — together they fall in rings.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-leaves-b-007",
+      "nameKey": "base.marrowed-sucker",
+      "name": "Marrowed Sucker",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.marrowed-sucker",
+      "flavorKey": "flavor.base.marrowed-sucker",
+      "flavor": "A shoot meant to climb and feed becomes a draw itself — soft in name, dense in strike.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-leaves-b-008",
+      "nameKey": "base.immemorial-lamina",
+      "name": "Immemorial Lamina",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.immemorial-lamina",
+      "flavorKey": "flavor.base.immemorial-lamina",
+      "flavor": "The blade of the leaf itself, flattened and hardened by epochs of sun and wind.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-leaves-b-009",
+      "nameKey": "base.unsplit-venation",
+      "name": "Unsplit Venation",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.unsplit-venation",
+      "flavorKey": "flavor.base.unsplit-venation",
+      "flavor": "The vein-map of a leaf becomes a pattern of strikes — each line reinforces the whole.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-leaves-b-010",
+      "nameKey": "base.inert-rachis",
+      "name": "Inert Rachis",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.inert-rachis",
+      "flavorKey": "flavor.base.inert-rachis",
+      "flavor": "The central axis of a compound leaf, rigid and unmoving — it will not bend before it falls.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-leaves-b-011",
+      "nameKey": "base.timeworn-tendril",
+      "name": "Timeworn Tendril",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.timeworn-tendril",
+      "flavorKey": "flavor.base.timeworn-tendril",
+      "flavor": "Meant to climb and curl, it has hardened into a whip of its former self.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-leaves-b-012",
+      "nameKey": "base.sunken-sprig",
+      "name": "Sunken Sprig",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.sunken-sprig",
+      "flavorKey": "flavor.base.sunken-sprig",
+      "flavor": "A small branch sunk into itself with age, dense as heartwood and twice as lethal.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-leaves-b-013",
+      "nameKey": "base.thorned-scion",
+      "name": "Thorned Scion",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.thorned-scion",
+      "flavorKey": "flavor.base.thorned-scion",
+      "flavor": "A jagged, whip-like shoot that lashes out with predatory intent. Its surface is coated in a fine, stinging pubescence.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-005"
+    },
+    {
+      "id": "item.plant-leaves-b-014",
+      "nameKey": "base.serrated-thistle-whip",
+      "name": "Serrated Thistle-Whip",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.serrated-thistle-whip",
+      "flavorKey": "flavor.base.serrated-thistle-whip",
+      "flavor": "A length of flexible, thorn-studded vine designed to lash out and tear through soft tissue. Its jagged edges are perfectly suited for delivering precise, agonizing lacerations.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-007"
+    },
+    {
+      "id": "item.plant-leaves-b-015",
+      "nameKey": "base.jagged-thistle-whip",
+      "name": "Jagged Thistle-Whip",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.jagged-thistle-whip",
+      "flavorKey": "flavor.base.serrated-thistle-whip",
+      "flavor": "A length of flexible, thorn-studded vine designed to lash out and catch an opponent's momentum. Its jagged edges are perfect for tearing through soft tissue.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-009"
+    },
+    {
+      "id": "item.plant-leaves-b-016",
+      "nameKey": "base.lacerating-spine",
+      "name": "Lacerating Spine",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.lacerating-spine",
+      "flavorKey": "flavor.base.lacerating-spine",
+      "flavor": "A serrated, whip-like stem harvested from predatory flora. It lashes out with a rhythmic, predatory grace.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-011"
+    },
+    {
+      "id": "item.plant-leaves-b-017",
+      "nameKey": "base.spiked-scion",
+      "name": "Spiked Scion",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.spiked-scion",
+      "flavorKey": "flavor.base.thorned-scion",
+      "flavor": "A sharpened, whip-like shoot that lashes out with predatory intent. Its surface is coated in microscopic, jagged barbs designed to catch and tear.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-005"
+    },
+    {
+      "id": "item.plant-leaves-b-018",
+      "nameKey": "base.jagged-sprout",
+      "name": "Jagged Sprout",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.jagged-sprout",
+      "flavorKey": "flavor.base.thorned-scion",
+      "flavor": "A jagged, whip-like shoot hardened by concentrated sap. It lashes out with a predatory precision designed to find the gaps in armor.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-007"
+    },
+    {
+      "id": "item.plant-leaves-b-019",
+      "nameKey": "base.spined-thistle-whip",
+      "name": "Spined Thistle-Whip",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.spined-thistle-whip",
+      "flavorKey": "flavor.base.serrated-thistle-whip",
+      "flavor": "A length of flexible, thorn-studded vine designed to lash out and tear through soft tissue. Its jagged edges are perfectly suited for spreading toxins or drawing blood.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-009"
+    },
+    {
+      "id": "item.plant-leaves-b-020",
+      "nameKey": "base.jagged-thistle",
+      "name": "Jagged Thistle",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.jagged-thistle",
+      "flavorKey": "flavor.base.jagged-thistle",
+      "flavor": "A cluster of serrated, needle-like protrusions designed to catch and tear through soft tissue.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-011"
+    },
+    {
+      "id": "item.plant-leaves-b-021",
+      "nameKey": "base.spiral-vine",
+      "name": "Spiral Vine",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.spiral-vine",
+      "flavorKey": "flavor.base.coiled-tendril",
+      "flavor": "A spring-loaded length of fibrous vine designed to lash out and ensnare a target's momentum.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-005"
+    },
+    {
+      "id": "item.plant-leaves-b-022",
+      "nameKey": "base.curled-frond",
+      "name": "Curled Frond",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.curled-frond",
+      "flavorKey": "flavor.base.coiled-tendril",
+      "flavor": "A supple, spring-loaded length of vine designed to lash out and ensnare a target's momentum.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-007"
+    },
+    {
+      "id": "item.plant-leaves-b-023",
+      "nameKey": "base.spiral-leaf",
+      "name": "Spiral Leaf",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.spiral-leaf",
+      "flavorKey": "flavor.base.coiled-tendril",
+      "flavor": "A supple, spring-loaded length of vine designed to lash out and ensnare targets from a distance.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-009"
+    },
+    {
+      "id": "item.plant-leaves-b-024",
+      "nameKey": "base.twisted-shoot",
+      "name": "Twisted Shoot",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.twisted-shoot",
+      "flavorKey": "flavor.base.coiled-tendril",
+      "flavor": "A supple, spring-loaded length of vine designed to lash out and ensnare a target's momentum.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-011"
+    },
+    {
+      "id": "item.plant-leaves-b-025",
+      "nameKey": "base.coiled-tendril-whip",
+      "name": "Coiled Tendril-Whip",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.coiled-tendril-whip",
+      "flavorKey": "flavor.base.coiled-tendril-whip",
+      "flavor": "A length of flexible, spring-loaded vine that lashes out with sudden, predatory precision. It remains coiled tightly until the moment of impact.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-005"
+    },
+    {
+      "id": "item.plant-leaves-b-026",
+      "nameKey": "base.spiral-vine-fragment",
+      "name": "Spiral Fragment",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.spiral-vine-fragment",
+      "flavorKey": "flavor.base.coiled-tendril",
+      "flavor": "A spring-loaded length of fibrous vine designed to lash out and ensnare a target's momentum.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-007"
+    },
+    {
+      "id": "item.plant-leaves-b-027",
+      "nameKey": "base.curled-foliage-scrap",
+      "name": "Curled Foliage",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.curled-foliage-scrap",
+      "flavorKey": "flavor.base.coiled-tendril",
+      "flavor": "A supple, spring-loaded length of vine designed to lash out and ensnare a target's momentum.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-009"
+    },
+    {
+      "id": "item.plant-leaves-b-028",
+      "nameKey": "base.curled-leaf-segment",
+      "name": "Curled Leaf",
+      "frame": "plant",
+      "role": "manipulator",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.curled-leaf-segment",
+      "flavorKey": "flavor.base.coiled-tendril",
+      "flavor": "A spring-loaded length of flexible vine designed to lash out and ensnare a target's momentum.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.plant-leaves-a-011"
+    }
+  ]
+}

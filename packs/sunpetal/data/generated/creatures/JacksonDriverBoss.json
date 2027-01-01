@@ -1,0 +1,44 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Light",
+  "elementSecondary": "Fire",
+  "gameTypeId": 261,
+  "magnitudes": {
+    "combat.defense.omni": 4320,
+    "progression.bonus.defense": 14400,
+    "progression.bonus.maxHp": 11520,
+    "resource.max.hp": 14400,
+    "resource.max.hunger": 14400,
+    "resource.max.qi": 8640,
+    "resource.max.spirit": 4320,
+    "resource.max.stamina": 11520,
+    "resource.regen.hp": 30,
+    "resource.regen.hunger": 432,
+    "resource.regen.qi": 576,
+    "resource.regen.spirit": 288,
+    "resource.regen.stamina": 720
+  },
+  "pTheta": 1440,
+  "rangeCells": 3,
+  "rank": "Almanac",
+  "rarity": "Almanac",
+  "side": "zombie",
+  "speciesId": "JacksonDriverBoss",
+  "theta": 40,
+  "traitPool": [
+    "immortal_loop",
+    "stage_performer",
+    "status_immunity",
+    "summoner"
+  ],
+  "variantCount": 4,
+  "variants": [
+    "ancient",
+    "blessed",
+    "corrupted",
+    "normal"
+  ]
+}

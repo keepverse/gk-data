@@ -1,0 +1,52 @@
+{
+  "schema": "keepverse.ui-pack.v1",
+  "pack": "keepverse",
+  "source": "dynamic-story-studio@studio-snapshot-20261231:srcs/story-teller/data/ui/core-rpg/v1",
+  "license": "AGPL-3.0-only (Story Teller authored UI pack; redistributed in private gk-data)",
+  "files": {
+    "screens/character-sheet.json": {
+      "bytes": 3853,
+      "sha256": "4cbd6a971b567b6fc88f24dee94fadc381f9797fa22daa8570d87e0e7a23b554"
+    },
+    "screens/cultivation-panel.json": {
+      "bytes": 764,
+      "sha256": "77c31bac1a3ccdab01b3d56b2f32f04fc36c2c81ae4bca51575a008f70437429"
+    },
+    "screens/encounter-dialog.json": {
+      "bytes": 514,
+      "sha256": "68e452a4fb7915687bac8e1bff3e7b320290336a17f25edd341273f2e4319618"
+    },
+    "screens/hud-main.json": {
+      "bytes": 1602,
+      "sha256": "d4636e7a42c09433c3956273875b00e77134948847e79c1ae1e8f10e33273a09"
+    },
+    "screens/inventory-panel.json": {
+      "bytes": 1548,
+      "sha256": "5d4d468d407dbddc46de979f8bcb87c13667584c0a764891e25edb4eab5faec4"
+    },
+    "screens/onboarding-starter-pack.json": {
+      "bytes": 2354,
+      "sha256": "adc5e68b11840fffe1ff0c4cf6b364441c13fcc606feba0d00a4bf2066d2d179"
+    },
+    "screens/rpg-shell.json": {
+      "bytes": 370,
+      "sha256": "01ea6466bf0cd99b285d6f6cef1819eb9de43de96839d62b3691ae25a2efd640"
+    },
+    "screens/skills-panel.json": {
+      "bytes": 1365,
+      "sha256": "bac9468b5094a8752dad2d40201e4d1e88863a2a8277e4933f909d15fecfb816"
+    },
+    "screens/story-panel.json": {
+      "bytes": 376,
+      "sha256": "2fd812f44a854da588cb69fed8b337aa7d48d6580c63e4688612e77b712f9a74"
+    },
+    "screens/vn-dialog.json": {
+      "bytes": 621,
+      "sha256": "b5a7f7598607a2a72e8ab4c2bc44576ef0febba2a03c7c897fe010c938cc66f1"
+    },
+    "theme.json": {
+      "bytes": 461,
+      "sha256": "1638589b6d5f85a58fef1e1c980b374f481eaffba375616486d023c6a1b37c97"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "_meta": {
+    "owner": "docs/architecture/empire-wonder-surfaces/spec-wonder-display.md",
+    "note": "v1 (empire-development Task 4D.4): authored Wonder display lexicon (GG-62) — identity, refusal, teaser, placeholder and pending rows. Authored copy, never generated; FE runtime imports this file directly (the element-catalog.v1.json precedent). This file IS the authored source (content/display kind): amend the copy here, never in a component. Names mirror wonder-content 4B.1 rows; scope/rarity spellings are exact wire case (Sector/Empire, Common/Unique).",
+    "sources": [
+      "data/seed/structures/wonder/standing-stones.json",
+      "data/seed/structures/wonder/sunspire-throne.json"
+    ]
+  },
+  "identities": {
+    "standing-stones": {
+      "name": "Standing Stones",
+      "scope": "Sector",
+      "rarity": "Common",
+      "effect": "this ground earns faster each night"
+    },
+    "sunspire-throne": {
+      "name": "Sunspire Throne",
+      "scope": "Empire",
+      "rarity": "Unique",
+      "effect": "every holding earns faster each night"
+    }
+  },
+  "refusals": {
+    "wonder.cap-reached": {
+      "copy": "this land already holds all it can",
+      "next": "raise no further Wonders of this kind, or pick another ground"
+    },
+    "relic.count-mismatch": {
+      "copy": "the foundation was not laid in the asked count of treasure",
+      "next": "re-lay the exact count — the composer re-opens with the recipe intact"
+    },
+    "relic.not-reachable": {
+      "copy": "that treasure isn't here — it travels with another band, or lies in another sector",
+      "next": "move the treasure within reach (legion cargo tab / sector store) first"
+    },
+    "build.cannot-afford-materials": {
+      "copy": "the stores are short of stone and ironwork",
+      "next": "gather stores, or choose a lesser work"
+    }
+  },
+  "nothingTaken": "nothing was taken — stocks and treasure stand as they were",
+  "teasers": {
+    "scope.World": {
+      "reason": "not yet sung into the world"
+    },
+    "scope.Multiverse": {
+      "reason": "not yet sung into the world"
+    },
+    "kind.DefensePower": {
+      "reason": "not yet sung into the world"
+    },
+    "kind.AuraGrant": {
+      "reason": "not yet sung into the world"
+    },
+    "kind.EmpireBuff": {
+      "reason": "not yet sung into the world"
+    }
+  },
+  "placeholder": {
+    "copy": "a work not yet named in the chronicle",
+    "action": "wonder-display.card.expand"
+  },
+  "pending": {
+    "cap": "the count of raised Wonders is not yet read — it arrives with the catalog"
+  }
+}

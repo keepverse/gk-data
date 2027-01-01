@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "turn.new_day_digest",
+      "category": "turn",
+      "version": 1,
+      "priority": 5,
+      "weight": 10,
+      "when": { "eq": ["event.name", "NewTurn"] },
+      "action": "digest",
+      "reason": "rule.turn.new_day_digest",
+      "cooldown": { "ruleMs": 60000 },
+      "hints": {
+        "intent": "new_day_digest",
+        "focusTypes": ["NewTurn", "PlayerStartsTurn"],
+        "tags": ["turn", "day"]
+      }
+    }
+  ]
+}

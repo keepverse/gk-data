@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "comment": "Authored, never generated (PRINCIPLES §6). Which empires a NEW save gets. A later AI empire is a new row; code never assumes the human empire is 'dave' (it asks HumanEmpireOf(save)). The validator checks schema, closed controller membership, exactly one human row and empireId shape — never a row count.",
+  "empires": [
+    { "empireId": "dave", "controller": "human" },
+    { "empireId": "zomboss", "controller": "ai" }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "_meta": {
+    "owner": "docs/architecture/passive-tree-repair/spec-status-anchor.md",
+    "program": "passive-tree-repair (SA-1, 2026-09-15)",
+    "note": "Chance/duration bases for the 20 statusApply member families named in bands.v1.json (frozen, never edited), plus m1 bases for status.power/resist Flat families. Ratios stay the registry's own: chance/magnitude ladder 1.75, duration ladder 1.40. Family-to-status mapping is authored in atom-family-library.md SS3.4 (cited per row group below) — never inferred from family names here. Duration t1: 2000 ms grounds on hand-authored fx-status.json rows (butter 2-4s, freeze 3s, cold/poison 5s) against the registry worked example's illustrative 800 ms; adopted as v1 with P9 squad-harness measurement as the balance check. Chance t1 25 permille stands on the worked example alone (no authored chance precedent exists anywhere) + P9. Sanity vs shipped runtime (data/tuning/status.v1.json): netFactor = 1 + delta/10 is linear (T3.2, no cliff); grant chance rides StatusApplyRequest.GrantChance while the apply contest (sigmoid(delta/100)) modulates separately; cc-lock is governed by the contest, not this file. Downstream payload gaps (ember/jala/kelp need a Unity branch; rally/expose/command/shatter need a ModifyStat consumer — SS3.4's own states) refuse honestly downstream; E43 emits, it does not gate on them.",
+    "shares": "No new share table: E43 share math rides tier-bands channelWeight stems, which the 20 families already carry (they pass the share gate today and refuse only at the curve gate). If spec-numerics.md:210 meant more, P9 names it.",
+    "statusPowerResist": "No status.power/resist base in v1: the Flat families author bare stems ('status.power'), which the bare-stem guard correctly refuses (E29 illegal channel — real vocabulary is status.power.<category>). A base with no emittable channel is an unowned number; when families author concrete channels, the base lands here (anchor owns it — scale determines unit), not in v3.",
+    "rebalance": "Never hand-edit this file. Republish as status-anchor.v{n+1}.json; every prior version stays on disk for revert.",
+    "noteTrigger": "triggerId (2026-09-17): status.apply REQUIRES a trigger (AtomRowValidator: 'status.apply requires a trigger'); without one every generated row was rejected and the whole seed import failed. OnDamageDealt matches the hand-authored precedent these rows follow (data/seed/atoms/fx-status.json: butter/freeze on hit) and is in status.apply's allowed set. It lives here, not in the expander, because which event applies an affliction is content."
+  },
+  "defaults": {
+    "chanceT1Permille": 25,
+    "durationT1Ms": 2000,
+    "triggerId": "OnDamageDealt"
+  },
+  "ratios": {
+    "chanceRatioPermille": 1750,
+    "durationRatioPermille": 1400
+  },
+  "familyStatus": {
+    "atom.buttering": "butter",
+    "atom.freezing": "freeze",
+    "atom.chilling": "cold",
+    "atom.venomous": "poison",
+    "atom.mesmerizing": "hypno",
+    "atom.withering": "wither",
+    "atom.bloodletting": "leech",
+    "atom.blighting": "blight",
+    "atom.rotting": "rot",
+    "atom.sparking": "spark",
+    "atom.marking": "pact_mark",
+    "atom.sporing": "spore",
+    "atom.embering": "ember",
+    "atom.scalding": "jala",
+    "atom.entangling": "kelp",
+    "atom.rallying": "rally",
+    "atom.exposing": "expose",
+    "atom.commanding": "command",
+    "atom.shattering": "shatter",
+    "atom.bonding": "bond"
+  },
+  "statusChannelBase": {
+    "status.power": 30,
+    "status.resist": 30
+  }
+}

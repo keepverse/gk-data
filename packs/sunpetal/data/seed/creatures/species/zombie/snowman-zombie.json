@@ -1,0 +1,90 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:35Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "CaptureOnly",
+      "EventOnly"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "ice",
+    "elementSecondary": "none",
+    "family": [
+      "snowman zombie",
+      "plant-shell hybrid undead"
+    ],
+    "gameTypeId": 132,
+    "posture": "Bastion",
+    "pure": true,
+    "rank": "chimeric",
+    "rarity": "chimeric",
+    "reach": "melee",
+    "reason": "It is completely damage-immune with160,000 toughness, attacks nothing, flees the field within seconds, and its own hypnotised state actively strips its immunity and cuts it to 1% HP — a harmless unkillable mascot, not a top-rung threat.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "BedRockSnowZombie",
+    "targetPreference": "indiscriminate",
+    "threatBand": "calamity",
+    "traits": [
+      "permanently fused Tall-nut shell worn as a head",
+      "completely damage-immune",
+      "160,000 toughness",
+      "wanders the field then flees, or flees instantly on the left half",
+      "hypnotised form trades immunity for10x damage at 1% HP",
+      "drops a surprise gift box, or an Imitater on death"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-high"
+  }
+]

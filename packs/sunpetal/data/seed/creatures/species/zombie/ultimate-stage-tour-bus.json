@@ -1,0 +1,94 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:35Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Focus",
+    "aptitudeSecondary": "Bulwark",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "ice",
+    "family": [
+      "ultimate stage tour bus",
+      "pop-concert crush rig",
+      "dancer-summoning leader vehicle"
+    ],
+    "gameTypeId": 222,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "melee",
+    "reason": "A 48000-toughness crush platform that halves incoming damage and shrugs off knockback, cold, freeze, rooting, heat and garlic-poison — all while flattening plant lines, granting nearby zombies cold and freeze immunity, and summoning eight dancers every ten sways, then splitting into three more on death — is the top rung by any reading.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "UltimateJacksonDriver",
+    "targetPreference": "frontline",
+    "threatBand": "calamity",
+    "traits": [
+      "the king of pop music, a carefully built touring stage on wheels that performs to heat up the crowd",
+      "48000 toughness",
+      "leader and crush traits — it flattens plant lines by driving over them",
+      "immune to knockback, cold, freeze, rooting, overheating, garlic poison and lane changes",
+      "being flat-tired only deals it1% of its toughness as damage, and its alloy stage grants 50% damage reduction",
+      "nearby zombies gain immunity to cold and freeze around it",
+      "every 10 sway actions it summons 4 Dance King commanders and 4 white pole-vaulting Dance Kings",
+      "on death it breaks apart into 2 Dance King ice vehicles and 1 Dance King commander",
+      "until the stage comes apart it ignores every slander and gives plants and zombies its last song and dance"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "shiny",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

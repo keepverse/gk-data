@@ -1,0 +1,174 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 2,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "Vigor",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "light",
+    "elementSecondary": "none",
+    "family": [
+      "sun-nut",
+      "solar fruit plant",
+      "sunlight-converter"
+    ],
+    "gameTypeId": 307,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "sunwoven",
+    "rarity": "sunwoven",
+    "reach": "melee",
+    "reason": "Its 4000 toughness, blanket damage immunity reduced to a flat 50, and full-pool self-heal make it a near-unkillable lane blocker that hard-walls the front row, which supports a high-tier threat band.",
+    "resourceProfile": [
+      "hp",
+      "qi",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "AcientSunNut",
+    "targetPreference": "frontline",
+    "threatBand": "tyrant",
+    "traits": [
+      "harvests sunlight when damaged",
+      "damage-immune (flat 50 mitigation)",
+      "spends stored sunlight to heal and spawn a giant sun nut in the cell ahead",
+      "mystic-mode gated",
+      "enormous4000 toughness"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated",
+      "blessed"
+    ],
+    "verdict": "agree"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "none",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "sun-nut",
+      "rolling-ball plant"
+    ],
+    "gameTypeId": 251,
+    "posture": "Force",
+    "pure": true,
+    "rank": "grafted",
+    "rarity": "grafted",
+    "reach": "long",
+    "reason": "A giant nut bowling ball that rolls the lane crushing every zombie it touches for 600 damage every 0.02 seconds is a severe lane-wrecking threat, consistent with a harbinger-level rung.",
+    "resourceProfile": [
+      "hp"
+    ],
+    "side": "plant",
+    "speciesId": "BigSunNut",
+    "targetPreference": "indiscriminate",
+    "threatBand": "harbinger",
+    "traits": [
+      "giant upgraded form of the sun nut",
+      "rolls forward as a bowling ball",
+      "crushes zombies along its path",
+      "constant contact damage while rolling"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ],
+    "verdict": "agree"
+  }
+]

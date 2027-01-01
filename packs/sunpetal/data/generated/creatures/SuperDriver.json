@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 3000,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Ice",
+  "elementSecondary": null,
+  "gameTypeId": 18,
+  "magnitudes": {
+    "combat.block.shred.omni": 780,
+    "combat.parry.shred.omni": 780,
+    "combat.power.omni": 520,
+    "resource.max.hp": 5568,
+    "resource.max.hunger": 4640,
+    "resource.max.qi": 5568,
+    "resource.max.spirit": 4176,
+    "resource.max.stamina": 13548,
+    "resource.regen.hp": 201,
+    "resource.regen.hunger": 279,
+    "resource.regen.qi": 371,
+    "resource.regen.spirit": 186,
+    "resource.regen.stamina": 601
+  },
+  "pTheta": 928,
+  "rangeCells": 3,
+  "rank": "Grafted",
+  "rarity": "Grafted",
+  "side": "zombie",
+  "speciesId": "SuperDriver",
+  "theta": 27,
+  "traitPool": [
+    "cold_immunity",
+    "crushing_impact",
+    "ice_affinity"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "normal"
+  ]
+}

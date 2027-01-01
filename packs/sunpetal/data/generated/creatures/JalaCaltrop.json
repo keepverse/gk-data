@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Fire",
+  "elementSecondary": "Earth",
+  "gameTypeId": 1062,
+  "magnitudes": {
+    "combat.block.shred.omni": 736,
+    "combat.parry.shred.omni": 736,
+    "combat.power.omni": 490,
+    "resource.max.hp": 3678,
+    "resource.max.hunger": 3065,
+    "resource.max.qi": 3678,
+    "resource.max.spirit": 1839,
+    "resource.max.stamina": 8582,
+    "resource.regen.hp": 184,
+    "resource.regen.hunger": 184,
+    "resource.regen.qi": 245,
+    "resource.regen.spirit": 123,
+    "resource.regen.stamina": 307
+  },
+  "pTheta": 613,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "JalaCaltrop",
+  "theta": 18,
+  "traitPool": [
+    "capsaicin-infused",
+    "low-profile",
+    "thermal-inflicting"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

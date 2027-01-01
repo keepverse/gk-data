@@ -1,0 +1,11 @@
+{
+  "done": {
+    "socket-words-retirement": {
+      "deletedFile": "data/seed/items/socket-words/sockwords.json",
+      "legacyKind": "socket-word",
+      "ruling": "regenerate, do not retain (2026-09-04)",
+      "targetKind": "combination"
+    }
+  },
+  "schemaVersion": 1
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "kind": "set",
+  "_meta": {
+    "batch": "set-thorned-chassis",
+    "partition": "thorned-chassis",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 2,
+      "classes": 2,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-opus-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-sets.md#3.2",
+    "maintenanceNote": "Exemplars are maintained artifacts, not agent output. Their registryVersions track current so the pattern 124 agents copy never demonstrates a stale one."
+  },
+  "entries": [
+    {
+      "id": "set.thorned-chassis-001",
+      "nameKey": "set.riveted-ironstem",
+      "name": "Riveted Ironstem",
+      "themeKey": "theme.thorned-chassis",
+      "members": [
+        {
+          "role": "core-guard",
+          "frame": "plant",
+          "baseType": "item.plant-stem-a-002"
+        },
+        {
+          "role": "head-guard",
+          "frame": "plant",
+          "baseType": "item.plant-crown-a-001"
+        },
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-a-001"
+        },
+        {
+          "role": "armament-secondary",
+          "frame": "plant",
+          "baseType": "item.plant-thorn-a-001"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.retribution",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.vitality",
+              "powerBand": "medium"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.fortitude",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.might",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "signature"
+      ],
+      "notes": "A SET IS ALL REFERENCE AND NO INVENTION. Every member names a CONCRETE base type, not just a role: ssot-sets.md 3.1 says membership is declared, not inferred, and 4 keys item_set_member on (set_id, container_id) with a NOT NULL frame. An earlier version of this exemplar showed members as {\"role\": ...} alone; all five set partitions copied it, and the result was thirty sets whose bonuses no player could ever earn while every reference in them resolved cleanly. A set is frame-neutral (3.7): a theme with frameAffinity \"both\" carries one row per (role, frame), and thresholds count distinct member ROLES, not rows. Member roles must be in the hybrid role core. A unique may never be a member (3.8)."
+    }
+  ]
+}

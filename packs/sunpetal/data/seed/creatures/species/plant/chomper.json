@@ -1,0 +1,262 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:45:59Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Composure",
+    "aptitudeSecondary": "none",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "dark",
+    "elementSecondary": "none",
+    "family": [
+      "chomper",
+      "hypnotist",
+      "devourer"
+    ],
+    "gameTypeId": 1335,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "melee",
+    "reason": "Its instant-kill bite only triggers on hypnotized zombies and it deals no real damage otherwise, converting attackers rather than destroying them, which keeps it a low-tier supporting pest.",
+    "resourceProfile": [
+      "hp",
+      "hunger"
+    ],
+    "side": "plant",
+    "speciesId": "HypnoChomper",
+    "targetPreference": "indiscriminate",
+    "threatBand": "pest",
+    "traits": [
+      "devours hypnotized zombies whole for an instant kill",
+      "40s digestion shortened to 10s on a hypnotised meal",
+      "drops a hypno-shroom seed packet",
+      "hypnotises any attacker that bites it",
+      "reverts to a plain chomper after converting"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "corrupted"
+    ],
+    "verdict": "agree"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 2,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:01:18Z",
+      "minorityValues": {
+        "attackTempo": "flurry",
+        "elementPrimary": "light",
+        "rarity": "sunwoven"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "Onslaught",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "light",
+    "family": [
+      "chomper",
+      "carnivorous-plant"
+    ],
+    "field_notes": "Fusion recipe (巨嘴花 + 灯笼大嘴花) makes 'fused' the mechanical truth, but the display name's 究极 ('ultimate') plus a kit built entirely on weaponized light — lures by lamp light, emits +2 light level in 5x5, digestion speed ×(1+0.3×light level), converting that light into swallow/kill/knockback force — marks this as the apex of the light-chomping line rather than a member of it, which is exactly the superlative bar sunwoven exists for.",
+    "gameTypeId": 951,
+    "posture": "Force",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "melee",
+    "reason": "It instantly swallows every zombie in a 1.5-tile radius — giant zombies included — then pulls the two neighbouring rows into its lane and heals to full, deleting entire waves at once.",
+    "side": "plant",
+    "speciesId": "UltimateBigChomper",
+    "targetPreference": "indiscriminate",
+    "threatBand": "cataclysm",
+    "traits": [
+      "light-lure",
+      "instant-kill-swallow",
+      "light-scaled-digestion",
+      "light-aura",
+      "giant",
+      "lane-shift"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "agree"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:01:52Z",
+      "minorityValues": {
+        "attackTempo": "flurry",
+        "rarity": "fused"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Composure",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "earth",
+    "family": [
+      "chomper",
+      "fruit-titan"
+    ],
+    "gameTypeId": 903,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "chimeric",
+    "rarity": "chimeric",
+    "reach": "long",
+    "reason": "A thirty-six-hundred-point ash shell every thirty-five seconds that detonates into a rain of half-power popcorn blasts and can set off an eighteen-fold nuclear overload — or a field-wide meteor at eighty times shell damage — is siege-grade, tyrant-tier danger.",
+    "side": "plant",
+    "speciesId": "UltimateChomper",
+    "targetPreference": "indiscriminate",
+    "threatBand": "cataclysm",
+    "traits": [
+      "devourer",
+      "frontline",
+      "burster",
+      "unkillable",
+      "tank"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

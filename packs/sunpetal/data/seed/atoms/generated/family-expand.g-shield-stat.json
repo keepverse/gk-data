@@ -1,0 +1,846 @@
+{
+  "schemaVersion": 1,
+  "kind": "atom",
+  "entries": [
+    {
+      "family": "atom.shield-capacity",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Shield Capacity T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-capacity",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 3,
+          "max": 7,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-capacity",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Shield Capacity T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-capacity",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 6,
+          "max": 12,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-capacity",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Shield Capacity T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-capacity",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 11,
+          "max": 21,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-capacity",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Shield Capacity T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-capacity",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 19,
+          "max": 37,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-capacity",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Shield Capacity T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-capacity",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 33,
+          "max": 65,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-pen",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Shield Penetration T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-pen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 12,
+          "max": 24,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-pen",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Shield Penetration T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-pen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 21,
+          "max": 43,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-pen",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Shield Penetration T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-pen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 38,
+          "max": 74,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-pen",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Shield Penetration T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-pen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 66,
+          "max": 130,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-pen",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Shield Penetration T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-pen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 115,
+          "max": 229,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-regen",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Shield Regeneration T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-regen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 2,
+          "max": 4,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-regen",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Shield Regeneration T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-regen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 3,
+          "max": 7,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-regen",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Shield Regeneration T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-regen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 6,
+          "max": 12,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-regen",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Shield Regeneration T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-regen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 11,
+          "max": 21,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-regen",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Shield Regeneration T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-regen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 19,
+          "max": 37,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-toughness",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Shield Toughness T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-toughness",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 12,
+          "max": 24,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-toughness",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Shield Toughness T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-toughness",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 21,
+          "max": 43,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-toughness",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Shield Toughness T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-toughness",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 38,
+          "max": 74,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-toughness",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Shield Toughness T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-toughness",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 66,
+          "max": 130,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shield-toughness",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Shield Toughness T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-toughness",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 115,
+          "max": 229,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-breach",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Shield Breach T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-pen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 13,
+          "max": 27,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-breach",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Shield Breach T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-pen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-breach",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Shield Breach T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-pen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-breach",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Shield Breach T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-pen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-breach",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Shield Breach T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-pen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-cycle",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Shield Cycling T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-regen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 13,
+          "max": 27,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-cycle",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Shield Cycling T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-regen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-cycle",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Shield Cycling T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-regen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-cycle",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Shield Cycling T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-regen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-cycle",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Shield Cycling T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-regen",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-surge",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Shield Surge T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-capacity",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 13,
+          "max": 27,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-surge",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Shield Surge T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-capacity",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-surge",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Shield Surge T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-capacity",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-surge",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Shield Surge T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-capacity",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.shld-surge",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Shield Surge T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-shield-capacity",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-shield-stat.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    }
+  ]
+}

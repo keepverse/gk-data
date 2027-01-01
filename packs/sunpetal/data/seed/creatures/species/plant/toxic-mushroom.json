@@ -1,0 +1,90 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:02:55Z",
+      "minorityValues": {
+        "aptitudePrimary": "Onslaught",
+        "attackTempo": "slow",
+        "rarity": "sunwoven"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Pierce",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "light",
+    "elementSecondary": "air",
+    "family": [
+      "toxic-mushroom",
+      "fume-shroom"
+    ],
+    "gameTypeId": 306,
+    "posture": "Force",
+    "pure": false,
+    "rank": "chimeric",
+    "rarity": "chimeric",
+    "reach": "long",
+    "reason": "This is a sturdy control wall rather than a threat — its per-hit damage is capped at a thousand, and what it really offers is a sixteen-second black hole that drags zombies in, soaks their bullets into shields and rewinds its own health, none of which reaches the top rung of danger.",
+    "side": "plant",
+    "speciesId": "UltimatePoisonFume",
+    "targetPreference": "indiscriminate",
+    "threatBand": "raider",
+    "traits": [
+      "row-wide toxic mist",
+      "infinite-piercing spore cloud",
+      "garlic-stack damage scaling",
+      "low-HP execution at 3% toughness",
+      "escalating attack speed on sustained fire",
+      "vortex-launched piercing projectiles",
+      "mystery-mode exclusive"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-high"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 2,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "elementSecondary": "declared-null",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:34:55Z",
+      "minorityValues": {
+        "attackTempo": "steady",
+        "elementPrimary": "earth"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "none",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "armoured defensive plant",
+      "shell nut protector"
+    ],
+    "gameTypeId": 3,
+    "posture": "Bastion",
+    "pure": true,
+    "rank": "sprout",
+    "rarity": "sprout",
+    "reach": "short",
+    "reason": "It has 4000 toughness and a hard shell but no attack, no damage and no ranged or area effect at all — its only ability is shielding other plants and stopping Exploding Cherry splash below difficulty 5, which is a nuisance-to-marauder level kit, not a rung 7 tyrant.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "WallNut",
+    "targetPreference": "backline",
+    "threatBand": "tyrant",
+    "traits": [
+      "hard outer shell",
+      "very high toughness (4000)",
+      "anti-splash shielding for nearby plants",
+      "nullifies explosive splash below difficulty 5",
+      "retains shielding through fusion"
+    ],
+    "variants": [
+      "normal"
+    ],
+    "verdict": "too-high"
+  }
+]

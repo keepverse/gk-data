@@ -1,0 +1,82 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:04:20Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Vigor",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "duck-floatie zombie",
+      "water-lane walker",
+      "basic lane zombie"
+    ],
+    "gameTypeId": 11,
+    "posture": "Force",
+    "pure": true,
+    "rank": "sprout",
+    "rarity": "sprout",
+    "reach": "melee",
+    "reason": "It is an ordinary 270-toughness zombie whose only trait is being able to travel along water lanes, so nuisance-level danger is right.",
+    "side": "zombie",
+    "speciesId": "ZombieDuck",
+    "targetPreference": "frontline",
+    "threatBand": "nuisance",
+    "traits": [
+      "an ordinary zombie that can travel along water lanes",
+      "270 toughness",
+      "only certain zombies qualify to be a Duck Floatie Zombie — not every zombie can manage it",
+      "some floaties leak air and they cannot handle those; once they slip out of the ring they abandon the thirst for brains forever"
+    ],
+    "variants": [
+      "normal"
+    ],
+    "verdict": "agree"
+  }
+]

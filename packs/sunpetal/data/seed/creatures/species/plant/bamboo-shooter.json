@@ -1,0 +1,87 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:01:13Z",
+      "minorityValues": {
+        "aptitudePrimary": "Composure"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Composure",
+    "aptitudeSecondary": "Retribution",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "ice",
+    "family": [
+      "bamboo-shooter",
+      "shield-plant",
+      "living-barricade"
+    ],
+    "gameTypeId": 980,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "melee",
+    "reason": "An 8000-toughness barricade that zombies cannot be sacrificed through, heals 10% every 1.5 seconds, reflects recorded damage as 1%-toughness ticks every 0.02 seconds, and deals ten times its own health to anything weaker on contact is squarely calamity-tier.",
+    "side": "plant",
+    "speciesId": "UltimateBamboo",
+    "targetPreference": "indiscriminate",
+    "threatBand": "cataclysm",
+    "traits": [
+      "winter-hardened",
+      "damage-retaining thorns",
+      "regenerating carapace",
+      "crush-immune",
+      "counter-contact bruiser"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

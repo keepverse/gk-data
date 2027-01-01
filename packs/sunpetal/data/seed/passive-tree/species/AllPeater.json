@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "AllPeater",
+  "mechanicalFavour": {
+    "aptitude": "Agility",
+    "element": "air",
+    "status": "nerve.unsettled"
+  },
+  "codexSummary": "You will master the art of shifting from wide-reaching barrages to pinpoint strikes, ensuring no enemy escapes your chaotic storm.",
+  "codexAttempts": 1,
+  "speciesUniqueNodeIds": [
+    "skill.allpeater-def-t8-n1",
+    "skill.allpeater-off-t9-n2"
+  ]
+}

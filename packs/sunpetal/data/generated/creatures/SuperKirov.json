@@ -1,0 +1,49 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Air",
+  "elementSecondary": "Fire",
+  "gameTypeId": 205,
+  "magnitudes": {
+    "combat.block.shred.omni": 334,
+    "combat.block.strength.omni": 974,
+    "combat.defense.omni": 585,
+    "combat.parry.shred.omni": 334,
+    "combat.parry.strength.omni": 974,
+    "combat.power.omni": 223,
+    "combat.shield.capacity.omni": 5846,
+    "combat.shield.toughness.omni": 390,
+    "progression.bonus.arm1": 5197,
+    "progression.bonus.defense": 3898,
+    "resource.max.hp": 22457,
+    "resource.max.hunger": 13085,
+    "resource.max.qi": 5568,
+    "resource.max.spirit": 2784,
+    "resource.max.stamina": 12992,
+    "resource.regen.hp": 98,
+    "resource.regen.hunger": 604,
+    "resource.regen.qi": 371,
+    "resource.regen.spirit": 186,
+    "resource.regen.stamina": 724
+  },
+  "pTheta": 928,
+  "rangeCells": 5,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "zombie",
+  "speciesId": "SuperKirov",
+  "theta": 27,
+  "traitPool": [
+    "explosive-descent",
+    "flight",
+    "high-durability",
+    "swarm-summoning"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "normal"
+  ]
+}

@@ -1,0 +1,183 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:06:41Z",
+      "minorityValues": {
+        "attackTempo": "ponderous",
+        "elementPrimary": "earth"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Pierce",
+    "aptitudeSecondary": "Focus",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "air",
+    "elementSecondary": "none",
+    "family": [
+      "chain-lightning support plant",
+      "magic catnip hybrid"
+    ],
+    "gameTypeId": 973,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "short",
+    "reason": "Base 100-per-1.5s chip damage is modest, but each extra squadmate grants the captain +1.5x damage and +3 chain jumps on top of a 5-jump lightning that shreds 3 armor per hit and funnels turret summons, so a built-up group far exceeds nuisance-tier danger.",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "PinkOnion",
+    "targetPreference": "indiscriminate",
+    "threatBand": "pest",
+    "traits": [
+      "subspecies of magic catnip",
+      "chain lightning with up to 5 jumps",
+      "captain/squad system with one captain",
+      "each squadmate adds1.5x damage and +3 chain jumps",
+      "strips 3 armor from struck zombies",
+      "helps magic catnip summon a 20-shot drone turret",
+      "travel-mode entry draw",
+      "convertible between catnip and lightning onion"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "shiny"
+    ],
+    "verdict": "too-low"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 2,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:17:43Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Composure",
+    "aptitudeSecondary": "Onslaught",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "air",
+    "elementSecondary": "none",
+    "family": [
+      "chain-lightning support plant",
+      "magic catnip hybrid"
+    ],
+    "gameTypeId": 1316,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "short",
+    "reason": "Moderate 80-per-3s splash damage plus a status that chains to three to six zombies is a solid mid-tier threat, consistent with a marauder.",
+    "resourceProfile": [
+      "hp",
+      "stamina"
+    ],
+    "side": "plant",
+    "speciesId": "PortalMelon",
+    "targetPreference": "swarm",
+    "threatBand": "marauder",
+    "traits": [
+      "subspecies of magic catnip",
+      "chain lightning with up to 5 jumps",
+      "captain/squad system with one captain",
+      "each squadmate adds 1.5x damage and +3 chain jumps",
+      "strips 3 armor from struck zombies",
+      "helps magic catnip summon a 20-shot drone turret",
+      "travel-mode entry draw",
+      "convertible between catnip and lightning onion"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "shiny"
+    ],
+    "verdict": "agree"
+  }
+]

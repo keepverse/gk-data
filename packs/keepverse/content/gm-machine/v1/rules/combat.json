@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "combat.battle_result",
+      "category": "combat",
+      "version": 1,
+      "priority": 12,
+      "weight": 10,
+      "when": {
+        "in": ["event.name", ["BattleResult", "BattleEnded", "BattleResultsApplied", "BattleResultAccepted"]]
+      },
+      "action": "trigger_story",
+      "reason": "rule.combat.battle_result",
+      "cooldown": { "ruleMs": 30000, "key": "event.payload.battleID", "keyMs": 120000 },
+      "hints": {
+        "intent": "battle_result",
+        "focusTypes": ["BattleStart", "BattleResult", "BattleEnded", "BattleResultsApplied", "BattleResultAccepted"],
+        "tags": ["combat", "milestone"]
+      }
+    },
+    {
+      "id": "combat.battle_start",
+      "category": "combat",
+      "version": 1,
+      "priority": 11,
+      "weight": 5,
+      "when": { "eq": ["event.name", "BattleStart"] },
+      "action": "trigger_story",
+      "reason": "rule.combat.battle_start",
+      "cooldown": { "ruleMs": 60000, "key": "event.payload.battleID", "keyMs": 120000 },
+      "hints": {
+        "intent": "battle_start",
+        "focusTypes": ["BattleStart", "PlayerBlocked"],
+        "tags": ["combat"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "climate": "fire",
+  "dispositionBase": "none",
+  "encounterRef": "none",
+  "eventPool": [
+    "event.trap-creature.allpeater-001",
+    "event.trap-creature.allpeater-002",
+    "event.trap-creature.ashthreepeater-001",
+    "event.trap-creature.ashthreepeater-002",
+    "event.trap-creature.bucketnutzombie-001",
+    "event.trap-creature.bucketzombie-001",
+    "event.trap-creature.cabbagepult-001",
+    "event.trap-creature.cactus-001",
+    "event.trap-creature.cherrypaperzombie-001",
+    "event.trap-creature.dolldiamond-001"
+  ],
+  "flavor": "A narrow corridor where the floor is composed of interlocking brass plates, each glowing with a dull, rhythmic orange light from the depths below.",
+  "hazardBand": "heavy",
+  "kind": "trap",
+  "name": "The Crucible of Embers",
+  "reason": "A pressure-sensitive plate triggers a sudden, concentrated blast of superheated steam and flame from the wall vents.",
+  "roomId": "room.trap-fire-001",
+  "secretEligible": "no",
+  "sightBand": "dim",
+  "tags": []
+}

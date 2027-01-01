@@ -1,0 +1,255 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Ferocity",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "tower-defence plant",
+      "upgradeable explosive turret"
+    ],
+    "gameTypeId": 352,
+    "posture": "Force",
+    "pure": false,
+    "rank": "grafted",
+    "rarity": "grafted",
+    "reach": "short",
+    "reason": "Its unattenuated radius-one cherry blast can be doubled in range and damage or tripled in fire rate for a few hundred sun, turning a 20-damage trickle into a dense area turret well past marauder tier.",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "Tower_cherryShooter",
+    "targetPreference": "indiscriminate",
+    "threatBand": "marauder",
+    "traits": [
+      "a tower-defence variant of the Super Cherry Shooter",
+      "fires explosive cherries for 20 damage every 3 seconds",
+      "can be freely turned to face any direction",
+      "each cherry detonates in a radius-1 blast with no damage falloff",
+      "spends sun on upgrades: 160 sun for +50% damage, then two400-sun branches — one for +50% blast radius and +100% damage, the other for +200% attack speed"
+    ],
+    "variants": [
+      "normal",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Composure",
+    "aptitudeSecondary": "none",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "ice",
+    "elementSecondary": "none",
+    "family": [
+      "tower-defence plant",
+      "upgradeable chilling aura"
+    ],
+    "gameTypeId": 355,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "grafted",
+    "rarity": "grafted",
+    "reach": "short",
+    "reason": "It deals only 20 damage every 3.8 seconds in a small aura around itself and its real contribution is the chilling slow it radiates — modest enough for pest tier.",
+    "resourceProfile": [
+      "hp",
+      "spirit"
+    ],
+    "side": "plant",
+    "speciesId": "Tower_iceGloom",
+    "targetPreference": "indiscriminate",
+    "threatBand": "pest",
+    "traits": [
+      "a tower-defence variant of the Ice-shroom that puffs chilling smoke around itself",
+      "four puffs per attack for 5 damage each every 3.8 seconds",
+      "each puff sprays a radius-1.5 area around itself and applies a one-second cold status",
+      "spends sun on upgrades: 80 sun for +50% attack speed, then two 200-sun branches — one making each puff grant 10 freeze value, the other doubling the cold duration"
+    ],
+    "variants": [
+      "normal",
+      "mutated"
+    ],
+    "verdict": "agree"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Focus",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "light",
+    "elementSecondary": "none",
+    "family": [
+      "tower-defence plant",
+      "upgrading sun economy"
+    ],
+    "gameTypeId": 359,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "grafted",
+    "rarity": "grafted",
+    "reach": "melee",
+    "reason": "It never attacks at all — it only grows and produces sun, so its direct danger to the horde is nil and nuisance is the right read.",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "Tower_sunShroom",
+    "targetPreference": "indiscriminate",
+    "threatBand": "nuisance",
+    "traits": [
+      "a tower-defence Sun-shroom that produces more sun once grown",
+      "produces 5 sun per 25 seconds, rising to 15 after maturing",
+      "takes 120 seconds to grow; low-profile and dense-plantable",
+      "spends sun on upgrades: 10 sun to tighten production to every 16.67 seconds, then two 25-sun branches — one maturing it instantly for an immediate payout, the other doubling each payout to two suns"
+    ],
+    "variants": [
+      "normal",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

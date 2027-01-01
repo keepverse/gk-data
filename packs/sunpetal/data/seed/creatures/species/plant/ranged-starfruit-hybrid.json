@@ -1,0 +1,88 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:06Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "Agility",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "ranged starfruit hybrid",
+      "pumpkin-based artillery",
+      "magnetic system host"
+    ],
+    "gameTypeId": 976,
+    "posture": "Force",
+    "pure": false,
+    "rank": "chimeric",
+    "rarity": "chimeric",
+    "reach": "siege",
+    "reason": "It deals 800 damage per 1.5 seconds with undiminished tile-wide splash, fires an extra shot through its embedded Starfruit Emperor, and zombies can neither target nor crush it — an untouchable deletion engine well above the marauder rung.",
+    "resourceProfile": [
+      "hp"
+    ],
+    "side": "plant",
+    "speciesId": "IFVStar",
+    "targetPreference": "swarm",
+    "threatBand": "marauder",
+    "traits": [
+      "fires five star bullets per volley with undiminished splash",
+      "cannot be targeted by zombies",
+      "passes through instead of blocking",
+      "immune to crushing",
+      "carries an ultimate starfruit emperor inside its magnetic system"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "AbyssSwordStar",
+  "mechanicalFavour": {
+    "aptitude": "Pierce",
+    "element": "air",
+    "status": "nerve.afflicted"
+  },
+  "codexSummary": "You will rain down a storm of relentless, seeking blades that shred through defenses and leave your enemies paralyzed with dread.",
+  "codexAttempts": 1,
+  "speciesUniqueNodeIds": []
+}

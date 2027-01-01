@@ -1,0 +1,89 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:45:59Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Pierce",
+    "aptitudeSecondary": "Ferocity",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "air",
+    "family": [
+      "crossover plant",
+      "sword-immortal artillery"
+    ],
+    "gameTypeId": 249,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "chimeric",
+    "rarity": "chimeric",
+    "reach": "long",
+    "reason": "Roughly 1600 damage every six seconds from a twenty-hit 3x3 sweep plus five swords that pierce infinitely through whole lanes is far above marauder-tier pressure.",
+    "resourceProfile": [
+      "hp",
+      "poise",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "SwordStar",
+    "targetPreference": "indiscriminate",
+    "threatBand": "marauder",
+    "traits": [
+      "a诸神 (Gods) travel-mode crossover plant unlocked by clearing that mode",
+      "Starfruit given a sword-immortal kit — flying swords orbit it as a protective guard",
+      "every 6 seconds it sweeps a 3x3 area for 20 hits of 30 damage",
+      "then fires five swords in five directions, each for 200 damage and each piercing infinitely",
+      "30x20 + 200x5 per 6 seconds"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

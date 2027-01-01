@@ -1,0 +1,43 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Dark",
+  "elementSecondary": null,
+  "gameTypeId": 331,
+  "magnitudes": {
+    "combat.block.shred.omni": 459,
+    "combat.parry.shred.omni": 459,
+    "combat.power.omni": 1734,
+    "combat.shield.pen.omni": 1785,
+    "resource.max.hp": 7650,
+    "resource.max.hunger": 6376,
+    "resource.max.qi": 14790,
+    "resource.max.spirit": 3826,
+    "resource.max.stamina": 12495,
+    "resource.regen.hp": 383,
+    "resource.regen.hunger": 383,
+    "resource.regen.qi": 867,
+    "resource.regen.spirit": 256,
+    "resource.regen.stamina": 637
+  },
+  "pTheta": 1275,
+  "rangeCells": 3,
+  "rank": "Heirloom",
+  "rarity": "Heirloom",
+  "side": "zombie",
+  "speciesId": "EternalZombie_b",
+  "theta": 36,
+  "traitPool": [
+    "Area-of-effect deathburst",
+    "High-mobility",
+    "High-resilience",
+    "Phase-shifting"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "ancient",
+    "cursed"
+  ]
+}

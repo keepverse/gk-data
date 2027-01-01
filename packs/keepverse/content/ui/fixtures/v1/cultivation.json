@@ -1,0 +1,31 @@
+{
+  "zoneId": "grove",
+  "tile": {
+    "presetId": "ordinary",
+    "level": "ordinary",
+    "levelLabelKey": "qi.density.ordinary",
+    "yieldMultiplier": 1,
+    "stock": 84,
+    "capacity": 120,
+    "roundsAvailable": 84,
+    "minutesPerDay": 1440,
+    "minutesPerRound": 60
+  },
+  "tracks": [
+    {
+      "id": "cultivation.qi",
+      "stageId": "cultivation_stage.qi.first_meridian",
+      "stageLabelKey": "cultivation.stage.qi_first_meridian",
+      "labour": 4,
+      "stageLabour": 11.2983,
+      "polishLabour": 0,
+      "banked": {
+        "stat.qi_reservoir": 67.79,
+        "stat.qi_output": 81.35,
+        "stat.qi_refine": 54.23,
+        "stat.qi_flow": 27.12,
+        "stat.qi_renewal": 40.67
+      }
+    }
+  ]
+}

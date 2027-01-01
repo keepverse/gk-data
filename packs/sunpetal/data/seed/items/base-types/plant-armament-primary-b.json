@@ -1,0 +1,1076 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-plant-armament-primary-b",
+    "partition": "base-types/armament-primary/plant/b",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "classes": 2,
+      "tags": 4,
+      "themes": 1,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.3",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.plant-muzzle-b-001",
+          "item.plant-muzzle-b-002",
+          "item.plant-muzzle-b-003",
+          "item.plant-muzzle-b-004",
+          "item.plant-muzzle-b-005",
+          "item.plant-muzzle-b-006",
+          "item.plant-muzzle-b-007",
+          "item.plant-muzzle-b-008",
+          "item.plant-muzzle-b-009",
+          "item.plant-muzzle-b-010",
+          "item.plant-muzzle-b-012",
+          "item.plant-muzzle-b-013",
+          "item.plant-muzzle-b-014",
+          "item.plant-muzzle-b-015",
+          "item.plant-muzzle-b-016",
+          "item.plant-muzzle-b-017",
+          "item.plant-muzzle-b-018",
+          "item.plant-muzzle-b-019",
+          "item.plant-muzzle-b-020",
+          "item.plant-muzzle-b-022",
+          "item.plant-muzzle-b-023",
+          "item.plant-muzzle-b-024",
+          "item.plant-muzzle-b-025",
+          "item.plant-muzzle-b-026",
+          "item.plant-muzzle-b-027",
+          "item.plant-muzzle-b-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.plant-muzzle-b-001",
+      "nameKey": "base.spraying-popper",
+      "name": "Spraying Popper",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.spraying-popper",
+      "flavorKey": "flavor.base.spraying-popper",
+      "flavor": "A bulbous chamber, sealed tight, that ruptures with force. Holds its payload in a steady mist.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-002",
+      "nameKey": "base.jetting-stinger",
+      "name": "Jetting Stinger",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "low"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.jetting-stinger",
+      "flavorKey": "flavor.base.jetting-stinger",
+      "flavor": "A piercing spine hardened to a fine point, engineered to push its discharge far and deep.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-003",
+      "nameKey": "base.hissing-gourd",
+      "name": "Hissing Gourd",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-pen",
+        "powerBand": "low"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.hissing-gourd",
+      "flavorKey": "flavor.base.hissing-gourd",
+      "flavor": "Hollowed from a thick-walled fruit, its mouth carved into a hundred fine teeth that spit and curse.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-004",
+      "nameKey": "base.pressurized-bramble",
+      "name": "Pressurized Bramble",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "low"
+      },
+      "socketMax": 7,
+      "iconKey": "icon.base.pressurized-bramble",
+      "flavorKey": "flavor.base.pressurized-bramble",
+      "flavor": "A thorned tangle bound so tightly it groans. Compressed almost to shattering, it waits to burst.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-005",
+      "nameKey": "base.venting-spitter",
+      "name": "Venting Spitter",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 8,
+      "iconKey": "icon.base.venting-spitter",
+      "flavorKey": "flavor.base.venting-spitter",
+      "flavor": "A creature part, still living, its glands raw and reflexive. Gasps and weeps its payload with each breath.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-006",
+      "nameKey": "base.drenching-cane",
+      "name": "Drenching Cane",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-pen",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.drenching-cane",
+      "flavorKey": "flavor.base.drenching-cane",
+      "flavor": "Hollow where it should be solid, woven from the fibres that carry sap. It floods everything in its path.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-007",
+      "nameKey": "base.swollen-husker",
+      "name": "Swollen Husker",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "seedpod",
+      "band": "b",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.swollen-husker",
+      "flavorKey": "flavor.base.swollen-husker",
+      "flavor": "Heavy enough to arc in a lazy throw, it breaks on impact and scatters its payload wide.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-008",
+      "nameKey": "base.swollen-cane",
+      "name": "Swollen Cane",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "seedpod",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "low"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.swollen-cane",
+      "flavorKey": "flavor.base.swollen-cane",
+      "flavor": "Bulged to twice its natural diameter by pressurised growth. One hit and it splits catastrophically.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-009",
+      "nameKey": "base.laden-bramble",
+      "name": "Laden Bramble",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "seedpod",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-pen",
+        "powerBand": "low"
+      },
+      "socketMax": 7,
+      "iconKey": "icon.base.laden-bramble",
+      "flavorKey": "flavor.base.laden-bramble",
+      "flavor": "A mass of thorns knotted so densely it oozes from every seam. Packed and ready to scatter on release.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-010",
+      "nameKey": "base.bursting-stinger",
+      "name": "Bursting Stinger",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "seedpod",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-pen",
+        "powerBand": "low"
+      },
+      "socketMax": 8,
+      "iconKey": "icon.base.bursting-stinger",
+      "flavorKey": "flavor.base.bursting-stinger",
+      "flavor": "A spine with a seed-pod core, pregnant with payload. Impact is explosive—the only way it empties.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-011",
+      "nameKey": "base.seeded-popper",
+      "name": "Seeded Popper",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "seedpod",
+      "band": "b",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.seeded-popper",
+      "flavorKey": "flavor.base.seeded-popper",
+      "flavor": "A chamber that ripens and firms its contents. When tensioned, it releases them all at once like a sneeze.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-012",
+      "nameKey": "base.ripened-shaft",
+      "name": "Ripened Shaft",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "seedpod",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "trivial"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.ripened-shaft",
+      "flavorKey": "flavor.base.ripened-shaft",
+      "flavor": "Hardened like wood but still living, it grew to carry a mature seed. The maturation itself is the weapon.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-013",
+      "nameKey": "base.pulsing-pod",
+      "name": "Pulsing Pod",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-pen",
+        "powerBand": "low"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.pulsing-pod",
+      "flavorKey": "flavor.base.pulsing-pod",
+      "flavor": "A thick, translucent bulb that rhythmically expands and contracts, building internal pressure before a violent release.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-014",
+      "nameKey": "base.spined-pod-caster",
+      "name": "Spined Pod-Caster",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 7,
+      "iconKey": "icon.base.spined-pod-caster",
+      "flavorKey": "flavor.base.spined-pod-caster",
+      "flavor": "A thick, fibrous husk lined with serrated protrusions designed to launch hardened organic projectiles at high velocity.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-015",
+      "nameKey": "base.thorned-spore-launcher",
+      "name": "Thorned Spore-Launcher",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "medium"
+      },
+      "socketMax": 8,
+      "iconKey": "icon.base-type.thorned-spore-launcher",
+      "flavorKey": "flavor.base.spined-pod-caster",
+      "flavor": "A thick, fibrous husk lined with serrated protrusions designed to launch hardened organic projectiles at high velocity.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-016",
+      "nameKey": "base.fungal-volley-gun",
+      "name": "Fungal Volley-Gun",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.fungal-volley-gun",
+      "flavorKey": "flavor.base.thorned-spore-caster",
+      "flavor": "A bulbous, calcified pod that rhythmically pulses with internal pressure. It releases a fine mist of caustic spores through a jagged, fibrous aperture.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-017",
+      "nameKey": "base.prickly-seed-slinger",
+      "name": "Prickly Seed-Slinger",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-pen",
+        "powerBand": "low"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base-type.prickly-seed-slinger",
+      "flavorKey": "flavor.base.spined-pod-caster",
+      "flavor": "A thick, fibrous husk lined with serrated protrusions designed to launch hardened organic projectiles at high velocity.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-018",
+      "nameKey": "base.fungal-volley-caster",
+      "name": "Fungal Volley-Caster",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "low"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base-type.fungal-volley-caster",
+      "flavorKey": "flavor.base.thorned-spore-caster",
+      "flavor": "A dense, bulbous pod encased in a lattice of hardened briars. It releases concentrated bursts of toxic particulate through a narrow, fibrous aperture.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-019",
+      "nameKey": "base.fungal-spore-driver",
+      "name": "Fungal Spore-Driver",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "medium"
+      },
+      "socketMax": 7,
+      "iconKey": "icon.base-type.fungal-spore-driver",
+      "flavorKey": "flavor.base.thorned-spore-caster",
+      "flavor": "A dense, bulbous pod encased in a lattice of hardened briars. It releases concentrated bursts of toxic particulate through a narrow, fibrous aperture.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-020",
+      "nameKey": "base.spore-launcher",
+      "name": "Spore Launcher",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-pen",
+        "powerBand": "medium"
+      },
+      "socketMax": 8,
+      "iconKey": "icon.base-type.spore-launcher",
+      "flavorKey": "flavor.base.thorned-spore-caster",
+      "flavor": "A dense, bulbous pod encased in a lattice of calcified briars. It releases a fine mist of caustic spores through a narrow, fibrous aperture.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-021",
+      "nameKey": "base.fungal-spore-launcher",
+      "name": "Fungal Spore-Launcher",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.fungal-spore-launcher",
+      "flavorKey": "flavor.base.thorned-spore-caster",
+      "flavor": "A dense, bulbous growth that rhythmically expels clouds of caustic particulate. It requires constant moisture to maintain its internal pressure.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-022",
+      "nameKey": "base.thrumming-spore-lance",
+      "name": "Thrumming Spore-Lance",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.thrumming-spore-lance",
+      "flavorKey": "flavor.base.thrumming-spore-lance",
+      "flavor": "A rigid, elongated seed-pod that vibrates with internal pressure. It channels concentrated botanical energy through its tapered tip.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-023",
+      "nameKey": "base.gnarled-spore-lance",
+      "name": "Gnarled Spore-Lance",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.gnarled-spore-lance",
+      "flavorKey": "flavor.base.gnarled-spore-lance",
+      "flavor": "A hardened, elongated woody stalk tipped with a pressurized bulb of volatile fungal matter. It is designed to be braced against the shoulder for high-velocity discharge.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-024",
+      "nameKey": "base.coiled-tendril-barrel",
+      "name": "Coiled Tendril-Barrel",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-pen",
+        "powerBand": "medium"
+      },
+      "socketMax": 7,
+      "iconKey": "icon.base.coiled-tendril-barrel",
+      "flavorKey": "flavor.base.coiled-tendril-barrel",
+      "flavor": "A thick, muscular vine that constricts around a central firing chamber. It twitches with anticipation before discharging its payload.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-025",
+      "nameKey": "base.thrumming-spore-cask",
+      "name": "Thrumming Spore-Cask",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 8,
+      "iconKey": "icon.base.thrumming-spore-cask",
+      "flavorKey": "flavor.base.thrumming-spore-cask",
+      "flavor": "A heavy, bulbous vessel of hardened cellulose that vibrates with the internal pressure of volatile fungal spores.",
+      "tags": [
+        "organic",
+        "heavy",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-026",
+      "nameKey": "base.resonating-spore-lance",
+      "name": "Resonating Spore-Lance",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-pen",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.resonating-spore-lance",
+      "flavorKey": "flavor.base.thrumming-spore-lance",
+      "flavor": "A long, hollowed stalk of hardened cellulose that vibrates with the pressure of internal gases. It serves as a focused conduit for rapid-fire botanical projectiles.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-027",
+      "nameKey": "base.vibrating-spore-lance",
+      "name": "Vibrating Spore-Lance",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base-type.vibrating-spore-lance",
+      "flavorKey": "flavor.base.thrumming-spore-lance",
+      "flavor": "A long, hollowed stalk that vibrates with the internal pressure of volatile fungal spores. It channels kinetic energy through its tapered tip to launch projectiles with sudden, violent force.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-muzzle-b-028",
+      "nameKey": "base.resonating-spore-cask",
+      "name": "Resonating Spore-Cask",
+      "frame": "plant",
+      "role": "armament-primary",
+      "class": "nozzle",
+      "band": "b",
+      "implicit": {
+        "family": "atom.searing-strike",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base-type.resonating-spore-cask",
+      "flavorKey": "flavor.base.thrumming-spore-cask",
+      "flavor": "A dense, bulbous growth that vibrates with internal pressure, ready to rupture at the slightest trigger.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    }
+  ]
+}

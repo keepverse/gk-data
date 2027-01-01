@@ -1,0 +1,1406 @@
+{
+  "schemaVersion": 1,
+  "kind": "atom",
+  "entries": [
+    {
+      "family": "atom.blighting",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Creeping Blight T1",
+      "params": {
+        "status": "blight",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.blighting",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Creeping Blight T2",
+      "params": {
+        "status": "blight",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.blighting",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Creeping Blight T3",
+      "params": {
+        "status": "blight",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.blighting",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Creeping Blight T4",
+      "params": {
+        "status": "blight",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.blighting",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Creeping Blight T5",
+      "params": {
+        "status": "blight",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.bloodletting",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Bloodletting T1",
+      "params": {
+        "status": "leech",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.bloodletting",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Bloodletting T2",
+      "params": {
+        "status": "leech",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.bloodletting",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Bloodletting T3",
+      "params": {
+        "status": "leech",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.bloodletting",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Bloodletting T4",
+      "params": {
+        "status": "leech",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.bloodletting",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Bloodletting T5",
+      "params": {
+        "status": "leech",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.bonding",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Meld Bond T1",
+      "params": {
+        "status": "bond",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.bonding",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Meld Bond T2",
+      "params": {
+        "status": "bond",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.bonding",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Meld Bond T3",
+      "params": {
+        "status": "bond",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.bonding",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Meld Bond T4",
+      "params": {
+        "status": "bond",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.bonding",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Meld Bond T5",
+      "params": {
+        "status": "bond",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.buttering",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Butter Seal T1",
+      "params": {
+        "status": "butter",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.buttering",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Butter Seal T2",
+      "params": {
+        "status": "butter",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.buttering",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Butter Seal T3",
+      "params": {
+        "status": "butter",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.buttering",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Butter Seal T4",
+      "params": {
+        "status": "butter",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.buttering",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Butter Seal T5",
+      "params": {
+        "status": "butter",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.chilling",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Slowing Cold T1",
+      "params": {
+        "status": "cold",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.chilling",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Slowing Cold T2",
+      "params": {
+        "status": "cold",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.chilling",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Slowing Cold T3",
+      "params": {
+        "status": "cold",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.chilling",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Slowing Cold T4",
+      "params": {
+        "status": "cold",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.chilling",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Slowing Cold T5",
+      "params": {
+        "status": "cold",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.entangling",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Kelp Snare T1",
+      "params": {
+        "status": "kelp",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.entangling",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Kelp Snare T2",
+      "params": {
+        "status": "kelp",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.entangling",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Kelp Snare T3",
+      "params": {
+        "status": "kelp",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.entangling",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Kelp Snare T4",
+      "params": {
+        "status": "kelp",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.entangling",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Kelp Snare T5",
+      "params": {
+        "status": "kelp",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.freezing",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Killing Frost T1",
+      "params": {
+        "status": "freeze",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.freezing",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Killing Frost T2",
+      "params": {
+        "status": "freeze",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.freezing",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Killing Frost T3",
+      "params": {
+        "status": "freeze",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.freezing",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Killing Frost T4",
+      "params": {
+        "status": "freeze",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.freezing",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Killing Frost T5",
+      "params": {
+        "status": "freeze",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.marking",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Pact Mark T1",
+      "params": {
+        "status": "pact_mark",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.marking",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Pact Mark T2",
+      "params": {
+        "status": "pact_mark",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.marking",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Pact Mark T3",
+      "params": {
+        "status": "pact_mark",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.marking",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Pact Mark T4",
+      "params": {
+        "status": "pact_mark",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.marking",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Pact Mark T5",
+      "params": {
+        "status": "pact_mark",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.mesmerizing",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Hypnotic Pollen T1",
+      "params": {
+        "status": "hypno",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.mesmerizing",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Hypnotic Pollen T2",
+      "params": {
+        "status": "hypno",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.mesmerizing",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Hypnotic Pollen T3",
+      "params": {
+        "status": "hypno",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.mesmerizing",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Hypnotic Pollen T4",
+      "params": {
+        "status": "hypno",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.mesmerizing",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Hypnotic Pollen T5",
+      "params": {
+        "status": "hypno",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.rotting",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Soft Rot T1",
+      "params": {
+        "status": "rot",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.rotting",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Soft Rot T2",
+      "params": {
+        "status": "rot",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.rotting",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Soft Rot T3",
+      "params": {
+        "status": "rot",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.rotting",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Soft Rot T4",
+      "params": {
+        "status": "rot",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.rotting",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Soft Rot T5",
+      "params": {
+        "status": "rot",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.sparking",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Loose Spark T1",
+      "params": {
+        "status": "spark",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.sparking",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Loose Spark T2",
+      "params": {
+        "status": "spark",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.sparking",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Loose Spark T3",
+      "params": {
+        "status": "spark",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.sparking",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Loose Spark T4",
+      "params": {
+        "status": "spark",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.sparking",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Loose Spark T5",
+      "params": {
+        "status": "spark",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.sporing",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Spore Infestation T1",
+      "params": {
+        "status": "spore",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.sporing",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Spore Infestation T2",
+      "params": {
+        "status": "spore",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.sporing",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Spore Infestation T3",
+      "params": {
+        "status": "spore",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.sporing",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Spore Infestation T4",
+      "params": {
+        "status": "spore",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.sporing",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Spore Infestation T5",
+      "params": {
+        "status": "spore",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.venomous",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Venom Graft T1",
+      "params": {
+        "status": "poison",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.venomous",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Venom Graft T2",
+      "params": {
+        "status": "poison",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.venomous",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Venom Graft T3",
+      "params": {
+        "status": "poison",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.venomous",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Venom Graft T4",
+      "params": {
+        "status": "poison",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.venomous",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Venom Graft T5",
+      "params": {
+        "status": "poison",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.withering",
+      "tier": 1,
+      "kind": "status.apply",
+      "name": "Wilting Touch T1",
+      "params": {
+        "status": "wither",
+        "duration": 2,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 25,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.withering",
+      "tier": 2,
+      "kind": "status.apply",
+      "name": "Wilting Touch T2",
+      "params": {
+        "status": "wither",
+        "duration": 3,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 44,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.withering",
+      "tier": 3,
+      "kind": "status.apply",
+      "name": "Wilting Touch T3",
+      "params": {
+        "status": "wither",
+        "duration": 4,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 77,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.withering",
+      "tier": 4,
+      "kind": "status.apply",
+      "name": "Wilting Touch T4",
+      "params": {
+        "status": "wither",
+        "duration": 5,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 135,
+        "trigger": "OnDamageDealt"
+      }
+    },
+    {
+      "family": "atom.withering",
+      "tier": 5,
+      "kind": "status.apply",
+      "name": "Wilting Touch T5",
+      "params": {
+        "status": "wither",
+        "duration": 8,
+        "level": 1
+      },
+      "tags": {
+        "generatedFrom": "g-affliction.json",
+        "generator": "E43",
+        "offensive": "1"
+      },
+      "when": {
+        "chance": 236,
+        "trigger": "OnDamageDealt"
+      }
+    }
+  ]
+}

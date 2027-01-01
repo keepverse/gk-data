@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "kind": "set",
+  "_meta": {
+    "batch": "sets-1c",
+    "partition": "sets/sunwoven-almanac",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-sets.md#4.3",
+    "amendments": [
+      {
+        "batch": "repair-set-roles",
+        "note": "member roles re-placed off D30's dropped hybrid roles (ward-array/head-guard/sense) onto the hosts core.v1.json's own hybridDropReason names; member baseTypes re-bound through seedfile.bind_member_base_types. No live model call \u2014 a mechanical repair, no prompt. Ids, nameKeys, names, thresholds, tags, notes and flavours preserved.",
+        "promptVersion": "n/a-mechanical-repair-set-roles",
+        "model": "repair-set-roles",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/item/ssot-sets.md#3.7",
+        "entries": [
+          {
+            "entryId": "set.sunwoven-almanac-001",
+            "relocations": [
+              {
+                "from": "sense",
+                "to": "manipulator"
+              }
+            ]
+          },
+          {
+            "entryId": "set.sunwoven-almanac-002",
+            "relocations": [
+              {
+                "from": "sense",
+                "to": "jewel-major"
+              }
+            ]
+          },
+          {
+            "entryId": "set.sunwoven-almanac-005",
+            "relocations": [
+              {
+                "from": "sense",
+                "to": "manipulator"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "set.sunwoven-almanac-001",
+      "nameKey": "set.ancestral-bine",
+      "name": "Ancestral Bine",
+      "themeKey": "theme.sunwoven-almanac",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "core-guard",
+          "frame": "plant",
+          "baseType": "item.plant-stem-b-009"
+        },
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-b-018"
+        },
+        {
+          "role": "girdle",
+          "frame": "plant",
+          "baseType": "item.plant-soil-a-001"
+        },
+        {
+          "role": "jewel-major",
+          "frame": "plant",
+          "baseType": "item.plant-pollen-a-003"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.cleansing",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.vitality",
+              "powerBand": "medium"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.fortitude",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.mending",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "iconKey": "icon.set.ancestral-bine",
+      "flavorKey": "flavor.set.ancestral-bine",
+      "flavor": "Trained around the same stake for a hundred seasons, the bine no longer needs the stake \u2014 it remembers the shape on its own and curls back into it every spring."
+    },
+    {
+      "id": "set.sunwoven-almanac-002",
+      "nameKey": "set.indexed-lamina",
+      "name": "Indexed Lamina",
+      "themeKey": "theme.sunwoven-almanac",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-a-002"
+        },
+        {
+          "role": "jewel-minor-a",
+          "frame": "plant",
+          "baseType": "item.plant-graft-1-a-002"
+        },
+        {
+          "role": "infusion",
+          "frame": "plant",
+          "baseType": "item.plant-glands-a-006"
+        },
+        {
+          "role": "jewel-major",
+          "frame": "plant",
+          "baseType": "item.plant-pollen-b-004"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.retribution",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.might",
+              "powerBand": "medium"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.ferocity",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.warding",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "iconKey": "icon.set.indexed-lamina",
+      "flavorKey": "flavor.set.indexed-lamina",
+      "flavor": "Every vein on this leaf was traced and numbered before it ever unfurled, so a strike lands exactly where the diagram already said a strike would land."
+    },
+    {
+      "id": "set.sunwoven-almanac-003",
+      "nameKey": "set.lattice-of-the-page",
+      "name": "Lattice of the Page",
+      "themeKey": "theme.sunwoven-almanac",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "mantle",
+          "frame": "plant",
+          "baseType": "item.plant-canopy-a-003"
+        },
+        {
+          "role": "footing",
+          "frame": "plant",
+          "baseType": "item.plant-roots-a-003"
+        },
+        {
+          "role": "girdle",
+          "frame": "plant",
+          "baseType": "item.plant-soil-a-003"
+        },
+        {
+          "role": "retinue",
+          "frame": "plant",
+          "baseType": "item.plant-runner-a-010"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.warded",
+            "powerBand": "low",
+            "params": {
+              "element": "light"
+            }
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.resilience",
+              "powerBand": "medium"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.fortitude",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.vitality",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "signature"
+      ],
+      "iconKey": "icon.set.lattice-of-the-page",
+      "flavorKey": "flavor.set.lattice-of-the-page",
+      "flavor": "Grown to hold up pages too heavy to stand on their own, the lattice does not care what is written on them \u2014 only that the binding never sags."
+    },
+    {
+      "id": "set.sunwoven-almanac-004",
+      "nameKey": "set.root-of-the-solstice",
+      "name": "Root of the Solstice",
+      "themeKey": "theme.sunwoven-almanac",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "footing",
+          "frame": "plant",
+          "baseType": "item.plant-roots-a-005"
+        },
+        {
+          "role": "core-guard",
+          "frame": "plant",
+          "baseType": "item.plant-stem-a-001"
+        },
+        {
+          "role": "jewel-major",
+          "frame": "plant",
+          "baseType": "item.plant-pollen-a-008"
+        },
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-a-004"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.regeneration",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.vitality",
+              "powerBand": "medium"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.mending",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.fortitude",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "iconKey": "icon.set.root-of-the-solstice",
+      "flavorKey": "flavor.set.root-of-the-solstice",
+      "flavor": "It only pushes deeper on the one day the almanac names, and every other day it is content to hold exactly the ground it already has."
+    },
+    {
+      "id": "set.sunwoven-almanac-005",
+      "nameKey": "set.firstedition",
+      "name": "Firstedition",
+      "themeKey": "theme.sunwoven-almanac",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "armament-secondary",
+          "frame": "plant",
+          "baseType": "item.plant-thorn-a-005"
+        },
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-b-018"
+        },
+        {
+          "role": "jewel-minor-a",
+          "frame": "plant",
+          "baseType": "item.plant-graft-1-a-005"
+        },
+        {
+          "role": "infusion",
+          "frame": "plant",
+          "baseType": "item.plant-glands-a-011"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.midas",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.might",
+              "powerBand": "medium"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.ferocity",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.warding",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "iconKey": "icon.set.firstedition",
+      "flavorKey": "flavor.set.firstedition",
+      "flavor": "Every printing since has fixed a typo the first one never had, and every printing since has also lost the one thing the first one got right by accident."
+    },
+    {
+      "id": "set.sunwoven-almanac-006",
+      "nameKey": "set.copyhand",
+      "name": "Copyhand",
+      "themeKey": "theme.sunwoven-almanac",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "mantle",
+          "frame": "plant",
+          "baseType": "item.plant-canopy-a-006"
+        },
+        {
+          "role": "girdle",
+          "frame": "plant",
+          "baseType": "item.plant-soil-a-006"
+        },
+        {
+          "role": "retinue",
+          "frame": "plant",
+          "baseType": "item.plant-runner-b-004"
+        },
+        {
+          "role": "jewel-major",
+          "frame": "plant",
+          "baseType": "item.plant-pollen-a-010"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.gardener",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.vitality",
+              "powerBand": "medium"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.resilience",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.mending",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "iconKey": "icon.set.copyhand",
+      "flavorKey": "flavor.set.copyhand",
+      "flavor": "It has never once composed a line of its own, only reproduced the last hand's exactly \u2014 and a garden grown from a faithful copy still grows."
+    }
+  ]
+}

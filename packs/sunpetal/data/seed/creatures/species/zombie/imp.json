@@ -1,0 +1,91 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:35Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "CaptureOnly"
+    ],
+    "aptitudePrimary": "Agility",
+    "aptitudeSecondary": "none",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "imp",
+      "leaper",
+      "gargantuar-rider"
+    ],
+    "gameTypeId": 37,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "melee",
+    "reason": "At only 270 toughness with no listed damage output and an explicit airborne weakness to umbrella plants, this infiltrator is a minor nuisance rather than a real threat.",
+    "resourceProfile": [
+      "hp"
+    ],
+    "side": "zombie",
+    "speciesId": "ImpZombie",
+    "targetPreference": "backline",
+    "threatBand": "nuisance",
+    "traits": [
+      "270 toughness",
+      "hides in tight, cramped spaces for safety",
+      "rides a gargantuar's back",
+      "thrown over the player's defences",
+      "airborne imps get knocked away by umbrella ultimates",
+      "small and fast"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "corrupted",
+      "cursed",
+      "shiny"
+    ],
+    "verdict": "agree"
+  }
+]

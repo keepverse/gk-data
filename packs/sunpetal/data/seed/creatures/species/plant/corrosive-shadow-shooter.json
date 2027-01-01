@@ -1,0 +1,89 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 3,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "deterministic-fallback",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "elementSecondary": "declared-null",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:34:03Z",
+      "minorityValues": {
+        "elementPrimary": "fire"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "corrosive shadow shooter",
+      "ultimate hybrid"
+    ],
+    "gameTypeId": 939,
+    "posture": "Force",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "short",
+    "reason": "A 36000-toughness giant that shrugs off hypnosis and knockback, at half health purges five debuffs to heal and become permanently immune to all of them plus immobilization, becomes fully invulnerable while its row-spanning clones live, then absorbs them to double its stats and slam every plant on the field for 20% attack per clone — that is a lawn-ending threat.",
+    "resourceProfile": [
+      "hp",
+      "stamina"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateGatlingBlover",
+    "targetPreference": "swarm",
+    "threatBand": "warden",
+    "traits": [
+      "究极 tier conversion hybrid of streetlight flower and garlic (路灯花←→大蒜)",
+      "fires field-wide tracking shadow-erosion bullets that pierce infinitely",
+      "bullets keep moving in straight lines after contact, ticking damage every 0.02s and adding 1 garlic value each tick",
+      "black holes cannot swallow them — they orbit the gravity well and detonate for toxic stacking worth 30 garlic value"
+    ],
+    "variants": [
+      "normal",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

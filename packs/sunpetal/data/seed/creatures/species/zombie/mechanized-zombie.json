@@ -1,0 +1,87 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:50:44Z",
+      "minorityValues": {
+        "rarity": "sprout"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Bulwark",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "mechanized zombie",
+      "siege engine",
+      "trident artillery"
+    ],
+    "gameTypeId": 333,
+    "posture": "Force",
+    "pure": false,
+    "rank": "grafted",
+    "rarity": "grafted",
+    "reach": "long",
+    "reason": "A 6000-toughness vehicle whose tridents can never be aimed — every volley lands in the same fixed5-7 tile band and its damage is wasted off-target, so volley count alone does not make it a rung-7 tyrant.",
+    "side": "zombie",
+    "speciesId": "Drownpult_a",
+    "targetPreference": "indiscriminate",
+    "threatBand": "tyrant",
+    "traits": [
+      "crush",
+      "quad trident salvo",
+      "reloadable second volley",
+      "fixed forward impact zone",
+      "advance after firing",
+      "heavy armor"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ],
+    "verdict": "too-high"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Air",
+  "elementSecondary": "Earth",
+  "gameTypeId": 327,
+  "magnitudes": {
+    "combat.block.shred.omni": 1294,
+    "combat.parry.shred.omni": 1294,
+    "combat.power.omni": 862,
+    "resource.max.hp": 6468,
+    "resource.max.hunger": 5390,
+    "resource.max.qi": 6468,
+    "resource.max.spirit": 3234,
+    "resource.max.stamina": 15092,
+    "resource.regen.hp": 323,
+    "resource.regen.hunger": 323,
+    "resource.regen.qi": 431,
+    "resource.regen.spirit": 216,
+    "resource.regen.stamina": 539
+  },
+  "pTheta": 1078,
+  "rangeCells": 5,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "zombie",
+  "speciesId": "Kirov_a",
+  "theta": 31,
+  "traitPool": [
+    "aerial-mobility",
+    "bombardment",
+    "high-durability"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "normal"
+  ]
+}

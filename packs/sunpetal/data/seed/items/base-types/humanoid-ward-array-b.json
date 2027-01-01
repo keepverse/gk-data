@@ -1,0 +1,1116 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-humanoid-shoulders-b",
+    "partition": "base-types/ward-array/humanoid/b",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "classes": 2,
+      "tags": 4,
+      "themes": 1,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.2",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.humanoid-shoulders-b-001",
+          "item.humanoid-shoulders-b-002",
+          "item.humanoid-shoulders-b-003",
+          "item.humanoid-shoulders-b-004",
+          "item.humanoid-shoulders-b-005",
+          "item.humanoid-shoulders-b-006",
+          "item.humanoid-shoulders-b-007",
+          "item.humanoid-shoulders-b-008",
+          "item.humanoid-shoulders-b-010",
+          "item.humanoid-shoulders-b-011",
+          "item.humanoid-shoulders-b-012",
+          "item.humanoid-shoulders-b-013",
+          "item.humanoid-shoulders-b-014",
+          "item.humanoid-shoulders-b-015",
+          "item.humanoid-shoulders-b-016",
+          "item.humanoid-shoulders-b-017",
+          "item.humanoid-shoulders-b-018",
+          "item.humanoid-shoulders-b-019",
+          "item.humanoid-shoulders-b-020",
+          "item.humanoid-shoulders-b-022",
+          "item.humanoid-shoulders-b-023",
+          "item.humanoid-shoulders-b-024",
+          "item.humanoid-shoulders-b-025",
+          "item.humanoid-shoulders-b-026",
+          "item.humanoid-shoulders-b-027",
+          "item.humanoid-shoulders-b-028"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.humanoid-shoulders-b-001",
+          "item.humanoid-shoulders-b-002",
+          "item.humanoid-shoulders-b-003",
+          "item.humanoid-shoulders-b-004",
+          "item.humanoid-shoulders-b-005",
+          "item.humanoid-shoulders-b-006",
+          "item.humanoid-shoulders-b-021",
+          "item.humanoid-shoulders-b-023",
+          "item.humanoid-shoulders-b-024",
+          "item.humanoid-shoulders-b-026",
+          "item.humanoid-shoulders-b-027",
+          "item.humanoid-shoulders-b-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.humanoid-shoulders-b-001",
+      "nameKey": "base.corrugated-fender",
+      "name": "Corrugated Fender",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.corrugated-fender",
+      "flavorKey": "flavor.base.corrugated-fender",
+      "flavor": "Ridged metal from a roadway. The waves catch and redirect what hits them.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-shoulders-a-013"
+    },
+    {
+      "id": "item.humanoid-shoulders-b-002",
+      "nameKey": "base.jointed-bumper",
+      "name": "Jointed Bumper",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-regen",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.jointed-bumper",
+      "flavorKey": "flavor.base.jointed-bumper",
+      "flavor": "Once it absorbed impact by design. It absorbs it still, though now you wear it.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical",
+        "utility",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-shoulders-a-014"
+    },
+    {
+      "id": "item.humanoid-shoulders-b-003",
+      "nameKey": "base.splinted-batten",
+      "name": "Splinted Batten",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "trivial"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.splinted-batten",
+      "flavorKey": "flavor.base.splinted-batten",
+      "flavor": "A roof strut broken into shafts and bound tight. The binding is what holds.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "mechanical",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-shoulders-a-015"
+    },
+    {
+      "id": "item.humanoid-shoulders-b-004",
+      "nameKey": "base.overlapping-shell",
+      "name": "Overlapping Shell",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-regen",
+        "powerBand": "low"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.overlapping-shell",
+      "flavorKey": "flavor.base.overlapping-shell",
+      "flavor": "Sheets of metal arranged like roof tiles—each one shed, and the next one stops the hit.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-shoulders-a-016"
+    },
+    {
+      "id": "item.humanoid-shoulders-b-005",
+      "nameKey": "base.articulated-yoke",
+      "name": "Articulated Yoke",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.articulated-yoke",
+      "flavorKey": "flavor.base.articulated-yoke",
+      "flavor": "It pivots at the shoulders like it was made for them. It wasn't. That makes it better.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "mechanical",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-shoulders-a-017"
+    },
+    {
+      "id": "item.humanoid-shoulders-b-006",
+      "nameKey": "base.netted-spoiler",
+      "name": "Netted Spoiler",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-regen",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.netted-spoiler",
+      "flavorKey": "flavor.base.netted-spoiler",
+      "flavor": "A curved blade mounted on a chassis. Meant to slice air. Now it slices hits.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-shoulders-a-018"
+    },
+    {
+      "id": "item.humanoid-shoulders-b-007",
+      "nameKey": "base.soldered-girder",
+      "name": "Soldered Girder",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.soldered-girder",
+      "flavorKey": "flavor.base.soldered-girder",
+      "flavor": "Welded and sealed. The joints are as strong as the steel. Nothing comes apart.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-008",
+      "nameKey": "base.rigid-strut",
+      "name": "Rigid Strut",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-regen",
+        "powerBand": "low"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.rigid-strut",
+      "flavorKey": "flavor.base.rigid-strut",
+      "flavor": "So stiff it barely moves. Wear it long enough, neither will you.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-009",
+      "nameKey": "base.industrial-rollbar",
+      "name": "Industrial Rollbar",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-regen",
+        "powerBand": "trivial"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.industrial-rollbar",
+      "flavorKey": "flavor.base.industrial-rollbar",
+      "flavor": "Tube welded into a cage shape. It was built to catch a crash. You are the crash now.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-010",
+      "nameKey": "base.galvanised-shoulder",
+      "name": "Galvanised Shoulder",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.galvanised-shoulder",
+      "flavorKey": "flavor.base.galvanised-shoulder",
+      "flavor": "Zinc coating catches the light. Rust has never touched it. You wonder how long that lasts.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "mechanical",
+        "utility",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-011",
+      "nameKey": "base.monolithic-screen",
+      "name": "Monolithic Screen",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.monolithic-screen",
+      "flavorKey": "flavor.base.monolithic-screen",
+      "flavor": "A single unbroken pane of metal-mesh. You see through it. Nothing gets through it.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-012",
+      "nameKey": "base.immovable-cowl",
+      "name": "Immovable Cowl",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-regen",
+        "powerBand": "low"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.immovable-cowl",
+      "flavorKey": "flavor.base.immovable-cowl",
+      "flavor": "An engine hood bolted in place. It's done moving. Nothing will make it move again.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-013",
+      "nameKey": "base.iron-studded-spaulder",
+      "name": "Iron-Studded Spaulder",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.iron-studded-spaulder",
+      "flavorKey": "flavor.base.reinforced-pauldron",
+      "flavor": "A heavy, layered plating designed to deflect kinetic impact away from the neck and collarbone.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-014",
+      "nameKey": "base.heavy-plated-spaulder",
+      "name": "Iron Spaulder",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-regen",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.heavy-plated-spaulder",
+      "flavorKey": "flavor.base.reinforced-pauldron",
+      "flavor": "A heavy, layered plate designed to deflect incoming kinetic energy away from the neck and collarbone.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-015",
+      "nameKey": "base.bulwark-shoulder-guard",
+      "name": "Bulwark of Iron",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-capacity",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base-type.bulwark-shoulder-guard",
+      "flavorKey": "flavor.base.reinforced-pauldron",
+      "flavor": "A heavy, layered plating designed to deflect kinetic impact away from the neck and collarbone. It provides a stable foundation for mounting defensive apparatus.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-016",
+      "nameKey": "base.plated-shoulder-guard",
+      "name": "Plated Guard",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-regen",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base-type.plated-shoulder-guard",
+      "flavorKey": "flavor.base.reinforced-pauldron",
+      "flavor": "A heavy, layered plating designed to deflect kinetic impact away from the neck and collarbone. It serves as a stable mounting point for defensive energy emitters.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-017",
+      "nameKey": "base.heavy-mantle",
+      "name": "Heavy Mantle",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-capacity",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.heavy-mantle",
+      "flavorKey": "flavor.base.reinforced-pauldron",
+      "flavor": "A heavy, layered plating designed to deflect kinetic impact away from the neck and collarbone.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-018",
+      "nameKey": "base.bulwark-mantle",
+      "name": "Bulwark Mantle",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.bulwark-mantle",
+      "flavorKey": "flavor.base.reinforced-pauldron",
+      "flavor": "A heavy, layered plating designed to deflect kinetic impact away from the neck and collarbone. Its wide surface area provides a stable mounting point for defensive energy emitters.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-019",
+      "nameKey": "base.heavy-shoulder-guard",
+      "name": "Heavy Shoulder",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base-type.heavy-shoulder-guard",
+      "flavorKey": "flavor.base.reinforced-pauldron",
+      "flavor": "A heavy, layered plate designed to deflect kinetic impact away from the neck and collarbone.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-020",
+      "nameKey": "base.bulwark-pauldron",
+      "name": "Bulwark Pauldron",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-capacity",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base-type.bulwark-pauldron",
+      "flavorKey": "flavor.base.reinforced-pauldron",
+      "flavor": "A heavy, layered plating designed to deflect kinetic impact away from the neck and collarbone. It provides a stable mounting point for defensive energy emitters.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-021",
+      "nameKey": "base.padded-mantle",
+      "name": "Padded Mantle",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "cloth",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-capacity",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.padded-mantle",
+      "flavorKey": "flavor.base.padded-mantle",
+      "flavor": "A thick layer of quilted fabric designed to absorb kinetic impact and stabilize the wearer's posture.",
+      "tags": [
+        "light",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-shoulders-a-007"
+    },
+    {
+      "id": "item.humanoid-shoulders-b-022",
+      "nameKey": "base.laminated-mantlet",
+      "name": "Laminated Mantlet",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-regen",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.laminated-mantlet",
+      "flavorKey": "flavor.base.laminated-mantlet",
+      "flavor": "A series of layered plates designed to deflect incoming kinetic energy away from the neck and collarbone.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-023",
+      "nameKey": "base.reinforced-pauldrons",
+      "name": "Reinforced Pauldrons",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "cloth",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-capacity",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base-type.reinforced-pauldrons",
+      "flavorKey": "flavor.base.padded-mantle",
+      "flavor": "A thick layer of quilted fabric designed to absorb kinetic impact and stabilize the wearer's posture.",
+      "tags": [
+        "light",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-shoulders-a-008"
+    },
+    {
+      "id": "item.humanoid-shoulders-b-024",
+      "nameKey": "base.heavy-guard-shoulders",
+      "name": "Iron Guard",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "cloth",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-capacity",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base-type.heavy-guard-shoulders",
+      "flavorKey": "flavor.base.padded-mantle",
+      "flavor": "A thick layer of quilted fabric designed to absorb kinetic impact and stabilize the wearer's posture.",
+      "tags": [
+        "light",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-shoulders-a-009"
+    },
+    {
+      "id": "item.humanoid-shoulders-b-025",
+      "nameKey": "base.reinforced-mantlet",
+      "name": "Reinforced Mantlet",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.reinforced-mantlet",
+      "flavorKey": "flavor.base.laminated-mantlet",
+      "flavor": "A series of layered plates designed to deflect incoming kinetic energy away from the neck and collarbone.",
+      "tags": [
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-shoulders-b-026",
+      "nameKey": "base.heavy-guardlets",
+      "name": "Heavy Guardlets",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "cloth",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-capacity",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.heavy-guardlets",
+      "flavorKey": "flavor.base.padded-mantle",
+      "flavor": "A thick layer of quilted fabric designed to absorb kinetic impact and stabilize the wearer's posture.",
+      "tags": [
+        "light",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-shoulders-a-010"
+    },
+    {
+      "id": "item.humanoid-shoulders-b-027",
+      "nameKey": "base.layered-guard",
+      "name": "Layered Guard",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "cloth",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-capacity",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base-type.layered-guard",
+      "flavorKey": "flavor.base.padded-mantle",
+      "flavor": "A thick layer of quilted fabric designed to absorb kinetic impact and stabilize the wearer's posture.",
+      "tags": [
+        "light",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-shoulders-a-011"
+    },
+    {
+      "id": "item.humanoid-shoulders-b-028",
+      "nameKey": "base.heavy-guarded-shoulders",
+      "name": "Ironclad Shoulder",
+      "frame": "humanoid",
+      "role": "ward-array",
+      "class": "cloth",
+      "band": "b",
+      "implicit": {
+        "family": "atom.shield-capacity",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base-type.heavy-guarded-shoulders",
+      "flavorKey": "flavor.base.padded-mantle",
+      "flavor": "A thick layer of quilted fabric designed to absorb kinetic impact and stabilize the wearer's posture.",
+      "tags": [
+        "light",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.humanoid-shoulders-a-012"
+    }
+  ]
+}

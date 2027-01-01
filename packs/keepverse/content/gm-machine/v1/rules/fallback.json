@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "fallback.quiet_digest",
+      "category": "fallback",
+      "version": 1,
+      "priority": 6,
+      "weight": 1,
+      "when": { "gte": ["context.sinceStoryMs", "context.preset.thresholds.quietMs"] },
+      "action": "digest",
+      "reason": "rule.fallback.quiet_digest",
+      "cooldown": { "ruleMs": 120000 },
+      "hints": {
+        "intent": "quiet_digest",
+        "focusTypes": ["NewTurn", "PlayerStartsTurn", "HeroVisit"],
+        "tags": ["pacing"]
+      }
+    },
+    {
+      "id": "pacing.default_fold",
+      "category": "pacing",
+      "version": 1,
+      "priority": 0,
+      "weight": 100,
+      "when": { "all": [] },
+      "action": "fold",
+      "reason": "rule.pacing.default_fold"
+    }
+  ]
+}

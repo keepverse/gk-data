@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "rows": [
+    {
+      "gridId": "bulwark-ferocity",
+      "shape": "splice",
+      "aptitudes": [
+        "Bulwark",
+        "Ferocity"
+      ],
+      "archetype": null,
+      "blockedReason": "name: 'Bulwark of Ferocity' normalizes to 'bulwark ferocity', the same idea as a name the shipped corpus already uses — choose a different idea, not the same words in another order",
+      "outcome": "escalated",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "bulwark-precision",
+      "shape": "splice",
+      "aptitudes": [
+        "Bulwark",
+        "Precision"
+      ],
+      "archetype": null,
+      "blockedReason": "false",
+      "outcome": "blocked",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "fortitude-pierce",
+      "shape": "splice",
+      "aptitudes": [
+        "Fortitude",
+        "Pierce"
+      ],
+      "archetype": null,
+      "blockedReason": "name: a fusion that does not decompose into exactly one pair of known pool words — prefer two words with a space between them",
+      "outcome": "escalated",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "fortitude-retribution",
+      "shape": "splice",
+      "aptitudes": [
+        "Fortitude",
+        "Retribution"
+      ],
+      "archetype": null,
+      "blockedReason": "name: 'Bastion of Retribution' normalizes to 'bastion retribution', the same idea as a name the shipped corpus already uses — choose a different idea, not the same words in another order",
+      "outcome": "escalated",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "pierce-bulwark",
+      "shape": "splice",
+      "aptitudes": [
+        "Pierce",
+        "Bulwark"
+      ],
+      "archetype": null,
+      "blockedReason": "REJECTED: Name 'Bulwark Breach' was previously rejected for normalizing to 'breach bulwark'.",
+      "outcome": "blocked",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "pierce-precision",
+      "shape": "splice",
+      "aptitudes": [
+        "Pierce",
+        "Precision"
+      ],
+      "archetype": null,
+      "blockedReason": "blocked: The prompt requires a mechanism that bridges 'Pierce' (Armor/Shield negation) and 'Precision' (Dodge/Accuracy negation). While 'shld-breach' and 'prec-focus' are available in the grantable list, the required ingredient families to construct this specific fusion (Pierce/Precision) are not provided in the truncated 'Ingredient families' list, making a valid, non-hallucinated selection impossible under the strict 'must come from the brief's own closed lists' constraint.",
+      "outcome": "blocked",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "vigor-agility",
+      "shape": "splice",
+      "aptitudes": [
+        "Vigor",
+        "Agility"
+      ],
+      "archetype": null,
+      "blockedReason": "name: a fusion that does not decompose into exactly one pair of known pool words — prefer two words with a space between them",
+      "outcome": "escalated",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "vigor-ferocity",
+      "shape": "splice",
+      "aptitudes": [
+        "Vigor",
+        "Ferocity"
+      ],
+      "archetype": null,
+      "blockedReason": "name: a fusion that does not decompose into exactly one pair of known pool words — prefer two words with a space between them",
+      "outcome": "escalated",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "vigor-onslaught",
+      "shape": "splice",
+      "aptitudes": [
+        "Vigor",
+        "Onslaught"
+      ],
+      "archetype": null,
+      "blockedReason": "name: 'Bulwark of the Onslaught' normalizes to 'bulwark onslaught', the same idea as a name the shipped corpus already uses — choose a different idea, not the same words in another order",
+      "outcome": "escalated",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "vigor-pierce",
+      "shape": "splice",
+      "aptitudes": [
+        "Vigor",
+        "Pierce"
+      ],
+      "archetype": null,
+      "blockedReason": "name: a fusion that does not decompose into exactly one pair of known pool words — prefer two words with a space between them",
+      "outcome": "escalated",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "agility-defense",
+      "shape": "strain",
+      "aptitudes": [
+        "Agility"
+      ],
+      "archetype": "defense",
+      "blockedReason": "The brief requires a 'defense' archetype (mitigation, sustain, or balanced commitment) for 'Agility' (dodge), but the provided ingredient list lacks the necessary 'evasion' or 'evd' families required to grant the 'evd-shift' or 'evasion' atom families without violating the 'no volume discount' rule.",
+      "outcome": "blocked",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "agility-offense",
+      "shape": "strain",
+      "aptitudes": [
+        "Agility"
+      ],
+      "archetype": "offense",
+      "blockedReason": "name: a fusion that does not decompose into exactly one pair of known pool words — prefer two words with a space between them",
+      "outcome": "escalated",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "composure-balance",
+      "shape": "strain",
+      "aptitudes": [
+        "Composure"
+      ],
+      "archetype": "balance",
+      "blockedReason": "The provided ingredient list is incomplete (truncated with '...and 58 more'), preventing a valid selection from the closed list to satisfy the 'balance' archetype requirement.",
+      "outcome": "blocked",
+      "survivedReruns": [
+        "round2",
+        "round3",
+        "r11-helm"
+      ]
+    },
+    {
+      "gridId": "ferocity-balance",
+      "shape": "strain",
+      "aptitudes": [
+        "Ferocity"
+      ],
+      "archetype": "balance",
+      "blockedReason": "name: 'Bastion of Ferocity' normalizes to 'bastion ferocity', the same idea as a name the shipped corpus already uses — choose a different idea, not the same words in another order",
+      "outcome": "escalated",
+      "survivedReruns": [
+        "r11-helm"
+      ]
+    },
+    {
+      "gridId": "ferocity-defense",
+      "shape": "strain",
+      "aptitudes": [
+        "Ferocity"
+      ],
+      "archetype": "defense",
+      "blockedReason": "The brief requires expressing 'Ferocity' (crit-denial) through a 'defense' archetype (mitigation/sustain) without granting offense. In the provided lists, 'atom.ferocity' is an ingredient family, but the grantable list only contains 'atom.ferocity' as a single atom family. Since 'Ferocity' is defined as a specific mechanic (crit-denial) and the prompt forbids simply granting more of the stat/atom the ingredients already carry, a combination of 'atom.ferocity' gems cannot grant 'atom.ferocity' without being a 'volume discount'. No other defensive atom families in the provided lists (e.g., bulwark, carapace, fortitude) are defined as providing crit-denial/Ferocity mechanics.",
+      "outcome": "blocked",
+      "survivedReruns": [
+        "round2",
+        "round3",
+        "r11-helm"
+      ]
+    },
+    {
+      "gridId": "might-balance",
+      "shape": "strain",
+      "aptitudes": [
+        "Might"
+      ],
+      "archetype": "balance",
+      "blockedReason": "blocked",
+      "outcome": "blocked",
+      "survivedReruns": [
+        "round2",
+        "round3",
+        "r11-helm"
+      ]
+    },
+    {
+      "gridId": "might-defense",
+      "shape": "strain",
+      "aptitudes": [
+        "Might"
+      ],
+      "archetype": "defense",
+      "blockedReason": "The brief requires a 'Might' archetype expressed through 'defense' (mitigation, sustain, or balanced commitment) without granting offense. While 'Might' is defined as power, the instruction to avoid 'offense' entirely and focus on 'defense' makes the 'Might' aptitude's core definition (universal offence) fundamentally incompatible with the required 'defense' archetype for a single combination without violating the 'Avoid entirely: offense' constraint.",
+      "outcome": "blocked",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "precision-defense",
+      "shape": "strain",
+      "aptitudes": [
+        "Precision"
+      ],
+      "archetype": "defense",
+      "blockedReason": "The prompt requires expressing 'Precision' (accuracy/breaking dodge) through a 'defense' archetype (mitigation/sustain) without granting offense. However, the provided list of ingredient families does not contain a 'precision' or 'accuracy' related gem family that can be used to trigger a 'defense' mechanism (like a ward or shield proc) without violating the 'no offense' rule or the 'no volume discount' rule. The available ingredients are primarily material-based (arm-plate, arm-welding) or status-based (blighting, chilling), which do not facilitate the specific 'Precision' mechanic requested within the constraints of the provided atom lists.",
+      "outcome": "blocked",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "retribution-balance",
+      "shape": "strain",
+      "aptitudes": [
+        "Retribution"
+      ],
+      "archetype": "balance",
+      "blockedReason": "N/A",
+      "outcome": "blocked",
+      "survivedReruns": []
+    },
+    {
+      "gridId": "retribution-defense",
+      "shape": "strain",
+      "aptitudes": [
+        "Retribution"
+      ],
+      "archetype": "defense",
+      "blockedReason": "The brief requires the combination to express 'Retribution' (reflect) through a 'defense' archetype (mitigation, sustain, or balanced commitment) without granting offense. However, the provided list of grantable atom families contains no 'reflect' or 'reactive' mechanism; all defensive options (e.g., atom.arm-hardening, atom.bulwark, atom.resilience, atom.shield-regen) are passive or additive to existing stats, which the brief explicitly forbids by stating a combination must grant a 'new behaviour' rather than 'simply more of the stat its own ingredients already carry'.",
+      "outcome": "blocked",
+      "survivedReruns": []
+    }
+  ]
+}

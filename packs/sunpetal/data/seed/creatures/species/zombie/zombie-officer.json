@@ -1,0 +1,88 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:41Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "CaptureOnly"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "zombie-officer",
+      "military elite"
+    ],
+    "gameTypeId": 305,
+    "posture": "Bastion",
+    "pure": true,
+    "rank": "grafted",
+    "rarity": "grafted",
+    "reach": "melee",
+    "reason": "At 200 bite damage with no offensive gimmick beyond tripling plant damage taken, this level-3 second-in-command is a tanky, regenerating bruiser rather than the top-end calamity its48000 toughness pool might suggest.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "BlackFootball_c",
+    "targetPreference": "frontline",
+    "threatBand": "calamity",
+    "traits": [
+      "level-3 upgraded zombie",
+      "second-in-command to the Black Olive General",
+      "48000 toughness with5% regeneration every 3 seconds",
+      "immune to knockback, cold, freeze and butter",
+      "bite locks plant healing and triples damage taken",
+      "personified as a loyal military adjutant"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ],
+    "verdict": "too-high"
+  }
+]

@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "kind": "unique",
+  "_meta": {
+    "batch": "uniques-1c",
+    "partition": "uniques/verdant-graft/50",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-uniques.md#3.7"
+  },
+  "entries": [
+    {
+      "id": "unique.verdant-graft-50-001",
+      "nameKey": "unique.crossbred-thresher",
+      "name": "Crossbred Thresher",
+      "frame": "plant",
+      "baseType": "item.plant-muzzle-b-001",
+      "rarity": "fused",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.might",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.gardener",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.tempo-yield",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One raw-stat line (Might). The seedling it sows when it breaks and the produce-interval roll are both capabilities, not stat lines, so the raw-stat share stays well under the fused-rung baseline."
+      },
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "notes": "A muzzle that keeps working after it is spent: atom.gardener's OnDeath trigger plants one last seedling where the graft finally gave out. Role-legal for armament-primary, but a spawn rider is not a shape the rolled pool draws often on this slot, which is the whole point of hand-placing it.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.verdant-graft-50-002",
+      "nameKey": "unique.keg-of-symbiosis",
+      "name": "Keg of Symbiosis",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-torso-b-001",
+      "rarity": "chimeric",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.econ-endure",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.regeneration",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One raw-stat line (Vitality). The sun banked per hit taken is an economy capability, not a stat line, so the raw-stat share stays under the ceiling."
+      },
+      "tags": [
+        "heavy",
+        "metal",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "notes": "A scavenged keg strapped to the chest, rigged to hold grafted sap rather than anything a quartermaster issued. atom.econ-endure's role list is girdle / jewel-major / jewel-minor only \u2014 illegal for core-guard's rolled pool. Deliberately item.humanoid-torso-b-001 rather than any item.plant-stem base type: the plant-stem-a role/frame is already pinned by a set member elsewhere in the corpus (ssot-sets.md \u00a73.8, a unique may never double up with a set on the same base-type identity).",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.verdant-graft-50-003",
+      "nameKey": "unique.twinyoke",
+      "name": "Twinyoke",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-shoulders-b-001",
+      "rarity": "fused",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.warded",
+          "powerBand": "medium",
+          "params": {
+            "element": "earth"
+          }
+        },
+        {
+          "family": "atom.retribution",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.shield-capacity",
+        "variance": "normal",
+        "params": {
+          "element": "earth"
+        }
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One raw-stat line (the earth ward). Reflecting damage back at an attacker is a capability, not a stat line, so the raw-stat share stays under the ceiling."
+      },
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "signature"
+      ],
+      "notes": "A plant graft implanted on a humanoid shoulder, not armour bolted onto it \u2014 origin=rooted on a humanoid frame is deliberate, per verdant-graft's own register. atom.retribution's role list excludes ward-array; a pauldron that hits back is not a shape the rolled pool ever offers this slot.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.verdant-graft-50-004",
+      "nameKey": "unique.stitched-corolla",
+      "name": "Stitched Corolla",
+      "frame": "plant",
+      "baseType": "item.plant-pollen-b-001",
+      "rarity": "chimeric",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.martyrdom",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.mending",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One raw-stat line (Vitality). The ally-heal on death is a capability, not a stat line, so the raw-stat share stays under the ceiling."
+      },
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "signature"
+      ],
+      "notes": "Petals stitched shut around the graft's own dying gift: when this bloom falls, it feeds the squad rather than just the wearer. Both families are role-legal on jewel-major; the unique's value here is the fixed pairing, not a rule break.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.verdant-graft-50-005",
+      "nameKey": "unique.spathe-of-the-ichor",
+      "name": "Spathe of the Ichor",
+      "frame": "plant",
+      "baseType": "item.plant-bract-b-001",
+      "rarity": "fused",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.fortitude",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.mesmerizing",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.venomous",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One raw-stat line (Fortitude). The hypnotic pollen chance is a control capability, not a stat line, and is kept at the family's own recommended low band since a mind-control proc must not compound."
+      },
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "notes": "The bract's ichor is scent, not blood: whatever it touches either follows or festers. atom.mesmerizing and atom.venomous are both role-legal on sense; kept at low band deliberately, per that family's own sizing note.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.verdant-graft-50-006",
+      "nameKey": "unique.hybridrhizome",
+      "name": "Hybridrhizome",
+      "frame": "plant",
+      "baseType": "item.plant-roots-b-001",
+      "rarity": "chimeric",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.fortitude",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.cleansing",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.regeneration",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One raw-stat line (Fortitude). Shedding a harmful status when struck is a utility capability, not a stat line, so the raw-stat share stays under the ceiling."
+      },
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "notes": "A rootstock grown from two natures grafted end to end, shedding whatever the soil tries to leave in it. Both families are role-legal on footing.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.verdant-graft-50-007",
+      "nameKey": "unique.welted-cistern",
+      "name": "Welted Cistern",
+      "frame": "plant",
+      "baseType": "item.plant-glands-b-001",
+      "rarity": "fused",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.econ-graze",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.mending",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One raw-stat line (Vitality). The sun skimmed per hit landed is an economy capability, not a stat line, so the raw-stat share stays under the ceiling."
+      },
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "notes": "Neither Vitality nor atom.econ-graze is on infusion's rolled role list \u2014 a gland sac that banks sun with every strike lands is not a shape the pool would ever hand this slot on its own.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.verdant-graft-50-008",
+      "nameKey": "unique.implanted-scion",
+      "name": "Implanted Scion",
+      "frame": "plant",
+      "baseType": "item.plant-runner-b-001",
+      "rarity": "chimeric",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.might",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.summoner",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.gravemaking",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One raw-stat line (Might). The reinforcement spawned on death is a capability, not a stat line, so the raw-stat share stays under the ceiling."
+      },
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "offensive",
+        "signature"
+      ],
+      "notes": "A cutting implanted into the retinue line: when it falls, something new roots where it fell. Neither Might nor atom.summoner is on retinue's rolled role list, which is exactly what makes a runner that raises its own reinforcement a unique rather than a stronger runner.",
+      "acquisition": "source-locked",
+      "enabled": false
+    }
+  ]
+}

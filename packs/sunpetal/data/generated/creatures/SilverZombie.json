@@ -1,0 +1,42 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 3000,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 41,
+  "magnitudes": {
+    "combat.defense.omni": 990,
+    "progression.bonus.defense": 3300,
+    "progression.bonus.maxHp": 2640,
+    "resource.max.hp": 3300,
+    "resource.max.hunger": 3300,
+    "resource.max.qi": 1980,
+    "resource.max.spirit": 990,
+    "resource.max.stamina": 2640,
+    "resource.regen.hp": 7,
+    "resource.regen.hunger": 99,
+    "resource.regen.qi": 132,
+    "resource.regen.spirit": 66,
+    "resource.regen.stamina": 165
+  },
+  "pTheta": 330,
+  "rangeCells": 1,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "zombie",
+  "speciesId": "SilverZombie",
+  "theta": 9,
+  "traitPool": [
+    "damage-resistant",
+    "immobile",
+    "knockback-immune",
+    "self-destructing",
+    "silver-plated"
+  ],
+  "variantCount": 1,
+  "variants": [
+    "shiny"
+  ]
+}

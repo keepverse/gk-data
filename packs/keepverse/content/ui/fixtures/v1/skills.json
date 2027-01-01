@@ -1,0 +1,49 @@
+{
+  "points": 2,
+  "nodes": [
+    {
+      "id": "skill.rally",
+      "name": "Rally",
+      "tier": 0,
+      "col": 1,
+      "icon": "flag",
+      "cost": 1,
+      "state": "learned",
+      "description": "Nearby allies hold their ground.",
+      "requires": []
+    },
+    {
+      "id": "skill.charge",
+      "name": "Charge",
+      "tier": 1,
+      "col": 0,
+      "icon": "footprints",
+      "cost": 1,
+      "state": "available",
+      "description": "First strike hits harder.",
+      "requires": ["skill.rally"]
+    },
+    {
+      "id": "skill.bulwark",
+      "name": "Bulwark",
+      "tier": 1,
+      "col": 2,
+      "icon": "shield",
+      "cost": 2,
+      "state": "locked",
+      "description": "Stand firm against a charge.",
+      "requires": ["skill.rally"]
+    },
+    {
+      "id": "skill.vanguard",
+      "name": "Vanguard",
+      "tier": 2,
+      "col": 1,
+      "icon": "star",
+      "cost": 2,
+      "state": "locked",
+      "description": "Strike first in every battle.",
+      "requires": ["skill.charge", "skill.bulwark"]
+    }
+  ]
+}

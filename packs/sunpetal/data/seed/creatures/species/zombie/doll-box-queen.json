@@ -1,0 +1,87 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 2,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:02:36Z",
+      "minorityValues": {
+        "aptitudePrimary": "Vigor",
+        "rarity": "fused"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "doll box queen",
+      "jester line leader"
+    ],
+    "gameTypeId": 224,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "long",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "UltimateJackboxZombie",
+    "targetPreference": "swarm",
+    "threatBand": "calamity",
+    "traits": [
+      "48000 toughness; leader and crusher, immune to immobilization and freezing",
+      "every 8 seconds opens her doll box and randomly either fills every tile from the fifth column rightward with self-destructing, damage-immune Jester King zombies, fills them with Jester Bounce Kings, or detonates a doll-box blast in every tile of her own column",
+      "detonates one doll-box explosion on death",
+      "her majesty is unquestionable — one glance sets her servants trembling — yet she loves to share, and her gift box holds bombs besides presents for the children, which she cannot wait to hand out"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ]
+  }
+]

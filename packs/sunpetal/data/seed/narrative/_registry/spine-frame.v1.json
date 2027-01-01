@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "afterLast": "arcs-and-texture",
+  "fragments": [
+    {
+      "fragmentId": "fragment.one",
+      "afterChapter": "chapter.one",
+      "after": "none",
+      "description": "the first row of the machine's history, reachable once chapter one has been reached",
+      "negative": "NOT a number: its place in the history is this `after` chain, never a sort key"
+    },
+    {
+      "fragmentId": "fragment.two",
+      "afterChapter": "chapter.two",
+      "after": "fragment.one",
+      "description": "the second row of the machine's history",
+      "negative": "NOT lore: the words are the fragment storylet's, this row is only its place"
+    },
+    {
+      "fragmentId": "fragment.three",
+      "afterChapter": "chapter.three",
+      "after": "fragment.two",
+      "description": "the third row of the machine's history",
+      "negative": "NOT a chapter: a fragment never advances the spine"
+    },
+    {
+      "fragmentId": "fragment.four",
+      "afterChapter": "chapter.four",
+      "after": "fragment.three",
+      "description": "the fourth row of the machine's history",
+      "negative": "NOT gated on a piece: only `afterChapter` gates it"
+    },
+    {
+      "fragmentId": "fragment.five",
+      "afterChapter": "chapter.five",
+      "after": "fragment.four",
+      "description": "the fifth row of the machine's history",
+      "negative": "NOT ordered by id: the `after` chain is the order"
+    },
+    {
+      "fragmentId": "fragment.six",
+      "afterChapter": "chapter.six",
+      "after": "fragment.five",
+      "description": "the sixth row of the machine's history",
+      "negative": "NOT a reward: a fragment carries its flag and nothing else"
+    },
+    {
+      "fragmentId": "fragment.seven",
+      "afterChapter": "chapter.seven",
+      "after": "fragment.six",
+      "description": "the last row of the machine's history, reachable once chapter seven has been reached",
+      "negative": "NOT the spine's end: after the last chapter the hub keeps offering arcs and texture"
+    }
+  ],
+  "chapters": [
+    {
+      "chapterId": "chapter.one",
+      "pieceId": "piece.one",
+      "after": "none",
+      "description": "the opening chapter slot: the first time-machine piece is recovered here",
+      "negative": "NOT a scene list: its scenes are authored structure, and the model writes their words",
+      "cast": ["lead_summoner", "lead_companion", "lead_antagonist"],
+      "scenes": []
+    },
+    {
+      "chapterId": "chapter.two",
+      "pieceId": "piece.two",
+      "after": "chapter.one",
+      "description": "the second chapter slot, after the first piece",
+      "negative": "NOT a numeric index: the order is this `after` chain",
+      "cast": ["lead_summoner", "lead_companion", "lead_antagonist"],
+      "scenes": []
+    },
+    {
+      "chapterId": "chapter.three",
+      "pieceId": "piece.three",
+      "after": "chapter.two",
+      "description": "the third chapter slot, after the second piece",
+      "negative": "NOT a world id: which world yields this piece is the runtime's spine-progress",
+      "cast": ["lead_summoner", "lead_companion", "lead_antagonist"],
+      "scenes": []
+    },
+    {
+      "chapterId": "chapter.four",
+      "pieceId": "piece.four",
+      "after": "chapter.three",
+      "description": "the fourth chapter slot, after the third piece",
+      "negative": "NOT a speaker list: a cast member may be mentioned without speaking",
+      "cast": ["lead_summoner", "lead_companion", "lead_antagonist"],
+      "scenes": []
+    },
+    {
+      "chapterId": "chapter.five",
+      "pieceId": "piece.five",
+      "after": "chapter.four",
+      "description": "the fifth chapter slot, after the fourth piece",
+      "negative": "NOT a pacing tunable: a scene's beat count is structural and bounded by the player's own cap",
+      "cast": ["lead_summoner", "lead_companion", "lead_antagonist"],
+      "scenes": []
+    },
+    {
+      "chapterId": "chapter.six",
+      "pieceId": "piece.six",
+      "after": "chapter.five",
+      "description": "the sixth chapter slot, after the fifth piece",
+      "negative": "NOT an order of turns: `speakers` says who may speak, not who speaks first",
+      "cast": ["lead_summoner", "lead_companion", "lead_antagonist"],
+      "scenes": []
+    },
+    {
+      "chapterId": "chapter.seven",
+      "pieceId": "piece.seven",
+      "after": "chapter.six",
+      "description": "the closing chapter slot: the last time-machine piece is recovered here",
+      "negative": "NOT a progression ceiling: after it, arcs and texture keep running",
+      "cast": ["lead_summoner", "lead_companion", "lead_antagonist"],
+      "scenes": []
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T18:56:25Z",
+      "minorityValues": {
+        "aptitudePrimary": "Composure",
+        "attackTempo": "slow"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Onslaught",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "dark",
+    "elementSecondary": "ice",
+    "family": [
+      "fungal-summoner",
+      "undead-commander"
+    ],
+    "gameTypeId": 305,
+    "posture": "Force",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "siege",
+    "reason": "It hands you a leader zombie outright, and the best of the three summons either grants ninety percent damage reduction to every plant on the field, heals the whole lawn every three seconds, or converts up to thirty enemies into allied cherry gunners — well past a mid-tier threat.",
+    "side": "plant",
+    "speciesId": "UltimateHypnoDoom",
+    "targetPreference": "indiscriminate",
+    "threatBand": "warden",
+    "traits": [
+      "random-leader-zombie-summon-on-appearance",
+      "charm-converts-enemies-to-allies",
+      "summoned-leaders-are-uncapturable",
+      "field-wide-90pct-damage-reduction-aura",
+      "toughness-scaled-field-regen-pulse",
+      "stationary-explosion-cherry-artillery",
+      "mass-conversion-of-small-zombies-into-cherry-gunners",
+      "mystery-mode-only-availability"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

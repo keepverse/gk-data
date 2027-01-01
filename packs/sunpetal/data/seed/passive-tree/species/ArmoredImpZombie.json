@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ArmoredImpZombie",
+  "mechanicalFavour": {
+    "aptitude": "Vigor",
+    "element": "light",
+    "status": "cold"
+  },
+  "codexSummary": "By nurturing this lineage, you transform your massive protector into a frozen bulwark that grows tougher and more radiant as it endures.",
+  "codexAttempts": 4,
+  "speciesUniqueNodeIds": [
+    "skill.armoredimpzombie-def-t10-n1",
+    "skill.armoredimpzombie-def-t10-n2",
+    "skill.armoredimpzombie-off-t9-n0"
+  ]
+}

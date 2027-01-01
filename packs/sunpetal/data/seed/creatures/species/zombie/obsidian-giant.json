@@ -1,0 +1,90 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:35Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "Vigor",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "obsidian giant",
+      "zombie leader"
+    ],
+    "gameTypeId": 212,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "firstseed",
+    "rarity": "firstseed",
+    "reach": "short",
+    "reason": "A 64000-toughness armored leader that grants every zombie on the field 500 armor, halves control duration, caps instant-kill damage at 5000, spawns obsidian imps with every hammer blow and drags Dr. Zomboss back into the fight on death is the definition of a lawn-ending calamity.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "UltimateGargantuar",
+    "targetPreference": "indiscriminate",
+    "threatBand": "calamity",
+    "traits": [
+      "究极 (ultimate) giant commander recorded only in ancient texts",
+      "dark-purple obsidian armor that only a body tempered by both searing cold and scorching heat can bear",
+      "grants 500 armor to every zombie on the field and has 100 of its own; knockback-immune with halved control duration",
+      "instant-kill damage capped at 5000",
+      "hammer covers 2.5 tiles and deals 7200 to hypnotized zombies, spawning 1-3 obsidian imp zombies each blow",
+      "hurls a mechanical bowling-ball zombie at half health; summons Dr. Zomboss on death",
+      "only appears from the third flag wave onward"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "corrupted"
+    ],
+    "verdict": "agree"
+  }
+]

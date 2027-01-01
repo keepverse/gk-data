@@ -1,0 +1,42 @@
+{
+  "acquisition": "CaptureOnly",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Ice",
+  "elementSecondary": null,
+  "gameTypeId": 47,
+  "magnitudes": {
+    "combat.defense.omni": 2784,
+    "progression.bonus.defense": 9280,
+    "progression.bonus.maxHp": 7424,
+    "resource.max.hp": 9280,
+    "resource.max.hunger": 9280,
+    "resource.max.qi": 5568,
+    "resource.max.spirit": 2784,
+    "resource.max.stamina": 7424,
+    "resource.regen.hp": 19,
+    "resource.regen.hunger": 278,
+    "resource.regen.qi": 371,
+    "resource.regen.spirit": 186,
+    "resource.regen.stamina": 464
+  },
+  "pTheta": 928,
+  "rangeCells": 3,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "zombie",
+  "speciesId": "SnowZombie",
+  "theta": 27,
+  "traitPool": [
+    "area-freeze",
+    "frost-aura",
+    "gift-bearer",
+    "retrograde-movement"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

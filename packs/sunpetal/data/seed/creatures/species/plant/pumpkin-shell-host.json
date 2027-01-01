@@ -1,0 +1,95 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "deterministic-fallback",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:00:52Z",
+      "minorityValues": {
+        "rarity": "fused"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "Focus",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "pumpkin-shell host",
+      "fungal composite",
+      "magnetic field amplifier"
+    ],
+    "gameTypeId": 967,
+    "posture": "Force",
+    "pure": false,
+    "rank": "chimeric",
+    "rarity": "chimeric",
+    "reach": "short",
+    "reason": "With 4000 toughness, no damage of its own, and a pulse that converts just one non-flying zombie within 1.5 tiles every 15/10/6 seconds, this is a mid-tier support enabler whose value is amplifying the plant in its shell, not an eighth-rung threat.",
+    "resourceProfile": [
+      "hp",
+      "qi",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateHypnoPumpkin",
+    "targetPreference": "indiscriminate",
+    "threatBand": "harbinger",
+    "traits": [
+      "charges by draining life energy from charm zombies",
+      "captures a charm zombie as a caged damage-bearer that cannot leave its tile",
+      "bite-immune, charms the attacker instead",
+      "three-tier charge state gated behind a perpetual-motion affix",
+      "charm aura pulse that grants a charge-scaled attack buff to shell plants",
+      "synchronizes its aura burst with linked ultimate pumpkins",
+      "permanent attack bonus while its mushroom core sits inside the shell",
+      "extremely high toughness for a plant-side shell"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "corrupted"
+    ],
+    "verdict": "too-high"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "register": "grim",
+  "lines": [
+    "The road here eats the careless.",
+    "I have buried better than you and said less about it.",
+    "Do not promise me anything. Promises rot fastest.",
+    "There is a wind coming that will take the roofs off.",
+    "Say your piece. I have a grave to sit by."
+  ],
+  "lexicon": {
+    "signature": [
+      "grave",
+      "wind",
+      "rot"
+    ],
+    "forbidden": [
+      "hooray",
+      "delightful"
+    ]
+  },
+  "note": "Authored exemplars: the register's own voice, as a few-shot style reference. A hint, never a quota."
+}

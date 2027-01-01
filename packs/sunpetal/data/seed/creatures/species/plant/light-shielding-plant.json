@@ -1,0 +1,87 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 2,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "split",
+        "elementPrimary": "split",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T18:30:05Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "Vigor",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "light",
+    "elementSecondary": "air",
+    "family": [
+      "light-shielding plant",
+      "solar umbrella / canopy shield",
+      "energy-storage defensive plant"
+    ],
+    "gameTypeId": 1185,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "short",
+    "reason": "A 2000-energy shield that eats 5-to-1 damage, nullifies incoming bullets in a 1.5-tile radius and lights its tile is a meaningful mid-tier defensive anchor, matching the warden rung.",
+    "side": "plant",
+    "speciesId": "LanternUmbrella",
+    "targetPreference": "indiscriminate",
+    "threatBand": "warden",
+    "traits": [
+      "stores light as a large energy pool (2000, full at spawn) and regenerates per second scaled by light level",
+      "converts incoming damage into energy at a 5:1 ratio, trading durability for charge",
+      "spends energy to nullify zombie projectiles within a 1.5-tile radius, emptying the pool if short",
+      "umbrella knockback strike for 40 damage",
+      "energy regen locks out for 5s after full depletion",
+      "light-emission support role for neighbouring plants",
+      "hybrid grafting of an umbrella-leaf with a streetlamp-flower"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "blessed"
+    ],
+    "verdict": "agree"
+  }
+]

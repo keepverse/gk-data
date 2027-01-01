@@ -1,0 +1,1155 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-plant-core-guard-a",
+    "partition": "base-types/core-guard/plant/a",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "classes": 2,
+      "tags": 4,
+      "themes": 1,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.2",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.plant-stem-a-002",
+          "item.plant-stem-a-003",
+          "item.plant-stem-a-004",
+          "item.plant-stem-a-005",
+          "item.plant-stem-a-006",
+          "item.plant-stem-a-008",
+          "item.plant-stem-a-009",
+          "item.plant-stem-a-010",
+          "item.plant-stem-a-011",
+          "item.plant-stem-a-012",
+          "item.plant-stem-a-013",
+          "item.plant-stem-a-014",
+          "item.plant-stem-a-015",
+          "item.plant-stem-a-019",
+          "item.plant-stem-a-020",
+          "item.plant-stem-a-021",
+          "item.plant-stem-a-022",
+          "item.plant-stem-a-023",
+          "item.plant-stem-a-024",
+          "item.plant-stem-a-025",
+          "item.plant-stem-a-026",
+          "item.plant-stem-a-027",
+          "item.plant-stem-a-028"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.plant-stem-a-001",
+          "item.plant-stem-a-002",
+          "item.plant-stem-a-003",
+          "item.plant-stem-a-004",
+          "item.plant-stem-a-005",
+          "item.plant-stem-a-006",
+          "item.plant-stem-a-007",
+          "item.plant-stem-a-008",
+          "item.plant-stem-a-009",
+          "item.plant-stem-a-010",
+          "item.plant-stem-a-011",
+          "item.plant-stem-a-012",
+          "item.plant-stem-a-013",
+          "item.plant-stem-a-014",
+          "item.plant-stem-a-015",
+          "item.plant-stem-a-016",
+          "item.plant-stem-a-017",
+          "item.plant-stem-a-018",
+          "item.plant-stem-a-019",
+          "item.plant-stem-a-020",
+          "item.plant-stem-a-021",
+          "item.plant-stem-a-022",
+          "item.plant-stem-a-023",
+          "item.plant-stem-a-024",
+          "item.plant-stem-a-025",
+          "item.plant-stem-a-026",
+          "item.plant-stem-a-027",
+          "item.plant-stem-a-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.plant-stem-a-001",
+      "nameKey": "base.filamentous-stalk",
+      "name": "Filamentous Stalk",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.filamentous-stalk",
+      "flavorKey": "flavor.base.filamentous-stalk",
+      "flavor": "Woven so fine that it trembles at a breath, yet its roots drink deep.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-a-004"
+    },
+    {
+      "id": "item.plant-stem-a-002",
+      "nameKey": "base.downy-pith",
+      "name": "Downy Pith",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.downy-pith",
+      "flavorKey": "flavor.base.downy-pith",
+      "flavor": "Soft to the touch, soft to the blow. Grows back faster than it wears away.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-a-005"
+    },
+    {
+      "id": "item.plant-stem-a-003",
+      "nameKey": "base.wispy-bine",
+      "name": "Wispy Bine",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.wispy-bine",
+      "flavorKey": "flavor.base.wispy-bine",
+      "flavor": "Every strand remembers what it was before it was struck. It returns to itself.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-a-007"
+    },
+    {
+      "id": "item.plant-stem-a-004",
+      "nameKey": "base.pliant-cambium",
+      "name": "Pliant Cambium",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.pliant-cambium",
+      "flavorKey": "flavor.base.pliant-cambium",
+      "flavor": "The skin just under the bark, where all new growth starts. Bends before it breaks.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-001"
+    },
+    {
+      "id": "item.plant-stem-a-005",
+      "nameKey": "base.feathered-phloem",
+      "name": "Feathered Phloem",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.feathered-phloem",
+      "flavorKey": "flavor.base.feathered-phloem",
+      "flavor": "The veins that carry life through a plant, delicate as feathers, strong as chains.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-002"
+    },
+    {
+      "id": "item.plant-stem-a-006",
+      "nameKey": "base.nodding-culm",
+      "name": "Nodding Culm",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.nodding-culm",
+      "flavorKey": "flavor.base.nodding-culm",
+      "flavor": "Hollow jointed, like bamboo's own architecture. Carries the weight of recovery.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-a-010"
+    },
+    {
+      "id": "item.plant-stem-a-007",
+      "nameKey": "base.flossy-haulm",
+      "name": "Flossy Haulm",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.flossy-haulm",
+      "flavorKey": "flavor.base.flossy-haulm",
+      "flavor": "Fibrous stubble, left standing in the field. Returns each season, broken but not beaten.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "utility",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-003"
+    },
+    {
+      "id": "item.plant-stem-a-008",
+      "nameKey": "base.slender-bast",
+      "name": "Slender Bast",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.slender-bast",
+      "flavorKey": "flavor.base.slender-bast",
+      "flavor": "The inner bark twisted into cord, thinner than thread yet holds a shipyard.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-a-011"
+    },
+    {
+      "id": "item.plant-stem-a-009",
+      "nameKey": "base.papery-stalk",
+      "name": "Papery Stalk",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "trivial"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.papery-stalk",
+      "flavorKey": "flavor.base.papery-stalk",
+      "flavor": "Thin as parchment, fragile as old promises. Survives the winter by remembering how.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-a-013"
+    },
+    {
+      "id": "item.plant-stem-a-010",
+      "nameKey": "base.dried-bine",
+      "name": "Dried Bine",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.dried-bine",
+      "flavorKey": "flavor.base.dried-bine",
+      "flavor": "Cured by heat and age, loses its juice but hardens into purpose.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-004"
+    },
+    {
+      "id": "item.plant-stem-a-011",
+      "nameKey": "base.layered-phloem",
+      "name": "Layered Phloem",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.layered-phloem",
+      "flavorKey": "flavor.base.layered-phloem",
+      "flavor": "Rings within rings, year upon year of growth compressed into resilience.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-005"
+    },
+    {
+      "id": "item.plant-stem-a-012",
+      "nameKey": "base.tender-culm",
+      "name": "Tender Culm",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.tender-culm",
+      "flavorKey": "flavor.base.tender-culm",
+      "flavor": "Young growth, not yet hardened. Bends with grace because it has not learned to break.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-a-014"
+    },
+    {
+      "id": "item.plant-stem-a-013",
+      "nameKey": "base.twisted-tendril",
+      "name": "Twisted Tendril",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "trivial"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.twisted-tendril",
+      "flavorKey": "flavor.base.knotted-burl",
+      "flavor": "A dense, knotty protrusion of hardened wood that serves as a natural shield for the plant's most vital junctions.",
+      "tags": [
+        "organic",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-006"
+    },
+    {
+      "id": "item.plant-stem-a-014",
+      "nameKey": "base.gnarled-shoot",
+      "name": "Gnarled Shoot",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.gnarled-shoot",
+      "flavorKey": "flavor.base.knotted-burl",
+      "flavor": "A dense, knotty protrusion of hardened sap and wood that serves as a natural shield for the plant's vital conduits.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-001"
+    },
+    {
+      "id": "item.plant-stem-a-015",
+      "nameKey": "base.twisted-fibrous-stem",
+      "name": "Twisted Stem",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.twisted-fibrous-stem",
+      "flavorKey": "flavor.base.knotted-burl",
+      "flavor": "A dense, knotty protrusion of hardened sap and wood, shaped to absorb the impact of a heavy blow.",
+      "tags": [
+        "heavy",
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-002"
+    },
+    {
+      "id": "item.plant-stem-a-016",
+      "nameKey": "base.twisted-fibrous-stalk",
+      "name": "Twisted Stalk",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "medium"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.twisted-fibrous-stalk",
+      "flavorKey": "flavor.base.knotted-burl",
+      "flavor": "A dense, knotty protrusion of hardened growth that serves as a natural shield for the stem's vital conduits.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-003"
+    },
+    {
+      "id": "item.plant-stem-a-017",
+      "nameKey": "base.gnarled-vine-core",
+      "name": "Gnarled Vine-Core",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.gnarled-vine-core",
+      "flavorKey": "flavor.base.knotted-burl",
+      "flavor": "A dense, irregular knot of hardened wood that serves as a natural shield against blunt impact.",
+      "tags": [
+        "organic",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-004"
+    },
+    {
+      "id": "item.plant-stem-a-018",
+      "nameKey": "base.twisted-fibrous-tendril",
+      "name": "Fibrous Tendril",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.twisted-fibrous-tendril",
+      "flavorKey": "flavor.base.knotted-burl",
+      "flavor": "A dense, calcified knot of growth that has hardened into a natural shield. It feels unnaturally heavy for its size, as if it holds the weight of the entire plant's history.",
+      "tags": [
+        "heavy",
+        "organic",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-005"
+    },
+    {
+      "id": "item.plant-stem-a-019",
+      "nameKey": "base.thickened-culm",
+      "name": "Thickened Culm",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.thickened-culm",
+      "flavorKey": "flavor.base.thickened-culm",
+      "flavor": "A dense, reinforced section of a primary stem, hardened by mineral deposits to serve as a sturdy defensive pillar.",
+      "tags": [
+        "heavy",
+        "organic",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-006"
+    },
+    {
+      "id": "item.plant-stem-a-020",
+      "nameKey": "base.gnarled-stalk",
+      "name": "Gnarled Stalk",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.gnarled-stalk",
+      "flavorKey": "flavor.base.knotted-burl",
+      "flavor": "A dense, knotty protrusion of hardened sap and wood that serves as a natural shield for the plant's vital conduits.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-001"
+    },
+    {
+      "id": "item.plant-stem-a-021",
+      "nameKey": "base.spiral-vine-segment",
+      "name": "Spiral Segment",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.spiral-vine-segment",
+      "flavorKey": "flavor.base.coiled-tendril",
+      "flavor": "A spring-loaded length of reinforced vine designed to lash out and ensnare encroaching threats.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-a-015"
+    },
+    {
+      "id": "item.plant-stem-a-022",
+      "nameKey": "base.braided-tendril",
+      "name": "Braided Tendril",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.braided-tendril",
+      "flavorKey": "flavor.base.braided-tendril",
+      "flavor": "A dense, woven length of reinforced vine designed to bind and restrain.",
+      "tags": [
+        "organic",
+        "medium",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-a-016"
+    },
+    {
+      "id": "item.plant-stem-a-023",
+      "nameKey": "base.spiralous-shoot",
+      "name": "Spiralous Shoot",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.spiralous-shoot",
+      "flavorKey": "flavor.base.coiled-tendril",
+      "flavor": "A spring-like length of reinforced vine designed to lash around a defender's limb. It tightens instinctively when it senses a sudden impact.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-a-017"
+    },
+    {
+      "id": "item.plant-stem-a-024",
+      "nameKey": "base.woven-thicket-guard",
+      "name": "Woven Thicket-Guard",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.woven-thicket-guard",
+      "flavorKey": "flavor.base.woven-thicket-guard",
+      "flavor": "A dense, interlaced lattice of living vines designed to absorb kinetic impact. It shifts slightly with the wearer's breath to distribute weight.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-002"
+    },
+    {
+      "id": "item.plant-stem-a-025",
+      "nameKey": "base.spiralized-vine-strand",
+      "name": "Spiralized Vine-Strand",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "trivial"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.spiralized-vine-strand",
+      "flavorKey": "flavor.base.coiled-tendril",
+      "flavor": "A spring-loaded length of reinforced vine designed to lash out and ensnare encroaching threats.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-a-018"
+    },
+    {
+      "id": "item.plant-stem-a-026",
+      "nameKey": "base.verdant-bulwark",
+      "name": "Verdant Bulwark",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.verdant-bulwark",
+      "flavorKey": "flavor.base.verdant-bulwark",
+      "flavor": "A dense, cross-sectioned segment of a primary stem, reinforced by tightly wound vascular bundles. It serves as a sturdy shield for those standing at the vanguard of the grove.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-003"
+    },
+    {
+      "id": "item.plant-stem-a-027",
+      "nameKey": "base.emerald-bastion",
+      "name": "Emerald Bastion",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.emerald-bastion",
+      "flavorKey": "flavor.base.verdant-bulwark",
+      "flavor": "A dense, cross-sectioned segment of a primary stem, reinforced with hardened sap to deflect incoming strikes.",
+      "tags": [
+        "heavy",
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-b-004"
+    },
+    {
+      "id": "item.plant-stem-a-028",
+      "nameKey": "base.spiralous-vine-strand",
+      "name": "Spiralous Vine-Strand",
+      "frame": "plant",
+      "role": "core-guard",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.regeneration",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.spiralous-vine-strand",
+      "flavorKey": "flavor.base.coiled-tendril",
+      "flavor": "A spring-like length of toughened vine designed to lash out and ensnare encroaching threats.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-hardy"
+        }
+      ],
+      "successorOf": "item.plant-stem-a-019"
+    }
+  ]
+}

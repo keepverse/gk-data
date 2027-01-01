@@ -1,0 +1,1125 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-plant-mantle-b",
+    "partition": "base-types/mantle/plant/b",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.3",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.plant-canopy-b-001",
+          "item.plant-canopy-b-002",
+          "item.plant-canopy-b-003",
+          "item.plant-canopy-b-004",
+          "item.plant-canopy-b-005",
+          "item.plant-canopy-b-006",
+          "item.plant-canopy-b-007",
+          "item.plant-canopy-b-008",
+          "item.plant-canopy-b-010",
+          "item.plant-canopy-b-011",
+          "item.plant-canopy-b-012",
+          "item.plant-canopy-b-013",
+          "item.plant-canopy-b-014",
+          "item.plant-canopy-b-015",
+          "item.plant-canopy-b-016",
+          "item.plant-canopy-b-017",
+          "item.plant-canopy-b-018",
+          "item.plant-canopy-b-019",
+          "item.plant-canopy-b-020",
+          "item.plant-canopy-b-022",
+          "item.plant-canopy-b-023",
+          "item.plant-canopy-b-024",
+          "item.plant-canopy-b-025",
+          "item.plant-canopy-b-026",
+          "item.plant-canopy-b-027",
+          "item.plant-canopy-b-028"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.plant-canopy-b-001",
+          "item.plant-canopy-b-003",
+          "item.plant-canopy-b-006",
+          "item.plant-canopy-b-008",
+          "item.plant-canopy-b-010",
+          "item.plant-canopy-b-011",
+          "item.plant-canopy-b-013",
+          "item.plant-canopy-b-014",
+          "item.plant-canopy-b-015",
+          "item.plant-canopy-b-016",
+          "item.plant-canopy-b-017",
+          "item.plant-canopy-b-018",
+          "item.plant-canopy-b-019",
+          "item.plant-canopy-b-020",
+          "item.plant-canopy-b-021",
+          "item.plant-canopy-b-022",
+          "item.plant-canopy-b-023",
+          "item.plant-canopy-b-024",
+          "item.plant-canopy-b-025",
+          "item.plant-canopy-b-026",
+          "item.plant-canopy-b-027",
+          "item.plant-canopy-b-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.plant-canopy-b-001",
+      "nameKey": "base.grooved-pergola",
+      "name": "Grooved Pergola",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "bark",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.grooved-pergola",
+      "flavorKey": "flavor.base.grooved-pergola",
+      "flavor": "Channels flow where grooves have guided them for seasons.",
+      "tags": [
+        "organic",
+        "rooted",
+        "medium-heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-b-002"
+    },
+    {
+      "id": "item.plant-canopy-b-002",
+      "nameKey": "base.corky-limb",
+      "name": "Corky Limb",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.corky-limb",
+      "flavorKey": "flavor.base.corky-limb",
+      "flavor": "Thick-barked and hollow, it drinks and sweats without breaking.",
+      "tags": [
+        "organic",
+        "rooted",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-canopy-b-003",
+      "nameKey": "base.rough-arbour",
+      "name": "Rough Arbour",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "bark",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.rough-arbour",
+      "flavorKey": "flavor.base.rough-arbour",
+      "flavor": "Its frame catches and holds, unfinished and weathered by years.",
+      "tags": [
+        "organic",
+        "rooted",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-b-004"
+    },
+    {
+      "id": "item.plant-canopy-b-004",
+      "nameKey": "base.ancient-bough",
+      "name": "Ancient Bough",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.ancient-bough",
+      "flavorKey": "flavor.base.ancient-bough",
+      "flavor": "It remembers every season of the forest it spanned across.",
+      "tags": [
+        "organic",
+        "rooted",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-canopy-b-005",
+      "nameKey": "base.stony-eave",
+      "name": "Stony Eave",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.stony-eave",
+      "flavorKey": "flavor.base.stony-eave",
+      "flavor": "Its wood has turned mineral-hard, an overhang of stone.",
+      "tags": [
+        "organic",
+        "rooted",
+        "medium-heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-canopy-b-006",
+      "nameKey": "base.warped-bower",
+      "name": "Warped Bower",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "bark",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.warped-bower",
+      "flavorKey": "flavor.base.warped-bower",
+      "flavor": "Age and heat have twisted it into a shelter that gives without breaking.",
+      "tags": [
+        "organic",
+        "rooted",
+        "medium-heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-b-005"
+    },
+    {
+      "id": "item.plant-canopy-b-007",
+      "nameKey": "base.lichened-overstory",
+      "name": "Lichened Overstory",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.lichened-overstory",
+      "flavorKey": "flavor.base.lichened-overstory",
+      "flavor": "Living light-filters crown its bark, filtering poison down to safe.",
+      "tags": [
+        "organic",
+        "rooted",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-canopy-b-008",
+      "nameKey": "base.mossy-pergola",
+      "name": "Mossy Pergola",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "bark",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.mossy-pergola",
+      "flavorKey": "flavor.base.mossy-pergola",
+      "flavor": "Soft green clings to wood, healing what season scours.",
+      "tags": [
+        "organic",
+        "rooted",
+        "medium-heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-b-007"
+    },
+    {
+      "id": "item.plant-canopy-b-009",
+      "nameKey": "base.oaken-canopy",
+      "name": "Oaken Canopy",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "high"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.oaken-canopy",
+      "flavorKey": "flavor.base.oaken-canopy",
+      "flavor": "The trunk's own crown, dense as the heartwood beneath.",
+      "tags": [
+        "organic",
+        "rooted",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-canopy-b-010",
+      "nameKey": "base.gnarled-awning",
+      "name": "Gnarled Awning",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "bark",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.gnarled-awning",
+      "flavorKey": "flavor.base.gnarled-awning",
+      "flavor": "Twisted by wind and storm, it casts shadow that knows what it shelters.",
+      "tags": [
+        "organic",
+        "rooted",
+        "medium-heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-b-009"
+    },
+    {
+      "id": "item.plant-canopy-b-011",
+      "nameKey": "base.hoary-arbour",
+      "name": "Hoary Arbour",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "bark",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.hoary-arbour",
+      "flavorKey": "flavor.base.hoary-arbour",
+      "flavor": "Grey-frosted by age, it has tasted and shedded the rot of ten thousand seasons.",
+      "tags": [
+        "organic",
+        "rooted",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-b-012"
+    },
+    {
+      "id": "item.plant-canopy-b-012",
+      "nameKey": "base.sunken-limb",
+      "name": "Sunken Limb",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "high"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.sunken-limb",
+      "flavorKey": "flavor.base.sunken-limb",
+      "flavor": "Hollowed by time but still standing, it holds because it has learned to flex.",
+      "tags": [
+        "organic",
+        "rooted",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-canopy-b-013",
+      "nameKey": "base.verdant-shroud",
+      "name": "Verdant Shroud",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.verdant-shroud",
+      "flavorKey": "flavor.base.verdant-shroud",
+      "flavor": "A dense weave of living vines and broad leaves that shifts to catch the light. It clings to the wearer like a second skin of foliage.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-014"
+    },
+    {
+      "id": "item.plant-canopy-b-014",
+      "nameKey": "base.emerald-veil",
+      "name": "Emerald Veil",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.emerald-veil",
+      "flavorKey": "flavor.base.verdant-shroud",
+      "flavor": "A dense weave of living vines and broad leaves designed to drape over the shoulders. It shifts slightly with the wearer's movements, as if breathing in tandem with them.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-015"
+    },
+    {
+      "id": "item.plant-canopy-b-015",
+      "nameKey": "base.jade-mantle",
+      "name": "Jade Mantle",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base-type.jade-mantle",
+      "flavorKey": "flavor.base.verdant-shroud",
+      "flavor": "A dense weave of living vines and broad leaves designed to drape over the shoulders. It shifts slightly with the wearer's breath, maintaining a constant connection to the soil.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-016"
+    },
+    {
+      "id": "item.plant-canopy-b-016",
+      "nameKey": "base.jade-thicket",
+      "name": "Jade Thicket",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base-type.jade-thicket",
+      "flavorKey": "flavor.base.verdant-shroud",
+      "flavor": "A dense weave of living vines and broad leaves designed to drape over the shoulders. It shifts slightly with the wearer's breath, maintaining a constant connection to the soil.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-017"
+    },
+    {
+      "id": "item.plant-canopy-b-017",
+      "nameKey": "base.mossy-canopy",
+      "name": "Mossy Canopy",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.mossy-canopy",
+      "flavorKey": "flavor.base.verdant-shroud",
+      "flavor": "A dense weave of living vines and broad leaves designed to drape over the shoulders. It shifts slightly with the wearer's breath, maintaining a constant connection to the soil.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-018"
+    },
+    {
+      "id": "item.plant-canopy-b-018",
+      "nameKey": "base.mossy-overgrowth",
+      "name": "Mossy Overgrowth",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.mossy-overgrowth",
+      "flavorKey": "flavor.base.verdant-shroud",
+      "flavor": "A dense, tangled layer of vegetation that clings to the forest floor.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-019"
+    },
+    {
+      "id": "item.plant-canopy-b-019",
+      "nameKey": "base.jadeous-thicket",
+      "name": "Jadeous Thicket",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base-type.jadeous-thicket",
+      "flavorKey": "flavor.base.verdant-shroud",
+      "flavor": "A dense weave of living vines and broad leaves designed to drape over the shoulders. It shifts slightly with the wearer's movements, as if breathing in unison.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-020"
+    },
+    {
+      "id": "item.plant-canopy-b-020",
+      "nameKey": "base.mossy-canopy-shroud",
+      "name": "Mossy Shroud",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base-type.mossy-canopy-shroud",
+      "flavorKey": "flavor.base.verdant-shroud",
+      "flavor": "A dense weave of living vines and broad leaves designed to drape over the shoulders. It shifts slightly with the wearer's movements, mimicking the natural sway of a forest ceiling.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-021"
+    },
+    {
+      "id": "item.plant-canopy-b-021",
+      "nameKey": "base.woven-thicket",
+      "name": "Woven Thicket",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.woven-thicket",
+      "flavorKey": "flavor.base.woven-thicket",
+      "flavor": "A dense lattice of interlaced vines and supple twigs designed to catch and deflect incoming strikes.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-022"
+    },
+    {
+      "id": "item.plant-canopy-b-022",
+      "nameKey": "base.tangled-bramble",
+      "name": "Tangled Bramble",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.tangled-bramble",
+      "flavorKey": "flavor.base.woven-thicket",
+      "flavor": "A dense interlacing of living vines and supple twigs designed to catch and deflect incoming strikes.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-023"
+    },
+    {
+      "id": "item.plant-canopy-b-023",
+      "nameKey": "base.tangled-bramble-veil",
+      "name": "Tangled Bramble-Veil",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base-type.tangled-bramble-veil",
+      "flavorKey": "flavor.base.woven-thicket",
+      "flavor": "A dense interlacing of supple vines and flexible shoots designed to catch and deflect incoming strikes.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-025"
+    },
+    {
+      "id": "item.plant-canopy-b-024",
+      "nameKey": "base.braided-thicket",
+      "name": "Braided Thicket",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.braided-thicket",
+      "flavorKey": "flavor.base.braided-thicket",
+      "flavor": "A dense weave of living vines and supple shoots, designed to wrap around the shoulders to deflect incoming strikes.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-026"
+    },
+    {
+      "id": "item.plant-canopy-b-025",
+      "nameKey": "base.lattice-of-verdant-strands",
+      "name": "Lattice of Verdant Strands",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.lattice-of-verdant-strands",
+      "flavorKey": "flavor.base.woven-thicket",
+      "flavor": "A dense interlacing of flexible vines and supple shoots designed to catch and deflect incoming strikes.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-027"
+    },
+    {
+      "id": "item.plant-canopy-b-026",
+      "nameKey": "base.tangled-undergrowth",
+      "name": "Tangled Undergrowth",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.tangled-undergrowth",
+      "flavorKey": "flavor.base.braided-thicket",
+      "flavor": "A dense weave of living vines and supple shoots, designed to wrap around the shoulders to deflect incoming strikes.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-028"
+    },
+    {
+      "id": "item.plant-canopy-b-027",
+      "nameKey": "base.latticed-trellis",
+      "name": "Latticed Trellis",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.latticed-trellis",
+      "flavorKey": "flavor.base.latticed-trellis",
+      "flavor": "A woven framework of supple vines designed to support heavy growth or provide layered protection.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium-heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-007"
+    },
+    {
+      "id": "item.plant-canopy-b-028",
+      "nameKey": "base.latticed-thicket",
+      "name": "Latticed Thicket",
+      "frame": "plant",
+      "role": "mantle",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.latticed-thicket",
+      "flavorKey": "flavor.base.latticed-thicket",
+      "flavor": "A dense weave of interlaced vines and supple shoots designed to catch and deflect incoming strikes. It provides a flexible layer of protection that moves in concert with the wearer.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-canopy-a-008"
+    }
+  ]
+}

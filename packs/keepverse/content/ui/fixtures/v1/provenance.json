@@ -1,0 +1,28 @@
+{
+  "schema": "keepverse.ui-fixtures.v1",
+  "pack": "keepverse",
+  "source": "dynamic-story-studio@studio-snapshot-20261231:srcs/story-teller/data/ui/fixtures/v1",
+  "license": "AGPL-3.0-only (Story Teller authored UI fixture content; redistributed in private gk-data)",
+  "files": {
+    "cultivation.json": {
+      "bytes": 727,
+      "sha256": "51d45b9cad93705483523ee44748d13acae05b6c0bdbf038b855e756ed4fb103"
+    },
+    "items.json": {
+      "bytes": 858,
+      "sha256": "54d701a021294df72a1bf55858a4fdb95c5d0646649ca40440844d87f32750ec"
+    },
+    "map-layers.json": {
+      "bytes": 1805,
+      "sha256": "7965e1ebdf878413d03a92e5d95f480c4128336c6bd7195a78a7b75cb7b50e1d"
+    },
+    "narrative.json": {
+      "bytes": 390,
+      "sha256": "381b28a8ebbfb7bbb8a17a8ea449f11af3c77125b6be7e04ec14d4402a946eb1"
+    },
+    "skills.json": {
+      "bytes": 1054,
+      "sha256": "4fcb122d7a3b7686f9587750ed78c9a70c9945308567c82dc039f682771cabe5"
+    }
+  }
+}

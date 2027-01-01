@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "locale": "en",
+  "names": {
+    "lead_summoner": {
+      "display": "Garden Keeper",
+      "article": "definite",
+      "gender": "male",
+      "number": "singular",
+      "ruling": "R11"
+    },
+    "lead_companion": {
+      "display": "Hourbloom",
+      "article": "none",
+      "gender": "neuter",
+      "number": "singular",
+      "ruling": "R11"
+    },
+    "lead_antagonist": {
+      "display": "Rotwright",
+      "article": "definite",
+      "gender": "male",
+      "number": "singular",
+      "ruling": "R11"
+    }
+  }
+}

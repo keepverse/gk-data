@@ -1,0 +1,1137 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-plant-sheath-a",
+    "partition": "base-types/ward-array/plant/a",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "classes": 2,
+      "tags": 4,
+      "themes": 1,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.2",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.plant-sheath-a-002",
+          "item.plant-sheath-a-003",
+          "item.plant-sheath-a-004",
+          "item.plant-sheath-a-006",
+          "item.plant-sheath-a-007",
+          "item.plant-sheath-a-008",
+          "item.plant-sheath-a-009",
+          "item.plant-sheath-a-011",
+          "item.plant-sheath-a-012",
+          "item.plant-sheath-a-016",
+          "item.plant-sheath-a-017",
+          "item.plant-sheath-a-018",
+          "item.plant-sheath-a-019",
+          "item.plant-sheath-a-020",
+          "item.plant-sheath-a-021",
+          "item.plant-sheath-a-022",
+          "item.plant-sheath-a-023",
+          "item.plant-sheath-a-024",
+          "item.plant-sheath-a-028"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.plant-sheath-a-001",
+          "item.plant-sheath-a-002",
+          "item.plant-sheath-a-003",
+          "item.plant-sheath-a-004",
+          "item.plant-sheath-a-005",
+          "item.plant-sheath-a-006",
+          "item.plant-sheath-a-007",
+          "item.plant-sheath-a-008",
+          "item.plant-sheath-a-009",
+          "item.plant-sheath-a-010",
+          "item.plant-sheath-a-013",
+          "item.plant-sheath-a-014",
+          "item.plant-sheath-a-015",
+          "item.plant-sheath-a-016",
+          "item.plant-sheath-a-017",
+          "item.plant-sheath-a-018",
+          "item.plant-sheath-a-019",
+          "item.plant-sheath-a-020",
+          "item.plant-sheath-a-021",
+          "item.plant-sheath-a-022",
+          "item.plant-sheath-a-023",
+          "item.plant-sheath-a-024",
+          "item.plant-sheath-a-025",
+          "item.plant-sheath-a-026",
+          "item.plant-sheath-a-027",
+          "item.plant-sheath-a-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.plant-sheath-a-001",
+      "nameKey": "base.downy-shuck",
+      "name": "Downy Shuck",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.downy-shuck",
+      "flavorKey": "flavor.base.downy-shuck",
+      "flavor": "Soft filaments catch and scatter the first blow. It gives readily, and that is its point.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-004"
+    },
+    {
+      "id": "item.plant-sheath-a-002",
+      "nameKey": "base.papery-peel",
+      "name": "Papery Peel",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.papery-peel",
+      "flavorKey": "flavor.base.papery-peel",
+      "flavor": "Thin as paper and just as crackly, it shields more through rustling noise than any real strength.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-005"
+    },
+    {
+      "id": "item.plant-sheath-a-003",
+      "nameKey": "base.wispy-cuticle",
+      "name": "Wispy Cuticle",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.wispy-cuticle",
+      "flavorKey": "flavor.base.wispy-cuticle",
+      "flavor": "A wafer-thin outer layer barely distinguishable from the air it replaces.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-006"
+    },
+    {
+      "id": "item.plant-sheath-a-004",
+      "nameKey": "base.desiccated-epidermis",
+      "name": "Desiccated Epidermis",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.desiccated-epidermis",
+      "flavorKey": "flavor.base.desiccated-epidermis",
+      "flavor": "Dried to a shell, it guards through emptiness — there is nothing left to harm inside.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-007"
+    },
+    {
+      "id": "item.plant-sheath-a-005",
+      "nameKey": "base.voided-pod",
+      "name": "Voided Pod",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.voided-pod",
+      "flavorKey": "flavor.base.voided-pod",
+      "flavor": "Once full of seeds, now just a hollow chamber waiting to be filled with something new.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-008"
+    },
+    {
+      "id": "item.plant-sheath-a-006",
+      "nameKey": "base.flaking-capsule",
+      "name": "Flaking Capsule",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.flaking-capsule",
+      "flavorKey": "flavor.base.flaking-capsule",
+      "flavor": "Shedding itself in layers, it erodes even as it shields, paying its own substance for every moment of protection.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "fragile",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-009"
+    },
+    {
+      "id": "item.plant-sheath-a-007",
+      "nameKey": "base.grooved-shroud",
+      "name": "Grooved Shroud",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "bark",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.grooved-shroud",
+      "flavorKey": "flavor.base.grooved-shroud",
+      "flavor": "Deep channels cut into its surface let water and wind channel away harmlessly, each groove a lesson learned.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-011"
+    },
+    {
+      "id": "item.plant-sheath-a-008",
+      "nameKey": "base.hoary-hull",
+      "name": "Hoary Hull",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "bark",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.hoary-hull",
+      "flavorKey": "flavor.base.hoary-hull",
+      "flavor": "Frosted white and lichen-patched, it shows every season it has lived through, worn but unbroken.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-012"
+    },
+    {
+      "id": "item.plant-sheath-a-009",
+      "nameKey": "base.warped-casing",
+      "name": "Warped Casing",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "bark",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.warped-casing",
+      "flavorKey": "flavor.base.warped-casing",
+      "flavor": "Bent out of true by decades of wind and frost, its irregularity is its strength — no two impacts land the same.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-b-002"
+    },
+    {
+      "id": "item.plant-sheath-a-010",
+      "nameKey": "base.gnarled-testa",
+      "name": "Gnarled Testa",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "bark",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.gnarled-testa",
+      "flavorKey": "flavor.base.gnarled-testa",
+      "flavor": "Twisted and knotted from its growth, every gnarl is a place where it learned to heal.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-b-004"
+    },
+    {
+      "id": "item.plant-sheath-a-011",
+      "nameKey": "base.petrified-rind",
+      "name": "Petrified Rind",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "heartwood",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.petrified-rind",
+      "flavorKey": "flavor.base.petrified-rind",
+      "flavor": "Hardened nearly to stone over centuries, it offers the permanence of mineral without surrendering its plant roots.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-sheath-a-012",
+      "nameKey": "base.sunken-periderm",
+      "name": "Sunken Periderm",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "heartwood",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.sunken-periderm",
+      "flavorKey": "flavor.base.sunken-periderm",
+      "flavor": "Compressed and settled with age, what remains is denser and stronger for having given up the hollow parts.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-sheath-a-013",
+      "nameKey": "base.lignin-scabbard",
+      "name": "Lignin Scabbard",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.lignin-scabbard",
+      "flavorKey": "flavor.base.lignin-scabbard",
+      "flavor": "A rigid, reinforced sleeve carved from dense xylem, designed to protect a blade within a thick layer of protective cellulose.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-010"
+    },
+    {
+      "id": "item.plant-sheath-a-014",
+      "nameKey": "base.lignified-scabbard",
+      "name": "Lignified Scabbard",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.lignified-scabbard",
+      "flavorKey": "flavor.base.lignified-scabbard",
+      "flavor": "A rigid, reinforced sleeve of hardened sap and dense cellulose designed to protect a blade's edge from environmental decay.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-b-001"
+    },
+    {
+      "id": "item.plant-sheath-a-015",
+      "nameKey": "base.verdant-scabbard",
+      "name": "Verdant Scabbard",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.verdant-scabbard",
+      "flavorKey": "flavor.base.verdant-scabbard",
+      "flavor": "A tightly woven sleeve of living vines that pulses with a soft, rhythmic emerald light. It seems to tighten its grip around any blade it holds.",
+      "tags": [
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-013"
+    },
+    {
+      "id": "item.plant-sheath-a-016",
+      "nameKey": "base.emerald-scabbard",
+      "name": "Emerald Scabbard",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.emerald-scabbard",
+      "flavorKey": "flavor.base.verdant-scabbard",
+      "flavor": "A tightly woven sleeve of living vines designed to cradle a blade within a protective layer of chlorophyll.",
+      "tags": [
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-014"
+    },
+    {
+      "id": "item.plant-sheath-a-017",
+      "nameKey": "base.hardened-scabbard",
+      "name": "Hardened Scabbard",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.hardened-scabbard",
+      "flavorKey": "flavor.base.lignified-scabbard",
+      "flavor": "A rigid, reinforced sleeve of hardened sap and dense cellulose designed to protect a blade's edge from environmental decay.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-b-003"
+    },
+    {
+      "id": "item.plant-sheath-a-018",
+      "nameKey": "base.jade-scabbard",
+      "name": "Jade Scabbard",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "husk",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.jade-scabbard",
+      "flavorKey": "flavor.base.verdant-scabbard",
+      "flavor": "A tightly woven sleeve of living vines that pulses with a soft, rhythmic light. It holds its contents in a state of constant, revitalizing suspension.",
+      "tags": [
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-b-005"
+    },
+    {
+      "id": "item.plant-sheath-a-019",
+      "nameKey": "base.leafy-scabbard",
+      "name": "Leafy Scabbard",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.leafy-scabbard",
+      "flavorKey": "flavor.base.verdant-scabbard",
+      "flavor": "A tightly woven sleeve of living vines that pulses with a soft, rhythmic vitality. It holds its contents in a protective, life-sustaining embrace.",
+      "tags": [
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-017"
+    },
+    {
+      "id": "item.plant-sheath-a-020",
+      "nameKey": "base.sprout-bound-scabbard",
+      "name": "Sprout-Bound Scabbard",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.sprout-bound-scabbard",
+      "flavorKey": "flavor.base.verdant-scabbard",
+      "flavor": "A tightly woven sleeve of living vines that pulses with a soft, rhythmic vitality. It holds its contents in a protective, life-sustaining embrace.",
+      "tags": [
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-018"
+    },
+    {
+      "id": "item.plant-sheath-a-021",
+      "nameKey": "base.fibrous-sheath",
+      "name": "Fibrous Sheath",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.fibrous-sheath",
+      "flavorKey": "flavor.base.fibrous-sheath",
+      "flavor": "A tightly woven sleeve of reinforced plant matter designed to house a protective core. It provides a stable housing for warding mechanisms.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-004"
+    },
+    {
+      "id": "item.plant-sheath-a-022",
+      "nameKey": "base.coarse-husk",
+      "name": "Coarse Husk",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.coarse-husk",
+      "flavorKey": "flavor.base.fibrous-sheath",
+      "flavor": "A tightly woven casing of reinforced cellulose designed to house and protect a sensitive core.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-005"
+    },
+    {
+      "id": "item.plant-sheath-a-023",
+      "nameKey": "base.woven-fiber",
+      "name": "Woven Fiber",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.woven-fiber",
+      "flavorKey": "flavor.base.fibrous-sheath",
+      "flavor": "A tightly woven sleeve of reinforced cellulose designed to house a protective core. It provides a stable anchor for the energies it is meant to channel.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-006"
+    },
+    {
+      "id": "item.plant-sheath-a-024",
+      "nameKey": "base.woven-stalk",
+      "name": "Woven Stalk",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.woven-stalk",
+      "flavorKey": "flavor.base.fibrous-sheath",
+      "flavor": "A tightly woven sleeve of reinforced cellulose designed to stabilize the energy flow of a planted ward.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-013"
+    },
+    {
+      "id": "item.plant-sheath-a-025",
+      "nameKey": "base.coarse-husk-fragment",
+      "name": "Husk Fragment",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.coarse-husk-fragment",
+      "flavorKey": "flavor.base.fibrous-sheath",
+      "flavor": "A tightly woven sleeve of reinforced cellulose designed to stabilize and protect the energy core within.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-014"
+    },
+    {
+      "id": "item.plant-sheath-a-026",
+      "nameKey": "base.stranded-husk",
+      "name": "Stranded Husk",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.stranded-husk",
+      "flavorKey": "flavor.base.fibrous-sheath",
+      "flavor": "A tightly woven sleeve of reinforced cellulose designed to stabilize the energy flow of a planted ward.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-017"
+    },
+    {
+      "id": "item.plant-sheath-a-027",
+      "nameKey": "base.coiled-husk",
+      "name": "Coiled Husk",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.shield-toughness",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.coiled-husk",
+      "flavorKey": "flavor.base.fibrous-sheath",
+      "flavor": "A tightly woven sleeve of reinforced cellulose designed to stabilize the energy flow of the weapon it holds. It provides a layered buffer against external kinetic impact.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-018"
+    },
+    {
+      "id": "item.plant-sheath-a-028",
+      "nameKey": "base.striated-plant-layer",
+      "name": "Striated Layer",
+      "frame": "plant",
+      "role": "ward-array",
+      "class": "fibre",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.striated-plant-layer",
+      "flavorKey": "flavor.base.fibrous-sheath",
+      "flavor": "A tightly woven sleeve of reinforced plant matter designed to house and protect a sensitive warding core.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-aegis"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-fortify"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-vigor"
+        }
+      ],
+      "successorOf": "item.plant-sheath-a-004"
+    }
+  ]
+}

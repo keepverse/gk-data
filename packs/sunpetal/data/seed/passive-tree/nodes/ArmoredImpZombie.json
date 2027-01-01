@@ -1,0 +1,1169 @@
+{
+  "_provenance": {
+    "confidence": {},
+    "minorityValues": {},
+    "model": "google/gemma-4-26b-a4b-qat",
+    "planHash": "9ed9e6a036784b1f5ddf869321e9e0f46da552ea56beb1488655e7f2672212c1",
+    "promptVersion": "mixed",
+    "promptVersionByNode": {
+      "skill.armoredimpzombie-def-t1-n0": "tree-language/3",
+      "skill.armoredimpzombie-def-t10-n0": "tree-language/3",
+      "skill.armoredimpzombie-def-t10-n1": "tree-language/3",
+      "skill.armoredimpzombie-def-t10-n2": "tree-language/3",
+      "skill.armoredimpzombie-def-t2-n0": "tree-language/3",
+      "skill.armoredimpzombie-def-t3-n0": "",
+      "skill.armoredimpzombie-def-t3-n1": "",
+      "skill.armoredimpzombie-def-t4-n0": "",
+      "skill.armoredimpzombie-def-t4-n1": "",
+      "skill.armoredimpzombie-def-t5-n0": "tree-language/3",
+      "skill.armoredimpzombie-def-t5-n1": "",
+      "skill.armoredimpzombie-def-t6-n0": "",
+      "skill.armoredimpzombie-def-t6-n1": "",
+      "skill.armoredimpzombie-def-t7-n0": "tree-language/3",
+      "skill.armoredimpzombie-def-t7-n1": "tree-language/3",
+      "skill.armoredimpzombie-def-t8-n0": "",
+      "skill.armoredimpzombie-def-t8-n1": "tree-language/3",
+      "skill.armoredimpzombie-def-t9-n0": "",
+      "skill.armoredimpzombie-def-t9-n1": "tree-language/3",
+      "skill.armoredimpzombie-def-t9-n2": "",
+      "skill.armoredimpzombie-off-t1-n0": "",
+      "skill.armoredimpzombie-off-t10-n0": "tree-language/3",
+      "skill.armoredimpzombie-off-t10-n1": "",
+      "skill.armoredimpzombie-off-t10-n2": "",
+      "skill.armoredimpzombie-off-t2-n0": "",
+      "skill.armoredimpzombie-off-t3-n0": "",
+      "skill.armoredimpzombie-off-t3-n1": "",
+      "skill.armoredimpzombie-off-t4-n0": "",
+      "skill.armoredimpzombie-off-t4-n1": "",
+      "skill.armoredimpzombie-off-t5-n0": "",
+      "skill.armoredimpzombie-off-t5-n1": "tree-language/3",
+      "skill.armoredimpzombie-off-t6-n0": "",
+      "skill.armoredimpzombie-off-t6-n1": "",
+      "skill.armoredimpzombie-off-t7-n0": "",
+      "skill.armoredimpzombie-off-t7-n1": "",
+      "skill.armoredimpzombie-off-t8-n0": "",
+      "skill.armoredimpzombie-off-t8-n1": "",
+      "skill.armoredimpzombie-off-t9-n0": "tree-language/3",
+      "skill.armoredimpzombie-off-t9-n1": "tree-language/3",
+      "skill.armoredimpzombie-off-t9-n2": ""
+    }
+  },
+  "nodes": [
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.vitality"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The more the rot deepens, the harder the shell becomes.",
+      "id": "skill.armoredimpzombie-def-t1-n0",
+      "name": "Necrotic Density",
+      "nameKey": "tree.node.necrotic-density",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.power",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "cold",
+        "trigger": "OnTimer"
+      },
+      "rationale": "",
+      "tier": 1
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.plating",
+        "atom.warding"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "Layers of calcified marrow fused to the outer dermis, turning skin into a reactive barrier.",
+      "id": "skill.armoredimpzombie-def-t10-n0",
+      "name": "Ossified Aegis",
+      "nameKey": "tree.node.ossified-aegis",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "progression.power",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "cold",
+        "trigger": "OnGridPlace"
+      },
+      "rationale": "",
+      "tier": 10
+    },
+    {
+      "affinity": [
+        "core",
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.arm-welding",
+        "atom.life-surge",
+        "atom.resilience"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "A rhythmic, unnatural pulsing beneath the rusted plating, forcing life back into the necrotic core.",
+      "id": "skill.armoredimpzombie-def-t10-n1",
+      "name": "Reanimated Marrow-Pump",
+      "nameKey": "tree.node.reanimated-marrow-pump",
+      "nodeClass": "mechanism",
+      "nodeKey": "n1",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "progression.realm",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "cold",
+        "trigger": "OnMatchEnd"
+      },
+      "rationale": "",
+      "tier": 10
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.life-surge",
+        "atom.resilience"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The necrotic tissue swells with a violent, unnatural vigor, knitting itself into the iron plating.",
+      "id": "skill.armoredimpzombie-def-t10-n2",
+      "name": "Hypertrophic Seam",
+      "nameKey": "tree.node.hypertrophic-seam",
+      "nodeClass": "mechanism",
+      "nodeKey": "n2",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "progression.xpRate",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "cold",
+        "trigger": "OnMatchStart"
+      },
+      "rationale": "",
+      "tier": 10
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.vitality"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The very essence of the marrow thickens, turning bone into something akin to stone.",
+      "id": "skill.armoredimpzombie-def-t2-n0",
+      "name": "Dense Marrow Core",
+      "nameKey": "tree.node.dense-marrow-core",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.reduction",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "cold",
+        "trigger": "OnWave"
+      },
+      "rationale": "",
+      "tier": 2
+    },
+    {
+      "affinity": [
+        "likely"
+      ],
+      "affixIds": [
+        "atom.plating"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while nodeClass is active — nodeClass wins.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "Layers of hardened shell and scrap metal fuse into a singular, impenetrable layer.",
+      "id": "skill.armoredimpzombie-def-t3-n0",
+      "name": "Chitinous Reinforcement",
+      "nameKey": "tree.node.chitinous-reinforcement",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "likely",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.arm-hardening",
+        "atom.plating"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while nodeClass is active — nodeClass wins.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "Layers of hardened shell and thick plating fuse into a singular, impenetrable barrier.",
+      "id": "skill.armoredimpzombie-def-t3-n1",
+      "name": "Chitinous Layering",
+      "nameKey": "tree.node.chitinous-layering-2",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while nodeClass is active — nodeClass wins.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "The impact of a blow is not lost, but recycled into a shimmering kinetic barrier.",
+      "id": "skill.armoredimpzombie-def-t4-n0",
+      "name": "Kinetic Capacitor",
+      "nameKey": "tree.node.kinetic-capacitor-4",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 4
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.sust-grit"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While nodeClass holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "The very bones of the undead thicken with every impact, turning trauma into structural integrity.",
+      "id": "skill.armoredimpzombie-def-t4-n1",
+      "name": "Calcified Marrow",
+      "nameKey": "tree.node.calcified-marrow-2",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 4
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.arm-welding",
+        "atom.resilience"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The seams between bone and plate are sealed with necrotic sludge.",
+      "id": "skill.armoredimpzombie-def-t5-n0",
+      "name": "Fused Scab",
+      "nameKey": "tree.node.fused-scab",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.shield.capacity",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "cold",
+        "trigger": "OnGridPlace"
+      },
+      "rationale": "",
+      "tier": 5
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.arm-hardening",
+        "atom.plating"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while nodeClass is active — nodeClass wins.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "Thickened plates of chitin overlap to absorb the brunt of incoming strikes.",
+      "id": "skill.armoredimpzombie-def-t5-n1",
+      "name": "Layered Exoskeleton",
+      "nameKey": "tree.node.layered-exoskeleton",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 5
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.ward-harden"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "A thick, calcified layer that absorbs impact before it reaches the soft tissue.",
+      "id": "skill.armoredimpzombie-def-t6-n0",
+      "name": "Ossified Bulwark",
+      "nameKey": "tree.node.ossified-bulwark-2",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 6
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.fortitude"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "Layers of rusted scrap and calcified marrow fuse into a singular, unyielding shell.",
+      "id": "skill.armoredimpzombie-def-t6-n1",
+      "name": "Ironclad Husk",
+      "nameKey": "tree.node.ironclad-husk",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 6
+    },
+    {
+      "affinity": [
+        "likely"
+      ],
+      "affixIds": [
+        "atom.life-graft"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The dead do not merely endure; they incorporate the very trauma that seeks to undo them.",
+      "id": "skill.armoredimpzombie-def-t7-n0",
+      "name": "Necrotic Grafting",
+      "nameKey": "tree.node.necrotic-grafting",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "loadout.slots",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "cold",
+        "trigger": "OnSunCollect"
+      },
+      "rationale": "",
+      "tier": 7
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.arm-riveting"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "Layers of scrap and bone are hammered into the flesh, creating a seamless barrier.",
+      "id": "skill.armoredimpzombie-def-t7-n1",
+      "name": "Dermal Riveting",
+      "nameKey": "tree.node.dermal-riveting",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "move.range",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "cold",
+        "trigger": "OnTimer"
+      },
+      "rationale": "",
+      "tier": 7
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.mending"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The flesh refuses to part, stitching itself back together with threads of necrotic intent.",
+      "id": "skill.armoredimpzombie-def-t8-n0",
+      "name": "Suture of the Unliving",
+      "nameKey": "tree.node.suture-of-the-unliving",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 8
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.bulwark",
+        "atom.carapace"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The more the armor cracks, the more the life within surges to fill the gaps.",
+      "id": "skill.armoredimpzombie-def-t8-n1",
+      "name": "Sanguine Shell",
+      "nameKey": "tree.node.sanguine-shell",
+      "nodeClass": "mechanism",
+      "nodeKey": "n1",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "progression.bonus.arm2",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "cold",
+        "trigger": "OnActivate"
+      },
+      "rationale": "",
+      "tier": 8
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The impact of a blow is not lost, but recycled into the very structure of the shell.",
+      "id": "skill.armoredimpzombie-def-t9-n0",
+      "name": "Kinetic Siphon",
+      "nameKey": "tree.node.kinetic-siphon-9",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 9
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.arm-hardening",
+        "atom.plating"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "Layers of rusted debris fused directly into the necrotic dermis.",
+      "id": "skill.armoredimpzombie-def-t9-n1",
+      "name": "Scrap-Iron Integument",
+      "nameKey": "tree.node.scrap-iron-integument",
+      "nodeClass": "mechanism",
+      "nodeKey": "n1",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "progression.bonus.maxHp",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "cold",
+        "trigger": "OnDamageTaken"
+      },
+      "rationale": "",
+      "tier": 9
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The skin is stitched directly to the underlying plating, turning every impact into a structural reinforcement.",
+      "id": "skill.armoredimpzombie-def-t9-n2",
+      "name": "Graftplate Suture",
+      "nameKey": "tree.node.graftplate-suture",
+      "nodeClass": "mechanism",
+      "nodeKey": "n2",
+      "rationale": "",
+      "tier": 9
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while aptitude is active — aptitude wins.",
+        "propertyKeys": [
+          "aptitude"
+        ]
+      },
+      "flavor": "The impulse to strike is amplified by the raw strength of the undead.",
+      "id": "skill.armoredimpzombie-off-t1-n0",
+      "name": "Feral Might",
+      "nameKey": "tree.node.feral-might",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 1
+    },
+    {
+      "affinity": [
+        "likely",
+        "occasional"
+      ],
+      "affixIds": [
+        "atom.bloodletting",
+        "atom.rotting"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The very air around the husk curdles with the scent of decay.",
+      "id": "skill.armoredimpzombie-off-t10-n0",
+      "name": "Carrion Seepage",
+      "nameKey": "tree.node.carrion-seepage",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.parry.shred",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "cold",
+        "trigger": "OnMatchStart"
+      },
+      "rationale": "",
+      "tier": 10
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.death-glean",
+        "atom.econ-bounty"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The dead do not merely fall; they provide the fuel for the next wave.",
+      "id": "skill.armoredimpzombie-off-t10-n1",
+      "name": "Carrion Reaping",
+      "nameKey": "tree.node.carrion-reaping",
+      "nodeClass": "mechanism",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 10
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.death-salvo",
+        "atom.deathblast"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The very bones of the fallen act as shrapnel for the next wave.",
+      "id": "skill.armoredimpzombie-off-t10-n2",
+      "name": "Splintered Marrow",
+      "nameKey": "tree.node.splintered-marrow",
+      "nodeClass": "mechanism",
+      "nodeKey": "n2",
+      "rationale": "",
+      "tier": 10
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While nodeClass holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "The sheer weight of the armored corpse crushes all resistance.",
+      "id": "skill.armoredimpzombie-off-t2-n0",
+      "name": "Brute Force",
+      "nameKey": "tree.node.brute-force",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 2
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while branch is active — branch wins.",
+        "propertyKeys": [
+          "branch"
+        ]
+      },
+      "flavor": "The very essence of the horde swells with every strike.",
+      "id": "skill.armoredimpzombie-off-t3-n0",
+      "name": "Primal Surge",
+      "nameKey": "tree.node.primal-surge-10",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while nodeClass is active — nodeClass wins.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "The relentless momentum of the horde leaves no room for hesitation.",
+      "id": "skill.armoredimpzombie-off-t3-n1",
+      "name": "Unstoppable Onslaught",
+      "nameKey": "tree.node.unstoppable-onslaught",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.death-glean",
+        "atom.death-salvo"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while nodeClass is active — nodeClass wins.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "The fallen do not merely rest; they fuel the next onslaught.",
+      "id": "skill.armoredimpzombie-off-t4-n0",
+      "name": "Carrion Cascade",
+      "nameKey": "tree.node.carrion-cascade",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 4
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.might",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The armor thickens as the blood begins to boil.",
+      "id": "skill.armoredimpzombie-off-t4-n1",
+      "name": "Frenzied Carapace",
+      "nameKey": "tree.node.frenzied-carapace",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 4
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.death-glean",
+        "atom.death-salvo"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The dead do not simply fall; they erupt in a final, desperate surge of life-stealing energy.",
+      "id": "skill.armoredimpzombie-off-t5-n0",
+      "name": "Carrion Echo",
+      "nameKey": "tree.node.carrion-echo-2",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 5
+    },
+    {
+      "affinity": [
+        "likely",
+        "core",
+        "occasional"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The scent of fresh rot drives the swarm into a mindless, violent rhythm.",
+      "id": "skill.armoredimpzombie-off-t5-n1",
+      "name": "Frenzy of the Carrion",
+      "nameKey": "tree.node.frenzy-of-the-carrion",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.block.strength",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "cold",
+        "trigger": "OnSpawn"
+      },
+      "rationale": "",
+      "tier": 5
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.death-glean",
+        "atom.death-salvo"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While nodeClass holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "The rhythm of the grave beats within the marrow, turning every death into a symphony of decay.",
+      "id": "skill.armoredimpzombie-off-t6-n0",
+      "name": "Carrion Resonance",
+      "nameKey": "tree.node.carrion-resonance",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 6
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The hunger of the swarm is never sated, only momentarily delayed by the feast.",
+      "id": "skill.armoredimpzombie-off-t6-n1",
+      "name": "Feral Hunger",
+      "nameKey": "tree.node.feral-hunger",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 6
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.death-glean",
+        "atom.death-salvo"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomTrigger holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomTrigger"
+        ]
+      },
+      "flavor": "The impact of the fallen triggers a secondary surge of necrotic energy.",
+      "id": "skill.armoredimpzombie-off-t7-n0",
+      "name": "Carrion Aftershock",
+      "nameKey": "tree.node.carrion-aftershock",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 7
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The instinct to rend flesh overrides the instinct to survive.",
+      "id": "skill.armoredimpzombie-off-t7-n1",
+      "name": "Primal Hunger",
+      "nameKey": "tree.node.primal-hunger-5",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 7
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.death-salvo",
+        "atom.deathblast"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The very act of expiration triggers a violent, explosive release of necrotic energy.",
+      "id": "skill.armoredimpzombie-off-t8-n0",
+      "name": "Cadaverous Detonation",
+      "nameKey": "tree.node.cadaverous-detonation",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 8
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.deathblast"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The very act of expiration fuels the next strike.",
+      "id": "skill.armoredimpzombie-off-t8-n1",
+      "name": "Post-Mortem Catalyst",
+      "nameKey": "tree.node.post-mortem-catalyst",
+      "nodeClass": "mechanism",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 8
+    },
+    {
+      "affinity": [
+        "core",
+        "occasional"
+      ],
+      "affixIds": [
+        "atom.bloodletting",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The scent of open wounds drives the swarm into a mindless, violent rhythm.",
+      "id": "skill.armoredimpzombie-off-t9-n0",
+      "name": "Carrion Frenzy",
+      "nameKey": "tree.node.carrion-frenzy",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.heal.power",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "cold",
+        "trigger": "OnDeath"
+      },
+      "rationale": "",
+      "tier": 9
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.tempo-surge"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The rhythm of the march becomes a weapon of its own.",
+      "id": "skill.armoredimpzombie-off-t9-n1",
+      "name": "Unstoppable Cadence",
+      "nameKey": "tree.node.unstoppable-cadence",
+      "nodeClass": "mechanism",
+      "nodeKey": "n1",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.parry.break",
+        "element": "light",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "cold",
+        "trigger": "OnGridPlace"
+      },
+      "rationale": "",
+      "tier": 9
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.death-glean",
+        "atom.death-salvo"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The dead do not just fall; they provide.",
+      "id": "skill.armoredimpzombie-off-t9-n2",
+      "name": "Carrion Scavenger",
+      "nameKey": "tree.node.carrion-scavenger",
+      "nodeClass": "mechanism",
+      "nodeKey": "n2",
+      "rationale": "",
+      "tier": 9
+    }
+  ],
+  "schemaVersion": 1,
+  "treeId": "ArmoredImpZombie"
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:35Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "EventOnly"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "imp king",
+      "zombie leader",
+      "halloween zombie"
+    ],
+    "gameTypeId": 235,
+    "posture": "Bastion",
+    "pure": true,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "melee",
+    "reason": "It never attacks — its threat is entirely a 12000 HP, control-immune damage-reduction aura that walks past plants and returns upgraded, which is a strong mid-to-high tier leader rather than a near-catastrophic one.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "ImpKing",
+    "targetPreference": "indiscriminate",
+    "threatBand": "cataclysm",
+    "traits": [
+      "leader trait that cuts incoming damage 20% per other leader on the field",
+      "immune to immobilise and knockback",
+      "turns around and marches right through plants untouched",
+      "exits at the right edge and returns aboard a golden-chicken luxury yacht as the Ultimate Imp King",
+      "12000 toughness"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "corrupted",
+      "mutated"
+    ],
+    "verdict": "too-high"
+  }
+]

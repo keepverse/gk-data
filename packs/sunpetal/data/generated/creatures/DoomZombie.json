@@ -1,0 +1,38 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Fire",
+  "elementSecondary": null,
+  "gameTypeId": 120,
+  "magnitudes": {
+    "resource.max.hp": 11136,
+    "resource.max.hunger": 24128,
+    "resource.max.qi": 5568,
+    "resource.max.spirit": 2784,
+    "resource.max.stamina": 7424,
+    "resource.regen.hp": 742,
+    "resource.regen.hunger": 1392,
+    "resource.regen.qi": 371,
+    "resource.regen.spirit": 186,
+    "resource.regen.stamina": 464
+  },
+  "pTheta": 928,
+  "rangeCells": 3,
+  "rank": "Grafted",
+  "rarity": "Grafted",
+  "side": "zombie",
+  "speciesId": "DoomZombie",
+  "theta": 27,
+  "traitPool": [
+    "area-of-effect",
+    "delayed-detonation",
+    "explosive-payload"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "mutated"
+  ]
+}

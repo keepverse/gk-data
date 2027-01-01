@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "kind": "unique",
+  "_meta": {
+    "batch": "uniques-1c",
+    "partition": "uniques/charnel-bloom/90",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-uniques.md#3.7"
+  },
+  "entries": [
+    {
+      "id": "unique.charnel-bloom-90-001",
+      "nameKey": "unique.carrion-husker",
+      "name": "Carrion Husker",
+      "frame": "plant",
+      "baseType": "item.plant-muzzle-b-011",
+      "rarity": "sunwoven",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.midas",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.might",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.ferocity",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A husker built to shell coin from the fallen, not to hit hard \u2014 one modest attack line is all the raw damage it carries, well under a sunwoven rare's baseline; everything else it earns goes into the wearer's purse, not their aim."
+      },
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "iconKey": "icon.unique.carrion-husker",
+      "flavorKey": "flavor.unique.carrion-husker",
+      "flavor": "It doesn't fire seeds anymore. It fires whatever's left of the zombie that fed it, and it keeps the change.",
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.charnel-bloom-90-002",
+      "nameKey": "unique.interred-cage",
+      "name": "Interred Cage",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-torso-b-011",
+      "rarity": "almanac",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.gravemaking",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.ferocity",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.bulwark",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The cage itself barely hits harder than a plain torso plate \u2014 a medium attack line and a narrow bulwark roll are the entire raw-stat sheet. Its real damage is the grave it seeds when the wearer finally falls, which no stat sheet counts."
+      },
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "undead",
+        "offensive",
+        "sturdy",
+        "signature"
+      ],
+      "iconKey": "icon.unique.interred-cage",
+      "flavorKey": "flavor.unique.interred-cage",
+      "flavor": "Whatever they buried in it stopped struggling years ago. It hasn't stopped digging.",
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.charnel-bloom-90-003",
+      "nameKey": "unique.pod-of-the-ossuary",
+      "name": "Pod of the Ossuary",
+      "frame": "plant",
+      "baseType": "item.plant-sheath-b-002",
+      "rarity": "sunwoven",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.warded",
+          "powerBand": "high",
+          "params": {
+            "element": "dark"
+          }
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "Its shield is generous, but the pod spends almost nothing on the wearer's own vitality to get there \u2014 one medium life line and a narrow fortitude roll sit under a ward that does the actual protecting."
+      },
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "sturdy",
+        "signature"
+      ],
+      "iconKey": "icon.unique.pod-of-the-ossuary",
+      "flavorKey": "flavor.unique.pod-of-the-ossuary",
+      "flavor": "Every bone it has swallowed became one more layer between the lawn and whatever is still standing on it.",
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.charnel-bloom-90-004",
+      "nameKey": "unique.leash-of-the-barrow",
+      "name": "Leash of the Barrow",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-neck-b-008",
+      "rarity": "almanac",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.mesmerizing",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.mending",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The leash spends its whole budget holding one mind perfectly still; the throat it's fastened to gets only a medium vitality line and a narrow mending roll for the privilege."
+      },
+      "tags": [
+        "heavy",
+        "metal",
+        "undead",
+        "utility",
+        "signature"
+      ],
+      "iconKey": "icon.unique.leash-of-the-barrow",
+      "flavorKey": "flavor.unique.leash-of-the-barrow",
+      "flavor": "It was buried with its owner. It came back with an owner of its own.",
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.charnel-bloom-90-005",
+      "nameKey": "unique.sepulchral-tropism",
+      "name": "Sepulchral Tropism",
+      "frame": "plant",
+      "baseType": "item.plant-bract-b-009",
+      "rarity": "sunwoven",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.cleansing",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.fortitude",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.regeneration",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A bract this attentive to threats is not trying to be tough \u2014 one medium fortitude line and a narrow regeneration roll sit well under what a sunwoven bract usually carries; everything else went into what it scours off the wearer."
+      },
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "iconKey": "icon.unique.sepulchral-tropism",
+      "flavorKey": "flavor.unique.sepulchral-tropism",
+      "flavor": "It doesn't grow toward the sun. It grows toward whatever just stopped moving.",
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.charnel-bloom-90-006",
+      "nameKey": "unique.cairnblossom",
+      "name": "Cairnblossom",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-feet-b-002",
+      "rarity": "almanac",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.econ-graze",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.bulwark",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "It profits from every hit it lands rather than shrugging hits off \u2014 a medium vitality line and a narrow bulwark roll are the entire toughness budget, well under what a piece this rare usually carries."
+      },
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "undead",
+        "utility",
+        "sturdy",
+        "signature"
+      ],
+      "iconKey": "icon.unique.cairnblossom",
+      "flavorKey": "flavor.unique.cairnblossom",
+      "flavor": "Every step leaves a small mound behind it, and every mound has something worth digging for.",
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.charnel-bloom-90-007",
+      "nameKey": "unique.deathpetal",
+      "name": "Deathpetal",
+      "frame": "plant",
+      "baseType": "item.plant-glands-b-002",
+      "rarity": "sunwoven",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.searing-strike",
+          "powerBand": "high",
+          "params": {
+            "element": "dark"
+          }
+        },
+        {
+          "family": "atom.ferocity",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.savagery",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One medium attack line and a narrow-rolled savagery are all the raw force behind it \u2014 the rest of its budget is entirely the necrotic bloom the bladder delivers on a hit, not the wearer's base numbers."
+      },
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "signature"
+      ],
+      "iconKey": "icon.unique.deathpetal",
+      "flavorKey": "flavor.unique.deathpetal",
+      "flavor": "The bladder never stops swelling. It only ever looks finished right before it isn't.",
+      "acquisition": "deterministic"
+    },
+    {
+      "id": "unique.charnel-bloom-90-008",
+      "nameKey": "unique.corpsewreath",
+      "name": "Corpsewreath",
+      "frame": "plant",
+      "baseType": "item.plant-runner-b-008",
+      "rarity": "almanac",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.gardener",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.mending",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The runner's own vitality is a modest medium line \u2014 what actually keeps the squad standing is the defender it seeds when the wearer goes down, and a stat sheet never counts that."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive",
+        "signature"
+      ],
+      "iconKey": "icon.unique.corpsewreath",
+      "flavorKey": "flavor.unique.corpsewreath",
+      "flavor": "It doesn't mourn the wearer. It's already planting the next one.",
+      "acquisition": "deterministic"
+    }
+  ]
+}

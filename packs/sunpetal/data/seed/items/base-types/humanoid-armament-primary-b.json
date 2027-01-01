@@ -1,0 +1,1088 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-humanoid-armament-primary-b",
+    "partition": "base-types/armament-primary/humanoid/b",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "classes": 2,
+      "naming": 4,
+      "tags": 4,
+      "themes": 1,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "seed-contract.md §2-6, §9; words.v1.json v4 scavenged/domestic/industrial vocabulary; classes.v1.json implicit slates; band B emphasizes medium-heavy and heavy nouns with heavy mass-class tags",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.humanoid-main-hand-b-001",
+          "item.humanoid-main-hand-b-002",
+          "item.humanoid-main-hand-b-003",
+          "item.humanoid-main-hand-b-004",
+          "item.humanoid-main-hand-b-005",
+          "item.humanoid-main-hand-b-006",
+          "item.humanoid-main-hand-b-007",
+          "item.humanoid-main-hand-b-008",
+          "item.humanoid-main-hand-b-009",
+          "item.humanoid-main-hand-b-010",
+          "item.humanoid-main-hand-b-012",
+          "item.humanoid-main-hand-b-013",
+          "item.humanoid-main-hand-b-014",
+          "item.humanoid-main-hand-b-015",
+          "item.humanoid-main-hand-b-016",
+          "item.humanoid-main-hand-b-017",
+          "item.humanoid-main-hand-b-018",
+          "item.humanoid-main-hand-b-019",
+          "item.humanoid-main-hand-b-020",
+          "item.humanoid-main-hand-b-022",
+          "item.humanoid-main-hand-b-023",
+          "item.humanoid-main-hand-b-024",
+          "item.humanoid-main-hand-b-025",
+          "item.humanoid-main-hand-b-026",
+          "item.humanoid-main-hand-b-027",
+          "item.humanoid-main-hand-b-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.humanoid-main-hand-b-001",
+      "nameKey": "base.serrated-cleaver",
+      "name": "Serrated Cleaver",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blade",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.serrated-cleaver",
+      "flavorKey": "flavor.base.serrated-cleaver",
+      "flavor": "The edge is kitchen-sharp and butcher-heavy. It remembers what it was built for.",
+      "tags": [
+        "heavy",
+        "metal",
+        "offensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-002",
+      "nameKey": "base.massive-pitchfork",
+      "name": "Massive Pitchfork",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.elemental-power",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.massive-pitchfork",
+      "flavorKey": "flavor.base.massive-pitchfork",
+      "flavor": "Forged for hay bales, never meant for living things. The weight says otherwise now.",
+      "tags": [
+        "heavy",
+        "organic",
+        "offensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-003",
+      "nameKey": "base.lumbering-sledge",
+      "name": "Lumbering Sledge",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.lumbering-sledge",
+      "flavorKey": "flavor.base.lumbering-sledge",
+      "flavor": "Slow enough that you see it coming. Heavy enough that it does not matter.",
+      "tags": [
+        "heavy",
+        "metal",
+        "offensive",
+        "sturdy",
+        "mechanical",
+        "vendor-stocked"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-004",
+      "nameKey": "base.primed-jackhammer",
+      "name": "Primed Jackhammer",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "launcher",
+      "band": "b",
+      "implicit": {
+        "family": "atom.elemental-power",
+        "powerBand": "medium"
+      },
+      "socketMax": 7,
+      "iconKey": "icon.base.primed-jackhammer",
+      "flavorKey": "flavor.base.primed-jackhammer",
+      "flavor": "The motor still works. The percussion is loud, terrible, and perfect.",
+      "tags": [
+        "heavy",
+        "metal",
+        "offensive",
+        "sturdy",
+        "mechanical",
+        "vendor-stocked"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-005",
+      "nameKey": "base.razored-chainsaw",
+      "name": "Razored Chainsaw",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blade",
+      "band": "b",
+      "implicit": {
+        "family": "atom.elemental-power",
+        "powerBand": "medium"
+      },
+      "socketMax": 8,
+      "iconKey": "icon.base.razored-chainsaw",
+      "flavorKey": "flavor.base.razored-chainsaw",
+      "flavor": "The chain is sharp. The noise is sharper. Everything it touches stops.",
+      "tags": [
+        "heavy",
+        "metal",
+        "offensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-006",
+      "nameKey": "base.blunted-hoe",
+      "name": "Blunted Hoe",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.blunted-hoe",
+      "flavorKey": "flavor.base.blunted-hoe",
+      "flavor": "Worn through years of work. The wear has made it meaner, not duller.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "offensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-007",
+      "nameKey": "base.squat-spade",
+      "name": "Squat Spade",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.squat-spade",
+      "flavorKey": "flavor.base.squat-spade",
+      "flavor": "Short-hafted and broad. Made for digging graves, now it will dig others.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "offensive",
+        "sturdy",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-008",
+      "nameKey": "base.bruising-mallet",
+      "name": "Bruising Mallet",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.bruising-mallet",
+      "flavorKey": "flavor.base.bruising-mallet",
+      "flavor": "The head is solid oak. Each blow prints a flower of damage on whatever it hits.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "offensive",
+        "sturdy",
+        "vendor-stocked"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-009",
+      "nameKey": "base.sighted-hose",
+      "name": "Sighted Hose",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "launcher",
+      "band": "b",
+      "implicit": {
+        "family": "atom.elemental-power",
+        "powerBand": "low"
+      },
+      "socketMax": 7,
+      "iconKey": "icon.base.sighted-hose",
+      "flavorKey": "flavor.base.sighted-hose",
+      "flavor": "Nozzle end is precise. Whatever stream it throws lands where you aim it.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "offensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-010",
+      "nameKey": "base.recoiling-wrench",
+      "name": "Recoiling Wrench",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "launcher",
+      "band": "b",
+      "implicit": {
+        "family": "atom.elemental-power",
+        "powerBand": "low"
+      },
+      "socketMax": 8,
+      "iconKey": "icon.base.recoiling-wrench",
+      "flavorKey": "flavor.base.recoiling-wrench",
+      "flavor": "Heavy enough to snap bones when thrown. The impact always surprises the user too.",
+      "tags": [
+        "heavy",
+        "metal",
+        "offensive",
+        "mechanical",
+        "vendor-stocked"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-011",
+      "nameKey": "base.needling-machete",
+      "name": "Needling Machete",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blade",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.needling-machete",
+      "flavorKey": "flavor.base.needling-machete",
+      "flavor": "The blade comes to a point. Meant to slice. Now it pierces everything.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-012",
+      "nameKey": "base.ranging-crowbar",
+      "name": "Ranging Crowbar",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "launcher",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.ranging-crowbar",
+      "flavorKey": "flavor.base.ranging-crowbar",
+      "flavor": "The fulcrum point is worn smooth. From opening doors to opening things that were never meant to open.",
+      "tags": [
+        "heavy",
+        "metal",
+        "offensive",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-013",
+      "nameKey": "base.heavy-piston-driver",
+      "name": "Heavy Piston-Driver",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.heavy-piston-driver",
+      "flavorKey": "flavor.base.heavy-piston-driver",
+      "flavor": "A pneumatic-assisted striking tool designed to deliver concentrated kinetic force through a reinforced driving head.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-014",
+      "nameKey": "base.crushing-maul",
+      "name": "Crushing Maul",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 7,
+      "iconKey": "icon.base-type.crushing-maul",
+      "flavorKey": "flavor.base.weighted-mace",
+      "flavor": "A dense, iron-headed club designed to deliver crushing momentum through heavy armor.",
+      "tags": [
+        "metal",
+        "heavy",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-015",
+      "nameKey": "base.heavy-piledriver",
+      "name": "Heavy Piledriver",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.elemental-power",
+        "powerBand": "medium"
+      },
+      "socketMax": 8,
+      "iconKey": "icon.base.heavy-piledriver",
+      "flavorKey": "flavor.base.heavy-piledriver",
+      "flavor": "A massive, piston-driven shaft designed to deliver devastating kinetic impact through sheer mechanical force.",
+      "tags": [
+        "heavy",
+        "mechanical",
+        "metal"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-016",
+      "nameKey": "base.impact-driver",
+      "name": "Impact Driver",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.impact-driver",
+      "flavorKey": "flavor.base.heavy-piledriver",
+      "flavor": "A massive, pneumatic-assisted piston mounted to a reinforced chassis. It relies on sheer kinetic force to crush through armor and bone alike.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-017",
+      "nameKey": "base.impact-sledge",
+      "name": "Impact Sledge",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base-type.impact-sledge",
+      "flavorKey": "flavor.base.heavy-piledriver",
+      "flavor": "A massive, pneumatic-assisted piston mounted to a reinforced chassis. It relies on sheer kinetic force to crush through heavy plating.",
+      "tags": [
+        "heavy",
+        "mechanical",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-018",
+      "nameKey": "base.heavy-gauge-blunderbuss",
+      "name": "Heavy-Gauge Blunderbuss",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "launcher",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.heavy-gauge-blunderbuss",
+      "flavorKey": "flavor.base.heavy-gauge-blunderbuss",
+      "flavor": "A wide-bore firearm designed to disperse a chaotic spray of shrapnel across a wide area. Its bulky frame demands a firm grip to manage the violent kickback.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-019",
+      "nameKey": "base.hydraulic-ram-driver",
+      "name": "Hydraulic Ram-Driver",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.elemental-power",
+        "powerBand": "medium"
+      },
+      "socketMax": 7,
+      "iconKey": "icon.base-type.hydraulic-ram-driver",
+      "flavorKey": "flavor.base.heavy-piston-driver",
+      "flavor": "A pneumatic-assisted striking tool designed to deliver concentrated kinetic force through a reinforced driving head.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-020",
+      "nameKey": "base.kinetic-breaker",
+      "name": "Kinetic Breaker",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.elemental-power",
+        "powerBand": "medium"
+      },
+      "socketMax": 8,
+      "iconKey": "icon.base-type.kinetic-breaker",
+      "flavorKey": "flavor.base.heavy-piledriver",
+      "flavor": "A massive, pneumatic-assisted piston mounted to a reinforced chassis. It relies on sheer kinetic impact to shatter through heavy plating.",
+      "tags": [
+        "heavy",
+        "mechanical",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-021",
+      "nameKey": "base.tungsten-spike",
+      "name": "Tungsten Spike",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.tungsten-spike",
+      "flavorKey": "flavor.base.tungsten-spiker",
+      "flavor": "A dense, heavy-headed rod designed to deliver concentrated kinetic force through thick plating.",
+      "tags": [
+        "heavy",
+        "metal",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-022",
+      "nameKey": "base.ordnance-spanner",
+      "name": "Ordnance Spanner",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "low"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.ordnance-spanner",
+      "flavorKey": "flavor.base.ordnance-spanner",
+      "flavor": "A heavy, reinforced wrench designed to torque massive bolts or serve as a crushing tool in a pinch. Its thick, industrial head is built to withstand the recoil of heavy machinery.",
+      "tags": [
+        "metal",
+        "heavy",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-023",
+      "nameKey": "base.heavy-barreled-carbine",
+      "name": "Heavy-Barreled Carbine",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "launcher",
+      "band": "b",
+      "implicit": {
+        "family": "atom.deathblast",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.heavy-barreled-carbine",
+      "flavorKey": "flavor.base.heavy-barreled-carbine",
+      "flavor": "A thick-walled firearm designed for high-velocity impact. Its weight ensures stability during the violent discharge of its primer.",
+      "tags": [
+        "metal",
+        "heavy",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-024",
+      "nameKey": "base.tungsten-lancet",
+      "name": "Tungsten Lancet",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.elemental-power",
+        "powerBand": "medium"
+      },
+      "socketMax": 7,
+      "iconKey": "icon.base-type.tungsten-lancet",
+      "flavorKey": "flavor.base.tungsten-spiker",
+      "flavor": "A heavy, reinforced rod designed to deliver concentrated kinetic force through a single, devastating point of impact.",
+      "tags": [
+        "heavy",
+        "metal",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-025",
+      "nameKey": "base.heavy-barreled-blunderbuss",
+      "name": "Heavy-Barreled Blunderbuss",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "launcher",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 8,
+      "iconKey": "icon.base.heavy-barreled-blunderbuss",
+      "flavorKey": "flavor.base.heavy-barreled-blunderbuss",
+      "flavor": "A wide-mouthed, short-range firearm designed to scatter projectiles in a devastating cone. Its heavy frame provides significant recoil but immense stopping power.",
+      "tags": [
+        "heavy",
+        "metal",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-026",
+      "nameKey": "base.tungsten-needle",
+      "name": "Tungsten Needle",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.tungsten-needle",
+      "flavorKey": "flavor.base.tungsten-spiker",
+      "flavor": "A dense, weighted rod designed to deliver concentrated kinetic force through a single, devastating point of impact.",
+      "tags": [
+        "heavy",
+        "metal",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-027",
+      "nameKey": "base.tungsten-piercer",
+      "name": "Tungsten Piercer",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blunt",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base-type.tungsten-piercer",
+      "flavorKey": "flavor.base.tungsten-spiker",
+      "flavor": "A dense, weighted rod designed to deliver concentrated kinetic energy through a single, devastating point of impact.",
+      "tags": [
+        "heavy",
+        "metal",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-main-hand-b-028",
+      "nameKey": "base.ornate-gladius",
+      "name": "Ornate Gladius",
+      "frame": "humanoid",
+      "role": "armament-primary",
+      "class": "blade",
+      "band": "b",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.ornate-gladius",
+      "flavorKey": "flavor.base.ornate-gladius",
+      "flavor": "A slender, balanced blade designed for precision thrusting and rapid, rhythmic strikes.",
+      "tags": [
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    }
+  ]
+}

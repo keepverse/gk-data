@@ -1,0 +1,93 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 2,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 2,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:23:12Z",
+      "minorityValues": {
+        "attackTempo": "slow",
+        "elementPrimary": "fire"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Ferocity",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "ice",
+    "elementSecondary": "none",
+    "family": [
+      "ultimate fire-melon torch stump",
+      "bouncing shell transmuter"
+    ],
+    "gameTypeId": 902,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "short",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateTorch",
+    "targetPreference": "swarm",
+    "threatBand": "scourge",
+    "traits": [
+      "a fusion of the Super Torchwood Stump and the Jalapeno Melon",
+      "shapes shells into bouncing melon forms that ricochet along the whole row, and generates its own Jalapeno Melons",
+      "deals 300 damage to everything in a 3x3 area every 3 seconds",
+      "inherits the Super Torchwood Stump's ability to influence passing shells: obsidian shells take x2 damage, fire peas x4, explosive potatoes are ignited for x4 (losing their own blast), explosive cherries become Exploding Melons that detonate in a radius 1 on each bounce, and Doom-shroom line shells become matching melon shells that bounce with a tiny blast — a large shell's area damage instead becomes a direct-hit Doom-shroom effect equal to that damage (no crater), while ember shells keep their ember interactions",
+      "every 60 shells it influences it spawns a Jalapeno Melon ahead of it; explosive cherry and Doom-shroom line shells each count as 3",
+      "on death it releases the Jalapeno effect",
+      "trait 'Half the Work': halves the shells needed to make Jalapeno Melons and Jalapeno Starfruits",
+      "trait 'Overcooked Melon': when melon generation fails it instead releases the Jalapeno effect",
+      "linked trait 'Full Firepower': an Ultimate Cherry Shooter firing also sends the same number of shells into the rows above and below on sine-wave paths, and 'Overcooked Melon' becomes a Jalapeno effect in every lane of the field"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ]
+  }
+]

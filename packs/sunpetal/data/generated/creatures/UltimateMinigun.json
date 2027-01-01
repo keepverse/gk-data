@@ -1,0 +1,42 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Fire",
+  "elementSecondary": "Earth",
+  "gameTypeId": 301,
+  "magnitudes": {
+    "combat.block.shred.omni": 396,
+    "combat.parry.shred.omni": 396,
+    "combat.power.omni": 264,
+    "resource.max.hp": 1980,
+    "resource.max.hunger": 1650,
+    "resource.max.qi": 1980,
+    "resource.max.spirit": 990,
+    "resource.max.stamina": 4620,
+    "resource.regen.hp": 99,
+    "resource.regen.hunger": 99,
+    "resource.regen.qi": 132,
+    "resource.regen.spirit": 66,
+    "resource.regen.stamina": 165
+  },
+  "pTheta": 330,
+  "rangeCells": 3,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "plant",
+  "speciesId": "UltimateMinigun",
+  "theta": 9,
+  "traitPool": [
+    "cherry-projectile",
+    "pre-fire-warmup",
+    "self-immunity",
+    "splash-damage"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

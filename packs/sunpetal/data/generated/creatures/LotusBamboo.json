@@ -1,0 +1,49 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 3000,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": "Light",
+  "gameTypeId": 1258,
+  "magnitudes": {
+    "combat.block.strength.omni": 974,
+    "combat.defense.omni": 585,
+    "combat.parry.strength.omni": 974,
+    "combat.shield.capacity.omni": 21158,
+    "combat.shield.regen.omni": 251,
+    "combat.shield.toughness.omni": 947,
+    "progression.bonus.arm1": 5197,
+    "progression.bonus.arm2": 2227,
+    "progression.bonus.defense": 3898,
+    "progression.bonus.maxHp": 3341,
+    "resource.max.hp": 24128,
+    "resource.max.hunger": 15034,
+    "resource.max.qi": 5568,
+    "resource.max.spirit": 2784,
+    "resource.max.stamina": 16332,
+    "resource.regen.hp": 37,
+    "resource.regen.hunger": 604,
+    "resource.regen.qi": 371,
+    "resource.regen.spirit": 186,
+    "resource.regen.stamina": 881
+  },
+  "pTheta": 928,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "LotusBamboo",
+  "theta": 27,
+  "traitPool": [
+    "frost-immune",
+    "scaling-durability",
+    "self-regenerating",
+    "synergistic-fortification"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "blessed",
+    "normal"
+  ]
+}

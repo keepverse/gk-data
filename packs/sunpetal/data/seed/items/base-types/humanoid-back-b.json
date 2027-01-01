@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-humanoid-back-b",
+    "partition": "base-types/mantle/humanoid/b",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "agent-brief-template.md",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.humanoid-back-b-001",
+          "item.humanoid-back-b-002",
+          "item.humanoid-back-b-003",
+          "item.humanoid-back-b-004",
+          "item.humanoid-back-b-005",
+          "item.humanoid-back-b-006",
+          "item.humanoid-back-b-007",
+          "item.humanoid-back-b-008",
+          "item.humanoid-back-b-010",
+          "item.humanoid-back-b-011",
+          "item.humanoid-back-b-012"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.humanoid-back-b-001",
+          "item.humanoid-back-b-002",
+          "item.humanoid-back-b-003",
+          "item.humanoid-back-b-004",
+          "item.humanoid-back-b-005",
+          "item.humanoid-back-b-006"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.humanoid-back-b-001",
+      "nameKey": "base.articulated-rig",
+      "name": "Articulated Rig",
+      "frame": "humanoid",
+      "role": "mantle",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cleansing",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.articulated-rig",
+      "flavorKey": "flavor.base.articulated-rig",
+      "flavor": "Fitted to move with you, not against you.",
+      "tags": [
+        "medium-heavy",
+        "mechanical",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-back-b-007"
+    },
+    {
+      "id": "item.humanoid-back-b-002",
+      "nameKey": "base.jointed-duffel",
+      "name": "Jointed Duffel",
+      "frame": "humanoid",
+      "role": "mantle",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "high"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.jointed-duffel",
+      "flavorKey": "flavor.base.jointed-duffel",
+      "flavor": "Heavy enough to trust, flexible enough to live in.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-back-b-008"
+    },
+    {
+      "id": "item.humanoid-back-b-003",
+      "nameKey": "base.netted-hamper",
+      "name": "Netted Hamper",
+      "frame": "humanoid",
+      "role": "mantle",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cleansing",
+        "powerBand": "medium"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.netted-hamper",
+      "flavorKey": "flavor.base.netted-hamper",
+      "flavor": "Something held together by the very grid that binds it.",
+      "tags": [
+        "heavy",
+        "sturdy",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-back-b-009"
+    },
+    {
+      "id": "item.humanoid-back-b-004",
+      "nameKey": "base.stapled-cylinder",
+      "name": "Stapled Cylinder",
+      "frame": "humanoid",
+      "role": "mantle",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cleansing",
+        "powerBand": "high"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.stapled-cylinder",
+      "flavorKey": "flavor.base.stapled-cylinder",
+      "flavor": "A duct in the rough. You become its cargo.",
+      "tags": [
+        "heavy",
+        "mechanical",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-back-b-010"
+    },
+    {
+      "id": "item.humanoid-back-b-005",
+      "nameKey": "base.overlapping-backpack",
+      "name": "Overlapping Backpack",
+      "frame": "humanoid",
+      "role": "mantle",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.fortitude",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.overlapping-backpack",
+      "flavorKey": "flavor.base.overlapping-backpack",
+      "flavor": "Each layer sheds the blow that did not kill the one before it.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-back-b-011"
+    },
+    {
+      "id": "item.humanoid-back-b-006",
+      "nameKey": "base.corrugated-satchel",
+      "name": "Corrugated Satchel",
+      "frame": "humanoid",
+      "role": "mantle",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cleansing",
+        "powerBand": "high"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.corrugated-satchel",
+      "flavorKey": "flavor.base.corrugated-satchel",
+      "flavor": "Carved from the outside, strengthened from within.",
+      "tags": [
+        "medium-heavy",
+        "mechanical",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-back-b-012"
+    },
+    {
+      "id": "item.humanoid-back-b-007",
+      "nameKey": "base.soldered-burden",
+      "name": "Soldered Burden",
+      "frame": "humanoid",
+      "role": "mantle",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.elemental-defense",
+        "powerBand": "extreme"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.soldered-burden",
+      "flavorKey": "flavor.base.soldered-burden",
+      "flavor": "One piece, one weight, one purpose. That is all it knows.",
+      "tags": [
+        "heavy",
+        "mechanical",
+        "sturdy",
+        "vendor-stocked"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-back-b-008",
+      "nameKey": "base.rigid-ladder",
+      "name": "Rigid Ladder",
+      "frame": "humanoid",
+      "role": "mantle",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cleansing",
+        "powerBand": "medium"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.rigid-ladder",
+      "flavorKey": "flavor.base.rigid-ladder",
+      "flavor": "Every rung is a decision that was made long before your war.",
+      "tags": [
+        "heavy",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-back-b-009",
+      "nameKey": "base.ponderous-cylinder",
+      "name": "Ponderous Cylinder",
+      "frame": "humanoid",
+      "role": "mantle",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cleansing",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.ponderous-cylinder",
+      "flavorKey": "flavor.base.ponderous-cylinder",
+      "flavor": "Every step reminds you why you carry it.",
+      "tags": [
+        "heavy",
+        "mechanical",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-back-b-010",
+      "nameKey": "base.monolithic-hamper",
+      "name": "Monolithic Hamper",
+      "frame": "humanoid",
+      "role": "mantle",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.elemental-defense",
+        "powerBand": "high"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.monolithic-hamper",
+      "flavorKey": "flavor.base.monolithic-hamper",
+      "flavor": "A block that cannot be reshaped because it has never known a different form.",
+      "tags": [
+        "heavy",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-back-b-011",
+      "nameKey": "base.bevelled-rig",
+      "name": "Bevelled Rig",
+      "frame": "humanoid",
+      "role": "mantle",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cleansing",
+        "powerBand": "high"
+      },
+      "socketMax": 5,
+      "iconKey": "icon.base.bevelled-rig",
+      "flavorKey": "flavor.base.bevelled-rig",
+      "flavor": "Edges sharpened so it can cut through the air it parts.",
+      "tags": [
+        "heavy",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-back-b-012",
+      "nameKey": "base.unyielding-ladder",
+      "name": "Unyielding Ladder",
+      "frame": "humanoid",
+      "role": "mantle",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cleansing",
+        "powerBand": "extreme"
+      },
+      "socketMax": 6,
+      "iconKey": "icon.base.unyielding-ladder",
+      "flavorKey": "flavor.base.unyielding-ladder",
+      "flavor": "To climb it is to learn what cannot change.",
+      "tags": [
+        "heavy",
+        "sturdy",
+        "vendor-stocked"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-evasion"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    }
+  ]
+}

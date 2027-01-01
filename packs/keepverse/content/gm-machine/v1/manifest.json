@@ -1,0 +1,56 @@
+{
+  "schema": "keepverse.gm-machine.v1",
+  "pack": "keepverse",
+  "source": "dynamic-story-studio@studio-snapshot-20261231:srcs/story-teller/data/gm-machine/v1",
+  "license": "AGPL-3.0-only (Studio/Story Teller authored data content; redistributed in private gk-data)",
+  "files": {
+    "pack.json": {
+      "bytes": 376,
+      "sha256": "1ebb259b31dfebcbfefc1191a4eee108503753f68be6e21c100440ad60f37fab"
+    },
+    "presets/balanced.json": {
+      "bytes": 1055,
+      "sha256": "f768c92a2ba1888fb7f395650092172067874ca2bb34447a6e837c3ff65eab12"
+    },
+    "qualities.json": {
+      "bytes": 1184,
+      "sha256": "afd17830af49a5dcd878fc12d3c3af4d797a3be05168ee11904f78d88b90f861"
+    },
+    "rules/combat.json": {
+      "bytes": 1201,
+      "sha256": "82a539c7f6f7c7d9046b01624d851ce6c45aa08778a88fcd12bbf24b2913e185"
+    },
+    "rules/dialog.json": {
+      "bytes": 1088,
+      "sha256": "24a526e42e0b0d83ee18de1daff2021a483e79aecc384c4d65d7da04e1b0327e"
+    },
+    "rules/fallback.json": {
+      "bytes": 770,
+      "sha256": "18bdc310eeabcfdbbc144c15358db1d484af7911c05cebd778b32a122062e0c6"
+    },
+    "rules/hero.json": {
+      "bytes": 1075,
+      "sha256": "198b5ba0f919cc60414fda76572c2210009fa30d76c475ecd531cf95a5188868"
+    },
+    "rules/pacing.json": {
+      "bytes": 1091,
+      "sha256": "c7d8d314c0108529a5ea2e35a1dd925557a916f05648adaf5cecc8ee381e588c"
+    },
+    "rules/save.json": {
+      "bytes": 463,
+      "sha256": "e182d84fccd1ae8b6d340a16068e59d2d99b40614094894be25859c6b55489f1"
+    },
+    "rules/travel.json": {
+      "bytes": 2182,
+      "sha256": "65fc529a12f0d5a01dc3caba2471c6f8ff5a4a9466e7c569612867c6cfac879b"
+    },
+    "rules/turn.json": {
+      "bytes": 485,
+      "sha256": "c931e7ef5dc0895e8a36fc6e88e584f0f77e09ac9aba917b38dd3bd36d2348f1"
+    },
+    "rules/world.json": {
+      "bytes": 1576,
+      "sha256": "459a76e3ed86e2fa445665cac2028a500cd0957df08a29b320ad52fbbc65c0f0"
+    }
+  }
+}

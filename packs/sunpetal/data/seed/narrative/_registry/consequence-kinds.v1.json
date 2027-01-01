@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "consequenceKinds": [
+    {
+      "id": "none",
+      "refForms": [],
+      "params": [
+        "none"
+      ],
+      "routesTo": "nothing",
+      "description": "An outcome's consequence of kind `none`; `{kind, ref, param}` per spec-narrative-contract §5.",
+      "negative": "NOT 'no effect': the outcome's own `effects` still apply."
+    },
+    {
+      "id": "loot",
+      "refForms": [],
+      "params": [
+        "none"
+      ],
+      "routesTo": "the host's loot draw at this outcome's drop band",
+      "description": "An outcome's consequence of kind `loot`; `{kind, ref, param}` per spec-narrative-contract §5.",
+      "negative": "NOT a magnitude: the registry names the route, tuning owns any amount."
+    },
+    {
+      "id": "encounter",
+      "refForms": [],
+      "params": [
+        "none"
+      ],
+      "routesTo": "a delve-room fight (Encounter.cs:91)",
+      "description": "An outcome's consequence of kind `encounter`; `{kind, ref, param}` per spec-narrative-contract §5.",
+      "negative": "NOT a magnitude: the registry names the route, tuning owns any amount."
+    },
+    {
+      "id": "scout",
+      "refForms": [],
+      "params": [
+        "none"
+      ],
+      "routesTo": "the party's sight radius for the room",
+      "description": "An outcome's consequence of kind `scout`; `{kind, ref, param}` per spec-narrative-contract §5.",
+      "negative": "NOT a magnitude: the registry names the route, tuning owns any amount."
+    },
+    {
+      "id": "quest.offer",
+      "refForms": [
+        "quest:<questId>"
+      ],
+      "params": [
+        "none"
+      ],
+      "routesTo": "the quest engine's offer",
+      "description": "An outcome's consequence of kind `quest.offer`; `{kind, ref, param}` per spec-narrative-contract §5.",
+      "negative": "NOT a magnitude: the registry names the route, tuning owns any amount."
+    },
+    {
+      "id": "relation.shift",
+      "refForms": [
+        "role:<roleId>",
+        "character:<characterId>"
+      ],
+      "params": [
+        "met",
+        "helped",
+        "refused",
+        "betrayed",
+        "spared"
+      ],
+      "routesTo": "the relation ledger: one fact of that kind",
+      "description": "An outcome's consequence of kind `relation.shift`; `{kind, ref, param}` per spec-narrative-contract §5.",
+      "negative": "NOT a magnitude: the registry names the route, tuning owns any amount."
+    },
+    {
+      "id": "story.flag",
+      "refForms": [
+        "flag:<flagId>"
+      ],
+      "params": [
+        "none"
+      ],
+      "routesTo": "the story ledger (`flag.set`, subject = ref)",
+      "description": "An outcome's consequence of kind `story.flag`; `{kind, ref, param}` per spec-narrative-contract §5.",
+      "negative": "NOT a magnitude: the registry names the route, tuning owns any amount."
+    },
+    {
+      "id": "recruit",
+      "refForms": [
+        "role:<roleId>",
+        "host:wild"
+      ],
+      "params": [
+        "none"
+      ],
+      "routesTo": "ownership transfer, or the wild-join intake",
+      "description": "An outcome's consequence of kind `recruit`; `{kind, ref, param}` per spec-narrative-contract §5.",
+      "negative": "NOT a magnitude: the registry names the route, tuning owns any amount."
+    },
+    {
+      "id": "scene.play",
+      "refForms": [
+        "scene:<sceneId>"
+      ],
+      "params": [
+        "none"
+      ],
+      "routesTo": "the scene player via the scene trigger",
+      "description": "An outcome's consequence of kind `scene.play`; `{kind, ref, param}` per spec-narrative-contract §5.",
+      "negative": "NOT a magnitude: the registry names the route, tuning owns any amount."
+    },
+    {
+      "id": "battle.start",
+      "refForms": [],
+      "params": [
+        "none"
+      ],
+      "routesTo": "a battle request into an existing battle mode",
+      "description": "An outcome's consequence of kind `battle.start`; `{kind, ref, param}` per spec-narrative-contract §5.",
+      "negative": "NOT a magnitude: the registry names the route, tuning owns any amount."
+    },
+    {
+      "id": "doctrine.setback",
+      "refForms": [],
+      "params": [
+        "none"
+      ],
+      "routesTo": "counter-doctrine's study setback",
+      "description": "An outcome's consequence of kind `doctrine.setback`; `{kind, ref, param}` per spec-narrative-contract §5.",
+      "negative": "NOT a magnitude: the registry names the route, tuning owns any amount."
+    }
+  ]
+}

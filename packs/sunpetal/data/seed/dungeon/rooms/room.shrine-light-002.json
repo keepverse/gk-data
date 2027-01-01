@@ -1,0 +1,26 @@
+{
+  "climate": "light",
+  "dispositionBase": "none",
+  "encounterRef": "none",
+  "eventPool": [
+    "event.shrine-creature.allpeater-001",
+    "event.shrine-creature.allpeater-002",
+    "event.shrine-creature.ashthreepeater-001",
+    "event.shrine-creature.ashthreepeater-002",
+    "event.shrine-creature.bucketnutzombie-001",
+    "event.shrine-creature.bucketzombie-001",
+    "event.shrine-creature.cabbagepult-001",
+    "event.shrine-creature.cactus-001",
+    "event.shrine-creature.cherrypaperzombie-001",
+    "event.shrine-creature.dolldiamond-001"
+  ],
+  "flavor": "Prisms of polished quartz hang from the ceiling, catching a single, piercing shaft of midday sun that dances across the floor in rhythmic, blinding pulses.",
+  "hazardBand": "light",
+  "kind": "shrine",
+  "name": "The Gilded Refraction",
+  "reason": "The party encounters a relic of a sun deity that requires a ritual of light to unlock the exit.",
+  "roomId": "room.shrine-light-002",
+  "secretEligible": "no",
+  "sightBand": "dim",
+  "tags": []
+}

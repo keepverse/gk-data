@@ -1,0 +1,181 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:41Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "EventOnly"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "Composure",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "dark",
+    "elementSecondary": "none",
+    "family": [
+      "undead warlord",
+      "necromantic commander",
+      "zombie boss"
+    ],
+    "gameTypeId": 231,
+    "posture": "Force",
+    "pure": false,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "long",
+    "reason": "A 90000-toughness BOSS that instakills on contact, blinks into either half of the lawn to execute plants, and cycles five lane-clearing skills including spectral knight charges, justifying the top rung.",
+    "resourceProfile": [
+      "hp",
+      "spirit"
+    ],
+    "side": "zombie",
+    "speciesId": "HorseBoss",
+    "targetPreference": "indiscriminate",
+    "threatBand": "calamity",
+    "traits": [
+      "90000 toughness",
+      "sword-qi slashes and spread volleys",
+      "instakills plants and charm zombies on contact",
+      "summons zombie troops and spectral knights",
+      "blinks into either half of the lawn to execute",
+      "forges a new command platform from enemy corpses"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "corrupted",
+      "mutated"
+    ],
+    "verdict": "agree"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:02:27Z",
+      "minorityValues": {
+        "attackTempo": "slow"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Bulwark",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "undead-warlord",
+      "cavalry-commander",
+      "curse-caster"
+    ],
+    "gameTypeId": 229,
+    "posture": "Force",
+    "pure": false,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "siege",
+    "reason": "Thirty-six thousand toughness on a leader that every tenth of a second rolls a curse stack onto every plant on the field — each stack ticking upward until the plant's health drops below the count and it dies outright — is an unconditional lawn-wide execution clock, with healing, charges and a scythe second phase on top.",
+    "side": "zombie",
+    "speciesId": "UltimateHorse",
+    "targetPreference": "indiscriminate",
+    "threatBand": "calamity",
+    "traits": [
+      "curse-stacking",
+      "mounted-charge",
+      "damage-scaling-on-hit",
+      "death-triggered-transformation",
+      "backline-infiltration",
+      "crowd-control-immune",
+      "commander-aura"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "cursed",
+      "mutated",
+      "corrupted",
+      "shiny"
+    ],
+    "verdict": "agree"
+  }
+]

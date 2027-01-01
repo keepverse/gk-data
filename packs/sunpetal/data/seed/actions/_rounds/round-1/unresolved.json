@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "assemblyGateRejectCount": 0,
+    "candidateSetHash": "b5093d166d0c28a473a1f58d4395fc1f068a8148bf5b01f5a4a3e03f9bb0cec7",
+    "differentiatorNoneRate": null,
+    "disagreementRate": {},
+    "partition": "rounds",
+    "preflight": "skipped",
+    "restrictionUncheckedCount": 0,
+    "round": 1
+  },
+  "entries": [
+    {
+      "_provenance": {
+        "gateDefects": {
+          "motifsExpressed": "['植物'] is one of this brief's own antiMotifs"
+        },
+        "healCount": 0,
+        "structureAxesUnchecked": false
+      },
+      "briefId": "brief.family.hybrid.003",
+      "candidateId": "candidate.family.472"
+    },
+    {
+      "_provenance": {
+        "gateDefects": {
+          "motifsExpressed": "['植物'] is one of this brief's own antiMotifs"
+        },
+        "healCount": 0,
+        "structureAxesUnchecked": false
+      },
+      "briefId": "brief.family.hybrid.004",
+      "candidateId": "candidate.family.473"
+    }
+  ],
+  "kind": "action-review",
+  "schemaVersion": 1
+}

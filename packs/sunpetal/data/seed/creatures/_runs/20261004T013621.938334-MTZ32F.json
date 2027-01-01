@@ -1,0 +1,59 @@
+{
+  "callsMade": 0,
+  "completed": [],
+  "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+  "failed": [
+    "LaserUmbrella",
+    "Caltrop",
+    "CactusUmbrella",
+    "CactusPumpkin",
+    "SilverSunflower",
+    "SnowGatling",
+    "SplitPuff"
+  ],
+  "failureReasons": {
+    "CactusPumpkin": "anchor: missing or non-string 'reach'; anchor: missing or non-string 'targetPreference'; attackTempo '' has no entry in creature-shape.v1.json; not written",
+    "CactusUmbrella": "attackTempo '' has no entry in creature-shape.v1.json; not written",
+    "Caltrop": "anchor: missing or non-string 'reach'; anchor: missing or non-string 'targetPreference'; attackTempo '' has no entry in creature-shape.v1.json; not written",
+    "LaserUmbrella": "attackTempo '' has no entry in creature-shape.v1.json; not written",
+    "SilverSunflower": "attackTempo '' has no entry in creature-shape.v1.json; not written",
+    "SnowGatling": "attackTempo '' has no entry in creature-shape.v1.json; not written",
+    "SplitPuff": "attackTempo '' has no entry in creature-shape.v1.json; not written"
+  },
+  "pid": 82528,
+  "preflight": {
+    "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+    "lockHash": "e8be857e76a6b1e10678048157daa4ad86771ca73cefda32e43ccad34101ef1b",
+    "modelId": "opencode/space-bunny-free",
+    "skipModel": false,
+    "writtenUtc": "2026-10-02T20:19:58Z"
+  },
+  "promptVersions": {
+    "aptitude-primary": 1,
+    "aptitude-secondary": 1,
+    "deployment": 1,
+    "element-primary": 1,
+    "element-secondary": 1,
+    "identity": 1,
+    "kit-shape": 1,
+    "threat-audit": 1
+  },
+  "runId": "20261004T013621.938334-MTZ32F",
+  "selector": {
+    "kind": "species",
+    "pipeline": "deployment",
+    "species": [
+      "CactusPumpkin",
+      "CactusUmbrella",
+      "Caltrop",
+      "LaserUmbrella",
+      "SilverSunflower",
+      "SnowGatling",
+      "SplitPuff"
+    ]
+  },
+  "skipped": [],
+  "startedUtc": "2026-10-04T01:36:21Z",
+  "state": "completed",
+  "updatedUtc": ""
+}

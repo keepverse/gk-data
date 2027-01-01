@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 900,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Air",
+  "elementSecondary": "Earth",
+  "gameTypeId": 1082,
+  "magnitudes": {
+    "combat.power.omni": 294,
+    "combat.shield.pen.omni": 368,
+    "resource.max.hp": 3678,
+    "resource.max.hunger": 3066,
+    "resource.max.qi": 7724,
+    "resource.max.spirit": 3556,
+    "resource.max.stamina": 4904,
+    "resource.regen.hp": 64,
+    "resource.regen.hunger": 184,
+    "resource.regen.qi": 533,
+    "resource.regen.spirit": 123,
+    "resource.regen.stamina": 307
+  },
+  "pTheta": 613,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "CactusBlover",
+  "theta": 18,
+  "traitPool": [
+    "aerial-mobility",
+    "anti-air-projectile",
+    "clover-aura"
+  ],
+  "variantCount": 3,
+  "variants": [
+    "blessed",
+    "mutated",
+    "normal"
+  ]
+}

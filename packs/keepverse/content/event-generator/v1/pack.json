@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "presetId": "lean-v1",
+  "description": "Lean map-object Event Generator preset: deterministic seeded chance/cooldown/budget over read-only FSM snapshot; proposals only (no canonical writes, no LLM in decision path).",
+  "config": {
+    "id": "lean-v1",
+    "noMatchAction": "fold",
+    "budget": {
+      "windowMinutes": 240,
+      "maxTriggerStory": 2,
+      "maxTriggerCombat": 2,
+      "minTriggerGapMinutes": 10,
+      "maxDigest": 3,
+      "minDigestGapMinutes": 5
+    },
+    "rules": [
+      {
+        "id": "map_object.combat_encounter",
+        "reason": "rule.map_object.combat_encounter",
+        "priority": 12,
+        "weight": 1,
+        "chance": 0.25,
+        "action": "trigger_combat",
+        "when": {
+          "eventTypes": ["HeroVisit"],
+          "requiresSourceObjectRef": true,
+          "fsm": {
+            "campaignStates": ["active"],
+            "authorityKinds": ["mapInstance"],
+            "requireActiveMap": true,
+            "requireNoActiveEncounter": true
+          }
+        },
+        "cooldown": { "ruleMinutes": 30, "key": "sourceObjectRef", "keyMinutes": 180 },
+        "trigger": { "action": "trigger_combat", "intent": "hunt" }
+      },
+      {
+        "id": "map_object.story_visit",
+        "reason": "rule.map_object.story_visit",
+        "priority": 8,
+        "weight": 1,
+        "chance": 0.4,
+        "action": "trigger_story",
+        "when": {
+          "eventTypes": ["HeroVisit", "HeroVisitCastle"],
+          "fsm": {
+            "campaignStates": ["active"],
+            "authorityKinds": ["mapInstance"],
+            "requireActiveMap": true,
+            "requireNoActiveEncounter": true
+          }
+        },
+        "cooldown": { "ruleMinutes": 30, "key": "sourceObjectRef", "keyMinutes": 60 },
+        "trigger": { "action": "trigger_story" }
+      },
+      {
+        "id": "combat.battle_result_digest",
+        "reason": "rule.combat.battle_result_digest",
+        "priority": 6,
+        "weight": 1,
+        "action": "digest",
+        "when": { "eventTypes": ["BattleResult"] },
+        "cooldown": { "ruleMinutes": 60 }
+      },
+      {
+        "id": "noise.movement_drop",
+        "reason": "noise.movement",
+        "priority": 2,
+        "weight": 1,
+        "action": "drop",
+        "when": { "eventTypes": ["TryMoveHero", "MoveHero"] }
+      }
+    ]
+  }
+}

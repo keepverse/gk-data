@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "lineContexts": [
+    {
+      "id": "greet",
+      "bucket": "relation",
+      "description": "the first line when the player arrives",
+      "negative": "NOT a farewell: says nothing about past deeds."
+    },
+    {
+      "id": "farewell",
+      "bucket": "relation",
+      "description": "the line when the player leaves",
+      "negative": "NOT a refusal."
+    },
+    {
+      "id": "thanks",
+      "bucket": "personal-history",
+      "description": "after the player helped this character",
+      "negative": "NOT a generic pleasantry."
+    },
+    {
+      "id": "refused",
+      "bucket": "personal-history",
+      "description": "after the player turned it down",
+      "negative": "NOT hostility in general."
+    },
+    {
+      "id": "spared",
+      "bucket": "personal-history",
+      "description": "after the player won and let it go",
+      "negative": "NOT a surrender line."
+    },
+    {
+      "id": "betrayed",
+      "bucket": "personal-history",
+      "description": "after the player broke faith with it",
+      "negative": "NOT ordinary disappointment."
+    },
+    {
+      "id": "joins",
+      "bucket": "personal-history",
+      "description": "as it joins the player's side",
+      "negative": "NOT a greeting."
+    },
+    {
+      "id": "taunt",
+      "bucket": "relation",
+      "description": "a hostile jab",
+      "negative": "NOT a threat of a specific consequence: no number, no promise."
+    },
+    {
+      "id": "rumor",
+      "bucket": "world-fact",
+      "description": "a piece of world news or lore",
+      "negative": "NOT a quest offer: the runtime decides what follows."
+    },
+    {
+      "id": "doctrine",
+      "bucket": "world-fact",
+      "description": "the antagonist's voice when its faction adopts a counter-doctrine",
+      "negative": "NOT a reaction to one encounter."
+    },
+    {
+      "id": "return-won",
+      "bucket": "outing",
+      "description": "at home, after an outing that went well",
+      "negative": "NOT praise for a specific kill: no number."
+    },
+    {
+      "id": "return-wiped",
+      "bucket": "outing",
+      "description": "at home, after a party wiped or a siege failed",
+      "negative": "NOT blame and not a lesson in tactics."
+    },
+    {
+      "id": "return-lost",
+      "bucket": "outing",
+      "description": "at home, after a sector was lost",
+      "negative": "NOT a threat of more loss."
+    },
+    {
+      "id": "return-quiet",
+      "bucket": "outing",
+      "description": "at home, after an outing with nothing notable",
+      "negative": "NOT a greeting to a stranger: it knows the player was away."
+    },
+    {
+      "id": "none",
+      "bucket": "none",
+      "description": "no context fits",
+      "negative": "NOT a context: the line call is refused."
+    }
+  ]
+}

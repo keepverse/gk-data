@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "register": "gentle",
+  "lines": [
+    "You must be tired. Sit, and I will find something warm.",
+    "There is no hurry here; the road will still be there.",
+    "You did well, whatever the ledger says.",
+    "Let me look at that before it stiffens.",
+    "Come back when you can. I will keep the light on."
+  ],
+  "lexicon": {
+    "signature": [
+      "warm",
+      "sit",
+      "light"
+    ],
+    "forbidden": [
+      "shut up",
+      "idiot"
+    ]
+  },
+  "note": "Authored exemplars: the register's own voice, as a few-shot style reference. A hint, never a quota."
+}

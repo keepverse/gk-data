@@ -1,0 +1,87 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:02:46Z",
+      "minorityValues": {
+        "aptitudePrimary": "Ferocity",
+        "elementPrimary": "earth"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Ferocity",
+    "aptitudeSecondary": "Precision",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "ultimate catapult",
+      "garlic bomb lobber"
+    ],
+    "gameTypeId": 964,
+    "posture": "Bastion",
+    "pure": true,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "long",
+    "side": "plant",
+    "speciesId": "UltimateMelonCannon",
+    "targetPreference": "indiscriminate",
+    "threatBand": "scourge",
+    "traits": [
+      "a fusion of the Super Catapult and the Garlic Watermelon Catapult",
+      "lobs splitting ultimate garlic fruit rolls for 120 damage every 2 seconds",
+      "42% chance to rapid-fire, and rapid-fire can chain into itself",
+      "42% chance to additionally scatter, firing one shell per zombie in the lane",
+      "splash damage gains (5x the target's garlic value) before applying 1 garlic value",
+      "every shell then splits into a garlic cabbage, a garlic kernel (25% chance garlic butter), and a garlic watermelon shell",
+      "trait 'Everyone Gets a Share' raises the scatter chance to 100%",
+      "trait 'Garlic Burst': applying garlic value also inflicts poison, and breaking the garlic value cap raises it to 120 — at level 2, breaking the cap removes the limit entirely"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ]
+  }
+]

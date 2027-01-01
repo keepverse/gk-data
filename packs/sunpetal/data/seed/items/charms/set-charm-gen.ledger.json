@@ -1,0 +1,3728 @@
+{
+  "schemaVersion": 1,
+  "done": {
+    "charm-species-creature.ashthreepeater": {
+      "entryId": "charm.off-ctrl-021",
+      "attempts": 2
+    },
+    "charm-species-creature.bucketnutzombie": {
+      "entryId": "charm.off-ctrl-022",
+      "attempts": 1
+    },
+    "charm-species-creature.cherrythreepeater": {
+      "entryId": "charm.off-ctrl-023",
+      "attempts": 2
+    },
+    "charm-species-creature.conezombie": {
+      "entryId": "charm.off-ctrl-024",
+      "attempts": 1
+    },
+    "charm-species-creature.dancepolzombie": {
+      "entryId": "charm.surv-util-022",
+      "attempts": 2
+    },
+    "charm-species-creature.darkthreepeater": {
+      "entryId": "charm.off-ctrl-025",
+      "attempts": 1
+    },
+    "charm-species-creature.dollgold": {
+      "entryId": "charm.surv-util-023",
+      "attempts": 1
+    },
+    "charm-species-creature.dollsilver": {
+      "entryId": "charm.surv-util-024",
+      "attempts": 2
+    },
+    "charm-species-creature.doomcactus": {
+      "entryId": "charm.off-ctrl-026",
+      "attempts": 2
+    },
+    "charm-species-creature.doorzombie": {
+      "entryId": "charm.off-ctrl-027",
+      "attempts": 2
+    },
+    "charm-species-creature.driverzombie": {
+      "entryId": "charm.surv-util-025",
+      "attempts": 2
+    },
+    "charm-species-creature.footballzombie": {
+      "entryId": "charm.off-ctrl-028",
+      "attempts": 2
+    },
+    "charm-species-creature.garlicthreepeater": {
+      "entryId": "charm.off-ctrl-029",
+      "attempts": 2
+    },
+    "charm-species-creature.ironpeazombie": {
+      "entryId": "charm.off-ctrl-030",
+      "attempts": 2
+    },
+    "charm-species-creature.jalapeashooter": {
+      "entryId": "charm.off-ctrl-031",
+      "attempts": 1
+    },
+    "charm-species-creature.melonpult": {
+      "entryId": "charm.off-ctrl-032",
+      "attempts": 1
+    },
+    "charm-species-creature.paperzombie": {
+      "entryId": "charm.off-ctrl-033",
+      "attempts": 2
+    },
+    "charm-species-creature.peasunflower": {
+      "entryId": "charm.off-ctrl-034",
+      "attempts": 1
+    },
+    "charm-species-creature.polevaulterzombie": {
+      "entryId": "charm.surv-util-026",
+      "attempts": 2
+    },
+    "charm-species-creature.pot": {
+      "entryId": "charm.surv-util-027",
+      "attempts": 1
+    },
+    "charm-species-creature.scaredyshroom": {
+      "entryId": "charm.off-ctrl-035",
+      "attempts": 2
+    },
+    "charm-species-creature.snowgatling": {
+      "entryId": "charm.off-ctrl-036",
+      "attempts": 1
+    },
+    "charm-species-creature.threepeater": {
+      "entryId": "charm.off-ctrl-037",
+      "attempts": 1
+    },
+    "charm-species-creature.twinflower": {
+      "entryId": "charm.econ-021",
+      "attempts": 2
+    },
+    "charm-species-creature.wallnut": {
+      "entryId": "charm.surv-util-028",
+      "attempts": 1
+    },
+    "charm-species-creature.allpeater": {
+      "entryId": "charm.off-ctrl-038",
+      "attempts": 2
+    },
+    "charm-species-creature.bucketzombie": {
+      "entryId": "charm.surv-util-029",
+      "attempts": 1
+    },
+    "charm-species-creature.cabbagepult": {
+      "entryId": "charm.off-ctrl-315",
+      "attempts": 1
+    },
+    "charm-species-creature.caltrop": {
+      "entryId": "charm.off-ctrl-039",
+      "attempts": 1
+    },
+    "charm-species-creature.caltropnut": {
+      "entryId": "charm.surv-util-030",
+      "attempts": 1
+    },
+    "charm-species-creature.chomper": {
+      "entryId": "charm.off-ctrl-040",
+      "attempts": 1
+    },
+    "charm-species-creature.cornpot": {
+      "entryId": "charm.econ-056",
+      "attempts": 1
+    },
+    "charm-species-creature.dolldiamond": {
+      "entryId": "charm.econ-062",
+      "attempts": 1
+    },
+    "charm-species-creature.flagzombie": {
+      "entryId": "charm.surv-util-031",
+      "attempts": 2
+    },
+    "charm-species-creature.fumeshroom": {
+      "entryId": "charm.off-ctrl-041",
+      "attempts": 2
+    },
+    "charm-species-creature.garlic": {
+      "entryId": "charm.off-ctrl-331",
+      "attempts": 1
+    },
+    "charm-species-creature.garlicpea": {
+      "entryId": "charm.off-ctrl-042",
+      "attempts": 1
+    },
+    "charm-species-creature.gatlingpea": {
+      "entryId": "charm.econ-112",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnochomper": {
+      "entryId": "charm.off-ctrl-043",
+      "attempts": 1
+    },
+    "charm-species-creature.jalapeno": {
+      "entryId": "charm.surv-util-032",
+      "attempts": 1
+    },
+    "charm-species-creature.jalastar": {
+      "entryId": "charm.off-ctrl-044",
+      "attempts": 1
+    },
+    "charm-species-creature.lanterncactus": {
+      "entryId": "charm.off-ctrl-357",
+      "attempts": 1
+    },
+    "charm-species-creature.lanternchomper": {
+      "entryId": "charm.surv-util-276",
+      "attempts": 1
+    },
+    "charm-species-creature.lanternpea": {
+      "entryId": "charm.off-ctrl-045",
+      "attempts": 1
+    },
+    "charm-species-creature.marigold": {
+      "entryId": "charm.econ-022",
+      "attempts": 2
+    },
+    "charm-species-creature.normalzombie": {
+      "entryId": "charm.off-ctrl-364",
+      "attempts": 1
+    },
+    "charm-species-creature.plantern": {
+      "entryId": "charm.off-ctrl-046",
+      "attempts": 1
+    },
+    "charm-species-creature.pumpkin": {
+      "entryId": "charm.surv-util-033",
+      "attempts": 1
+    },
+    "charm-species-creature.snowpeashooter": {
+      "entryId": "charm.off-ctrl-047",
+      "attempts": 2
+    },
+    "charm-species-creature.squash": {
+      "entryId": "charm.off-ctrl-382",
+      "attempts": 1
+    },
+    "charm-species-creature.sunchomper": {
+      "entryId": "charm.surv-util-034",
+      "attempts": 1
+    },
+    "charm-species-creature.threecabbage": {
+      "entryId": "charm.surv-util-357",
+      "attempts": 1
+    },
+    "charm-species-creature.threeplantern": {
+      "entryId": "charm.surv-util-359",
+      "attempts": 1
+    },
+    "charm-species-creature.abyssswordstar": {
+      "entryId": "charm.off-ctrl-303",
+      "attempts": 1
+    },
+    "charm-species-creature.acientsunnut": {
+      "entryId": "charm.surv-util-035",
+      "attempts": 2
+    },
+    "charm-species-creature.apple": {
+      "entryId": "charm.surv-util-036",
+      "attempts": 1
+    },
+    "charm-species-creature.armedgargantuar": {
+      "entryId": "charm.surv-util-037",
+      "attempts": 2
+    },
+    "charm-species-creature.armoredimpzombie": {
+      "entryId": "charm.surv-util-038",
+      "attempts": 1
+    },
+    "charm-species-creature.balloonzombie": {
+      "entryId": "charm.off-ctrl-309",
+      "attempts": 1
+    },
+    "charm-species-creature.bamboo": {
+      "entryId": "charm.off-ctrl-305",
+      "attempts": 1
+    },
+    "charm-species-creature.bamboodragon": {
+      "entryId": "charm.surv-util-039",
+      "attempts": 1
+    },
+    "charm-species-creature.bamboofurnace": {
+      "entryId": "charm.off-ctrl-048",
+      "attempts": 2
+    },
+    "charm-species-creature.bamboospruce": {
+      "entryId": "charm.off-ctrl-306",
+      "attempts": 1
+    },
+    "charm-species-creature.bedrocksnowzombie": {
+      "entryId": "charm.surv-util-229",
+      "attempts": 1
+    },
+    "charm-species-creature.bedrocktallnut": {
+      "entryId": "charm.surv-util-040",
+      "attempts": 2
+    },
+    "charm-species-creature.bigchomper": {
+      "entryId": "charm.off-ctrl-049",
+      "attempts": 2
+    },
+    "charm-species-creature.biggatling": {
+      "entryId": "charm.off-ctrl-050",
+      "attempts": 1
+    },
+    "charm-species-creature.biggloom": {
+      "entryId": "charm.off-ctrl-051",
+      "attempts": 2
+    },
+    "charm-species-creature.bigpumpkin": {
+      "entryId": "charm.surv-util-041",
+      "attempts": 1
+    },
+    "charm-species-creature.bigseashroom": {
+      "entryId": "charm.off-ctrl-052",
+      "attempts": 2
+    },
+    "charm-species-creature.bigsunnut": {
+      "entryId": "charm.off-ctrl-053",
+      "attempts": 2
+    },
+    "charm-species-creature.bigsunshroom": {
+      "entryId": "charm.econ-023",
+      "attempts": 2
+    },
+    "charm-species-creature.bigwallnut": {
+      "entryId": "charm.off-ctrl-054",
+      "attempts": 3
+    },
+    "charm-species-creature.blackelephantzombie": {
+      "entryId": "charm.off-ctrl-307",
+      "attempts": 1
+    },
+    "charm-species-creature.blackflagfootball": {
+      "entryId": "charm.off-ctrl-055",
+      "attempts": 1
+    },
+    "charm-species-creature.blackfootball": {
+      "entryId": "charm.surv-util-042",
+      "attempts": 2
+    },
+    "charm-species-creature.blackfootball_a": {
+      "entryId": "charm.surv-util-043",
+      "attempts": 2
+    },
+    "charm-species-creature.blackfootball_b": {
+      "entryId": "charm.off-ctrl-056",
+      "attempts": 2
+    },
+    "charm-species-creature.blackfootball_c": {
+      "entryId": "charm.surv-util-044",
+      "attempts": 1
+    },
+    "charm-species-creature.blackfootball_c2": {
+      "entryId": "charm.off-ctrl-057",
+      "attempts": 1
+    },
+    "charm-species-creature.blackhorse": {
+      "entryId": "charm.off-ctrl-058",
+      "attempts": 2
+    },
+    "charm-species-creature.blackjackboxzombie": {
+      "entryId": "charm.off-ctrl-059",
+      "attempts": 2
+    },
+    "charm-species-creature.blacktrainzombie": {
+      "entryId": "charm.econ-037",
+      "attempts": 1
+    },
+    "charm-species-creature.blover": {
+      "entryId": "charm.off-ctrl-060",
+      "attempts": 3
+    },
+    "charm-species-creature.blovermine": {
+      "entryId": "charm.off-ctrl-061",
+      "attempts": 2
+    },
+    "charm-species-creature.bloverpot": {
+      "entryId": "charm.surv-util-045",
+      "attempts": 2
+    },
+    "charm-species-creature.bloverumbrella": {
+      "entryId": "charm.surv-util-236",
+      "attempts": 1
+    },
+    "charm-species-creature.blowerpumpkin": {
+      "entryId": "charm.surv-util-231",
+      "attempts": 1
+    },
+    "charm-species-creature.bluegargantuar": {
+      "entryId": "charm.surv-util-047",
+      "attempts": 2
+    },
+    "charm-species-creature.boatimp": {
+      "entryId": "charm.surv-util-048",
+      "attempts": 2
+    },
+    "charm-species-creature.bucketdoom": {
+      "entryId": "charm.off-ctrl-308",
+      "attempts": 2
+    },
+    "charm-species-creature.bucketpaper": {
+      "entryId": "charm.surv-util-233",
+      "attempts": 1
+    },
+    "charm-species-creature.bucketplant": {
+      "entryId": "charm.surv-util-234",
+      "attempts": 1
+    },
+    "charm-species-creature.bucketzombieduck": {
+      "entryId": "charm.surv-util-235",
+      "attempts": 2
+    },
+    "charm-species-creature.bungizombie": {
+      "entryId": "charm.surv-util-049",
+      "attempts": 1
+    },
+    "charm-species-creature.cabbageblover": {
+      "entryId": "charm.surv-util-050",
+      "attempts": 2
+    },
+    "charm-species-creature.cabbagecaltrop": {
+      "entryId": "charm.off-ctrl-310",
+      "attempts": 1
+    },
+    "charm-species-creature.cabbagecannon": {
+      "entryId": "charm.off-ctrl-314",
+      "attempts": 1
+    },
+    "charm-species-creature.cabbagefume": {
+      "entryId": "charm.off-ctrl-063",
+      "attempts": 1
+    },
+    "charm-species-creature.cabbagemelon": {
+      "entryId": "charm.off-ctrl-064",
+      "attempts": 1
+    },
+    "charm-species-creature.cabbagenut": {
+      "entryId": "charm.surv-util-237",
+      "attempts": 1
+    },
+    "charm-species-creature.cabbagepot": {
+      "entryId": "charm.surv-util-052",
+      "attempts": 2
+    },
+    "charm-species-creature.cabbagepuff": {
+      "entryId": "charm.surv-util-053",
+      "attempts": 2
+    },
+    "charm-species-creature.cabbagesquash": {
+      "entryId": "charm.off-ctrl-065",
+      "attempts": 1
+    },
+    "charm-species-creature.cabbageumbrella": {
+      "entryId": "charm.off-ctrl-313",
+      "attempts": 1
+    },
+    "charm-species-creature.cacstusstar": {
+      "entryId": "charm.off-ctrl-316",
+      "attempts": 1
+    },
+    "charm-species-creature.cactus": {
+      "entryId": "charm.surv-util-238",
+      "attempts": 1
+    },
+    "charm-species-creature.cactusblover": {
+      "entryId": "charm.econ-038",
+      "attempts": 1
+    },
+    "charm-species-creature.cactuscaltrop": {
+      "entryId": "charm.off-ctrl-069",
+      "attempts": 2
+    },
+    "charm-species-creature.cactusfume": {
+      "entryId": "charm.off-ctrl-070",
+      "attempts": 1
+    },
+    "charm-species-creature.cactusnut": {
+      "entryId": "charm.off-ctrl-071",
+      "attempts": 2
+    },
+    "charm-species-creature.cactuspumpkin": {
+      "entryId": "charm.surv-util-054",
+      "attempts": 3
+    },
+    "charm-species-creature.cactusumbrella": {
+      "entryId": "charm.econ-039",
+      "attempts": 1
+    },
+    "charm-species-creature.caltropfume": {
+      "entryId": "charm.surv-util-239",
+      "attempts": 1
+    },
+    "charm-species-creature.caltropkelp_land": {
+      "entryId": "charm.off-ctrl-317",
+      "attempts": 1
+    },
+    "charm-species-creature.caltropkelp_water": {
+      "entryId": "charm.surv-util-240",
+      "attempts": 1
+    },
+    "charm-species-creature.caltroppot": {
+      "entryId": "charm.surv-util-055",
+      "attempts": 2
+    },
+    "charm-species-creature.catapultzombie": {
+      "entryId": "charm.surv-util-241",
+      "attempts": 1
+    },
+    "charm-species-creature.cattailgirl": {
+      "entryId": "charm.off-ctrl-072",
+      "attempts": 2
+    },
+    "charm-species-creature.cattaillour": {
+      "entryId": "charm.surv-util-242",
+      "attempts": 2
+    },
+    "charm-species-creature.cattailplant": {
+      "entryId": "charm.off-ctrl-073",
+      "attempts": 2
+    },
+    "charm-species-creature.cherryblover": {
+      "entryId": "charm.off-ctrl-074",
+      "attempts": 2
+    },
+    "charm-species-creature.cherrybomb": {
+      "entryId": "charm.off-ctrl-075",
+      "attempts": 2
+    },
+    "charm-species-creature.cherrycatapultzombie": {
+      "entryId": "charm.off-ctrl-076",
+      "attempts": 2
+    },
+    "charm-species-creature.cherrychomper": {
+      "entryId": "charm.surv-util-243",
+      "attempts": 1
+    },
+    "charm-species-creature.cherryfume": {
+      "entryId": "charm.econ-040",
+      "attempts": 1
+    },
+    "charm-species-creature.cherrygatling": {
+      "entryId": "charm.off-ctrl-078",
+      "attempts": 2
+    },
+    "charm-species-creature.cherryhypno": {
+      "entryId": "charm.off-ctrl-079",
+      "attempts": 2
+    },
+    "charm-species-creature.cherryjalapeno": {
+      "entryId": "charm.off-ctrl-080",
+      "attempts": 2
+    },
+    "charm-species-creature.cherrymagnet": {
+      "entryId": "charm.surv-util-244",
+      "attempts": 1
+    },
+    "charm-species-creature.cherrymine": {
+      "entryId": "charm.econ-041",
+      "attempts": 1
+    },
+    "charm-species-creature.cherrynut": {
+      "entryId": "charm.off-ctrl-318",
+      "attempts": 1
+    },
+    "charm-species-creature.cherrynutzombie": {
+      "entryId": "charm.surv-util-056",
+      "attempts": 2
+    },
+    "charm-species-creature.cherrypaperz95": {
+      "entryId": "charm.econ-042",
+      "attempts": 1
+    },
+    "charm-species-creature.cherrypaperzombie": {
+      "entryId": "charm.surv-util-245",
+      "attempts": 1
+    },
+    "charm-species-creature.cherrypot": {
+      "entryId": "charm.econ-043",
+      "attempts": 1
+    },
+    "charm-species-creature.cherrypuff": {
+      "entryId": "charm.econ-044",
+      "attempts": 1
+    },
+    "charm-species-creature.cherrypumpkin": {
+      "entryId": "charm.econ-045",
+      "attempts": 1
+    },
+    "charm-species-creature.cherryscaredy": {
+      "entryId": "charm.off-ctrl-081",
+      "attempts": 1
+    },
+    "charm-species-creature.cherryshooter": {
+      "entryId": "charm.econ-046",
+      "attempts": 1
+    },
+    "charm-species-creature.cherryshooterzombie": {
+      "entryId": "charm.off-ctrl-082",
+      "attempts": 2
+    },
+    "charm-species-creature.cherrysplit": {
+      "entryId": "charm.econ-047",
+      "attempts": 1
+    },
+    "charm-species-creature.cherrysquash": {
+      "entryId": "charm.off-ctrl-083",
+      "attempts": 1
+    },
+    "charm-species-creature.cherrysubmarine": {
+      "entryId": "charm.econ-048",
+      "attempts": 1
+    },
+    "charm-species-creature.cherrytorch": {
+      "entryId": "charm.econ-049",
+      "attempts": 1
+    },
+    "charm-species-creature.cherryultimatepumpkin": {
+      "entryId": "charm.surv-util-057",
+      "attempts": 2
+    },
+    "charm-species-creature.cherryumbrella": {
+      "entryId": "charm.surv-util-058",
+      "attempts": 2
+    },
+    "charm-species-creature.chickenimp": {
+      "entryId": "charm.off-ctrl-084",
+      "attempts": 2
+    },
+    "charm-species-creature.chomperpumpkin": {
+      "entryId": "charm.econ-050",
+      "attempts": 1
+    },
+    "charm-species-creature.chompersquash": {
+      "entryId": "charm.surv-util-059",
+      "attempts": 2
+    },
+    "charm-species-creature.chrysantheautumn": {
+      "entryId": "charm.econ-051",
+      "attempts": 1
+    },
+    "charm-species-creature.coachpaper": {
+      "entryId": "charm.off-ctrl-085",
+      "attempts": 2
+    },
+    "charm-species-creature.cobcannon": {
+      "entryId": "charm.econ-052",
+      "attempts": 1
+    },
+    "charm-species-creature.conezombieduck": {
+      "entryId": "charm.econ-053",
+      "attempts": 1
+    },
+    "charm-species-creature.cornblover": {
+      "entryId": "charm.econ-054",
+      "attempts": 1
+    },
+    "charm-species-creature.corncabbage": {
+      "entryId": "charm.econ-055",
+      "attempts": 1
+    },
+    "charm-species-creature.corncaltrop": {
+      "entryId": "charm.off-ctrl-087",
+      "attempts": 2
+    },
+    "charm-species-creature.cornfume": {
+      "entryId": "charm.off-ctrl-088",
+      "attempts": 1
+    },
+    "charm-species-creature.cornmelon": {
+      "entryId": "charm.off-ctrl-089",
+      "attempts": 1
+    },
+    "charm-species-creature.cornnut": {
+      "entryId": "charm.off-ctrl-090",
+      "attempts": 1
+    },
+    "charm-species-creature.cornpuff": {
+      "entryId": "charm.econ-057",
+      "attempts": 1
+    },
+    "charm-species-creature.cornpult": {
+      "entryId": "charm.off-ctrl-092",
+      "attempts": 1
+    },
+    "charm-species-creature.cornumbrella": {
+      "entryId": "charm.econ-058",
+      "attempts": 1
+    },
+    "charm-species-creature.dancepolzombie2": {
+      "entryId": "charm.surv-util-060",
+      "attempts": 2
+    },
+    "charm-species-creature.deathchomper": {
+      "entryId": "charm.surv-util-061",
+      "attempts": 2
+    },
+    "charm-species-creature.deathmine": {
+      "entryId": "charm.econ-059",
+      "attempts": 1
+    },
+    "charm-species-creature.diamondimitater": {
+      "entryId": "charm.econ-060",
+      "attempts": 1
+    },
+    "charm-species-creature.diamondpotatonut": {
+      "entryId": "charm.econ-061",
+      "attempts": 1
+    },
+    "charm-species-creature.diamondrandomzombie": {
+      "entryId": "charm.econ-024",
+      "attempts": 2
+    },
+    "charm-species-creature.dolphingatlingzombie": {
+      "entryId": "charm.off-ctrl-093",
+      "attempts": 2
+    },
+    "charm-species-creature.dolphinpaper": {
+      "entryId": "charm.surv-util-063",
+      "attempts": 2
+    },
+    "charm-species-creature.dolphinpeazombie": {
+      "entryId": "charm.econ-063",
+      "attempts": 1
+    },
+    "charm-species-creature.dolphinrider": {
+      "entryId": "charm.econ-064",
+      "attempts": 1
+    },
+    "charm-species-creature.doomblover": {
+      "entryId": "charm.econ-065",
+      "attempts": 1
+    },
+    "charm-species-creature.doomcabbage": {
+      "entryId": "charm.off-ctrl-094",
+      "attempts": 1
+    },
+    "charm-species-creature.doomcherry": {
+      "entryId": "charm.off-ctrl-095",
+      "attempts": 2
+    },
+    "charm-species-creature.doomchomper": {
+      "entryId": "charm.off-ctrl-096",
+      "attempts": 2
+    },
+    "charm-species-creature.doomcorn": {
+      "entryId": "charm.off-ctrl-097",
+      "attempts": 2
+    },
+    "charm-species-creature.doomfume": {
+      "entryId": "charm.econ-066",
+      "attempts": 1
+    },
+    "charm-species-creature.doomgarlic": {
+      "entryId": "charm.econ-067",
+      "attempts": 1
+    },
+    "charm-species-creature.doomgatling": {
+      "entryId": "charm.econ-068",
+      "attempts": 1
+    },
+    "charm-species-creature.doomjalapeno": {
+      "entryId": "charm.econ-069",
+      "attempts": 1
+    },
+    "charm-species-creature.doomkelp": {
+      "entryId": "charm.econ-070",
+      "attempts": 1
+    },
+    "charm-species-creature.doommelon": {
+      "entryId": "charm.off-ctrl-099",
+      "attempts": 1
+    },
+    "charm-species-creature.doomnut": {
+      "entryId": "charm.econ-071",
+      "attempts": 1
+    },
+    "charm-species-creature.doompaper": {
+      "entryId": "charm.off-ctrl-100",
+      "attempts": 2
+    },
+    "charm-species-creature.doompeashooter": {
+      "entryId": "charm.off-ctrl-101",
+      "attempts": 2
+    },
+    "charm-species-creature.doomplantern": {
+      "entryId": "charm.off-ctrl-102",
+      "attempts": 2
+    },
+    "charm-species-creature.doompumpkin": {
+      "entryId": "charm.econ-072",
+      "attempts": 1
+    },
+    "charm-species-creature.doomseashroom": {
+      "entryId": "charm.off-ctrl-103",
+      "attempts": 2
+    },
+    "charm-species-creature.doomseed": {
+      "entryId": "charm.econ-073",
+      "attempts": 1
+    },
+    "charm-species-creature.doomshroom": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.econ-087",
+      "attempts": 1,
+      "defects": [
+        "duplicate name 'Void-Pit Spore' within existing corpus; kept 'existing corpus'"
+      ]
+    },
+    "charm-species-creature.doomsniper": {
+      "entryId": "charm.off-ctrl-104",
+      "attempts": 1
+    },
+    "charm-species-creature.doomsquash": {
+      "entryId": "charm.off-ctrl-105",
+      "attempts": 2
+    },
+    "charm-species-creature.doomstar": {
+      "entryId": "charm.econ-075",
+      "attempts": 1
+    },
+    "charm-species-creature.doomsunflower": {
+      "entryId": "charm.off-ctrl-106",
+      "attempts": 2
+    },
+    "charm-species-creature.doomthreepeater": {
+      "entryId": "charm.off-ctrl-107",
+      "attempts": 3
+    },
+    "charm-species-creature.doomtorch": {
+      "entryId": "charm.off-ctrl-108",
+      "attempts": 2
+    },
+    "charm-species-creature.doomzombie": {
+      "entryId": "charm.surv-util-064",
+      "attempts": 1
+    },
+    "charm-species-creature.doublecherry": {
+      "entryId": "charm.off-ctrl-109",
+      "attempts": 1
+    },
+    "charm-species-creature.doublepuff": {
+      "entryId": "charm.econ-076",
+      "attempts": 1
+    },
+    "charm-species-creature.doubleshooter": {
+      "entryId": "charm.econ-078",
+      "attempts": 1
+    },
+    "charm-species-creature.doublesnow": {
+      "entryId": "charm.off-ctrl-110",
+      "attempts": 1
+    },
+    "charm-species-creature.driver_a": {
+      "entryId": "charm.econ-079",
+      "attempts": 1
+    },
+    "charm-species-creature.driver_b": {
+      "entryId": "charm.surv-util-065",
+      "attempts": 2
+    },
+    "charm-species-creature.driver_c": {
+      "entryId": "charm.econ-080",
+      "attempts": 1
+    },
+    "charm-species-creature.drown_a": {
+      "entryId": "charm.surv-util-066",
+      "attempts": 1
+    },
+    "charm-species-creature.drown_b": {
+      "entryId": "charm.surv-util-067",
+      "attempts": 1
+    },
+    "charm-species-creature.drown_c": {
+      "entryId": "charm.econ-081",
+      "attempts": 1
+    },
+    "charm-species-creature.drowngargantuar": {
+      "entryId": "charm.surv-util-068",
+      "attempts": 2
+    },
+    "charm-species-creature.drownpult_a": {
+      "entryId": "charm.off-ctrl-111",
+      "attempts": 2
+    },
+    "charm-species-creature.drownpult_b": {
+      "entryId": "charm.econ-082",
+      "attempts": 1
+    },
+    "charm-species-creature.drownpult_c": {
+      "entryId": "charm.econ-083",
+      "attempts": 2
+    },
+    "charm-species-creature.drownpultzombie": {
+      "entryId": "charm.econ-084",
+      "attempts": 1
+    },
+    "charm-species-creature.drownzombie": {
+      "entryId": "charm.off-ctrl-112",
+      "attempts": 1
+    },
+    "charm-species-creature.electriconion": {
+      "entryId": "charm.econ-085",
+      "attempts": 1
+    },
+    "charm-species-creature.elephantzombie": {
+      "entryId": "charm.econ-086",
+      "attempts": 1
+    },
+    "charm-species-creature.elephantzombie_a": {
+      "entryId": "charm.surv-util-069",
+      "attempts": 1
+    },
+    "charm-species-creature.elephantzombie_b": {
+      "entryId": "charm.surv-util-070",
+      "attempts": 2
+    },
+    "charm-species-creature.elephantzombie_c": {
+      "entryId": "charm.surv-util-071",
+      "attempts": 2
+    },
+    "charm-species-creature.elitepaperzombie": {
+      "entryId": "charm.econ-088",
+      "attempts": 1
+    },
+    "charm-species-creature.emeraldumbrella": {
+      "entryId": "charm.off-ctrl-113",
+      "attempts": 1
+    },
+    "charm-species-creature.endoflame": {
+      "entryId": "charm.econ-025",
+      "attempts": 2
+    },
+    "charm-species-creature.endoflamegirl": {
+      "entryId": "charm.econ-089",
+      "attempts": 1
+    },
+    "charm-species-creature.endoflamezombie": {
+      "entryId": "charm.surv-util-072",
+      "attempts": 2
+    },
+    "charm-species-creature.endpumpiner": {
+      "entryId": "charm.econ-090",
+      "attempts": 1
+    },
+    "charm-species-creature.enumvalue261": {
+      "entryId": "charm.econ-091",
+      "attempts": 1
+    },
+    "charm-species-creature.enumvalue262": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.econ-092",
+      "attempts": 1,
+      "defects": [
+        "duplicate name 'Silt-Void Vessel' within this batch; kept 'charm.econ-091'"
+      ]
+    },
+    "charm-species-creature.enumvalue263": {
+      "entryId": "charm.econ-093",
+      "attempts": 1
+    },
+    "charm-species-creature.enumvalue264": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.econ-094",
+      "attempts": 1,
+      "defects": [
+        "duplicate name 'Silt-Void Vessel' within this batch; kept 'charm.econ-091'"
+      ]
+    },
+    "charm-species-creature.enumvalue265": {
+      "entryId": "charm.surv-util-073",
+      "attempts": 2
+    },
+    "charm-species-creature.enumvalue266": {
+      "entryId": "charm.surv-util-074",
+      "attempts": 1
+    },
+    "charm-species-creature.enumvalue267": {
+      "entryId": "charm.off-ctrl-319",
+      "attempts": 1
+    },
+    "charm-species-creature.enumvalue268": {
+      "entryId": "charm.econ-095",
+      "attempts": 1
+    },
+    "charm-species-creature.eternalzombie_a": {
+      "entryId": "charm.off-ctrl-320",
+      "attempts": 1
+    },
+    "charm-species-creature.eternalzombie_b": {
+      "entryId": "charm.econ-096",
+      "attempts": 1
+    },
+    "charm-species-creature.eternalzombie_c": {
+      "entryId": "charm.off-ctrl-321",
+      "attempts": 2
+    },
+    "charm-species-creature.extract_single": {
+      "entryId": "charm.econ-097",
+      "attempts": 1
+    },
+    "charm-species-creature.extract_ten": {
+      "entryId": "charm.off-ctrl-322",
+      "attempts": 1
+    },
+    "charm-species-creature.firecabbage": {
+      "entryId": "charm.off-ctrl-114",
+      "attempts": 1
+    },
+    "charm-species-creature.firecaltrop": {
+      "entryId": "charm.off-ctrl-115",
+      "attempts": 1
+    },
+    "charm-species-creature.firecannon": {
+      "entryId": "charm.econ-098",
+      "attempts": 1
+    },
+    "charm-species-creature.firecattail": {
+      "entryId": "charm.off-ctrl-323",
+      "attempts": 1
+    },
+    "charm-species-creature.firecracker": {
+      "entryId": "charm.econ-099",
+      "attempts": 1
+    },
+    "charm-species-creature.firefume": {
+      "entryId": "charm.off-ctrl-324",
+      "attempts": 1
+    },
+    "charm-species-creature.firegloom": {
+      "entryId": "charm.econ-100",
+      "attempts": 1
+    },
+    "charm-species-creature.firekelp": {
+      "entryId": "charm.off-ctrl-116",
+      "attempts": 2
+    },
+    "charm-species-creature.firemelon": {
+      "entryId": "charm.off-ctrl-325",
+      "attempts": 1
+    },
+    "charm-species-creature.firemine": {
+      "entryId": "charm.econ-101",
+      "attempts": 1
+    },
+    "charm-species-creature.firenut": {
+      "entryId": "charm.surv-util-075",
+      "attempts": 2
+    },
+    "charm-species-creature.fireseashroom": {
+      "entryId": "charm.off-ctrl-326",
+      "attempts": 1
+    },
+    "charm-species-creature.firesniper": {
+      "entryId": "charm.econ-102",
+      "attempts": 1
+    },
+    "charm-species-creature.firespikerock": {
+      "entryId": "charm.off-ctrl-327",
+      "attempts": 1
+    },
+    "charm-species-creature.firesquash": {
+      "entryId": "charm.econ-103",
+      "attempts": 1
+    },
+    "charm-species-creature.firesunshroom_a": {
+      "entryId": "charm.surv-util-076",
+      "attempts": 2
+    },
+    "charm-species-creature.firesunshroom_b": {
+      "entryId": "charm.surv-util-077",
+      "attempts": 1
+    },
+    "charm-species-creature.firesunshroom_c": {
+      "entryId": "charm.surv-util-078",
+      "attempts": 1
+    },
+    "charm-species-creature.flagfootball": {
+      "entryId": "charm.off-ctrl-328",
+      "attempts": 1
+    },
+    "charm-species-creature.flyingthreepeater": {
+      "entryId": "charm.off-ctrl-117",
+      "attempts": 2
+    },
+    "charm-species-creature.flyingthreepeater_sp": {
+      "entryId": "charm.off-ctrl-118",
+      "attempts": 2
+    },
+    "charm-species-creature.footballboss": {
+      "entryId": "charm.econ-104",
+      "attempts": 1
+    },
+    "charm-species-creature.footballdolphin": {
+      "entryId": "charm.surv-util-079",
+      "attempts": 2
+    },
+    "charm-species-creature.footballdrown": {
+      "entryId": "charm.off-ctrl-329",
+      "attempts": 1
+    },
+    "charm-species-creature.frozenpear": {
+      "entryId": "charm.econ-105",
+      "attempts": 1
+    },
+    "charm-species-creature.fumepumpkin": {
+      "entryId": "charm.off-ctrl-330",
+      "attempts": 1
+    },
+    "charm-species-creature.gargantuar": {
+      "entryId": "charm.econ-106",
+      "attempts": 1
+    },
+    "charm-species-creature.garlicblover": {
+      "entryId": "charm.econ-107",
+      "attempts": 1
+    },
+    "charm-species-creature.garliccabbage": {
+      "entryId": "charm.off-ctrl-119",
+      "attempts": 2
+    },
+    "charm-species-creature.garliccorn": {
+      "entryId": "charm.off-ctrl-332",
+      "attempts": 1
+    },
+    "charm-species-creature.garlicfume": {
+      "entryId": "charm.econ-108",
+      "attempts": 1
+    },
+    "charm-species-creature.garlicgatling": {
+      "entryId": "charm.off-ctrl-120",
+      "attempts": 1
+    },
+    "charm-species-creature.garlicmelon": {
+      "entryId": "charm.off-ctrl-333",
+      "attempts": 1
+    },
+    "charm-species-creature.garlicnut": {
+      "entryId": "charm.econ-109",
+      "attempts": 1
+    },
+    "charm-species-creature.garlicpot": {
+      "entryId": "charm.off-ctrl-334",
+      "attempts": 1
+    },
+    "charm-species-creature.garlicpumpkin": {
+      "entryId": "charm.surv-util-080",
+      "attempts": 2
+    },
+    "charm-species-creature.garlicrepeater": {
+      "entryId": "charm.off-ctrl-121",
+      "attempts": 2
+    },
+    "charm-species-creature.garlicsniper": {
+      "entryId": "charm.off-ctrl-122",
+      "attempts": 2
+    },
+    "charm-species-creature.garlicsplit": {
+      "entryId": "charm.econ-110",
+      "attempts": 1
+    },
+    "charm-species-creature.garlictorch": {
+      "entryId": "charm.off-ctrl-335",
+      "attempts": 1
+    },
+    "charm-species-creature.garlicultimatechomper": {
+      "entryId": "charm.surv-util-081",
+      "attempts": 2
+    },
+    "charm-species-creature.garlicumbrella": {
+      "entryId": "charm.econ-111",
+      "attempts": 1
+    },
+    "charm-species-creature.gatlingblackfootball": {
+      "entryId": "charm.off-ctrl-123",
+      "attempts": 2
+    },
+    "charm-species-creature.gatlingdoomscaredy": {
+      "entryId": "charm.off-ctrl-124",
+      "attempts": 2
+    },
+    "charm-species-creature.gatlingfootballzombie": {
+      "entryId": "charm.off-ctrl-336",
+      "attempts": 1
+    },
+    "charm-species-creature.gatlingpaper_a": {
+      "entryId": "charm.off-ctrl-125",
+      "attempts": 2
+    },
+    "charm-species-creature.gatlingpaper_b": {
+      "entryId": "charm.surv-util-082",
+      "attempts": 2
+    },
+    "charm-species-creature.gatlingpaper_c": {
+      "entryId": "charm.off-ctrl-126",
+      "attempts": 1
+    },
+    "charm-species-creature.gatlingpeazombie": {
+      "entryId": "charm.off-ctrl-337",
+      "attempts": 1
+    },
+    "charm-species-creature.gatlingpuff": {
+      "entryId": "charm.off-ctrl-127",
+      "attempts": 1
+    },
+    "charm-species-creature.gloomshroom": {
+      "entryId": "charm.econ-113",
+      "attempts": 1
+    },
+    "charm-species-creature.goldbungizombie": {
+      "entryId": "charm.off-ctrl-338",
+      "attempts": 1
+    },
+    "charm-species-creature.goldcabbage": {
+      "entryId": "charm.econ-114",
+      "attempts": 1
+    },
+    "charm-species-creature.goldcorn": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.off-ctrl-339",
+      "attempts": 1,
+      "defects": [
+        "duplicate name 'Golden Kernel Volley' within existing corpus; kept 'existing corpus'"
+      ]
+    },
+    "charm-species-creature.golddoom": {
+      "entryId": "charm.off-ctrl-130",
+      "attempts": 1
+    },
+    "charm-species-creature.goldgarlic": {
+      "entryId": "charm.econ-115",
+      "attempts": 1
+    },
+    "charm-species-creature.goldhypnodoom": {
+      "entryId": "charm.econ-026",
+      "attempts": 1
+    },
+    "charm-species-creature.goldiceshroom": {
+      "entryId": "charm.surv-util-083",
+      "attempts": 2
+    },
+    "charm-species-creature.goldmagnet": {
+      "entryId": "charm.off-ctrl-131",
+      "attempts": 1
+    },
+    "charm-species-creature.goldmelon": {
+      "entryId": "charm.off-ctrl-132",
+      "attempts": 2
+    },
+    "charm-species-creature.goldnut": {
+      "entryId": "charm.surv-util-084",
+      "attempts": 1
+    },
+    "charm-species-creature.goldpot": {
+      "entryId": "charm.off-ctrl-340",
+      "attempts": 1
+    },
+    "charm-species-creature.goldscarypot": {
+      "entryId": "charm.econ-116",
+      "attempts": 1
+    },
+    "charm-species-creature.goldsunflower": {
+      "entryId": "charm.surv-util-086",
+      "attempts": 1
+    },
+    "charm-species-creature.goldthreeplantern": {
+      "entryId": "charm.off-ctrl-341",
+      "attempts": 1
+    },
+    "charm-species-creature.goldthreetorch": {
+      "entryId": "charm.surv-util-246",
+      "attempts": 1
+    },
+    "charm-species-creature.goldumbrella": {
+      "entryId": "charm.econ-117",
+      "attempts": 1
+    },
+    "charm-species-creature.goldzombie": {
+      "entryId": "charm.off-ctrl-342",
+      "attempts": 1
+    },
+    "charm-species-creature.gravebuster": {
+      "entryId": "charm.surv-util-247",
+      "attempts": 1
+    },
+    "charm-species-creature.greengargantuar": {
+      "entryId": "charm.off-ctrl-133",
+      "attempts": 2
+    },
+    "charm-species-creature.hamburger": {
+      "entryId": "charm.off-ctrl-134",
+      "attempts": 2
+    },
+    "charm-species-creature.helmetfume": {
+      "entryId": "charm.off-ctrl-135",
+      "attempts": 2
+    },
+    "charm-species-creature.helmetgatling": {
+      "entryId": "charm.off-ctrl-136",
+      "attempts": 2
+    },
+    "charm-species-creature.helmetplant": {
+      "entryId": "charm.surv-util-087",
+      "attempts": 1
+    },
+    "charm-species-creature.holographicplant": {
+      "entryId": "charm.econ-118",
+      "attempts": 1
+    },
+    "charm-species-creature.horseboss": {
+      "entryId": "charm.off-ctrl-137",
+      "attempts": 2
+    },
+    "charm-species-creature.horsezombie": {
+      "entryId": "charm.off-ctrl-343",
+      "attempts": 1
+    },
+    "charm-species-creature.hugewallnut": {
+      "entryId": "charm.surv-util-248",
+      "attempts": 1
+    },
+    "charm-species-creature.hurricaneblover": {
+      "entryId": "charm.econ-119",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnoblover": {
+      "entryId": "charm.surv-util-249",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnocattailgirl": {
+      "entryId": "charm.off-ctrl-138",
+      "attempts": 2
+    },
+    "charm-species-creature.hypnocattailgirl_land": {
+      "entryId": "charm.off-ctrl-344",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnodoom": {
+      "entryId": "charm.surv-util-250",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnoemperor": {
+      "entryId": "charm.off-ctrl-139",
+      "attempts": 2
+    },
+    "charm-species-creature.hypnofume": {
+      "entryId": "charm.off-ctrl-140",
+      "attempts": 2
+    },
+    "charm-species-creature.hypnogarlic": {
+      "entryId": "charm.econ-120",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnogatling": {
+      "entryId": "charm.off-ctrl-141",
+      "attempts": 2
+    },
+    "charm-species-creature.hypnojalapeno": {
+      "entryId": "charm.surv-util-251",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnojalapenopickaxezombie": {
+      "entryId": "charm.off-ctrl-142",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnojalapenozombie": {
+      "entryId": "charm.surv-util-088",
+      "attempts": 2
+    },
+    "charm-species-creature.hypnomagnet": {
+      "entryId": "charm.off-ctrl-345",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnomelon": {
+      "entryId": "charm.off-ctrl-143",
+      "attempts": 2
+    },
+    "charm-species-creature.hypnomine": {
+      "entryId": "charm.surv-util-252",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnonut": {
+      "entryId": "charm.off-ctrl-144",
+      "attempts": 2
+    },
+    "charm-species-creature.hypnopeashooter": {
+      "entryId": "charm.econ-121",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnopot": {
+      "entryId": "charm.surv-util-089",
+      "attempts": 2
+    },
+    "charm-species-creature.hypnopuff": {
+      "entryId": "charm.off-ctrl-145",
+      "attempts": 2
+    },
+    "charm-species-creature.hypnopumpkin": {
+      "entryId": "charm.off-ctrl-146",
+      "attempts": 2
+    },
+    "charm-species-creature.hypnoqueen": {
+      "entryId": "charm.surv-util-090",
+      "attempts": 2
+    },
+    "charm-species-creature.hypnorepeater": {
+      "entryId": "charm.surv-util-253",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnoshroom": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.(axis-group)-NNN for hypnoshroom",
+      "attempts": 3,
+      "defects": [
+        "blocked: 'none' is too short to be a real reason — either explain concretely why the brief cannot be satisfied, or answer it instead"
+      ]
+    },
+    "charm-species-creature.hypnosplit": {
+      "entryId": "charm.surv-util-254",
+      "attempts": 1
+    },
+    "charm-species-creature.hypnosquash": {
+      "entryId": "charm.off-ctrl-148",
+      "attempts": 2
+    },
+    "charm-species-creature.hypnotorch": {
+      "entryId": "charm.off-ctrl-149",
+      "attempts": 2
+    },
+    "charm-species-creature.icebean": {
+      "entryId": "charm.econ-122",
+      "attempts": 1
+    },
+    "charm-species-creature.iceblover": {
+      "entryId": "charm.surv-util-255",
+      "attempts": 1
+    },
+    "charm-species-creature.icecabbage": {
+      "entryId": "charm.off-ctrl-150",
+      "attempts": 2
+    },
+    "charm-species-creature.icecactus": {
+      "entryId": "charm.off-ctrl-346",
+      "attempts": 1
+    },
+    "charm-species-creature.icecaltrop": {
+      "entryId": "charm.surv-util-256",
+      "attempts": 1
+    },
+    "charm-species-creature.icecannon": {
+      "entryId": "charm.econ-123",
+      "attempts": 1
+    },
+    "charm-species-creature.icecattail": {
+      "entryId": "charm.off-ctrl-151",
+      "attempts": 2
+    },
+    "charm-species-creature.icecherry": {
+      "entryId": "charm.off-ctrl-152",
+      "attempts": 1
+    },
+    "charm-species-creature.iceclawzombie": {
+      "entryId": "charm.surv-util-091",
+      "attempts": 1
+    },
+    "charm-species-creature.icecorn": {
+      "entryId": "charm.off-ctrl-153",
+      "attempts": 1
+    },
+    "charm-species-creature.icedoom": {
+      "entryId": "charm.off-ctrl-154",
+      "attempts": 2
+    },
+    "charm-species-creature.icefumeshroom": {
+      "entryId": "charm.surv-util-257",
+      "attempts": 1
+    },
+    "charm-species-creature.icefurnace": {
+      "entryId": "charm.off-ctrl-347",
+      "attempts": 1
+    },
+    "charm-species-creature.icegloom": {
+      "entryId": "charm.off-ctrl-156",
+      "attempts": 2
+    },
+    "charm-species-creature.icehypno": {
+      "entryId": "charm.surv-util-258",
+      "attempts": 1
+    },
+    "charm-species-creature.icelaserumbrella": {
+      "entryId": "charm.off-ctrl-157",
+      "attempts": 1
+    },
+    "charm-species-creature.icelotus": {
+      "entryId": "charm.econ-124",
+      "attempts": 1
+    },
+    "charm-species-creature.icemine": {
+      "entryId": "charm.off-ctrl-158",
+      "attempts": 1
+    },
+    "charm-species-creature.icenut": {
+      "entryId": "charm.surv-util-093",
+      "attempts": 3
+    },
+    "charm-species-creature.icepeach": {
+      "entryId": "charm.surv-util-094",
+      "attempts": 2
+    },
+    "charm-species-creature.iceplantern": {
+      "entryId": "charm.off-ctrl-159",
+      "attempts": 2
+    },
+    "charm-species-creature.icepot": {
+      "entryId": "charm.off-ctrl-160",
+      "attempts": 2
+    },
+    "charm-species-creature.icepuff": {
+      "entryId": "charm.off-ctrl-161",
+      "attempts": 1
+    },
+    "charm-species-creature.icepumpkin": {
+      "entryId": "charm.off-ctrl-162",
+      "attempts": 2
+    },
+    "charm-species-creature.icescaredyshroom": {
+      "entryId": "charm.off-ctrl-163",
+      "attempts": 2
+    },
+    "charm-species-creature.iceseashroom": {
+      "entryId": "charm.surv-util-095",
+      "attempts": 2
+    },
+    "charm-species-creature.iceshroom": {
+      "entryId": "charm.surv-util-259",
+      "attempts": 1
+    },
+    "charm-species-creature.icespikerock": {
+      "entryId": "charm.off-ctrl-164",
+      "attempts": 2
+    },
+    "charm-species-creature.icesquash": {
+      "entryId": "charm.off-ctrl-165",
+      "attempts": 2
+    },
+    "charm-species-creature.icetorch": {
+      "entryId": "charm.off-ctrl-166",
+      "attempts": 1
+    },
+    "charm-species-creature.ifvblover": {
+      "entryId": "charm.off-ctrl-348",
+      "attempts": 1
+    },
+    "charm-species-creature.ifvironpuff": {
+      "entryId": "charm.surv-util-260",
+      "attempts": 1
+    },
+    "charm-species-creature.ifvpumpkin": {
+      "entryId": "charm.econ-125",
+      "attempts": 1
+    },
+    "charm-species-creature.ifvstar": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.(axis-group)-NNN for ifvstar",
+      "attempts": 3,
+      "defects": [
+        "families: 'atom.magnetism' is not an always-on family in the brief's closed list — copy an id from the list exactly as printed",
+        "drawback.family: 'atom.weight' is not a family in the brief's closed list",
+        "CharmSignetHasNoDrawback: class 'signet' must carry an authored negative atom"
+      ]
+    },
+    "charm-species-creature.imitater": {
+      "entryId": "charm.surv-util-096",
+      "attempts": 1
+    },
+    "charm-species-creature.imitatewheat": {
+      "entryId": "charm.off-ctrl-168",
+      "attempts": 2
+    },
+    "charm-species-creature.impking": {
+      "entryId": "charm.off-ctrl-169",
+      "attempts": 1
+    },
+    "charm-species-creature.impzombie": {
+      "entryId": "charm.off-ctrl-349",
+      "attempts": 1
+    },
+    "charm-species-creature.ironballoonzombie": {
+      "entryId": "charm.surv-util-097",
+      "attempts": 2
+    },
+    "charm-species-creature.ironballoonzombie2": {
+      "entryId": "charm.surv-util-261",
+      "attempts": 1
+    },
+    "charm-species-creature.ironconezombie": {
+      "entryId": "charm.surv-util-098",
+      "attempts": 2
+    },
+    "charm-species-creature.ironcorn": {
+      "entryId": "charm.off-ctrl-170",
+      "attempts": 1
+    },
+    "charm-species-creature.ironfume": {
+      "entryId": "charm.econ-126",
+      "attempts": 1
+    },
+    "charm-species-creature.irongargantuar": {
+      "entryId": "charm.surv-util-262",
+      "attempts": 1
+    },
+    "charm-species-creature.ironmelon": {
+      "entryId": "charm.surv-util-099",
+      "attempts": 2
+    },
+    "charm-species-creature.ironnut": {
+      "entryId": "charm.surv-util-100",
+      "attempts": 1
+    },
+    "charm-species-creature.ironpea": {
+      "entryId": "charm.off-ctrl-171",
+      "attempts": 2
+    },
+    "charm-species-creature.ironpeadoorzombie": {
+      "entryId": "charm.surv-util-101",
+      "attempts": 1
+    },
+    "charm-species-creature.ironpuff": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.off-ctrl-350",
+      "attempts": 2,
+      "defects": [
+        "duplicate name 'Iron-Spore Launcher' within existing corpus; kept 'existing corpus'"
+      ]
+    },
+    "charm-species-creature.ironpumpkin": {
+      "entryId": "charm.surv-util-102",
+      "attempts": 2
+    },
+    "charm-species-creature.ironredgargantuar": {
+      "entryId": "charm.surv-util-103",
+      "attempts": 2
+    },
+    "charm-species-creature.ironsquash": {
+      "entryId": "charm.surv-util-263",
+      "attempts": 1
+    },
+    "charm-species-creature.ironstar": {
+      "entryId": "charm.off-ctrl-172",
+      "attempts": 2
+    },
+    "charm-species-creature.jackbox_a": {
+      "entryId": "charm.econ-127",
+      "attempts": 1
+    },
+    "charm-species-creature.jackbox_b": {
+      "entryId": "charm.surv-util-264",
+      "attempts": 1
+    },
+    "charm-species-creature.jackbox_c": {
+      "entryId": "charm.surv-util-104",
+      "attempts": 2
+    },
+    "charm-species-creature.jackboxdoom": {
+      "entryId": "charm.off-ctrl-351",
+      "attempts": 1
+    },
+    "charm-species-creature.jackboxjumpzombie": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.(axis-group)-NNN for jackboxjumpzombie",
+      "attempts": 3,
+      "defects": [
+        "blocked: 'none' is too short to be a real reason — either explain concretely why the brief cannot be satisfied, or answer it instead"
+      ]
+    },
+    "charm-species-creature.jackboxplant": {
+      "entryId": "charm.surv-util-105",
+      "attempts": 2
+    },
+    "charm-species-creature.jackboxpumpkin": {
+      "entryId": "charm.surv-util-106",
+      "attempts": 1
+    },
+    "charm-species-creature.jackboxstar": {
+      "entryId": "charm.econ-128",
+      "attempts": 1
+    },
+    "charm-species-creature.jackboxzombie": {
+      "entryId": "charm.surv-util-265",
+      "attempts": 1
+    },
+    "charm-species-creature.jackson_a": {
+      "entryId": "charm.off-ctrl-352",
+      "attempts": 1
+    },
+    "charm-species-creature.jackson_b": {
+      "entryId": "charm.surv-util-266",
+      "attempts": 1
+    },
+    "charm-species-creature.jackson_c": {
+      "entryId": "charm.econ-129",
+      "attempts": 2
+    },
+    "charm-species-creature.jacksondriver": {
+      "entryId": "charm.surv-util-267",
+      "attempts": 1
+    },
+    "charm-species-creature.jacksondriverboss": {
+      "entryId": "charm.off-ctrl-353",
+      "attempts": 1
+    },
+    "charm-species-creature.jacksonzombie": {
+      "entryId": "charm.surv-util-268",
+      "attempts": 1
+    },
+    "charm-species-creature.jalacaltrop": {
+      "entryId": "charm.off-ctrl-173",
+      "attempts": 1
+    },
+    "charm-species-creature.jalacorn": {
+      "entryId": "charm.off-ctrl-174",
+      "attempts": 2
+    },
+    "charm-species-creature.jaladoubleshooter": {
+      "entryId": "charm.econ-130",
+      "attempts": 1
+    },
+    "charm-species-creature.jalagatling": {
+      "entryId": "charm.surv-util-269",
+      "attempts": 1
+    },
+    "charm-species-creature.jalakelp": {
+      "entryId": "charm.off-ctrl-175",
+      "attempts": 1
+    },
+    "charm-species-creature.jalamine": {
+      "entryId": "charm.off-ctrl-176",
+      "attempts": 1
+    },
+    "charm-species-creature.jalapenozombie": {
+      "entryId": "charm.off-ctrl-354",
+      "attempts": 1
+    },
+    "charm-species-creature.jalapumpkin": {
+      "entryId": "charm.off-ctrl-177",
+      "attempts": 2
+    },
+    "charm-species-creature.jalasplit": {
+      "entryId": "charm.off-ctrl-178",
+      "attempts": 2
+    },
+    "charm-species-creature.jalasquash": {
+      "entryId": "charm.surv-util-270",
+      "attempts": 1
+    },
+    "charm-species-creature.jalasquashzombie": {
+      "entryId": "charm.econ-131",
+      "attempts": 1
+    },
+    "charm-species-creature.jalatorch": {
+      "entryId": "charm.surv-util-271",
+      "attempts": 1
+    },
+    "charm-species-creature.kelpfume": {
+      "entryId": "charm.off-ctrl-355",
+      "attempts": 1
+    },
+    "charm-species-creature.kelpmine_land": {
+      "entryId": "charm.off-ctrl-179",
+      "attempts": 2
+    },
+    "charm-species-creature.kelpmine_water": {
+      "entryId": "charm.surv-util-272",
+      "attempts": 1
+    },
+    "charm-species-creature.kelpnut": {
+      "entryId": "charm.surv-util-107",
+      "attempts": 1
+    },
+    "charm-species-creature.kelppuff": {
+      "entryId": "charm.econ-132",
+      "attempts": 1
+    },
+    "charm-species-creature.kelptorch": {
+      "entryId": "charm.surv-util-273",
+      "attempts": 1
+    },
+    "charm-species-creature.kirov_a": {
+      "entryId": "charm.off-ctrl-180",
+      "attempts": 2
+    },
+    "charm-species-creature.kirov_b": {
+      "entryId": "charm.surv-util-108",
+      "attempts": 1
+    },
+    "charm-species-creature.kirov_c": {
+      "entryId": "charm.off-ctrl-181",
+      "attempts": 1
+    },
+    "charm-species-creature.kirovzombie": {
+      "entryId": "charm.off-ctrl-356",
+      "attempts": 1
+    },
+    "charm-species-creature.ladderzombie": {
+      "entryId": "charm.surv-util-274",
+      "attempts": 1
+    },
+    "charm-species-creature.landsubmarine": {
+      "entryId": "charm.econ-133",
+      "attempts": 1
+    },
+    "charm-species-creature.lanternblover": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.surv-util-275",
+      "attempts": 1,
+      "defects": [
+        "duplicate name 'Trifolium Radiance' within existing corpus; kept 'existing corpus'"
+      ]
+    },
+    "charm-species-creature.lanternfume": {
+      "entryId": "charm.off-ctrl-182",
+      "attempts": 1
+    },
+    "charm-species-creature.lanterngatling": {
+      "entryId": "charm.off-ctrl-183",
+      "attempts": 2
+    },
+    "charm-species-creature.lanternmagnet": {
+      "entryId": "charm.surv-util-110",
+      "attempts": 2
+    },
+    "charm-species-creature.lanternnut": {
+      "entryId": "charm.surv-util-111",
+      "attempts": 3
+    },
+    "charm-species-creature.lanternpot": {
+      "entryId": "charm.econ-134",
+      "attempts": 1
+    },
+    "charm-species-creature.lanternpumpkin": {
+      "entryId": "charm.surv-util-112",
+      "attempts": 1
+    },
+    "charm-species-creature.lanternrepeater": {
+      "entryId": "charm.surv-util-277",
+      "attempts": 1
+    },
+    "charm-species-creature.lanternsplit": {
+      "entryId": "charm.off-ctrl-358",
+      "attempts": 1
+    },
+    "charm-species-creature.lanternstar": {
+      "entryId": "charm.surv-util-113",
+      "attempts": 2
+    },
+    "charm-species-creature.lanternumbrella": {
+      "entryId": "charm.surv-util-278",
+      "attempts": 1
+    },
+    "charm-species-creature.laserumbrella": {
+      "entryId": "charm.surv-util-114",
+      "attempts": 2
+    },
+    "charm-species-creature.legionsniperzombie": {
+      "entryId": "charm.econ-135",
+      "attempts": 1
+    },
+    "charm-species-creature.legionzombie": {
+      "entryId": "charm.surv-util-279",
+      "attempts": 1
+    },
+    "charm-species-creature.levatationzombie": {
+      "entryId": "charm.off-ctrl-359",
+      "attempts": 1
+    },
+    "charm-species-creature.lilypad": {
+      "entryId": "charm.surv-util-115",
+      "attempts": 2
+    },
+    "charm-species-creature.lotusaloes": {
+      "entryId": "charm.surv-util-280",
+      "attempts": 1
+    },
+    "charm-species-creature.lotusbamboo": {
+      "entryId": "charm.econ-136",
+      "attempts": 1
+    },
+    "charm-species-creature.lotusspruce": {
+      "entryId": "charm.surv-util-281",
+      "attempts": 1
+    },
+    "charm-species-creature.luckyblover": {
+      "entryId": "charm.surv-util-116",
+      "attempts": 2
+    },
+    "charm-species-creature.machinelevatation": {
+      "entryId": "charm.surv-util-117",
+      "attempts": 2
+    },
+    "charm-species-creature.machinenut": {
+      "entryId": "charm.off-ctrl-360",
+      "attempts": 1
+    },
+    "charm-species-creature.machinenutzombie": {
+      "entryId": "charm.off-ctrl-184",
+      "attempts": 2
+    },
+    "charm-species-creature.machineshardplant": {
+      "entryId": "charm.surv-util-282",
+      "attempts": 1
+    },
+    "charm-species-creature.magicsnowpea": {
+      "entryId": "charm.off-ctrl-185",
+      "attempts": 1
+    },
+    "charm-species-creature.magicsnowpea2": {
+      "entryId": "charm.econ-137",
+      "attempts": 1
+    },
+    "charm-species-creature.magnetblover": {
+      "entryId": "charm.surv-util-118",
+      "attempts": 2
+    },
+    "charm-species-creature.magnetbox": {
+      "entryId": "charm.surv-util-283",
+      "attempts": 1
+    },
+    "charm-species-creature.magnetcactus": {
+      "entryId": "charm.off-ctrl-187",
+      "attempts": 1
+    },
+    "charm-species-creature.magnetcorn": {
+      "entryId": "charm.off-ctrl-361",
+      "attempts": 1
+    },
+    "charm-species-creature.magnetdoom": {
+      "entryId": "charm.surv-util-284",
+      "attempts": 1
+    },
+    "charm-species-creature.magnetfume": {
+      "entryId": "charm.econ-138",
+      "attempts": 1
+    },
+    "charm-species-creature.magnetinterface": {
+      "entryId": "charm.surv-util-285",
+      "attempts": 1
+    },
+    "charm-species-creature.magnetmelon": {
+      "entryId": "charm.surv-util-119",
+      "attempts": 2
+    },
+    "charm-species-creature.magnetnut": {
+      "entryId": "charm.off-ctrl-188",
+      "attempts": 1
+    },
+    "charm-species-creature.magnetpumpkin": {
+      "entryId": "charm.off-ctrl-362",
+      "attempts": 1
+    },
+    "charm-species-creature.magnetshroom": {
+      "entryId": "charm.surv-util-286",
+      "attempts": 1
+    },
+    "charm-species-creature.magnetstar": {
+      "entryId": "charm.econ-139",
+      "attempts": 1
+    },
+    "charm-species-creature.melonblover": {
+      "entryId": "charm.surv-util-120",
+      "attempts": 2
+    },
+    "charm-species-creature.meloncaltrop": {
+      "entryId": "charm.off-ctrl-189",
+      "attempts": 1
+    },
+    "charm-species-creature.meloncannon": {
+      "entryId": "charm.off-ctrl-190",
+      "attempts": 1
+    },
+    "charm-species-creature.melonfume": {
+      "entryId": "charm.surv-util-287",
+      "attempts": 1
+    },
+    "charm-species-creature.melonnut": {
+      "entryId": "charm.surv-util-121",
+      "attempts": 2
+    },
+    "charm-species-creature.melonpot": {
+      "entryId": "charm.off-ctrl-191",
+      "attempts": 2
+    },
+    "charm-species-creature.melonpuff": {
+      "entryId": "charm.off-ctrl-192",
+      "attempts": 2
+    },
+    "charm-species-creature.melonpumpkin": {
+      "entryId": "charm.off-ctrl-193",
+      "attempts": 1
+    },
+    "charm-species-creature.melonumbrella": {
+      "entryId": "charm.off-ctrl-363",
+      "attempts": 1
+    },
+    "charm-species-creature.minerzombie": {
+      "entryId": "charm.surv-util-288",
+      "attempts": 1
+    },
+    "charm-species-creature.minisandmonster": {
+      "entryId": "charm.econ-140",
+      "attempts": 1
+    },
+    "charm-species-creature.minisnowmonster": {
+      "entryId": "charm.surv-util-122",
+      "attempts": 2
+    },
+    "charm-species-creature.mixanim": {
+      "entryId": "charm.surv-util-289",
+      "attempts": 1
+    },
+    "charm-species-creature.mixbomb": {
+      "entryId": "charm.surv-util-123",
+      "attempts": 1
+    },
+    "charm-species-creature.newyearzombie": {
+      "entryId": "charm.surv-util-124",
+      "attempts": 1
+    },
+    "charm-species-creature.nucleardoomcherry": {
+      "entryId": "charm.surv-util-290",
+      "attempts": 1
+    },
+    "charm-species-creature.nuclearsquash": {
+      "entryId": "charm.off-ctrl-194",
+      "attempts": 2
+    },
+    "charm-species-creature.nutblover": {
+      "entryId": "charm.surv-util-125",
+      "attempts": 1
+    },
+    "charm-species-creature.nutchomper": {
+      "entryId": "charm.off-ctrl-195",
+      "attempts": 1
+    },
+    "charm-species-creature.nutfume": {
+      "entryId": "charm.surv-util-126",
+      "attempts": 2
+    },
+    "charm-species-creature.nutpot": {
+      "entryId": "charm.surv-util-127",
+      "attempts": 2
+    },
+    "charm-species-creature.nutpumpkin": {
+      "entryId": "charm.surv-util-128",
+      "attempts": 2
+    },
+    "charm-species-creature.nuttorch": {
+      "entryId": "charm.off-ctrl-196",
+      "attempts": 2
+    },
+    "charm-species-creature.nutumbrella": {
+      "entryId": "charm.econ-141",
+      "attempts": 1
+    },
+    "charm-species-creature.obsidianclawzombie": {
+      "entryId": "charm.surv-util-291",
+      "attempts": 1
+    },
+    "charm-species-creature.obsidianimpzombie": {
+      "entryId": "charm.off-ctrl-197",
+      "attempts": 1
+    },
+    "charm-species-creature.obsidianjalapeno": {
+      "entryId": "charm.surv-util-129",
+      "attempts": 1
+    },
+    "charm-species-creature.obsidianspike": {
+      "entryId": "charm.surv-util-130",
+      "attempts": 2
+    },
+    "charm-species-creature.obsidiantallnutzombie": {
+      "entryId": "charm.off-ctrl-365",
+      "attempts": 1
+    },
+    "charm-species-creature.obsidianwallnut": {
+      "entryId": "charm.surv-util-292",
+      "attempts": 1
+    },
+    "charm-species-creature.obsidianwheat": {
+      "entryId": "charm.econ-142",
+      "attempts": 1
+    },
+    "charm-species-creature.passionfruit": {
+      "entryId": "charm.surv-util-293",
+      "attempts": 1
+    },
+    "charm-species-creature.peablover": {
+      "entryId": "charm.off-ctrl-198",
+      "attempts": 1
+    },
+    "charm-species-creature.peachomper": {
+      "entryId": "charm.off-ctrl-366",
+      "attempts": 1
+    },
+    "charm-species-creature.peafume": {
+      "entryId": "charm.surv-util-294",
+      "attempts": 2
+    },
+    "charm-species-creature.peamine": {
+      "entryId": "charm.econ-143",
+      "attempts": 1
+    },
+    "charm-species-creature.peanut": {
+      "entryId": "charm.off-ctrl-199",
+      "attempts": 2
+    },
+    "charm-species-creature.peapot": {
+      "entryId": "charm.off-ctrl-200",
+      "attempts": 1
+    },
+    "charm-species-creature.peapuff": {
+      "entryId": "charm.off-ctrl-201",
+      "attempts": 2
+    },
+    "charm-species-creature.peapumpkin": {
+      "entryId": "charm.off-ctrl-202",
+      "attempts": 1
+    },
+    "charm-species-creature.peascaredy": {
+      "entryId": "charm.off-ctrl-203",
+      "attempts": 2
+    },
+    "charm-species-creature.peashooter": {
+      "entryId": "charm.surv-util-295",
+      "attempts": 1
+    },
+    "charm-species-creature.peashooterzombie": {
+      "entryId": "charm.off-ctrl-367",
+      "attempts": 1
+    },
+    "charm-species-creature.peasquash": {
+      "entryId": "charm.off-ctrl-205",
+      "attempts": 1
+    },
+    "charm-species-creature.penguinzombie": {
+      "entryId": "charm.off-ctrl-206",
+      "attempts": 2
+    },
+    "charm-species-creature.pickaxe_a": {
+      "entryId": "charm.econ-027",
+      "attempts": 1
+    },
+    "charm-species-creature.pickaxe_b": {
+      "entryId": "charm.surv-util-131",
+      "attempts": 1
+    },
+    "charm-species-creature.pickaxe_c": {
+      "entryId": "charm.off-ctrl-207",
+      "attempts": 2
+    },
+    "charm-species-creature.pickaxeplant": {
+      "entryId": "charm.off-ctrl-208",
+      "attempts": 1
+    },
+    "charm-species-creature.pickaxepumpkin": {
+      "entryId": "charm.surv-util-132",
+      "attempts": 2
+    },
+    "charm-species-creature.pickaxestar": {
+      "entryId": "charm.surv-util-296",
+      "attempts": 1
+    },
+    "charm-species-creature.pickaxezombie": {
+      "entryId": "charm.econ-144",
+      "attempts": 1
+    },
+    "charm-species-creature.pinefurnace": {
+      "entryId": "charm.surv-util-133",
+      "attempts": 2
+    },
+    "charm-species-creature.pinkonion": {
+      "entryId": "charm.surv-util-297",
+      "attempts": 1
+    },
+    "charm-species-creature.pit": {
+      "entryId": "charm.off-ctrl-368",
+      "attempts": 1
+    },
+    "charm-species-creature.pogozombie": {
+      "entryId": "charm.surv-util-298",
+      "attempts": 1
+    },
+    "charm-species-creature.polfootballzombie": {
+      "entryId": "charm.surv-util-134",
+      "attempts": 2
+    },
+    "charm-species-creature.portalballoonzombie": {
+      "entryId": "charm.econ-145",
+      "attempts": 1
+    },
+    "charm-species-creature.portalcorn": {
+      "entryId": "charm.surv-util-299",
+      "attempts": 1
+    },
+    "charm-species-creature.portaldoom": {
+      "entryId": "charm.off-ctrl-369",
+      "attempts": 1
+    },
+    "charm-species-creature.portalmelon": {
+      "entryId": "charm.surv-util-135",
+      "attempts": 2
+    },
+    "charm-species-creature.portalnut": {
+      "entryId": "charm.surv-util-300",
+      "attempts": 1
+    },
+    "charm-species-creature.portalpea": {
+      "entryId": "charm.econ-146",
+      "attempts": 1
+    },
+    "charm-species-creature.portalplant": {
+      "entryId": "charm.surv-util-301",
+      "attempts": 1
+    },
+    "charm-species-creature.portalpolevaulter": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.(axis-group)-NNN for portalpolevaulter",
+      "attempts": 3,
+      "defects": [
+        "blocked: 'none' is too short to be a real reason — either explain concretely why the brief cannot be satisfied, or answer it instead"
+      ]
+    },
+    "charm-species-creature.potatochomper": {
+      "entryId": "charm.surv-util-302",
+      "attempts": 1
+    },
+    "charm-species-creature.potatodoom": {
+      "entryId": "charm.off-ctrl-209",
+      "attempts": 1
+    },
+    "charm-species-creature.potatofume": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.econ-147",
+      "attempts": 1,
+      "defects": [
+        "duplicate name 'Spore-Burst Tuber' within existing corpus; kept 'existing corpus'"
+      ]
+    },
+    "charm-species-creature.potatomine": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.surv-util-303",
+      "attempts": 2,
+      "defects": [
+        "duplicate name 'Tuberous Grave-Burst' within existing corpus; kept 'existing corpus'"
+      ]
+    },
+    "charm-species-creature.potatonut": {
+      "entryId": "charm.off-ctrl-370",
+      "attempts": 1
+    },
+    "charm-species-creature.potatopuff": {
+      "entryId": "charm.surv-util-137",
+      "attempts": 2
+    },
+    "charm-species-creature.potatopumpkin": {
+      "entryId": "charm.surv-util-304",
+      "attempts": 1
+    },
+    "charm-species-creature.potatosquash": {
+      "entryId": "charm.econ-148",
+      "attempts": 1
+    },
+    "charm-species-creature.potatosquashbody": {
+      "entryId": "charm.off-ctrl-211",
+      "attempts": 2
+    },
+    "charm-species-creature.present": {
+      "entryId": "charm.surv-util-305",
+      "attempts": 1
+    },
+    "charm-species-creature.presentzombie": {
+      "entryId": "charm.off-ctrl-371",
+      "attempts": 1
+    },
+    "charm-species-creature.projectilezombie": {
+      "entryId": "charm.surv-util-306",
+      "attempts": 1
+    },
+    "charm-species-creature.protalzombie": {
+      "entryId": "charm.econ-149",
+      "attempts": 1
+    },
+    "charm-species-creature.pudding": {
+      "entryId": "charm.off-ctrl-212",
+      "attempts": 2
+    },
+    "charm-species-creature.puffdoom": {
+      "entryId": "charm.surv-util-307",
+      "attempts": 1
+    },
+    "charm-species-creature.puffjalapeno": {
+      "entryId": "charm.off-ctrl-372",
+      "attempts": 1
+    },
+    "charm-species-creature.puffnut": {
+      "entryId": "charm.surv-util-138",
+      "attempts": 2
+    },
+    "charm-species-creature.puffpumpkin": {
+      "entryId": "charm.surv-util-139",
+      "attempts": 2
+    },
+    "charm-species-creature.puffseashroom": {
+      "entryId": "charm.surv-util-308",
+      "attempts": 1
+    },
+    "charm-species-creature.puffsquash": {
+      "entryId": "charm.off-ctrl-213",
+      "attempts": 2
+    },
+    "charm-species-creature.pumpiner": {
+      "entryId": "charm.surv-util-140",
+      "attempts": 2
+    },
+    "charm-species-creature.qingzombie": {
+      "entryId": "charm.surv-util-141",
+      "attempts": 2
+    },
+    "charm-species-creature.quickjacksonzombie": {
+      "entryId": "charm.econ-150",
+      "attempts": 1
+    },
+    "charm-species-creature.randomgargantuar": {
+      "entryId": "charm.surv-util-142",
+      "attempts": 2
+    },
+    "charm-species-creature.randompluszombie": {
+      "entryId": "charm.surv-util-309",
+      "attempts": 1
+    },
+    "charm-species-creature.randomzombie": {
+      "entryId": "charm.off-ctrl-373",
+      "attempts": 1
+    },
+    "charm-species-creature.redemeraldumbrella": {
+      "entryId": "charm.off-ctrl-214",
+      "attempts": 2
+    },
+    "charm-species-creature.redgargantuar": {
+      "entryId": "charm.surv-util-310",
+      "attempts": 1
+    },
+    "charm-species-creature.redzombieloonnut": {
+      "entryId": "charm.off-ctrl-215",
+      "attempts": 2
+    },
+    "charm-species-creature.refrash": {
+      "entryId": "charm.surv-util-143",
+      "attempts": 1
+    },
+    "charm-species-creature.sandjackson": {
+      "entryId": "charm.surv-util-144",
+      "attempts": 2
+    },
+    "charm-species-creature.scaredfume": {
+      "entryId": "charm.econ-151",
+      "attempts": 1
+    },
+    "charm-species-creature.scaredsun": {
+      "entryId": "charm.surv-util-145",
+      "attempts": 2
+    },
+    "charm-species-creature.scaredyblover": {
+      "entryId": "charm.surv-util-146",
+      "attempts": 1
+    },
+    "charm-species-creature.scaredydoom": {
+      "entryId": "charm.off-ctrl-216",
+      "attempts": 2
+    },
+    "charm-species-creature.scaredyhypno": {
+      "entryId": "charm.surv-util-147",
+      "attempts": 1
+    },
+    "charm-species-creature.scaredynut": {
+      "entryId": "charm.surv-util-311",
+      "attempts": 1
+    },
+    "charm-species-creature.scaredypot": {
+      "entryId": "charm.econ-028",
+      "attempts": 1
+    },
+    "charm-species-creature.scaredypotato": {
+      "entryId": "charm.off-ctrl-217",
+      "attempts": 2
+    },
+    "charm-species-creature.scaredypumpkin": {
+      "entryId": "charm.surv-util-148",
+      "attempts": 1
+    },
+    "charm-species-creature.scaredystar": {
+      "entryId": "charm.off-ctrl-218",
+      "attempts": 2
+    },
+    "charm-species-creature.seablover": {
+      "entryId": "charm.off-ctrl-219",
+      "attempts": 1
+    },
+    "charm-species-creature.seacactus": {
+      "entryId": "charm.off-ctrl-220",
+      "attempts": 1
+    },
+    "charm-species-creature.seafume": {
+      "entryId": "charm.off-ctrl-221",
+      "attempts": 1
+    },
+    "charm-species-creature.seahypno": {
+      "entryId": "charm.off-ctrl-374",
+      "attempts": 1
+    },
+    "charm-species-creature.sealantern": {
+      "entryId": "charm.surv-util-312",
+      "attempts": 1
+    },
+    "charm-species-creature.seamagnet": {
+      "entryId": "charm.econ-152",
+      "attempts": 1
+    },
+    "charm-species-creature.seamine_land": {
+      "entryId": "charm.surv-util-313",
+      "attempts": 1
+    },
+    "charm-species-creature.seamine_water": {
+      "entryId": "charm.surv-util-149",
+      "attempts": 1
+    },
+    "charm-species-creature.seanut": {
+      "entryId": "charm.surv-util-150",
+      "attempts": 2
+    },
+    "charm-species-creature.seapumpkin": {
+      "entryId": "charm.surv-util-151",
+      "attempts": 1
+    },
+    "charm-species-creature.seascaredyshroom": {
+      "entryId": "charm.off-ctrl-223",
+      "attempts": 1
+    },
+    "charm-species-creature.seashroom": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.off-ctrl-375",
+      "attempts": 1,
+      "defects": [
+        "duplicate name 'Spore-Cloud Diffuser' within this batch; kept 'charm.econ-151'"
+      ]
+    },
+    "charm-species-creature.seasquash": {
+      "entryId": "charm.surv-util-152",
+      "attempts": 2
+    },
+    "charm-species-creature.seastarfruit": {
+      "entryId": "charm.surv-util-314",
+      "attempts": 1
+    },
+    "charm-species-creature.seasunshroom": {
+      "entryId": "charm.surv-util-153",
+      "attempts": 1
+    },
+    "charm-species-creature.shulkbamboo": {
+      "entryId": "charm.surv-util-154",
+      "attempts": 1
+    },
+    "charm-species-creature.shulkflower": {
+      "entryId": "charm.econ-153",
+      "attempts": 1
+    },
+    "charm-species-creature.shulkfurnace": {
+      "entryId": "charm.surv-util-155",
+      "attempts": 2
+    },
+    "charm-species-creature.shulklotus": {
+      "entryId": "charm.surv-util-315",
+      "attempts": 1
+    },
+    "charm-species-creature.silvercabbage": {
+      "entryId": "charm.off-ctrl-376",
+      "attempts": 1
+    },
+    "charm-species-creature.silvercorn": {
+      "entryId": "charm.econ-029",
+      "attempts": 2
+    },
+    "charm-species-creature.silverdoom": {
+      "entryId": "charm.surv-util-316",
+      "attempts": 2
+    },
+    "charm-species-creature.silvergarlic": {
+      "entryId": "charm.econ-154",
+      "attempts": 1
+    },
+    "charm-species-creature.silvericeshroom": {
+      "entryId": "charm.surv-util-317",
+      "attempts": 1
+    },
+    "charm-species-creature.silvermelon": {
+      "entryId": "charm.off-ctrl-377",
+      "attempts": 1
+    },
+    "charm-species-creature.silvernut": {
+      "entryId": "charm.surv-util-156",
+      "attempts": 2
+    },
+    "charm-species-creature.silverpot": {
+      "entryId": "charm.surv-util-318",
+      "attempts": 1
+    },
+    "charm-species-creature.silversunflower": {
+      "entryId": "charm.econ-030",
+      "attempts": 1
+    },
+    "charm-species-creature.silverumbrella": {
+      "entryId": "charm.econ-031",
+      "attempts": 2
+    },
+    "charm-species-creature.silverzombie": {
+      "entryId": "charm.econ-032",
+      "attempts": 2
+    },
+    "charm-species-creature.smalliceshroom": {
+      "entryId": "charm.off-ctrl-224",
+      "attempts": 2
+    },
+    "charm-species-creature.smallpuff": {
+      "entryId": "charm.econ-155",
+      "attempts": 1
+    },
+    "charm-species-creature.smallumbrella": {
+      "entryId": "charm.surv-util-157",
+      "attempts": 2
+    },
+    "charm-species-creature.sniperchomper": {
+      "entryId": "charm.off-ctrl-225",
+      "attempts": 2
+    },
+    "charm-species-creature.sniperpea": {
+      "entryId": "charm.off-ctrl-226",
+      "attempts": 2
+    },
+    "charm-species-creature.sniperpot": {
+      "entryId": "charm.surv-util-319",
+      "attempts": 1
+    },
+    "charm-species-creature.sniperpuff": {
+      "entryId": "charm.off-ctrl-378",
+      "attempts": 1
+    },
+    "charm-species-creature.snorklezombie": {
+      "entryId": "charm.surv-util-320",
+      "attempts": 1
+    },
+    "charm-species-creature.snowbucketzombie": {
+      "entryId": "charm.econ-156",
+      "attempts": 1
+    },
+    "charm-species-creature.snowconezombie": {
+      "entryId": "charm.surv-util-321",
+      "attempts": 1
+    },
+    "charm-species-creature.snowdolphinrider": {
+      "entryId": "charm.off-ctrl-379",
+      "attempts": 1
+    },
+    "charm-species-creature.snowdrownzombie": {
+      "entryId": "charm.off-ctrl-227",
+      "attempts": 1
+    },
+    "charm-species-creature.snowgatlingpeazombie": {
+      "entryId": "charm.surv-util-322",
+      "attempts": 1
+    },
+    "charm-species-creature.snowgatlingpuff": {
+      "entryId": "charm.econ-157",
+      "attempts": 1
+    },
+    "charm-species-creature.snowgunzombie": {
+      "entryId": "charm.off-ctrl-228",
+      "attempts": 1
+    },
+    "charm-species-creature.snowmonsterrider": {
+      "entryId": "charm.surv-util-323",
+      "attempts": 1
+    },
+    "charm-species-creature.snowmonsterzombie": {
+      "entryId": "charm.off-ctrl-229",
+      "attempts": 1
+    },
+    "charm-species-creature.snownormalzombie": {
+      "entryId": "charm.surv-util-159",
+      "attempts": 2
+    },
+    "charm-species-creature.snowpresent": {
+      "entryId": "charm.econ-033",
+      "attempts": 2
+    },
+    "charm-species-creature.snowshieldzombie": {
+      "entryId": "charm.surv-util-160",
+      "attempts": 1
+    },
+    "charm-species-creature.snowsplit": {
+      "entryId": "charm.off-ctrl-230",
+      "attempts": 2
+    },
+    "charm-species-creature.snowzombie": {
+      "entryId": "charm.off-ctrl-380",
+      "attempts": 1
+    },
+    "charm-species-creature.solarlily": {
+      "entryId": "charm.surv-util-161",
+      "attempts": 2
+    },
+    "charm-species-creature.solarpot": {
+      "entryId": "charm.surv-util-162",
+      "attempts": 2
+    },
+    "charm-species-creature.solarsunflower": {
+      "entryId": "charm.off-ctrl-231",
+      "attempts": 2
+    },
+    "charm-species-creature.spikerock": {
+      "entryId": "charm.off-ctrl-232",
+      "attempts": 1
+    },
+    "charm-species-creature.splitpea": {
+      "entryId": "charm.off-ctrl-233",
+      "attempts": 1
+    },
+    "charm-species-creature.splitpuff": {
+      "entryId": "charm.surv-util-324",
+      "attempts": 1
+    },
+    "charm-species-creature.spreadfume": {
+      "entryId": "charm.econ-158",
+      "attempts": 1
+    },
+    "charm-species-creature.spreadscaredyshroom": {
+      "entryId": "charm.surv-util-325",
+      "attempts": 1
+    },
+    "charm-species-creature.spruceballista": {
+      "entryId": "charm.off-ctrl-234",
+      "attempts": 2
+    },
+    "charm-species-creature.sprucefurnace": {
+      "entryId": "charm.off-ctrl-381",
+      "attempts": 1
+    },
+    "charm-species-creature.spruceshooter": {
+      "entryId": "charm.surv-util-326",
+      "attempts": 1
+    },
+    "charm-species-creature.spruceshulk": {
+      "entryId": "charm.econ-159",
+      "attempts": 1
+    },
+    "charm-species-creature.squalour": {
+      "entryId": "charm.surv-util-327",
+      "attempts": 1
+    },
+    "charm-species-creature.squalourzombie": {
+      "entryId": "charm.off-ctrl-235",
+      "attempts": 2
+    },
+    "charm-species-creature.squashblover": {
+      "entryId": "charm.surv-util-328",
+      "attempts": 1
+    },
+    "charm-species-creature.squashcorn": {
+      "entryId": "charm.off-ctrl-236",
+      "attempts": 2
+    },
+    "charm-species-creature.squashkelp": {
+      "entryId": "charm.off-ctrl-237",
+      "attempts": 2
+    },
+    "charm-species-creature.squashmelon": {
+      "entryId": "charm.off-ctrl-238",
+      "attempts": 2
+    },
+    "charm-species-creature.squashnut": {
+      "entryId": "charm.econ-160",
+      "attempts": 1
+    },
+    "charm-species-creature.squashpumpkin": {
+      "entryId": "charm.surv-util-329",
+      "attempts": 1
+    },
+    "charm-species-creature.squashspike": {
+      "entryId": "charm.off-ctrl-383",
+      "attempts": 1
+    },
+    "charm-species-creature.squashtorch": {
+      "entryId": "charm.surv-util-163",
+      "attempts": 1
+    },
+    "charm-species-creature.squashzombie": {
+      "entryId": "charm.surv-util-164",
+      "attempts": 2
+    },
+    "charm-species-creature.starblover": {
+      "entryId": "charm.surv-util-330",
+      "attempts": 1
+    },
+    "charm-species-creature.starfruit": {
+      "entryId": "charm.econ-161",
+      "attempts": 1
+    },
+    "charm-species-creature.starfume": {
+      "entryId": "charm.off-ctrl-239",
+      "attempts": 1
+    },
+    "charm-species-creature.starhypno": {
+      "entryId": "charm.surv-util-331",
+      "attempts": 1
+    },
+    "charm-species-creature.starnut": {
+      "entryId": "charm.off-ctrl-384",
+      "attempts": 1
+    },
+    "charm-species-creature.starpea": {
+      "entryId": "charm.surv-util-332",
+      "attempts": 1
+    },
+    "charm-species-creature.starpuff": {
+      "entryId": "charm.off-ctrl-240",
+      "attempts": 1
+    },
+    "charm-species-creature.starpumpkin": {
+      "entryId": "charm.surv-util-166",
+      "attempts": 2
+    },
+    "charm-species-creature.starsniper": {
+      "entryId": "charm.econ-162",
+      "attempts": 1
+    },
+    "charm-species-creature.starsquash": {
+      "entryId": "charm.off-ctrl-241",
+      "attempts": 2
+    },
+    "charm-species-creature.startorch": {
+      "entryId": "charm.surv-util-333",
+      "attempts": 1
+    },
+    "charm-species-creature.stonedancer": {
+      "entryId": "charm.surv-util-167",
+      "attempts": 1
+    },
+    "charm-species-creature.submarine_a": {
+      "entryId": "charm.off-ctrl-385",
+      "attempts": 1
+    },
+    "charm-species-creature.submarine_b": {
+      "entryId": "charm.surv-util-334",
+      "attempts": 1
+    },
+    "charm-species-creature.submarine_b2": {
+      "entryId": "charm.econ-163",
+      "attempts": 1
+    },
+    "charm-species-creature.submarine_c": {
+      "entryId": "charm.surv-util-168",
+      "attempts": 1
+    },
+    "charm-species-creature.submarine_c2": {
+      "entryId": "charm.surv-util-335",
+      "attempts": 1
+    },
+    "charm-species-creature.submarinezombie": {
+      "entryId": "charm.off-ctrl-386",
+      "attempts": 1
+    },
+    "charm-species-creature.summonedhorse": {
+      "entryId": "charm.surv-util-336",
+      "attempts": 1
+    },
+    "charm-species-creature.sunblover": {
+      "entryId": "charm.off-ctrl-242",
+      "attempts": 1
+    },
+    "charm-species-creature.sunbomb": {
+      "entryId": "charm.econ-164",
+      "attempts": 1
+    },
+    "charm-species-creature.suncabbage": {
+      "entryId": "charm.surv-util-337",
+      "attempts": 1
+    },
+    "charm-species-creature.suncaltrop": {
+      "entryId": "charm.off-ctrl-387",
+      "attempts": 1
+    },
+    "charm-species-creature.sunflower": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.(axis-group)-NNN for sunflower",
+      "attempts": 3,
+      "defects": [
+        "blocked: 'none' is too short to be a real reason — either explain concretely why the brief cannot be satisfied, or answer it instead"
+      ]
+    },
+    "charm-species-creature.sungatlingpuff": {
+      "entryId": "charm.econ-165",
+      "attempts": 1
+    },
+    "charm-species-creature.sunhypno": {
+      "entryId": "charm.surv-util-169",
+      "attempts": 1
+    },
+    "charm-species-creature.suniceshroom": {
+      "entryId": "charm.surv-util-338",
+      "attempts": 1
+    },
+    "charm-species-creature.sunjalapeno": {
+      "entryId": "charm.off-ctrl-243",
+      "attempts": 2
+    },
+    "charm-species-creature.sunmagnet": {
+      "entryId": "charm.surv-util-170",
+      "attempts": 2
+    },
+    "charm-species-creature.sunmine": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.off-ctrl-388",
+      "attempts": 1,
+      "defects": [
+        "duplicate name 'Solar Spud Detonator' within existing corpus; kept 'existing corpus'"
+      ]
+    },
+    "charm-species-creature.sunnut": {
+      "entryId": "charm.surv-util-339",
+      "attempts": 1
+    },
+    "charm-species-creature.sunnutzombie": {
+      "entryId": "charm.surv-util-171",
+      "attempts": 2
+    },
+    "charm-species-creature.sunpot": {
+      "entryId": "charm.surv-util-172",
+      "attempts": 2
+    },
+    "charm-species-creature.sunpumpkin": {
+      "entryId": "charm.econ-166",
+      "attempts": 1
+    },
+    "charm-species-creature.sunshroom": {
+      "entryId": "charm.surv-util-340",
+      "attempts": 1
+    },
+    "charm-species-creature.sunsquash": {
+      "entryId": "charm.surv-util-173",
+      "attempts": 2
+    },
+    "charm-species-creature.sunstar": {
+      "entryId": "charm.off-ctrl-244",
+      "attempts": 2
+    },
+    "charm-species-creature.superblackfootball": {
+      "entryId": "charm.surv-util-174",
+      "attempts": 2
+    },
+    "charm-species-creature.superblackhorse": {
+      "entryId": "charm.surv-util-175",
+      "attempts": 2
+    },
+    "charm-species-creature.superbombthrower": {
+      "entryId": "charm.off-ctrl-389",
+      "attempts": 1
+    },
+    "charm-species-creature.supercaltrop": {
+      "entryId": "charm.surv-util-341",
+      "attempts": 1
+    },
+    "charm-species-creature.supercaltroppot": {
+      "entryId": "charm.surv-util-176",
+      "attempts": 2
+    },
+    "charm-species-creature.supercherrygatling": {
+      "entryId": "charm.econ-167",
+      "attempts": 2
+    },
+    "charm-species-creature.supercherryshooter": {
+      "entryId": "charm.off-ctrl-245",
+      "attempts": 2
+    },
+    "charm-species-creature.supercherryshooterzombie": {
+      "entryId": "charm.off-ctrl-246",
+      "attempts": 2
+    },
+    "charm-species-creature.superchomper": {
+      "entryId": "charm.surv-util-342",
+      "attempts": 1
+    },
+    "charm-species-creature.superdancepolzombie": {
+      "entryId": "charm.off-ctrl-247",
+      "attempts": 2
+    },
+    "charm-species-creature.superdriver": {
+      "entryId": "charm.surv-util-177",
+      "attempts": 1
+    },
+    "charm-species-creature.superfume": {
+      "entryId": "charm.off-ctrl-390",
+      "attempts": 1
+    },
+    "charm-species-creature.superfurnace": {
+      "entryId": "charm.surv-util-343",
+      "attempts": 1
+    },
+    "charm-species-creature.supergargantuar": {
+      "entryId": "charm.surv-util-178",
+      "attempts": 2
+    },
+    "charm-species-creature.supergatling": {
+      "entryId": "charm.econ-168",
+      "attempts": 1
+    },
+    "charm-species-creature.supergatlingpeamine": {
+      "entryId": "charm.surv-util-344",
+      "attempts": 1
+    },
+    "charm-species-creature.supergatlingpumpkin": {
+      "entryId": "charm.off-ctrl-248",
+      "attempts": 2
+    },
+    "charm-species-creature.superhorse": {
+      "entryId": "charm.off-ctrl-249",
+      "attempts": 2
+    },
+    "charm-species-creature.superhurricaneblover": {
+      "entryId": "charm.off-ctrl-250",
+      "attempts": 2
+    },
+    "charm-species-creature.superhypno": {
+      "entryId": "charm.off-ctrl-251",
+      "attempts": 2
+    },
+    "charm-species-creature.superhypnodoom": {
+      "entryId": "charm.off-ctrl-391",
+      "attempts": 1
+    },
+    "charm-species-creature.superhypnogatling": {
+      "entryId": "charm.surv-util-345",
+      "attempts": 1
+    },
+    "charm-species-creature.superjackboxzombie": {
+      "entryId": "charm.econ-169",
+      "attempts": 1
+    },
+    "charm-species-creature.superjalanut": {
+      "entryId": "charm.surv-util-179",
+      "attempts": 2
+    },
+    "charm-species-creature.superkelp": {
+      "entryId": "charm.off-ctrl-252",
+      "attempts": 2
+    },
+    "charm-species-creature.superkirov": {
+      "entryId": "charm.surv-util-346",
+      "attempts": 1
+    },
+    "charm-species-creature.superladderzombie": {
+      "entryId": "charm.surv-util-180",
+      "attempts": 2
+    },
+    "charm-species-creature.superlevatation": {
+      "entryId": "charm.surv-util-181",
+      "attempts": 2
+    },
+    "charm-species-creature.supermachinenut": {
+      "entryId": "charm.surv-util-182",
+      "attempts": 2
+    },
+    "charm-species-creature.supermachinenutzombie": {
+      "entryId": "charm.off-ctrl-392",
+      "attempts": 1
+    },
+    "charm-species-creature.supermachineshardplant": {
+      "entryId": "charm.surv-util-347",
+      "attempts": 1
+    },
+    "charm-species-creature.supermelon": {
+      "entryId": "charm.econ-170",
+      "attempts": 1
+    },
+    "charm-species-creature.supernutshooter": {
+      "entryId": "charm.off-ctrl-253",
+      "attempts": 1
+    },
+    "charm-species-creature.superpenguinzombie": {
+      "entryId": "charm.off-ctrl-254",
+      "attempts": 2
+    },
+    "charm-species-creature.superpogozombie": {
+      "entryId": "charm.surv-util-348",
+      "attempts": 1
+    },
+    "charm-species-creature.superpolevaulter": {
+      "entryId": "charm.off-ctrl-255",
+      "attempts": 2
+    },
+    "charm-species-creature.superpumpkin": {
+      "entryId": "charm.off-ctrl-393",
+      "attempts": 1
+    },
+    "charm-species-creature.supersnowgatling": {
+      "entryId": "charm.surv-util-349",
+      "attempts": 1
+    },
+    "charm-species-creature.supersnowmonsterzombie": {
+      "entryId": "charm.econ-171",
+      "attempts": 1
+    },
+    "charm-species-creature.superspruce": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.surv-util-350",
+      "attempts": 1,
+      "defects": [
+        "duplicate name 'Glacial Needle-Spire' within this batch; kept 'charm.off-ctrl-346'"
+      ]
+    },
+    "charm-species-creature.superstar": {
+      "entryId": "charm.surv-util-183",
+      "attempts": 2
+    },
+    "charm-species-creature.supersubmarine": {
+      "entryId": "charm.surv-util-184",
+      "attempts": 1
+    },
+    "charm-species-creature.supersunnut": {
+      "entryId": "charm.off-ctrl-394",
+      "attempts": 1
+    },
+    "charm-species-creature.supersunnutzombie": {
+      "entryId": "charm.surv-util-351",
+      "attempts": 1
+    },
+    "charm-species-creature.superthreegatling": {
+      "entryId": "charm.econ-172",
+      "attempts": 1
+    },
+    "charm-species-creature.superthreepeater": {
+      "entryId": "charm.surv-util-185",
+      "attempts": 1
+    },
+    "charm-species-creature.superthreepeater_sp": {
+      "entryId": "charm.surv-util-352",
+      "attempts": 1
+    },
+    "charm-species-creature.supertorch": {
+      "entryId": "charm.off-ctrl-395",
+      "attempts": 1
+    },
+    "charm-species-creature.superumbrella": {
+      "entryId": "charm.surv-util-353",
+      "attempts": 1
+    },
+    "charm-species-creature.swordstar": {
+      "entryId": "charm.econ-173",
+      "attempts": 1
+    },
+    "charm-species-creature.tallfirenut": {
+      "entryId": "charm.surv-util-187",
+      "attempts": 2
+    },
+    "charm-species-creature.tallfirenutzombie": {
+      "entryId": "charm.surv-util-188",
+      "attempts": 2
+    },
+    "charm-species-creature.tallicenut": {
+      "entryId": "charm.surv-util-354",
+      "attempts": 1
+    },
+    "charm-species-creature.tallicenutzombie": {
+      "entryId": "charm.surv-util-189",
+      "attempts": 2
+    },
+    "charm-species-creature.tallnut": {
+      "entryId": "charm.off-ctrl-396",
+      "attempts": 1
+    },
+    "charm-species-creature.tallnutfootball": {
+      "entryId": "charm.surv-util-190",
+      "attempts": 2
+    },
+    "charm-species-creature.tallnutfootballzombie": {
+      "entryId": "charm.surv-util-191",
+      "attempts": 2
+    },
+    "charm-species-creature.tanglekelp": {
+      "entryId": "charm.surv-util-355",
+      "attempts": 1
+    },
+    "charm-species-creature.thorns": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.econ-174",
+      "attempts": 1,
+      "defects": [
+        "duplicate name 'Spore-Burst Husk' within existing corpus; kept 'existing corpus'"
+      ]
+    },
+    "charm-species-creature.thornsbamboo": {
+      "entryId": "charm.surv-util-356",
+      "attempts": 1
+    },
+    "charm-species-creature.thornslotus": {
+      "entryId": "charm.off-ctrl-256",
+      "attempts": 2
+    },
+    "charm-species-creature.thornsshulk": {
+      "entryId": "charm.surv-util-192",
+      "attempts": 1
+    },
+    "charm-species-creature.thornsspruce": {
+      "entryId": "charm.off-ctrl-397",
+      "attempts": 1
+    },
+    "charm-species-creature.threecorn": {
+      "entryId": "charm.off-ctrl-257",
+      "attempts": 2
+    },
+    "charm-species-creature.threekelp": {
+      "entryId": "charm.econ-175",
+      "attempts": 1
+    },
+    "charm-species-creature.threemelon": {
+      "entryId": "charm.off-ctrl-258",
+      "attempts": 2
+    },
+    "charm-species-creature.threemine": {
+      "entryId": "charm.surv-util-358",
+      "attempts": 1
+    },
+    "charm-species-creature.threenut": {
+      "entryId": "charm.off-ctrl-398",
+      "attempts": 1
+    },
+    "charm-species-creature.threepot": {
+      "entryId": "charm.econ-176",
+      "attempts": 1
+    },
+    "charm-species-creature.threepumpkin": {
+      "entryId": "charm.surv-util-193",
+      "attempts": 3
+    },
+    "charm-species-creature.threespike": {
+      "entryId": "charm.surv-util-360",
+      "attempts": 1
+    },
+    "charm-species-creature.threesquash": {
+      "entryId": "charm.off-ctrl-399",
+      "attempts": 1
+    },
+    "charm-species-creature.threetorch": {
+      "entryId": "charm.off-ctrl-260",
+      "attempts": 2
+    },
+    "charm-species-creature.thronsaloes": {
+      "entryId": "charm.off-ctrl-261",
+      "attempts": 2
+    },
+    "charm-species-creature.torchfirenut": {
+      "entryId": "charm.surv-util-361",
+      "attempts": 1
+    },
+    "charm-species-creature.torchfirepumpkin": {
+      "entryId": "charm.surv-util-194",
+      "attempts": 2
+    },
+    "charm-species-creature.torchfume": {
+      "entryId": "charm.off-ctrl-262",
+      "attempts": 1
+    },
+    "charm-species-creature.torchmine": {
+      "entryId": "charm.surv-util-195",
+      "attempts": 2
+    },
+    "charm-species-creature.torchpumpkin": {
+      "entryId": "charm.econ-177",
+      "attempts": 1
+    },
+    "charm-species-creature.torchseashroom": {
+      "entryId": "charm.surv-util-362",
+      "attempts": 1
+    },
+    "charm-species-creature.torchspike": {
+      "entryId": "charm.off-ctrl-263",
+      "attempts": 2
+    },
+    "charm-species-creature.torchsunflower": {
+      "entryId": "charm.off-ctrl-264",
+      "attempts": 2
+    },
+    "charm-species-creature.torchwood": {
+      "entryId": "charm.off-ctrl-265",
+      "attempts": 2
+    },
+    "charm-species-creature.tower_bigsunshroom": {
+      "entryId": "charm.off-ctrl-400",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_cherrychomper": {
+      "entryId": "charm.surv-util-363",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_cherryshooter": {
+      "entryId": "charm.off-ctrl-266",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_doomfume": {
+      "entryId": "charm.off-ctrl-267",
+      "attempts": 2
+    },
+    "charm-species-creature.tower_doomstar": {
+      "entryId": "charm.econ-178",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_electriconion": {
+      "entryId": "charm.surv-util-364",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_gravebuster": {
+      "entryId": "charm.surv-util-196",
+      "attempts": 2
+    },
+    "charm-species-creature.tower_iceblover": {
+      "entryId": "charm.off-ctrl-269",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_icegloom": {
+      "entryId": "charm.off-ctrl-401",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_lilypad": {
+      "entryId": "charm.surv-util-197",
+      "attempts": 2
+    },
+    "charm-species-creature.tower_peapuff": {
+      "entryId": "charm.surv-util-365",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_peasunflower": {
+      "entryId": "charm.econ-179",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_scaredyfume": {
+      "entryId": "charm.surv-util-366",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_squashnut": {
+      "entryId": "charm.off-ctrl-402",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_starnut": {
+      "entryId": "charm.off-ctrl-272",
+      "attempts": 2
+    },
+    "charm-species-creature.tower_sunmine": {
+      "entryId": "charm.surv-util-367",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_sunshroom": {
+      "entryId": "charm.econ-034",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_threemine": {
+      "entryId": "charm.econ-180",
+      "attempts": 1
+    },
+    "charm-species-creature.tower_watercan": {
+      "entryId": "charm.surv-util-368",
+      "attempts": 2
+    },
+    "charm-species-creature.trainingdummy": {
+      "entryId": "charm.off-ctrl-274",
+      "attempts": 2
+    },
+    "charm-species-creature.treasuremine": {
+      "entryId": "charm.off-ctrl-403",
+      "attempts": 1
+    },
+    "charm-species-creature.twinmarigold": {
+      "entryId": "charm.econ-035",
+      "attempts": 1
+    },
+    "charm-species-creature.twinshulk": {
+      "entryId": "charm.off-ctrl-275",
+      "attempts": 1
+    },
+    "charm-species-creature.ulti_cherrygatling": {
+      "entryId": "charm.surv-util-198",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatebamboo": {
+      "entryId": "charm.surv-util-369",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatebigchomper": {
+      "entryId": "charm.surv-util-200",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatebiggatling": {
+      "entryId": "charm.econ-181",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatebigsniper": {
+      "entryId": "charm.surv-util-370",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimateblover": {
+      "entryId": "charm.surv-util-201",
+      "attempts": 3
+    },
+    "charm-species-creature.ultimatecabbage": {
+      "entryId": "charm.off-ctrl-404",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatecabbagecannon": {
+      "entryId": "charm.surv-util-371",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatecactus": {
+      "entryId": "charm.econ-182",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatecannon": {
+      "entryId": "charm.off-ctrl-276",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatecattail": {
+      "entryId": "charm.off-ctrl-277",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatechomper": {
+      "entryId": "charm.surv-util-202",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatecorn": {
+      "entryId": "charm.off-ctrl-278",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatecornfume": {
+      "entryId": "charm.surv-util-372",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatedolphin": {
+      "entryId": "charm.off-ctrl-279",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatedoomgatling": {
+      "entryId": "charm.off-ctrl-280",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatedoomscaredy": {
+      "entryId": "charm.off-ctrl-281",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimateendoflamezombie": {
+      "entryId": "charm.surv-util-203",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimateexplodecannon": {
+      "entryId": "charm.off-ctrl-405",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatefireseashroom": {
+      "entryId": "charm.off-ctrl-282",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatefly": {
+      "entryId": "charm.surv-util-373",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatefootballdrown": {
+      "entryId": "charm.off-ctrl-283",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatefootballzombie": {
+      "entryId": "charm.econ-183",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatefume": {
+      "entryId": "charm.surv-util-374",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimategargantuar": {
+      "entryId": "charm.off-ctrl-406",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimategarlicsplit": {
+      "entryId": "charm.off-ctrl-284",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimategatling": {
+      "entryId": "charm.surv-util-375",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimategatlingblover": {
+      "entryId": "charm.econ-184",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimategloom": {
+      "entryId": "charm.surv-util-376",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimategoldgargantuar": {
+      "entryId": "charm.off-ctrl-407",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatehelmetgatling": {
+      "entryId": "charm.off-ctrl-285",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatehorse": {
+      "entryId": "charm.surv-util-377",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatehorse2": {
+      "entryId": "charm.econ-185",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatehugenut": {
+      "entryId": "charm.surv-util-204",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatehypno": {
+      "entryId": "charm.surv-util-378",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatehypnodoom": {
+      "entryId": "charm.off-ctrl-408",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatehypnopumpkin": {
+      "entryId": "charm.surv-util-205",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimateicedoom": {
+      "entryId": "charm.off-ctrl-286",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimateiceshroom": {
+      "entryId": "charm.off-ctrl-287",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimateiceshroom2": {
+      "entryId": "charm.off-ctrl-288",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimateimpking": {
+      "entryId": "charm.surv-util-206",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatejackboxzombie": {
+      "entryId": "charm.surv-util-207",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatejacksondriver": {
+      "entryId": "charm.surv-util-379",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatejalanut": {
+      "entryId": "charm.surv-util-208",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatejalapeno": {
+      "entryId": "charm.off-ctrl-289",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatejalapuff": {
+      "entryId": "charm.surv-util-209",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatekelp": {
+      "entryId": "charm.econ-036",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatekirovzombie": {
+      "entryId": "charm.surv-util-210",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatelanternsplit": {
+      "entryId": "charm.econ-186",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatelegionzombie": {
+      "entryId": "charm.surv-util-211",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatelunarcabbage": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.surv-util-380",
+      "attempts": 1,
+      "defects": [
+        "duplicate name 'Solaris Cabbage Core' within this batch; kept 'charm.surv-util-337'"
+      ]
+    },
+    "charm-species-creature.ultimatemachinenut": {
+      "entryId": "charm.off-ctrl-409",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatemachinenutzombie": {
+      "entryId": "charm.surv-util-213",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatemagnet": {
+      "entryId": "charm.surv-util-381",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatemelon": {
+      "entryId": "charm.econ-187",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatemeloncannon": {
+      "entryId": "charm.off-ctrl-290",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatemelonpuff": {
+      "entryId": "charm.surv-util-382",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimateminigun": {
+      "entryId": "charm.off-ctrl-291",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatepaperzombie": {
+      "entryId": "charm.surv-util-214",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimateplantern": {
+      "entryId": "charm.surv-util-215",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatepoisonfume": {
+      "entryId": "charm.off-ctrl-292",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimateportalnut": {
+      "entryId": "charm.off-ctrl-410",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimateportalsniper": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.(axis-group)-NNN for ultimateportalsniper",
+      "attempts": 3,
+      "defects": [
+        "families: 'atom.evd-seal' is not an always-on family in the brief's closed list — copy an id from the list exactly as printed"
+      ]
+    },
+    "charm-species-creature.ultimatepotatonut": {
+      "entryId": "charm.surv-util-216",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatepumpkin": {
+      "entryId": "charm.econ-188",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimateredlunar": {
+      "entryId": "charm.surv-util-217",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimateseashroom": {
+      "entryId": "charm.off-ctrl-293",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatesnipergatling": {
+      "entryId": "charm.off-ctrl-294",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatesnowgatlingpuff": {
+      "entryId": "charm.off-ctrl-295",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatesnowzombie": {
+      "entryId": "charm.surv-util-383",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatespring": {
+      "entryId": "charm.off-ctrl-411",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatespruce": {
+      "entryId": "charm.surv-util-218",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatestar": {
+      "entryId": "charm.surv-util-384",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatestartorch": {
+      "entryId": "charm.econ-189",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatesunflower": {
+      "entryId": "charm.off-ctrl-296",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatesungatlingpuff": {
+      "entryId": "charm.surv-util-219",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatesunmagnet": {
+      "entryId": "charm.surv-util-385",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatesunnut": {
+      "entryId": "charm.off-ctrl-412",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimateswordzombie": {
+      "entryId": "charm.surv-util-386",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatetallnut": {
+      "entryId": "charm.surv-util-220",
+      "attempts": 2
+    },
+    "charm-species-creature.ultimatetorch": {
+      "entryId": "charm.off-ctrl-297",
+      "attempts": 1
+    },
+    "charm-species-creature.ultimatewintermelon": {
+      "entryId": "charm.off-ctrl-298",
+      "attempts": 1
+    },
+    "charm-species-creature.ultiwatergargantuar": {
+      "entryId": "charm.surv-util-221",
+      "attempts": 1
+    },
+    "charm-species-creature.umbrellaleaf": {
+      "entryId": "charm.surv-util-222",
+      "attempts": 1
+    },
+    "charm-species-creature.umbrellapot": {
+      "entryId": "charm.surv-util-223",
+      "attempts": 1
+    },
+    "charm-species-creature.vectorplant": {
+      "entryId": "charm.econ-190",
+      "attempts": 1
+    },
+    "charm-species-creature.voodoodollzombie": {
+      "entryId": "charm.surv-util-387",
+      "attempts": 1
+    },
+    "charm-species-creature.wallnutzombie": {
+      "entryId": "charm.off-ctrl-413",
+      "attempts": 1
+    },
+    "charm-species-creature.wateraloes": {
+      "entryId": "charm.off-ctrl-299",
+      "attempts": 2
+    },
+    "charm-species-creature.waterballista": {
+      "entryId": "charm.surv-util-388",
+      "attempts": 1
+    },
+    "charm-species-creature.waterbamboo": {
+      "entryId": "charm.off-ctrl-300",
+      "attempts": 2
+    },
+    "charm-species-creature.waterfurnace": {
+      "entryId": "charm.econ-191",
+      "attempts": 1
+    },
+    "charm-species-creature.waterjackboxjumpzombie": {
+      "entryId": "charm.surv-util-389",
+      "attempts": 1
+    },
+    "charm-species-creature.watershulk": {
+      "entryId": "charm.off-ctrl-301",
+      "attempts": 1
+    },
+    "charm-species-creature.waterspruce": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.off-ctrl-414",
+      "attempts": 1,
+      "defects": [
+        "duplicate name 'Glacial Spicule' within existing corpus; kept 'existing corpus'"
+      ]
+    },
+    "charm-species-creature.wheat": {
+      "entryId": "charm.surv-util-224",
+      "attempts": 1
+    },
+    "charm-species-creature.whitefootball": {
+      "entryId": "charm.surv-util-225",
+      "attempts": 2
+    },
+    "charm-species-creature.wintermelon": {
+      "entryId": "charm.surv-util-390",
+      "attempts": 1
+    },
+    "charm-species-creature.xxspot": {
+      "entryId": "charm.off-ctrl-302",
+      "attempts": 1
+    },
+    "charm-species-creature.yellowfootball": {
+      "entryId": "charm.econ-192",
+      "attempts": 1
+    },
+    "charm-species-creature.yellowgargantuar": {
+      "entryId": "charm.surv-util-226",
+      "attempts": 2
+    },
+    "charm-species-creature.zombie9527": {
+      "entryId": "charm.surv-util-391",
+      "attempts": 1
+    },
+    "charm-species-creature.zombieboss": {
+      "entryId": "charm.surv-util-227",
+      "attempts": 2
+    },
+    "charm-species-creature.zombieboss2": {
+      "entryId": "charm.surv-util-228",
+      "attempts": 2
+    },
+    "charm-species-creature.zombieduck": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "charm.(axis-group)-NNN for zombieduck",
+      "attempts": 3,
+      "defects": [
+        "families: 'atom.evd-husk' is not an always-on family in the brief's closed list — copy an id from the list exactly as printed"
+      ]
+    },
+    "charm-species-creature.zombieendoflame": {
+      "entryId": "charm.surv-util-392",
+      "attempts": 1
+    },
+    "charm-species-creature.zombieloonnut": {
+      "entryId": "charm.econ-193",
+      "attempts": 1
+    }
+  }
+}

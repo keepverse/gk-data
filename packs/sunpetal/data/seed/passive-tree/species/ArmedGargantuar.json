@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ArmedGargantuar",
+  "mechanicalFavour": {
+    "aptitude": "Fortitude",
+    "element": "ice",
+    "status": "ember"
+  },
+  "codexSummary": "You will become an unshakeable bastion that turns freezing blows into explosive bursts of heat to crush your foes.",
+  "codexAttempts": 1,
+  "speciesUniqueNodeIds": [
+    "skill.armedgargantuar-off-t5-n0"
+  ]
+}

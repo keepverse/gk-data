@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "register": "sly",
+  "lines": [
+    "You are not the first to ask, and not the worst liar.",
+    "Perhaps I know. Perhaps I would trade knowing.",
+    "That depends entirely on who else is listening.",
+    "I heard something, but it did not come from you.",
+    "Ask me again when you have fewer friends around."
+  ],
+  "lexicon": {
+    "signature": [
+      "perhaps",
+      "trade",
+      "listen"
+    ],
+    "forbidden": [
+      "honestly",
+      "frankly"
+    ]
+  },
+  "note": "Authored exemplars: the register's own voice, as a few-shot style reference. A hint, never a quota."
+}

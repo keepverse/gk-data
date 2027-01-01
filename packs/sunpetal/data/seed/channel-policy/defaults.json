@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "kind": "channel-policy",
+  "_meta": {
+    "program": "passive-tree-repair (IL-1, 2026-09-15)",
+    "note": "Direction is declared once here (ModifierOp.cs: direction enum): intervals invert the grammar (LowerIsBetter) — Increased attackInterval slows. referenceMs prices Flat families in E43 (FamilyExpandGen reads this file); produceInterval 24000 is economy-tick order against the 1500 attack baseline, reviewer-confirmed via P9."
+  },
+  "entries": [
+    { "channel": "attackInterval", "direction": 1, "referenceMs": 1500, "reason": "Plant baseline: SimEngine thePlantAttackInterval 1.5 (seconds) — read, not authored. Lower is better (shoots faster)." },
+    { "channel": "produceInterval", "direction": 1, "referenceMs": 24000, "reason": "Economy tick order: an order above the attack baseline; reviewer to confirm against the economy loop (P9 measures)." }
+  ]
+}

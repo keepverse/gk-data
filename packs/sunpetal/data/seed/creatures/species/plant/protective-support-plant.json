@@ -1,0 +1,87 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 2,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:06Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "protective-support-plant",
+      "energy-guardian"
+    ],
+    "gameTypeId": 223,
+    "posture": "Bastion",
+    "pure": true,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "melee",
+    "reason": "The description gives it only a defensive energy-and-damage-soak kit that protects nearby plants, with no offensive or threatening ability of its own, so a nuisance-level rating fits.",
+    "resourceProfile": [
+      "hp",
+      "qi",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "Apple",
+    "targetPreference": "frontline",
+    "threatBand": "nuisance",
+    "traits": [
+      "3x3 ally damage absorption",
+      "large energy pool as a damage buffer",
+      "delayed energy regen after spending or being hit",
+      "zero energy on fielding with a regen lockout at empty"
+    ],
+    "variants": [
+      "normal",
+      "blessed"
+    ],
+    "verdict": "agree"
+  }
+]

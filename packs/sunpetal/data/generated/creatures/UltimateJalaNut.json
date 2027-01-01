@@ -1,0 +1,43 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 3000,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Fire",
+  "elementSecondary": null,
+  "gameTypeId": 969,
+  "magnitudes": {
+    "combat.block.shred.omni": 906,
+    "combat.parry.shred.omni": 906,
+    "combat.power.omni": 604,
+    "resource.max.hp": 8409,
+    "resource.max.hunger": 12181,
+    "resource.max.qi": 6468,
+    "resource.max.spirit": 3234,
+    "resource.max.stamina": 13151,
+    "resource.regen.hp": 485,
+    "resource.regen.hunger": 711,
+    "resource.regen.qi": 431,
+    "resource.regen.spirit": 216,
+    "resource.regen.stamina": 539
+  },
+  "pTheta": 1078,
+  "rangeCells": 5,
+  "rank": "Chimeric",
+  "rarity": "Chimeric",
+  "side": "plant",
+  "speciesId": "UltimateJalaNut",
+  "theta": 31,
+  "traitPool": [
+    "artillery-synergy-catalyst",
+    "kinetic-projectile-summoning",
+    "sunlight-conversion-defense",
+    "thermal-status-infliction",
+    "unlimited-vitality-overflow"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "blessed",
+    "mutated"
+  ]
+}

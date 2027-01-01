@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "locale": "en",
+  "names": {
+    "lead_summoner": {
+      "display": "Commander",
+      "article": "definite",
+      "gender": "none",
+      "number": "singular",
+      "ruling": "placeholder"
+    },
+    "lead_companion": {
+      "display": "Adjutant",
+      "article": "definite",
+      "gender": "none",
+      "number": "singular",
+      "ruling": "placeholder"
+    },
+    "lead_antagonist": {
+      "display": "Rival",
+      "article": "definite",
+      "gender": "none",
+      "number": "singular",
+      "ruling": "placeholder"
+    }
+  }
+}

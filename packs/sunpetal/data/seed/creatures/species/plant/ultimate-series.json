@@ -1,0 +1,92 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "deterministic-fallback",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:47:37Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "air",
+    "elementSecondary": "none",
+    "family": [
+      "ultimate-series",
+      "chaos-randomizer",
+      "mimic",
+      "special-plant"
+    ],
+    "gameTypeId": 227,
+    "posture": "Force",
+    "pure": true,
+    "rank": "chaff",
+    "rarity": "chaff",
+    "reach": "melee",
+    "reason": "With32000 toughness, a 200 per-hit damage cap and no offensive ability at all, this is an unkillable blocker rather than a rung-10 calamity.",
+    "resourceProfile": [
+      "hp"
+    ],
+    "side": "plant",
+    "speciesId": "DiamondImitater",
+    "targetPreference": "indiscriminate",
+    "threatBand": "nuisance",
+    "traits": [
+      "self-generating wild output (random plant, zombie, or event)",
+      "unfiltered high-variance reward-or-hazard",
+      "1.5s windup delay before triggering",
+      "can wreck the player's own board (4000 area damage to plants, rolling fireballs)",
+      "spawns apex units at low odds (Odyssey zombies, bosses/leaders)",
+      "unlucky, self-deprecating comic persona"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "corrupted",
+      "cursed",
+      "shiny"
+    ],
+    "verdict": "too-high"
+  }
+]

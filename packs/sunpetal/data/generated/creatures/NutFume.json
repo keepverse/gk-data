@@ -1,0 +1,48 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 1312,
+  "magnitudes": {
+    "combat.block.strength.omni": 1339,
+    "combat.defense.omni": 803,
+    "combat.parry.strength.omni": 1339,
+    "combat.power.omni": 612,
+    "combat.shield.capacity.omni": 8033,
+    "combat.shield.pen.omni": 765,
+    "combat.shield.toughness.omni": 536,
+    "progression.bonus.arm1": 7140,
+    "progression.bonus.defense": 5355,
+    "resource.max.hp": 30855,
+    "resource.max.hunger": 17978,
+    "resource.max.qi": 10710,
+    "resource.max.spirit": 3826,
+    "resource.max.stamina": 15555,
+    "resource.regen.hp": 134,
+    "resource.regen.hunger": 829,
+    "resource.regen.qi": 663,
+    "resource.regen.spirit": 256,
+    "resource.regen.stamina": 994
+  },
+  "pTheta": 1275,
+  "rangeCells": 5,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "NutFume",
+  "theta": 36,
+  "traitPool": [
+    "damage-scaling ammunition",
+    "kinetic head-butt",
+    "symbiotic projectile-launching"
+  ],
+  "variantCount": 3,
+  "variants": [
+    "blessed",
+    "mutated",
+    "normal"
+  ]
+}

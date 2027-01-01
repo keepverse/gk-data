@@ -1,0 +1,91 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:02Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "Composure",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "magnet-pumpkin",
+      "mechanized-armor-plant",
+      "system-hub"
+    ],
+    "gameTypeId": 935,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "short",
+    "reason": "It is an extremely durable armored hub — 8000 toughness, 66% damage reduction, self-healing and shielding for its magnet network — but its own damage is only an EMP aura, so it does not sit near the top of the threat ladder.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "IFVPumpkin",
+    "targetPreference": "structure",
+    "threatBand": "cataclysm",
+    "traits": [
+      "huge-toughness",
+      "high-damage-reduction",
+      "explosion-resistance",
+      "grants-shields-to-linked-magnet-plants",
+      "consumes-metal-to-heal",
+      "emp-vs-mechanical",
+      "double-counted-in-magnet-network"
+    ],
+    "variants": [
+      "normal",
+      "shiny",
+      "mutated"
+    ],
+    "verdict": "too-high"
+  }
+]

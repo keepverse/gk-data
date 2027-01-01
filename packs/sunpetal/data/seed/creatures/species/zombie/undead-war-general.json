@@ -1,0 +1,91 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:41Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "EventOnly"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "Composure",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "dark",
+    "elementSecondary": "none",
+    "family": [
+      "undead war general",
+      "necromantic commander",
+      "zombie boss"
+    ],
+    "gameTypeId": 260,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "melee",
+    "reason": "A named BOSS with 90000 toughness, freeze/immobilize immunity, instant-kill on contact, banner-summoned reinforcements, and enemy-to-alloy conversion can dismantle a whole lane, which matches the top calamity rung.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "FootballBoss",
+    "targetPreference": "indiscriminate",
+    "threatBand": "calamity",
+    "traits": [
+      "banner-summoned reinforcements",
+      "turns plants into allied lieutenants",
+      "contact instant-kill",
+      "rolling charge assault",
+      "immune to freeze, immobilize and lane shift",
+      "near-unbreakable 90000 toughness"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "corrupted",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

@@ -1,0 +1,590 @@
+{
+  "treeId": "ice",
+  "category": "elemental",
+  "gateQuantity": "element_mastery.ice@Aspect",
+  "shapeArchetype": "gated-deep",
+  "tiers": 10,
+  "branches": 2,
+  "nodesPerTier": [
+    6,
+    6,
+    6,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2
+  ],
+  "catalogVersion": 1,
+  "enabled": true,
+  "name": "Glacial Bastion",
+  "description": "This tree rewards players who transform their very being into an unyielding, crystalline fortress that absorbs and deflects the weight of incoming strikes.",
+  "nodes": [
+    {
+      "id": "skill.ice-off-t1-n1",
+      "treeId": "ice",
+      "branch": "Off",
+      "tier": 1,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.chilling",
+        "atom.freezing"
+      ],
+      "budgetShareMilli": 6,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "cold",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "freeze",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "element"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Glacial Surge",
+      "flavor": "The frost does not merely bite; it expands until the very air cracks under the pressure."
+    },
+    {
+      "id": "skill.ice-off-t2-n0",
+      "treeId": "ice",
+      "branch": "Off",
+      "tier": 2,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.chilling",
+        "atom.freezing"
+      ],
+      "budgetShareMilli": 12,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "cold",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "freeze",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "element"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Deep Frost",
+      "flavor": "The air grows heavy and still as the cold takes hold."
+    },
+    {
+      "id": "skill.ice-off-t2-n2",
+      "treeId": "ice",
+      "branch": "Off",
+      "tier": 2,
+      "nodeKey": "n2",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.chilling"
+      ],
+      "budgetShareMilli": 12,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "cold",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "element"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Glacial Focus",
+      "flavor": "The cold does not merely bite; it concentrates."
+    },
+    {
+      "id": "skill.ice-off-t3-n2",
+      "treeId": "ice",
+      "branch": "Off",
+      "tier": 3,
+      "nodeKey": "n2",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.chilling"
+      ],
+      "budgetShareMilli": 19,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "cold",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "element"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Glacial Penetration",
+      "flavor": "The cold does not merely touch; it pierces through the very essence of the target."
+    },
+    {
+      "id": "skill.ice-def-t2-n0",
+      "treeId": "ice",
+      "branch": "Def",
+      "tier": 2,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.warding"
+      ],
+      "budgetShareMilli": 12,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 192,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Glacial Bulwark",
+      "flavor": "The frost thickens into a crystalline barrier that grows with the weight of the storm."
+    },
+    {
+      "id": "skill.ice-def-t3-n1",
+      "treeId": "ice",
+      "branch": "Def",
+      "tier": 3,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.resilience"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 288,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "element"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Permafrost Foundation",
+      "flavor": "The very ground hardens beneath a frozen stride."
+    },
+    {
+      "id": "skill.ice-def-t4-n1",
+      "treeId": "ice",
+      "branch": "Def",
+      "tier": 4,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.vitality"
+      ],
+      "budgetShareMilli": 37,
+      "atoms": [],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Permafrost Marrow",
+      "flavor": "The cold does not just coat the skin; it settles deep within the bone, turning life into something unyielding and eternal."
+    },
+    {
+      "id": "skill.ice-def-t9-n0",
+      "treeId": "ice",
+      "branch": "Def",
+      "tier": 9,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.plating"
+      ],
+      "budgetShareMilli": 164,
+      "atoms": [],
+      "excludeProps": [
+        "atomAttachPoint"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Cryostatic Recirculation",
+      "flavor": "The frost does not merely sit; it flows through the cracks of the armor, sealing wounds with a sudden, biting stillness."
+    }
+  ],
+  "verdict": "Fail",
+  "totalUnspentBudgetShareMilli": 1720,
+  "bound": [
+    {
+      "nodeId": "skill.ice-off-t1-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "cold",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "freeze",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.ice-off-t2-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "cold",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "freeze",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.ice-off-t2-n2",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "cold",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.ice-off-t3-n2",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "cold",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.ice-def-t2-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Flat",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 192,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.ice-def-t3-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 288,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.ice-def-t4-n1",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.ice-def-t9-n0",
+      "atoms": []
+    }
+  ],
+  "refused": [
+    {
+      "nodeId": "skill.ice-off-t1-n0",
+      "unspentBudgetShareMilli": 6,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.flash-freeze\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t1-n2",
+      "unspentBudgetShareMilli": 6,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-attune\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t2-n1",
+      "unspentBudgetShareMilli": 12,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-focus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t3-n0",
+      "unspentBudgetShareMilli": 18,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-pierce\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t3-n1",
+      "unspentBudgetShareMilli": 18,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-focus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t4-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-overflow\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t4-n1",
+      "unspentBudgetShareMilli": 37,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-focus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t5-n0",
+      "unspentBudgetShareMilli": 45,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.flash-freeze\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t5-n1",
+      "unspentBudgetShareMilli": 46,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-focus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-pierce\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t6-n1",
+      "unspentBudgetShareMilli": 55,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-pierce\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t7-n0",
+      "unspentBudgetShareMilli": 63,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-pierce\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t7-n1",
+      "unspentBudgetShareMilli": 64,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-pierce\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t8-n0",
+      "unspentBudgetShareMilli": 145,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-overflow\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t9-n0",
+      "unspentBudgetShareMilli": 164,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-overflow\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-off-t10-n0",
+      "unspentBudgetShareMilli": 182,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elpw-pierce\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-def-t1-n0",
+      "unspentBudgetShareMilli": 6,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.elemental-defense\u0027 atom \u0027atom.elemental-defense.t1\u0027 channel is a pool reference (\u0027pool.element-defense\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t1-n1",
+      "unspentBudgetShareMilli": 6,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-capacity\u0027 atom \u0027atom.shield-capacity.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t1-n2",
+      "unspentBudgetShareMilli": 6,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-capacity\u0027 atom \u0027atom.shield-capacity.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t2-n1",
+      "unspentBudgetShareMilli": 12,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.warded\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-def-t2-n2",
+      "unspentBudgetShareMilli": 12,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-regen\u0027 atom \u0027atom.shield-regen.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t3-n0",
+      "unspentBudgetShareMilli": 18,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-harden\u0027 atom \u0027atom.ward-harden.t1\u0027 channel is a pool reference (\u0027pool.element-defense\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t3-n2",
+      "unspentBudgetShareMilli": 19,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-toughness\u0027 atom \u0027atom.shield-toughness.t1\u0027 channel is a pool reference (\u0027pool.element-shield-toughness\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t4-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-regen\u0027 atom \u0027atom.shield-regen.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t5-n0",
+      "unspentBudgetShareMilli": 45,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-capacity\u0027 atom \u0027atom.shield-capacity.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t5-n1",
+      "unspentBudgetShareMilli": 46,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-regen\u0027 atom \u0027atom.shield-regen.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-brace\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.ice-def-t6-n1",
+      "unspentBudgetShareMilli": 55,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-capacity\u0027 atom \u0027atom.shield-capacity.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t7-n0",
+      "unspentBudgetShareMilli": 63,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-surge\u0027 atom \u0027atom.shld-surge.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t7-n1",
+      "unspentBudgetShareMilli": 64,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-toughness\u0027 atom \u0027atom.shield-toughness.t1\u0027 channel is a pool reference (\u0027pool.element-shield-toughness\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t8-n0",
+      "unspentBudgetShareMilli": 145,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.evd-harden\u0027 atom \u0027atom.evd-harden.t1\u0027 channel is a pool reference (\u0027pool.element-crit-resist\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.ice-def-t10-n0",
+      "unspentBudgetShareMilli": 182,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.evd-husk\u0027 does not exist in the shipped seed content"
+    }
+  ]
+}

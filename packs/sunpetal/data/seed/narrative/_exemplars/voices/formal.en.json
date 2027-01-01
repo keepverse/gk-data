@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "register": "formal",
+  "lines": [
+    "You are expected, and you are late.",
+    "The wardens of this place keep their courtesies, even for strangers.",
+    "I would hear your account of the road, if you will give it.",
+    "It is not my place to refuse a request made in good faith.",
+    "We shall speak again when the season turns."
+  ],
+  "lexicon": {
+    "signature": [
+      "courtesy",
+      "accord",
+      "warden"
+    ],
+    "forbidden": [
+      "buddy",
+      "yeah",
+      "stuff"
+    ]
+  },
+  "note": "Authored exemplars: the register's own voice, as a few-shot style reference. A hint, never a quota."
+}

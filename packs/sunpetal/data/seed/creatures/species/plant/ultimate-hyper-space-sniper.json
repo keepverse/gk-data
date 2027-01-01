@@ -1,0 +1,85 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 3,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 2,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Vigor",
+    "aptitudeSecondary": "Composure",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "dark",
+    "elementSecondary": "none",
+    "family": [
+      "ultimate hyper-space sniper",
+      "time-locking long-range shooter"
+    ],
+    "gameTypeId": 986,
+    "posture": "Force",
+    "pure": false,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "long",
+    "reason": "Its steady 900-per-3-second shot understates the kit: every 6th attack is a guaranteed 1,000,000-damage headshot that one-shots virtually anything, it acquires targets across the entire field ahead including air, and it fires six immediate shots each time other sniper plants attack — a hard-delete ceiling well above rung 5.",
+    "side": "plant",
+    "speciesId": "UltimatePortalSniper",
+    "targetPreference": "indiscriminate",
+    "threatBand": "warden",
+    "traits": [
+      "a subspecies of the Ultimate Black Olive Gatling Shooter, converted from the olive cap using a spacetime shard",
+      "snipes targets' space-time out of joint, chaining combos with other snipers",
+      "900 damage every 3 seconds",
+      "acquires targets across the entire field ahead and can hit targets in the air",
+      "its shots inflict a 4 second teleport state, matching the Hyper-space Pea against leader zombies and already-teleporting zombies",
+      "every 6th shot is a headshot for 1,000,000 damage",
+      "when other Sniper-series plants land 8 attacks, it immediately fires 6 shots of its own"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ],
+    "verdict": "too-low"
+  }
+]

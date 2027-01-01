@@ -1,0 +1,28 @@
+{
+  "id": "sunpetal",
+  "version": 1,
+  "description": "Existing sunpetal pack, registered as the pack-generic control case: manifest-driven loading must reproduce exactly the corpora the server consumed through hardcoded Content Includes (FusionRpg.Server.csproj).",
+  "corpora": [
+    { "path": "data/seed/items", "kind": "items", "consumer": "gk-core:FusionRpg.Server", "validator": "python -m seedsmith check <pack>/data/seed/items --adapter items" },
+    { "path": "data/seed/dungeon", "kind": "dungeon", "consumer": "gk-core:FusionRpg.Server", "validator": "python -m seedsmith check <pack>/data/seed/dungeon --adapter dungeon" },
+    { "path": "data/seed/actions", "kind": "actions", "consumer": "gk-core:FusionRpg.Server", "validator": "python -m seedsmith check <pack>/data/seed/actions --adapter actions" },
+    { "path": "data/seed/creatures/species-effects", "kind": "creatures", "consumer": "gk-core:FusionRpg.Server", "validator": "python -m seedsmith check <pack>/data/seed/creatures --adapter creatures" },
+    { "path": "data/generated/creatures", "kind": "generated-creatures", "consumer": "gk-core:FusionRpg.Server (via species store import)", "validator": "seedsmith creatures contract" },
+    { "path": "data/generated/passive-tree", "kind": "generated-passive-tree", "consumer": "gk-core:FusionRpg.Server", "validator": "python -m seedsmith check --family PassiveTree --gate" },
+    { "path": "data/seed/passive-tree/plan", "kind": "passive-tree-plan", "consumer": "seedsmith:trees (plan source, not runtime)", "validator": "python -m seedsmith trees plan --check" },
+    { "path": "data/seed/narrative/_registry", "kind": "narrative-registry", "consumer": "gk-core:FusionRpg.Server", "validator": "python -m seedsmith check <pack>/data/seed/narrative --adapter narrative" },
+    { "path": "data/seed/atoms", "kind": "atoms", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" },
+    { "path": "data/seed/containers", "kind": "containers", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" },
+    { "path": "data/seed/curves", "kind": "curves", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" },
+    { "path": "data/seed/rarity", "kind": "rarity", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" },
+    { "path": "data/seed/elements", "kind": "elements", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" },
+    { "path": "data/seed/channel-policy", "kind": "channel-policy", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" },
+    { "path": "data/seed/channel-pools", "kind": "channel-pools", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" },
+    { "path": "data/seed/effects", "kind": "effects", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" },
+    { "path": "data/seed/structures", "kind": "structures", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" },
+    { "path": "data/seed/loot", "kind": "loot", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" },
+    { "path": "data/seed/commanders", "kind": "commanders", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" },
+    { "path": "data/seed/power", "kind": "power", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" },
+    { "path": "data/seed/saves", "kind": "saves", "consumer": "gk-core:FusionRpg.Server", "validator": "seedsmith check on owning adapter" }
+  ]
+}

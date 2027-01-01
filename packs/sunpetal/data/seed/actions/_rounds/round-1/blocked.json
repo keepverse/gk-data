@@ -1,0 +1,5340 @@
+{
+  "_meta": {
+    "assemblyGateRejectCount": 0,
+    "candidateSetHash": "b5093d166d0c28a473a1f58d4395fc1f068a8148bf5b01f5a4a3e03f9bb0cec7",
+    "differentiatorNoneRate": null,
+    "disagreementRate": {},
+    "partition": "rounds",
+    "preflight": "skipped",
+    "restrictionUncheckedCount": 0,
+    "round": 1
+  },
+  "entries": [
+    {
+      "_provenance": {
+        "briefHash": "61e1bbd5a1f023bafeb0a9324f34b098c38e48f98c435a38e95865fe8258318d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "general-propose",
+        "promptVersion": "general-propose/1"
+      },
+      "briefId": "brief.general.general.031",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P1",
+      "scope": "general",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "1f789ba68603445e968f54ce769311900f2ebd104b4a4b968dd6c8ae957c53cc",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "general-propose",
+        "promptVersion": "general-propose/1"
+      },
+      "briefId": "brief.general.general.156",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P1",
+      "scope": "general",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "558b0b1166e758565dff1dea28026e806b2478b68bef896029c04b020db8df54",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "general-propose",
+        "promptVersion": "general-propose/1"
+      },
+      "briefId": "brief.general.general.202",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P1",
+      "scope": "general",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "28e15ca779da79723dbacf90063b7762d309ee9e6634b1ca0ade5879d4276520",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "general-propose",
+        "promptVersion": "general-propose/1"
+      },
+      "briefId": "brief.general.general.600",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P1",
+      "scope": "general",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "e20252f230af02e2dcbf062d1ab3c91839ae09286025ae9d2238c8a1e01bd8b2",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "general-propose",
+        "promptVersion": "general-propose/1"
+      },
+      "briefId": "brief.general.general.780",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P1",
+      "scope": "general",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "1252a8daf38dbe62ed48394a5d563e339d59c9ef5ce61441eba3efe54071ec6c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "general-propose",
+        "promptVersion": "general-propose/1"
+      },
+      "briefId": "brief.general.general.794",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P1",
+      "scope": "general",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "c3ec9db2056cd05515ead3ae5cc90686d641cb767f98292e98fae9ad42f10fc2",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.allium.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "79e2f7a471b8f0580dc5d81948b06caa767dec76b8954f095550f38fd30eb8f0",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.anomaly.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "3068727c3f27819cb0077476c074095aecac94b70826bb5c2daed5be8cff3beb",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.aquatic.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f2ef6c2c9d46fba90fa032f1ed6f91ef04b9dbacbf297ad9fa1f48aece42e0f0",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.aquatic.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "8cd48bc4b7724a336f3d2de4b5678235672978004e6106b5229e39f8c0b0e554",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.aquatic.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b0c536802e8ed9b8529118a062187eaffb026e8343f6d814b0dffcd4e58e7d70",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.armor.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "435693c1ec9081e3f63735cc693cdc46147069a34c96c1e35ef380e97156cba1",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.aromatic.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f4a399f513de1ca51e6e14a62515b25591829781bc6030a7dae994f9a2459c60",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.athlete.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "47deaedd9e7bcc4699ef81fc72b7e86045897e7d6a71791a7b54d2d184a74ada",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.athlete.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "d2b10917dcb3c15badffabd725f1fc62ebe776398328cf379889995dfa1b391b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.athlete.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "c1d2240b454d7d99e7c90890b0d9f3bd78d09a0b8fea3f58faec7105a04357ad",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.automata.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "dd43fcea949224d571d6a38603c7be051225589658393a495b86b5e7134c269d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.automata.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "638dc23fb73a59d45b3222d9f7c0a135acb46e2f0b2c7e2838f4204caca42c11",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.avian.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "057992f50ad827af90837f4046e8f4e51bd1008d4b052eaf6a070826a3f26663",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bearer.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "dd82a7ab4a2a6c29b02d5b25bd2c31cb2c13a4e99b14da26dca71e243533efb6",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bearer.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "cef56f50af7a439672e3953c28af95dcb2a85d8ce51690adbce7cd693a8f8f54",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bearing.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "a8cd2e82d5bbdba4242ff25ba689ce83ff1cbc6bfd3ff3889d253e35144b5748",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bearing.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "1601c002bb5b05efd6eaa02338e958e3a935fd79ebcb3d65eedeba05bf5b62b8",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.behemoth.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "7e00061a397f5a84d4b8b9245d8bebd2a4c951b74a7476ff59dd5e04648bc7dd",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bloom.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "d1e9f13705a7116c8a8df5b6f72afe3bb862149865825f442d9c022a3435cae1",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bomber.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f2a203e1ff063f5c582564d180e4caee489b779aaf1f7ef3284be146ac59d762",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.borne.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "7c581428c784f8e71fad8d7ef347856d8ad6d59930836812f888a2185b3dff43",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.borne.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "dcd373519e55a143fb40dbfe3ab5a20504d9f0b7ac39a902de6c00ed5c0ba2e3",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.botany.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "001378d058aa379479a0e9cdbd7da56faa2175069ee193ee32a6779ca4dcf5ae",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.botany.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b0c311ccd622a1e6f06f9dc913c72104b5cc32c9d3f8ed56148d9dc9c34b281f",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bound.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "cc367b74afccede34724043a5fb5e9a22848ac0cc07aded9e7ff24562097edc3",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.breed.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "ae4b0c35cf1045e9a7993270e415faac7dc52795306def8ba97754b8a2bdcce0",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bringer.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "482559ee988049acbcda48c3a3fb23671a8f507006a44c04c67a7d2fafc40b07",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bringer.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "bb070d0d48d97ed6cf306efa8f84ddcdc7c05a9b6d4d74c0cf495976f2057c5e",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bringer.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b4b35b7fe210378ee6c89336ff8e288398471b780b63b625b38c6381ce9e41aa",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bringer.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "7acfeb022f45c9e3ab39b742c9b6e591bf89af258344106fcffcf26acb6073da",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.buckethead.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "e638f4b9a7cacf749af8684f66d3b5f1eb19d9b0eddc8bff81e856c6cfea0285",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bulb.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "19ab1ed9a2f6ef0a58b2465c01157d3e612532c1936b30eb1384fd232a5d084d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.bungee.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b2d419809258a5707ea0e48732f45803eb31ce05c456abe8dd4d3192f5c2277a",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.cabbage.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "6c3e442eb259c898e1b13d79d8c4b2352533bbf00e30f9f504ad21f478da7258",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.cabbage.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "0b2866f2b4117ba476d0f946a7defd22de5ae519a88d9c1e61023647ee8d98fe",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.cactoid.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "866dc25d07eea6473b648cedfe45d6780a680fa0e851de881238e015a454049d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.cactoid.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "ee8d46a66213f6df4889b2c49184d25217e394a73bf8d9df7f2d433d3b245119",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.cactoid.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "318eef2a3a5e8ff6141d210705e725f7e485b2752754b9c8485b21265ca09fd4",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.carnivore.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "6b9a6512d1f0eed3d7f85a1ed10ceb62814c93fabee41ade8f8c0eb68cd46847",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.carnivore.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "d4b748bc39780a0d33698636455761c29b568ecb5a51c98c53c91099282445c0",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.carrier.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "cbf1f3694c8b3cd95da686a6d95f91982d15e3ea10e4b99c77ead8bfc84ce666",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.carrier.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "e3a45d26d7daa021306a75a3340456c7b27e6d784447cba234a1e7e527d14aa8",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.carriers.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "85a808522413fda388b8cddc074994a86c3608bb8a3c40f662b712f64870edaa",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.carriers.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "21b4a7adc85183995c051fcb6dca5aa2950bd920daa4d67e193680c8d54faee8",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.catalyst.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "adcae7f06eb368a89bf9963be4c02e9cfa56853b0945806bfcdda288f9759a4b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.catalyst.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "41b8d37fae27f61e607791b720ff4da95b34852bd02cba0bf47f2f6dc0f4e7a9",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.catalyst.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "a58b4c1bfb1ebc2c33c1a1acc361985f06af2abb89a89887422874cfb147734f",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.catalyst.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f4024318c5c6cef13cdc489ad2064cbbcb853b9c0d65187fa0c8a4f25f714109",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.chronobotanical.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "29b956d6a380ccbb850f0994062804ea9c0a0206736031e37a49c17fdf14046f",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.chronobotanical.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "562f9ce351c7aeb0e02a813f8301d075c8e16a2b85716130998e6a6e37767312",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.chronobotanical.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "30432abaf53c3021fd16ffc3e3d4c11ad58a57401f1f74f893eb744d7ecd765f",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.combatant.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "a5f1aaeb0aeb6d976ab1422296f69ff14b74893a5e30ac668a54f988139c045b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.combustion.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "a913dde79468907236980c3ee42140eb4cd5edc0c59a03089447d8d33ba6da9b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.combustion.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "cd0f0575bdb14c64a26d13bbb823aefcbfb25ae7a554804fdb840737056670fc",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.commander.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "cdca751815259197b07bc6e00ed223c63772b3663b49c818332094be95c8f130",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.commander.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "a1afec5d06207d279e32e8d57aebcce85aa268ef9097548cd19f821f6c7ea5c1",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.commanders.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "62911a879e05ba6be5d2f79f35836058ba1e908e1340cd00cf49c167affbda71",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.commanders.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "d1d8164492b87448fa1fb8341d236947e8e57e29232590dbbc0faa4f64a4a3f8",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.commanders.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "a198356d58f9d678404ddd2eb60f2fe98c6dfb648f8a41cc19f2bab1d4ac715d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.consumer.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "14f5797861b7cf51c2d13625d89e1879c449cb17cd9e11215824ecbc0dae019c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.converters.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "82e6c6b6df442849f145e82b5c1b7b91e5e2732b2fb22e0a3288fc0c78924356",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.converters.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "3767d51f3651c3bbd4acbf6d236312fc5d8b1699cebe3e647b4036049a5bb0e2",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.converters.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b46fef393fb3dcb0f625f2f614f516ddd1bcd57c21da07bfea7f5478637d387b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.crop.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "6cfd002a46fea8e79af7b0b2ac332a128540b6815e57c8f47d47be454be75f83",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.crop.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "0190aaea0e74a838f9bfb9a10c9ecc23f05201e0501bfeb8172d7a8a99f8cc9a",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.crop.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "7451c79527cfacb19e51c7688e4fea18146b745259c8d89950988c02979652af",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.cucurbit.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "bba41b446980032ef9c07b55aaf1228368caadb20d48ec4923fc95137d3fa032",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.currency.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b0d9c3421ec47480c212426d74e07ad0f7ad21ce94a34f304b77c87148db0a50",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.debris.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "1030b5632815d15b4e45f855c3c5834073989c3160a39d6a42e3114bf7dc352a",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.debris.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "cb099cec51909e9f243b6abcf0f5118445c084b94570c02b13881acf6568a402",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.defense.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "0b5ff9a49af07b0bf9e356e56cd0fe80fa35d0587eb7af3e9675a523385370b4",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.defense.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f4a83ef5903f4e5866bafb6af6d579900b2ba5fff20e1563f44be3ba88db0c8e",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.effector.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "9da4d60922cb844498553b9ef715bf7c0eadd390e79b32621d36cc92293a068e",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.elemental.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b4e217ee16953d715ef9224c16c8ef3de773bfe5761f63bc076466d0ecb61d04",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.engine.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "129c983d34e340bd388a0c2b46de816408316958e22a7947a0b7641767499b8b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.engine.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "8ac5613e9317e6f11e12f8ad4f460777424d2dac63016b9c9f626bcaa3b8b5c7",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.engineer.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "56e7a109891ef182a50d275e972dc6286fe71eab55c2629f62d0e68ccf5662aa",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.essence.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "ba02138f727bd8c02159d7a09ac24bb605c89e903f2479d51513e639591d6108",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.evolved.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "9c6b49c077d116e051d1eafc47066a0c286e16f5e92c482ccc161f5ad9cf8c8b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.evolved.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "9a28be22e1c240a49dd0b940f25099caa8a46166fc065f1e74d2b4ad45e9af26",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.experiment.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "0be611acc50ef9b5a6654a151fd751e6ba05d0417b8227f71a34abe59124a384",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.experiment.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "6239f7469e804595ab3e7a27e267aaa49d8c235a1e7ec15b3b40bfbb1601ca7d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.factory.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "3437a88b1f0f7da513c3a01377b90554bdefccdb7456fc0293c1858a920127d4",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.factory.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "974ee935056784e2a12e4f647e6da58602a883d2f19e513a253bde6df6cb1419",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.factory.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "815a503f8be23a6a8bebb31c3762bc94813e06c52a3e3f7a952fd4cad1c6452d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.factory.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "08aaa3e778340ee099fb9bcc53c32b01a8e33c8c1baa312b920b1e07716f6fa8",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.fauna.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "d87dce31da6f779a4071708c5b48344058f6a246b07770e27a8d489c67c9b938",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.fortification.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "a7aaf8b6c3fe7c7fd026e0c2901552a3cabfd8067003120ce6d557fab5f312f5",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.fragment.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "8c67d096ae9f65f17172d4a71ef356ccd0ad61adc1d80d7799b89938262993b1",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.fragment.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "9bc88c3b18a1827224e9af841474f5160605678bc4679097776618c508ed0fd8",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.fragment.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "7567b66346072e52b7137248ed22dfa4babbd532d4b838347bcf5a1fcb44a578",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.fragment.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "347aba101550e85884ff259ee483f046733600040bcbc39df55eb5d23ab5746c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.fungal.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "cf6ccddc92e0b51a0e8d9b85e7521a5709999f2bad00a4820c34c9ffbcb54e80",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.fungi.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "cb6d81991efb81892fd3e0acf855e917e56c09df5152192d087b5f8e8aef0fac",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.geoflora.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "22d31a8a08ad210ee10d48264177eca47cf8fffd3f1769ebdf926df890f1996c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.ghoul.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "2d8260f24268e0671c928890f9f9eb345a22bd5a46c5a242295eadc4633655b1",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.ghoul.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "66a81a2c9aac9f51ef16b334ec9b10d5f24bb36b3f59bc06c1e56d23ed757022",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.giant.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "0a294b844c6096cbf7d6b3285a1084ac5d70a84d6aa36561c99850e9e1cb266d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.giant.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "6adf8302617f6e83c7e7e448f19ae18226e554591753f9180c4f1b7e5d297858",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.graft.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "d62e31e33123b96fd30a9934b3b27434a4d0ba9da3bbae6a6107e54ace8662ed",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.graft.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "fcef1c7034d7e745911a2536545b0a6ea163201b5563864d9d1b49b5f1aa9cb8",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.grain.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "93fe8ab34e76de6fb97b78e778b4619b9003b887395c7c7a743715b2c86b91e1",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.guardian.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "3524a21404ea00240e761563e0e916a010fd0942009a7b3cfc34ed4f37bac2c8",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.guardian.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "4a5cb188f2bec94e1e8538c4c41a8d4e01bf8f45c4a1cfd7df86c5acf98ff367",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.healer.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "fceb79b10714803496e504ba5e87da6784a93ae276764c4b88318d22020f9813",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.healer.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "d5317308b0569f9925eb3b6b5224df8ebee282d298fa684ea3e98074428c95f6",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.healer.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "efbae8c5a9d5c3d6c05d51831f6137f2e8ed90520eae163b9b9789f17f6805e4",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.heralds.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "0ccce87459338695ea909416b781ae4b04cb70a61575c1548278fd0035b2ef50",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.heralds.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "36ca3da94c2c52ad43f88116b0217610ce8d332298e0d6b08fc96fa488a493d2",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.horde.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "fb8a18916974e7119df2dccc09527f9aa638ecf4674305f0e13c76ca8d9c38ce",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.incubator.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "445c38b488046b8b79f03c9c465dc8932cbb603e3f6342326c4cda2f2b246d6d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.incubator.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "88ce0c6867e02b4cd63427f37ab3987242a765eab3adbc7c405bfdbf389c8f47",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.infantry.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "a6bad10500bde3fb704a4d94a64624e26c3d6225a2521c3ba061be6374586997",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.instructor.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "ff95c91b3091b67e4308f5fe0d989e5fc5a59305076b4d116b01e4024a6cae85",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.instructor.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "4fa1263a2243ab9f9229925dc6da7e1941a44b4312d955484d7b245f028f40fb",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.kineticist.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "2a6f6ba41c30ec85920677d8dd4ea1fc0a4c09b18142716e269797d5d4bc7754",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.laborer.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "bb5c1d213b4a80b46f4e54784462674fd19f00b0528014c074306d0a6feb33c4",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.leaders.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b293d90030177258afc3bc188fd3d561957075adadd3b11806340ede05cf72a4",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.legionnaire.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f974b91962da58181b196a5c2b9f90c4e36cab53766e0753824cd3a789e8b415",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.legionnaire.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "fbd69baf19b33ccc6cd5f4ec269fc04060315f4c6e0c842d232eebac06660bd8",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.lich.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "e30338cdb133df3b8ae3e4bd56e59612416cf29008ae15b74863853a46672bde",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.machine.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "4c383762410622132192957b9f6da9024aa90a1450bfc0c93a29bccaecc53983",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.machine.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "a387934c25e1e168d70143debbb195a3f819bb1feec9131b0deaef669979b0fc",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.magnetophyta.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "db602a95c3e3b50f87f9df6a47806ff4afc52cc7e4f940b8ad310498f679505c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.maize.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f5f006aeda1f908b1f4593894fe404bd7b5edff34a8e51b2c27a4f625318d5df",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.maize.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "67c52a33a793e61d72b80fb73331c7a1999b8cb5e77dbdea0e10b471d97b6e30",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.medic.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "bbe09d2a912a6485ac5d9b47c3b6c5ab39ab1df419cd37fd6febe10ac6e62245",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.medic.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "3e1ba56efaffce555c0ddeed7e22fb2b2d1392834d667dd0756bbe30d2084fdd",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.medic.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "65ed82d586c8bc6557dfcdf6c209c8f0e184489eae1fa9b3065b96a98287532c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.metallophyte.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "456f04ddf810246b3a32e38b91e620088421d917c889038df308b2a335785e5a",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.metallophyte.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "2300885094c1ed99262d9050a614b12962fec74b203cc9ae1f0aa682dd0545f3",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.mimicry.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b0c42870bf6ea76f59924b61cd0cc1bb21f48b3c977433f900ee86a27a9026aa",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.mimicry.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "ed85a8088a8743c29960f41bd8e9cd71c1c0b2d2a976a9132f171f619a0727f5",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.miner.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "5e1ecc8a9023098f6759d3fbcc04c20e6e5fb369f02f52890ea61d3da0b89929",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.mounted.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "eb29ed213b3305918646a1f806bc5dae8fd350074079f672750631a8ea3d8665",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.mutant.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "332b7f0cb117ac9bf7195ddc18361b7657551eda3e1cd2fd26cda1e402f3b7cc",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.mutant.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "5e16c6ceeb753e5b804e3b9ee0bd523cc706f40ad1efcb3f270986b784e40b91",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.mycelial.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f535d76304d710b2e44fa848aae074c81b4b5ecd6374936c5a07c5a3c419ead0",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.mycelium.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "bf3bedf8b7ca241804591616ced44cbf18ebe682226d30b05020173bcd89105a",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.mycelium.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "59da3129b9c7ac2af8c8a1e9170c307be7e887ed8e78705b93205472f3a280f9",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.nut.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "861bfe2ba9c8784f61eaf53a2d2ad68c4a91d71e4c0261a99a5c5dbf24b9d4c3",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.nut.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "fa98b529cf14eadb24d23ab154d92586742cb599e7cac8f00bb35df84f4bbb2f",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.obstacle.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "ab2cdc9784641c6e649dcb810e4a63eb92a02e1513da4215b2185c8ef6b4ccef",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.obstacle.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "16c8a39cbd1bc5b844493d8decf8fa43c5e2f818aa84cc6bf3fd9906b1b2eca5",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.officer.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "280c4d919cc70a3fa8dc34366d937868be48c78bc2ebc0123b063316bb415ea2",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.officer.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "21af0dcd83145de0b2b76ab0c9641aebfca0afed004ecb65a53aa0d7a2e35b0f",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.ordnance.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "c4d53793704d9a9b21e2214a1dd9cf73bbaaaa701839f8bfd5fc81d938093cd7",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.parasite.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "8caa9959eb363a6d562ab00485d36732b13bd69a405b19732c4d07fc7a2781ba",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.performer.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "d88b813ecbc0459498385da9e3336a406ecc7685b482c73b17d323c777e76395",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.platform.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "aca2e5697df697dd5d93bfac414960b55ab0b802f12c10f3d337b271f3c95c6d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.predator.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "c7dc71b8e84385a5ddc02e3d75f9b7a34ecbd66eadd077353f824e9eed45f888",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.produce.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "9721f1c1e26db42b13be8456bcce534400710871a75fe0a0720aacce8701dc80",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.produce.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "55c652c352d3e1b9b0f633da5032029b91ce1cdf2bfbc2983c8adf9a07f66710",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.projection.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "ba5c4da3ce9ed4a420fe381f69860fe88b92b1817b907ba4345c22d6ef6a2536",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.projection.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "0d84d4589bb4d25fc03b66fafd14a6e5b676a9857d61b0765ed693f89e4e8479",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.projection.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "0762ceac01e2fa8cdb622cbb8ce31d569a75dbaeee5c18a936c195f335fed2d2",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.pult.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "cd6cc6139052918b4b92a00e1ce4f642f8ba5baa21b68818d1b636ca971bb19c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.pult.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "fe18579ed96da4034033a4d01d208746735d28aa64903df7c898511a58d17f3b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.reanimates.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "87fa40db0aa8e6ae4db8766495d22485cafcd90bf5971a4ad84e91210339988b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.reanimates.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "5ba63df9377f940274a4132c93f2255172a002ec1e5fd60539a69db3161b19a6",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.reclamation.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "417c79c91432ac6b96c77a6476d7bbe6e7ecd055676295df128cf800f0ad3218",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.reclamation.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "60d21a9bf02c878d273170556984cdce8a9a596f0271d6c85dc02e1ce4b6ab7b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.reclamation.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f5ecba221a3d3064ba22c39497ff655450aa68ddd359d2d8409ee2b8c1863f4d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.relic.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b19dde4f034e2ca5b9e1d9913e82244c1a33d1a1f7b0d0a9eb95691efa3544d9",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.relic.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "016c5fefe3794ae23a0bde04ed645d35904b6d545e9adfe42141148db99085d6",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.relic.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "19ee089e0e3a98d22c7c2438ded39f4973adad356c9e1f41ef4217b7e1e7390a",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.relic.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "5ba1adabacc4577cf0c8d5442c3ec34673eceb9fd73451d95a8c3559663f51be",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.rider.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "a4d4031e4012bf28449ca3f77a29ec3081b872c193b43b472b63ee1992d01c6c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.royalty.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "732d94587b14ce63cd672cd71a63975913dd3114de063145d5a48deb846c5ad8",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.royalty.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "e17788a8f5e3558dda7fbf41edc2566c6a801d9821f7e5aae48c4d43f1cdcd4a",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.scholar.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "5898acad33ad46f74b9e2c58f1108973871b543853328314ef5708b6225a4cc1",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.scholar.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "2132d6b5bb75db942b0c350b18b8462a477ced841ecf0c37f07ae86342ebe064",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.scrap.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "98ea7dd98aed7a1fcf6bad5c715f3a7afd7652d93f1aa4c326371386f8c2e66b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sculpture.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "34929740e5d06782b38ce27f26b21cc0433041002974803f3a38952587c9ea35",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.seedlings.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "c59f39127efe6ce847d27d6940afd5bfb5a3c6e260f49fcac3543c799c3ab54d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.seeker.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "d805276ffdebc56d759d76b7fcf5f6a9c4c49991dc9caed5dd95b1a5580b29e2",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sentry.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "bcbb74ec536e66cb4a7345513232c5d7171dcfd60a336dae0c0e4095889517e1",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sentry.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "5ff984197118158a55418403c833a3a6b281289b20e54f5145150bed65a1b44f",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sentry.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f3b9db98dcb8b243337934ba3c1008f43d34ba81c974376269f431861cdc233b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.shamblers.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "76d061c2e4366f80cc197f44a5cb5769077b9528a9834b1d71153568953431d7",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.shamblers.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "d89af2e5ae3ded5af3a315bbace4dede0a540f25fcf7402b020f31864a469b36",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.shell.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "3b15ef2a375f93719f1c2cbf14651a7ca21479621145e2e464f892d66d03d4e5",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.soldier.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "1b7957c028773e541bec4018a11fdc5191e01c6ddc2117fd5ff4a9434e860323",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.soldier.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "a32bdc8d2013d258a4eb3925b57f10ef3073c42efdefe2df95e699a5111f1c3d",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sovereign.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "4b539ee2f799d1b888955ca3cc08aac650921a3eab149f3f6c2d7c8b44623bed",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sovereign.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f9d3a9d2998f2b0c4e332d97232219b27ced79a73bde5d7120d39553ffab776b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sovereign.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "338ff2b1c318718aadbb6b7527543b2c692b262361494a071a7474b1e2b9476b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.specialist.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "6f0b12e4a31efe403741a63f9cbd574364818ab883cf131747a931aaab0a350a",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.specialist.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b49e3c450e4481d2378740c3fe6bb278888a3a0503415147c99549a995fa8d8f",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.specialist.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "1415ecbf6bdce6529c2710080f366b5a0edd6e253dc735dc0ce2e988e4fd4a8f",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.spirit.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "38b0a3829549b2fe22158987b73ac682919699f6b40f9981428b0ee00b628e88",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.spirit.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "4de88546aec4699934b68330787f63bc54cc48509c43d4fbb7f2fa5bf14111f0",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.spore.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "791c86330fc00ddac255ff0f93e7f6f20385176ee36030cdb28a05df46194fe7",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sports.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "dbc233dbf04207fa0f6e1db2b90ec5c3298d77074593055cad947efa0b1ed8d0",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sports.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "cf0e248a1c926679dcdc152d6aaa377014336bc8ae00c4a4542c172325a143c3",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sprout.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b9a8ad338ab6bb28e110dc5293028894f4ac268ff8151fb2550146038b67579a",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.squash.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "1ca084157c60319d7a62a8243d7fe3aa642a93fa156731efa3b8b56f71ad60c1",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.squash.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "bf92e06b8a55f2c18fc8f57ac73c390f2937c0b48f6fbdc1feee39f977b1f881",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.stalker.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "aab95bf7aa0f6df8b5a58536b39c24f052b0c0e33c419e9bdab7f5131f1cf6f7",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.stalker.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "acca5e4c7b1d7e6e4f2465a5d91c98a81bfcda740b005016edfdb7f32e0c22a7",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.striker.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "834a71c9d579bedf9a937d3e5214e862d668e1d4adc10f2adf5d368b4028ce6f",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.submersible.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "104308ffc94102e1c78f276e36e4860b83240792a8b281dcb9cb26ef8fe307ab",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.submersible.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "9986c2f43711427ee847621d959ea513964861d7cfe084069ecba28d3949b19e",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.summoner.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "16f3e089cde6539adf491e2b7544592d0df33bcf47b8a72dd69741a7d9bff085",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sun.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "a047bdbc45258e081e6b0b780244a1dfcacd80b693afdad477fa12b4821fea25",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sun.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "6189c418a2540e5a0c9324fc25b597ee067aa6808b00c752d676e71aefd030ce",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.sun.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "36e41c2a1a88bbbeb8bffd136f1b7032a461481a92c9d2c414cb5785c4e77e6b",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.support.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "29762c5c08838cadbb49777c6547dd7c74797636112a1e50133b50ef2a4ae8b4",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.support.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b93b7a7e075d0ade458612b5d6e49eb1052975d138fc80350dc999ff4590880c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.symbiote.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "967a4fec347ee51d55c14400eb34dd90eac70a1966f63ff2466cd0149d77e5c9",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.tactician.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "9cb4a35fde1e1507318e8bb45f35ce224a3c4c07126605f6a5b5cd4528f1033c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.talisman.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "98510f31b37b6e8f5855dca9ba94cd615d07779185381aa038e868d95d54fd53",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.titan.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "6e19a0d77023e0a899c2b93ac9279f75f17682265c0d37654bab794fae5628bf",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.titan.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "95d783cd79100ff61f0a789eecdfe35cd859e4057848c074eb47dc8d482af86c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.trap.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f4af5d33e0ea2c409c312e244e48d2350a63eaf5e51a2773654c9c8ba817eb45",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.trap.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "493b1825be5df3f6e5488525b2bde60a333592d1d98f2e5a6782dc40f99f85c1",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.trap.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "3286c266f480d5cf9f5ebf40c45a82f5813b7de7503510ee17393d4382d7204c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.unclassified.005",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "4fdf755a46b6533fe22d07e30e03acbb2162fd04fb3a4a911a3d1bb0786bf775",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.variants.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b3f29ed490ded70ad43e9b4d56636b71e8f972047ef4a44105648654663bad1f",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.variants.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "3db3c33b1bbd375b1a5f2491a0c520088dc4eafbd8f1cee64b9470bb20a73a3c",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.vegetable.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "8cfca83150a65f0289e96dc8c932bb5c51ec0e4051d9380d02e54a52798a42a6",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.vegetation.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "45a8cbf451bd1a17b01b72fe73aa7fea57d05b0bf5c1f9b6195ab41bcf852360",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.vehicles.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "ac420ae567a84d1b5353eafcc161606b6d9ae0d93daed31fb8d2fd5091055171",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.vehicles.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "1f04941dc5262504132aeecf57d0922970e39840a963fb07c770aaecdfbb91d1",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.vines.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "50366d1f5691fde82c933934a7621ca685ddd1ff82000ac906b9643e22a71bed",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.warfare.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "352b9d9cd80ce28bf28b2cd1f6e0ebd0ae9e2826a537b673716abaaabbf98932",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.warfare.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "1d4d382e9cff4f9ef367d5c5c87e7ad92e660663ff73276b62446cff7069a358",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.warfare.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "f26db42d4fa7c3b902e551001c3a666aa728e025c7d93b9c63132b32c7018168",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.warrior.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "c3393a2a7d4671611ce82b5af4b6071c18a250b4c3c6f546487bb89bdf9a8b43",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.warrior.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "3791b5140adf8d392e9e4942e0cb565e3a85452a0efda4d894044ffab768e731",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.warrior.003",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "77a61785f088e856624a7c1ef1c424845f471b2bd9f916c25eca183e27acb828",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.warrior.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "34c054c23b0696676870cf406517544d55c62279bb70cbd5ff372ff61adee662",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.wielder.001",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "7279c8659dcc4daf792ff272739a0f4c68561f8b27a9f758fc2875e0ac33fec2",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.wielder.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "b319c7fbf1777709c43846f65ab832b34b4a1a1ad30fee23f802b139f87b5d45",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.wielding.002",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    },
+    {
+      "_provenance": {
+        "briefHash": "0f279ef2ad96bfa92babc432f07abacb82817047484d93a667e80d300bcd8b82",
+        "briefsCorpusHash": "2e8910cf5b2f45231e4460a3c2dc0cd5b03bb5aea57187e502fa9a8a51e24e5d",
+        "healNotes": [
+          {},
+          {},
+          {}
+        ],
+        "model": "google/gemma-4-26b-a4b-qat",
+        "pipeline": "family-propose",
+        "promptVersion": "family-propose/1"
+      },
+      "briefId": "brief.family.wraith.004",
+      "candidateId": null,
+      "confidence": null,
+      "draft": null,
+      "outcome": "blocked",
+      "pipelineId": "A-P2",
+      "scope": "family",
+      "voteMinority": null
+    }
+  ],
+  "kind": "action-review",
+  "schemaVersion": 1
+}

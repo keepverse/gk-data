@@ -1,0 +1,92 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable",
+      "EventOnly"
+    ],
+    "aptitudePrimary": "Focus",
+    "aptitudeSecondary": "Onslaught",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "light",
+    "elementSecondary": "none",
+    "family": [
+      "star fruit",
+      "homing volley plant"
+    ],
+    "gameTypeId": 1081,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "long",
+    "reason": "Five 60-damage homing stars every 3 seconds that retarget lane-wide at light level 1 and field-wide at level 3 delivers a heavy, hard-to-escape damage stream that exceeds a rung-2 pest.",
+    "resourceProfile": [
+      "hp",
+      "stamina",
+      "spirit",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "LanternStar",
+    "targetPreference": "indiscriminate",
+    "threatBand": "pest",
+    "traits": [
+      "favours light, growing stronger under it",
+      "fires five homing star shots every 3s",
+      "light level 1 retargets to its own lane",
+      "light level 2 fires even with no target",
+      "light level 3 retargets across the whole field",
+      "star fruit fused with lamp flower"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

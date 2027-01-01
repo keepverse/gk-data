@@ -1,0 +1,42 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 900,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": "Air",
+  "gameTypeId": 1356,
+  "magnitudes": {
+    "combat.block.shred.omni": 29,
+    "combat.parry.shred.omni": 29,
+    "combat.power.omni": 109,
+    "combat.shield.pen.omni": 112,
+    "resource.max.hp": 480,
+    "resource.max.hunger": 400,
+    "resource.max.qi": 928,
+    "resource.max.spirit": 240,
+    "resource.max.stamina": 784,
+    "resource.regen.hp": 24,
+    "resource.regen.hunger": 24,
+    "resource.regen.qi": 55,
+    "resource.regen.spirit": 16,
+    "resource.regen.stamina": 40
+  },
+  "pTheta": 80,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "StarFume",
+  "theta": 0,
+  "traitPool": [
+    "piercing-cap",
+    "projectile-splitting",
+    "star-shaped-fragmentation"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

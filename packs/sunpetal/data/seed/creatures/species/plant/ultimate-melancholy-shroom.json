@@ -1,0 +1,93 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Composure",
+    "aptitudeSecondary": "Retribution",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "ice",
+    "elementSecondary": "fire",
+    "family": [
+      "ultimate melancholy shroom",
+      "frost spore bomb plant",
+      "death-detonation frost caster"
+    ],
+    "gameTypeId": 910,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "siege",
+    "reason": "A 3600-damage frost barrage over a 3x5 area, freezing spore mines in every direction, and a death trigger that reliably delivers a million ash damage across the entire field — while converting incoming damage into immunity so it lives to fire — is far beyond the raider tier.",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateGloom",
+    "targetPreference": "indiscriminate",
+    "threatBand": "raider",
+    "traits": [
+      "the ultimate form of the Melancholy Shroom, bought as a travel-mode recipe",
+      "fused from a Super Fume-shroom plus an Ice Melancholy Shroom",
+      "3600 damage every 1.9 seconds across a 3x5 targeting area",
+      "sprays smoke blanketing its entire targeting range and scatters explosive spores 1.5 tiles in all eight directions that burst for radius-1 damage",
+      "smoke and spore damage both apply the cold status plus 5 freeze value",
+      "on death it deals 1800 ash damage to every zombie on the field and freezes them for 5 seconds, unless it has been converted into the Ultimate Street Lamp Flower",
+      "以爆制爆: while damaged it becomes immune to damage and gains 1 residue per hit; after 5 seconds unhurt it sheds 1 residue per second, and every point above 100 carries a chance to kill it instantly, while tripling the Ultimate Street Lamp Flower's damage",
+      "万籁俱寂: its death deals an extra 1000000 ash damage and triples the light level the Ultimate Street Lamp Flower provides to the whole field"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "shiny",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

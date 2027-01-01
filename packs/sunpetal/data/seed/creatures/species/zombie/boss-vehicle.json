@@ -1,0 +1,94 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:34Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "EventOnly"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Fortitude",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "light",
+    "elementSecondary": "none",
+    "family": [
+      "boss-vehicle",
+      "tour-bus",
+      "showman",
+      "summoner"
+    ],
+    "gameTypeId": 261,
+    "posture": "Force",
+    "pure": true,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "melee",
+    "reason": "A 90000-toughness boss that one-shots plants and hypnotized zombies, shrugs off chill, freeze, stun, garlic and spikes at a rounding-error's cost, roams the right half every five seconds and summons eight dancers every ten is the definition of a calamity.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "JacksonDriverBoss",
+    "targetPreference": "indiscriminate",
+    "threatBand": "calamity",
+    "traits": [
+      "90000 toughness",
+      "immune to chill, freeze, stun, overheating, garlic poison and flat tyres",
+      "takes only 0.01-0.04 percent damage from those effects",
+      "one-shots plants and hypnotized zombies and grinds through spikes",
+      "rolls back and forth across the right half, changing row every 5 seconds",
+      "summons four dancer commanders and four pole-vaulting dancer kings every 10 seconds",
+      "the last stop of the world tour, a stage legend's final song"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated",
+      "corrupted",
+      "shiny"
+    ],
+    "verdict": "agree"
+  }
+]

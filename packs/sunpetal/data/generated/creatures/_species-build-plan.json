@@ -1,0 +1,6330 @@
+{
+  "abyssswordstar": {
+    "Agility": 110,
+    "Bulwark": 110,
+    "Composure": 110,
+    "Ferocity": 110,
+    "Precision": 560
+  },
+  "acientsunnut": {
+    "Bulwark": 533,
+    "Focus": 117,
+    "Fortitude": 117,
+    "Might": 117,
+    "Onslaught": 116
+  },
+  "allpeater": {
+    "Focus": 195,
+    "Pierce": 152,
+    "Precision": 350,
+    "Retribution": 152,
+    "Vigor": 151
+  },
+  "apple": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Composure": 163,
+    "Ferocity": 162,
+    "Onslaught": 162
+  },
+  "armedgargantuar": {
+    "Fortitude": 157,
+    "Might": 374,
+    "Pierce": 156,
+    "Retribution": 156,
+    "Vigor": 157
+  },
+  "armoredimpzombie": {
+    "Agility": 152,
+    "Bulwark": 195,
+    "Composure": 151,
+    "Ferocity": 152,
+    "Fortitude": 350
+  },
+  "ashthreepeater": {
+    "Composure": 350,
+    "Onslaught": 163,
+    "Pierce": 163,
+    "Retribution": 162,
+    "Vigor": 162
+  },
+  "balloonzombie": {
+    "Agility": 352,
+    "Ferocity": 162,
+    "Focus": 162,
+    "Onslaught": 162,
+    "Retribution": 162
+  },
+  "bamboo": {
+    "Focus": 118,
+    "Might": 118,
+    "Pierce": 118,
+    "Retribution": 528,
+    "Vigor": 118
+  },
+  "bamboodragon": {
+    "Ferocity": 546,
+    "Focus": 113,
+    "Onslaught": 113,
+    "Pierce": 114,
+    "Vigor": 114
+  },
+  "bamboofurnace": {
+    "Bulwark": 350,
+    "Fortitude": 163,
+    "Might": 163,
+    "Pierce": 162,
+    "Vigor": 162
+  },
+  "bamboospruce": {
+    "Focus": 152,
+    "Might": 151,
+    "Onslaught": 152,
+    "Pierce": 195,
+    "Precision": 350
+  },
+  "bedrocksnowzombie": {
+    "Agility": 108,
+    "Bulwark": 568,
+    "Composure": 108,
+    "Focus": 108,
+    "Fortitude": 108
+  },
+  "bedrocktallnut": {
+    "Agility": 106,
+    "Bulwark": 576,
+    "Composure": 106,
+    "Onslaught": 106,
+    "Vigor": 106
+  },
+  "bigchomper": {
+    "Focus": 117,
+    "Fortitude": 531,
+    "Might": 118,
+    "Onslaught": 117,
+    "Vigor": 117
+  },
+  "biggatling": {
+    "Agility": 145,
+    "Composure": 145,
+    "Focus": 421,
+    "Might": 145,
+    "Pierce": 144
+  },
+  "biggloom": {
+    "Composure": 144,
+    "Ferocity": 145,
+    "Focus": 421,
+    "Onslaught": 145,
+    "Vigor": 145
+  },
+  "bigpumpkin": {
+    "Agility": 108,
+    "Bulwark": 570,
+    "Might": 107,
+    "Pierce": 107,
+    "Retribution": 108
+  },
+  "bigseashroom": {
+    "Agility": 146,
+    "Onslaught": 146,
+    "Precision": 145,
+    "Retribution": 417,
+    "Vigor": 146
+  },
+  "bigsunnut": {
+    "Composure": 161,
+    "Ferocity": 161,
+    "Might": 358,
+    "Pierce": 160,
+    "Vigor": 160
+  },
+  "bigsunshroom": {
+    "Agility": 163,
+    "Focus": 350,
+    "Fortitude": 162,
+    "Onslaught": 163,
+    "Precision": 162
+  },
+  "bigwallnut": {
+    "Composure": 163,
+    "Ferocity": 163,
+    "Onslaught": 350,
+    "Pierce": 162,
+    "Vigor": 162
+  },
+  "blackelephantzombie": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Composure": 162,
+    "Fortitude": 162,
+    "Precision": 163
+  },
+  "blackflagfootball": {
+    "Agility": 350,
+    "Ferocity": 152,
+    "Might": 151,
+    "Onslaught": 195,
+    "Pierce": 152
+  },
+  "blackfootball": {
+    "Ferocity": 162,
+    "Fortitude": 350,
+    "Precision": 162,
+    "Retribution": 163,
+    "Vigor": 163
+  },
+  "blackfootball_a": {
+    "Bulwark": 492,
+    "Composure": 127,
+    "Might": 127,
+    "Pierce": 127,
+    "Retribution": 127
+  },
+  "blackfootball_b": {
+    "Composure": 150,
+    "Fortitude": 402,
+    "Pierce": 149,
+    "Precision": 149,
+    "Vigor": 150
+  },
+  "blackfootball_c": {
+    "Ferocity": 350,
+    "Fortitude": 195,
+    "Might": 152,
+    "Retribution": 152,
+    "Vigor": 151
+  },
+  "blackfootball_c2": {
+    "Agility": 151,
+    "Composure": 152,
+    "Onslaught": 195,
+    "Pierce": 152,
+    "Precision": 350
+  },
+  "blackhorse": {
+    "Bulwark": 195,
+    "Composure": 151,
+    "Might": 350,
+    "Retribution": 152,
+    "Vigor": 152
+  },
+  "blackjackboxzombie": {
+    "Agility": 155,
+    "Ferocity": 155,
+    "Focus": 379,
+    "Pierce": 156,
+    "Retribution": 155
+  },
+  "blacktrainzombie": {
+    "Bulwark": 363,
+    "Composure": 159,
+    "Onslaught": 160,
+    "Pierce": 159,
+    "Vigor": 159
+  },
+  "blover": {
+    "Agility": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Might": 162,
+    "Precision": 163
+  },
+  "blovermine": {
+    "Composure": 128,
+    "Fortitude": 164,
+    "Onslaught": 128,
+    "Retribution": 452,
+    "Vigor": 128
+  },
+  "bloverpot": {
+    "Agility": 163,
+    "Fortitude": 350,
+    "Onslaught": 162,
+    "Pierce": 163,
+    "Precision": 162
+  },
+  "bloverumbrella": {
+    "Bulwark": 350,
+    "Composure": 162,
+    "Ferocity": 163,
+    "Might": 163,
+    "Vigor": 162
+  },
+  "blowerpumpkin": {
+    "Agility": 117,
+    "Bulwark": 533,
+    "Onslaught": 116,
+    "Pierce": 117,
+    "Precision": 117
+  },
+  "bluegargantuar": {
+    "Agility": 350,
+    "Ferocity": 152,
+    "Might": 152,
+    "Onslaught": 195,
+    "Vigor": 151
+  },
+  "boatimp": {
+    "Composure": 146,
+    "Ferocity": 146,
+    "Pierce": 146,
+    "Precision": 146,
+    "Retribution": 416
+  },
+  "bucketdoom": {
+    "Composure": 106,
+    "Might": 107,
+    "Pierce": 106,
+    "Retribution": 574,
+    "Vigor": 107
+  },
+  "bucketnutzombie": {
+    "Focus": 163,
+    "Fortitude": 350,
+    "Might": 162,
+    "Precision": 163,
+    "Vigor": 162
+  },
+  "bucketpaper": {
+    "Bulwark": 350,
+    "Composure": 163,
+    "Ferocity": 163,
+    "Onslaught": 162,
+    "Pierce": 162
+  },
+  "bucketplant": {
+    "Agility": 118,
+    "Bulwark": 528,
+    "Focus": 118,
+    "Might": 118,
+    "Precision": 118
+  },
+  "bucketzombie": {
+    "Bulwark": 350,
+    "Composure": 162,
+    "Ferocity": 163,
+    "Onslaught": 162,
+    "Vigor": 163
+  },
+  "bucketzombieduck": {
+    "Agility": 162,
+    "Bulwark": 350,
+    "Focus": 162,
+    "Pierce": 163,
+    "Precision": 163
+  },
+  "bungizombie": {
+    "Composure": 152,
+    "Ferocity": 152,
+    "Might": 153,
+    "Precision": 390,
+    "Vigor": 153
+  },
+  "cabbageblover": {
+    "Agility": 129,
+    "Focus": 129,
+    "Onslaught": 130,
+    "Pierce": 130,
+    "Precision": 482
+  },
+  "cabbagecaltrop": {
+    "Might": 132,
+    "Onslaught": 132,
+    "Pierce": 131,
+    "Retribution": 474,
+    "Vigor": 131
+  },
+  "cabbagecannon": {
+    "Agility": 155,
+    "Composure": 156,
+    "Ferocity": 156,
+    "Focus": 377,
+    "Fortitude": 156
+  },
+  "cabbagefume": {
+    "Might": 132,
+    "Onslaught": 132,
+    "Pierce": 131,
+    "Retribution": 474,
+    "Vigor": 131
+  },
+  "cabbagemelon": {
+    "Composure": 123,
+    "Ferocity": 123,
+    "Fortitude": 122,
+    "Might": 123,
+    "Precision": 509
+  },
+  "cabbagenut": {
+    "Agility": 117,
+    "Onslaught": 116,
+    "Pierce": 116,
+    "Retribution": 535,
+    "Vigor": 116
+  },
+  "cabbagepot": {
+    "Composure": 163,
+    "Ferocity": 163,
+    "Focus": 350,
+    "Fortitude": 162,
+    "Might": 162
+  },
+  "cabbagepuff": {
+    "Agility": 130,
+    "Onslaught": 129,
+    "Pierce": 129,
+    "Precision": 482,
+    "Vigor": 130
+  },
+  "cabbagepult": {
+    "Agility": 144,
+    "Composure": 145,
+    "Ferocity": 144,
+    "Pierce": 185,
+    "Precision": 382
+  },
+  "cabbagesquash": {
+    "Fortitude": 124,
+    "Might": 124,
+    "Onslaught": 124,
+    "Precision": 505,
+    "Vigor": 123
+  },
+  "cabbageumbrella": {
+    "Agility": 120,
+    "Composure": 121,
+    "Ferocity": 121,
+    "Might": 120,
+    "Retribution": 518
+  },
+  "cacstusstar": {
+    "Fortitude": 141,
+    "Onslaught": 140,
+    "Pierce": 140,
+    "Precision": 438,
+    "Vigor": 141
+  },
+  "cactus": {
+    "Agility": 140,
+    "Composure": 141,
+    "Ferocity": 141,
+    "Might": 140,
+    "Precision": 438
+  },
+  "cactusblover": {
+    "Fortitude": 147,
+    "Onslaught": 147,
+    "Pierce": 188,
+    "Precision": 371,
+    "Vigor": 147
+  },
+  "cactuscaltrop": {
+    "Composure": 151,
+    "Ferocity": 152,
+    "Focus": 152,
+    "Pierce": 195,
+    "Precision": 350
+  },
+  "cactusfume": {
+    "Agility": 145,
+    "Focus": 185,
+    "Fortitude": 144,
+    "Might": 144,
+    "Precision": 382
+  },
+  "cactusnut": {
+    "Composure": 132,
+    "Onslaught": 132,
+    "Pierce": 169,
+    "Retribution": 435,
+    "Vigor": 132
+  },
+  "cactuspumpkin": {
+    "Agility": 116,
+    "Ferocity": 117,
+    "Might": 116,
+    "Onslaught": 116,
+    "Retribution": 535
+  },
+  "cactusumbrella": {
+    "Bulwark": 416,
+    "Ferocity": 136,
+    "Fortitude": 136,
+    "Pierce": 175,
+    "Vigor": 137
+  },
+  "caltrop": {
+    "Agility": 139,
+    "Composure": 138,
+    "Focus": 139,
+    "Might": 138,
+    "Pierce": 446
+  },
+  "caltropfume": {
+    "Ferocity": 127,
+    "Fortitude": 127,
+    "Onslaught": 128,
+    "Pierce": 490,
+    "Vigor": 128
+  },
+  "caltropkelp_land": {
+    "Agility": 142,
+    "Composure": 141,
+    "Focus": 434,
+    "Might": 142,
+    "Onslaught": 141
+  },
+  "caltropkelp_water": {
+    "Ferocity": 138,
+    "Fortitude": 139,
+    "Might": 138,
+    "Pierce": 446,
+    "Vigor": 139
+  },
+  "caltropnut": {
+    "Agility": 132,
+    "Composure": 132,
+    "Fortitude": 169,
+    "Onslaught": 132,
+    "Retribution": 435
+  },
+  "caltroppot": {
+    "Agility": 143,
+    "Bulwark": 428,
+    "Ferocity": 143,
+    "Might": 143,
+    "Vigor": 143
+  },
+  "catapultzombie": {
+    "Composure": 147,
+    "Fortitude": 146,
+    "Onslaught": 146,
+    "Precision": 415,
+    "Vigor": 146
+  },
+  "cattailgirl": {
+    "Agility": 130,
+    "Composure": 129,
+    "Ferocity": 130,
+    "Might": 129,
+    "Precision": 482
+  },
+  "cattaillour": {
+    "Focus": 120,
+    "Fortitude": 119,
+    "Onslaught": 120,
+    "Retribution": 521,
+    "Vigor": 120
+  },
+  "cattailplant": {
+    "Agility": 152,
+    "Ferocity": 152,
+    "Might": 151,
+    "Pierce": 195,
+    "Precision": 350
+  },
+  "cherryblover": {
+    "Composure": 118,
+    "Focus": 118,
+    "Onslaught": 118,
+    "Retribution": 529,
+    "Vigor": 117
+  },
+  "cherrybomb": {
+    "Composure": 112,
+    "Focus": 112,
+    "Fortitude": 112,
+    "Onslaught": 112,
+    "Retribution": 552
+  },
+  "cherrycatapultzombie": {
+    "Agility": 152,
+    "Ferocity": 152,
+    "Might": 152,
+    "Onslaught": 393,
+    "Vigor": 151
+  },
+  "cherrychomper": {
+    "Composure": 128,
+    "Focus": 128,
+    "Fortitude": 128,
+    "Onslaught": 164,
+    "Retribution": 452
+  },
+  "cherryfume": {
+    "Agility": 130,
+    "Ferocity": 130,
+    "Fortitude": 129,
+    "Precision": 482,
+    "Vigor": 129
+  },
+  "cherrygatling": {
+    "Composure": 129,
+    "Ferocity": 129,
+    "Focus": 130,
+    "Might": 130,
+    "Precision": 482
+  },
+  "cherryhypno": {
+    "Agility": 163,
+    "Fortitude": 163,
+    "Might": 162,
+    "Retribution": 350,
+    "Vigor": 162
+  },
+  "cherryjalapeno": {
+    "Agility": 117,
+    "Composure": 118,
+    "Ferocity": 118,
+    "Focus": 118,
+    "Retribution": 529
+  },
+  "cherrymagnet": {
+    "Focus": 115,
+    "Fortitude": 116,
+    "Might": 116,
+    "Precision": 537,
+    "Vigor": 116
+  },
+  "cherrymine": {
+    "Agility": 162,
+    "Composure": 163,
+    "Ferocity": 163,
+    "Retribution": 350,
+    "Vigor": 162
+  },
+  "cherrynut": {
+    "Composure": 116,
+    "Focus": 116,
+    "Fortitude": 117,
+    "Might": 116,
+    "Retribution": 535
+  },
+  "cherrynutzombie": {
+    "Ferocity": 163,
+    "Focus": 162,
+    "Fortitude": 350,
+    "Might": 162,
+    "Onslaught": 163
+  },
+  "cherrypaperz95": {
+    "Agility": 152,
+    "Composure": 151,
+    "Focus": 350,
+    "Fortitude": 195,
+    "Vigor": 152
+  },
+  "cherrypaperzombie": {
+    "Ferocity": 140,
+    "Focus": 440,
+    "Might": 140,
+    "Onslaught": 140,
+    "Vigor": 140
+  },
+  "cherrypot": {
+    "Agility": 115,
+    "Composure": 115,
+    "Ferocity": 114,
+    "Fortitude": 542,
+    "Onslaught": 114
+  },
+  "cherrypuff": {
+    "Agility": 113,
+    "Composure": 113,
+    "Might": 113,
+    "Retribution": 548,
+    "Vigor": 113
+  },
+  "cherrypumpkin": {
+    "Agility": 116,
+    "Bulwark": 533,
+    "Ferocity": 117,
+    "Might": 117,
+    "Onslaught": 117
+  },
+  "cherryscaredy": {
+    "Composure": 132,
+    "Onslaught": 131,
+    "Pierce": 131,
+    "Retribution": 474,
+    "Vigor": 132
+  },
+  "cherryshooter": {
+    "Agility": 129,
+    "Composure": 129,
+    "Ferocity": 130,
+    "Might": 130,
+    "Precision": 482
+  },
+  "cherryshooterzombie": {
+    "Ferocity": 156,
+    "Onslaught": 156,
+    "Pierce": 157,
+    "Precision": 374,
+    "Vigor": 157
+  },
+  "cherrysplit": {
+    "Agility": 130,
+    "Composure": 129,
+    "Might": 130,
+    "Precision": 482,
+    "Vigor": 129
+  },
+  "cherrysquash": {
+    "Agility": 106,
+    "Ferocity": 574,
+    "Might": 106,
+    "Onslaught": 107,
+    "Pierce": 107
+  },
+  "cherrysubmarine": {
+    "Composure": 159,
+    "Fortitude": 366,
+    "Onslaught": 158,
+    "Pierce": 158,
+    "Vigor": 159
+  },
+  "cherrythreepeater": {
+    "Agility": 141,
+    "Composure": 140,
+    "Focus": 140,
+    "Might": 141,
+    "Precision": 438
+  },
+  "cherrytorch": {
+    "Agility": 162,
+    "Might": 163,
+    "Pierce": 162,
+    "Retribution": 350,
+    "Vigor": 163
+  },
+  "cherryultimatepumpkin": {
+    "Bulwark": 571,
+    "Composure": 107,
+    "Focus": 107,
+    "Onslaught": 108,
+    "Vigor": 107
+  },
+  "cherryumbrella": {
+    "Agility": 162,
+    "Bulwark": 350,
+    "Might": 163,
+    "Onslaught": 163,
+    "Pierce": 162
+  },
+  "chickenimp": {
+    "Agility": 384,
+    "Composure": 154,
+    "Focus": 154,
+    "Onslaught": 154,
+    "Vigor": 154
+  },
+  "chomper": {
+    "Ferocity": 162,
+    "Focus": 163,
+    "Might": 163,
+    "Onslaught": 350,
+    "Pierce": 162
+  },
+  "chomperpumpkin": {
+    "Composure": 113,
+    "Focus": 113,
+    "Fortitude": 548,
+    "Might": 113,
+    "Vigor": 113
+  },
+  "chompersquash": {
+    "Composure": 112,
+    "Ferocity": 112,
+    "Pierce": 112,
+    "Retribution": 552,
+    "Vigor": 112
+  },
+  "chrysantheautumn": {
+    "Bulwark": 350,
+    "Composure": 163,
+    "Focus": 163,
+    "Might": 162,
+    "Pierce": 162
+  },
+  "coachpaper": {
+    "Agility": 155,
+    "Composure": 155,
+    "Ferocity": 156,
+    "Focus": 379,
+    "Vigor": 155
+  },
+  "cobcannon": {
+    "Ferocity": 110,
+    "Might": 110,
+    "Onslaught": 110,
+    "Pierce": 110,
+    "Precision": 560
+  },
+  "conezombie": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Might": 162,
+    "Pierce": 162,
+    "Vigor": 163
+  },
+  "conezombieduck": {
+    "Bulwark": 350,
+    "Composure": 162,
+    "Ferocity": 163,
+    "Onslaught": 163,
+    "Vigor": 162
+  },
+  "cornblover": {
+    "Agility": 141,
+    "Fortitude": 141,
+    "Might": 140,
+    "Pierce": 140,
+    "Precision": 438
+  },
+  "corncabbage": {
+    "Composure": 129,
+    "Ferocity": 130,
+    "Fortitude": 129,
+    "Onslaught": 130,
+    "Precision": 482
+  },
+  "corncaltrop": {
+    "Agility": 162,
+    "Bulwark": 350,
+    "Focus": 163,
+    "Might": 162,
+    "Vigor": 163
+  },
+  "cornfume": {
+    "Composure": 131,
+    "Ferocity": 132,
+    "Onslaught": 131,
+    "Pierce": 132,
+    "Retribution": 474
+  },
+  "cornmelon": {
+    "Ferocity": 118,
+    "Focus": 525,
+    "Fortitude": 119,
+    "Pierce": 119,
+    "Vigor": 119
+  },
+  "cornnut": {
+    "Agility": 116,
+    "Composure": 116,
+    "Might": 116,
+    "Onslaught": 117,
+    "Retribution": 535
+  },
+  "cornpot": {
+    "Ferocity": 162,
+    "Focus": 350,
+    "Fortitude": 163,
+    "Pierce": 162,
+    "Vigor": 163
+  },
+  "cornpuff": {
+    "Agility": 140,
+    "Composure": 141,
+    "Might": 140,
+    "Onslaught": 141,
+    "Precision": 438
+  },
+  "cornpult": {
+    "Composure": 141,
+    "Focus": 434,
+    "Fortitude": 142,
+    "Onslaught": 141,
+    "Vigor": 142
+  },
+  "cornumbrella": {
+    "Agility": 121,
+    "Bulwark": 516,
+    "Ferocity": 121,
+    "Might": 121,
+    "Pierce": 121
+  },
+  "dancepolzombie": {
+    "Agility": 350,
+    "Fortitude": 152,
+    "Onslaught": 195,
+    "Pierce": 151,
+    "Vigor": 152
+  },
+  "dancepolzombie2": {
+    "Agility": 352,
+    "Composure": 162,
+    "Ferocity": 162,
+    "Fortitude": 162,
+    "Might": 162
+  },
+  "darkthreepeater": {
+    "Composure": 129,
+    "Might": 129,
+    "Pierce": 130,
+    "Precision": 482,
+    "Vigor": 130
+  },
+  "deathchomper": {
+    "Ferocity": 112,
+    "Fortitude": 112,
+    "Onslaught": 112,
+    "Retribution": 552,
+    "Vigor": 112
+  },
+  "deathmine": {
+    "Composure": 112,
+    "Ferocity": 112,
+    "Might": 112,
+    "Pierce": 112,
+    "Retribution": 552
+  },
+  "diamondimitater": {
+    "Ferocity": 162,
+    "Focus": 350,
+    "Fortitude": 163,
+    "Onslaught": 163,
+    "Vigor": 162
+  },
+  "diamondpotatonut": {
+    "Composure": 103,
+    "Fortitude": 588,
+    "Might": 103,
+    "Onslaught": 103,
+    "Pierce": 103
+  },
+  "diamondrandomzombie": {
+    "Composure": 110,
+    "Fortitude": 558,
+    "Might": 111,
+    "Pierce": 111,
+    "Vigor": 110
+  },
+  "dolldiamond": {
+    "Ferocity": 135,
+    "Fortitude": 463,
+    "Might": 134,
+    "Onslaught": 134,
+    "Pierce": 134
+  },
+  "dollgold": {
+    "Agility": 134,
+    "Composure": 135,
+    "Ferocity": 134,
+    "Fortitude": 463,
+    "Vigor": 134
+  },
+  "dollsilver": {
+    "Bulwark": 448,
+    "Composure": 138,
+    "Might": 138,
+    "Onslaught": 138,
+    "Pierce": 138
+  },
+  "dolphingatlingzombie": {
+    "Agility": 192,
+    "Ferocity": 358,
+    "Onslaught": 150,
+    "Pierce": 150,
+    "Vigor": 150
+  },
+  "dolphinpaper": {
+    "Agility": 195,
+    "Composure": 152,
+    "Might": 152,
+    "Retribution": 350,
+    "Vigor": 151
+  },
+  "dolphinpeazombie": {
+    "Agility": 195,
+    "Might": 151,
+    "Onslaught": 152,
+    "Pierce": 152,
+    "Precision": 350
+  },
+  "dolphinrider": {
+    "Agility": 393,
+    "Composure": 152,
+    "Ferocity": 151,
+    "Onslaught": 152,
+    "Vigor": 152
+  },
+  "doomblover": {
+    "Composure": 134,
+    "Might": 135,
+    "Onslaught": 173,
+    "Pierce": 135,
+    "Retribution": 423
+  },
+  "doomcabbage": {
+    "Focus": 110,
+    "Might": 110,
+    "Pierce": 110,
+    "Precision": 560,
+    "Vigor": 110
+  },
+  "doomcactus": {
+    "Composure": 144,
+    "Ferocity": 145,
+    "Pierce": 185,
+    "Precision": 382,
+    "Vigor": 144
+  },
+  "doomcherry": {
+    "Composure": 111,
+    "Ferocity": 111,
+    "Focus": 556,
+    "Might": 111,
+    "Onslaught": 111
+  },
+  "doomchomper": {
+    "Composure": 112,
+    "Ferocity": 112,
+    "Might": 112,
+    "Retribution": 552,
+    "Vigor": 112
+  },
+  "doomcorn": {
+    "Focus": 478,
+    "Might": 130,
+    "Onslaught": 131,
+    "Pierce": 130,
+    "Vigor": 131
+  },
+  "doomfume": {
+    "Composure": 111,
+    "Ferocity": 111,
+    "Focus": 556,
+    "Onslaught": 111,
+    "Vigor": 111
+  },
+  "doomgarlic": {
+    "Composure": 162,
+    "Ferocity": 162,
+    "Might": 163,
+    "Pierce": 163,
+    "Retribution": 350
+  },
+  "doomgatling": {
+    "Agility": 132,
+    "Onslaught": 132,
+    "Pierce": 168,
+    "Precision": 437,
+    "Vigor": 131
+  },
+  "doomjalapeno": {
+    "Agility": 112,
+    "Composure": 112,
+    "Might": 112,
+    "Onslaught": 112,
+    "Retribution": 552
+  },
+  "doomkelp": {
+    "Agility": 112,
+    "Ferocity": 112,
+    "Might": 112,
+    "Retribution": 552,
+    "Vigor": 112
+  },
+  "doommelon": {
+    "Composure": 111,
+    "Ferocity": 111,
+    "Focus": 556,
+    "Onslaught": 111,
+    "Pierce": 111
+  },
+  "doomnut": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Might": 162,
+    "Pierce": 162,
+    "Vigor": 163
+  },
+  "doompaper": {
+    "Composure": 152,
+    "Ferocity": 151,
+    "Onslaught": 152,
+    "Retribution": 350,
+    "Vigor": 195
+  },
+  "doompeashooter": {
+    "Agility": 131,
+    "Focus": 478,
+    "Might": 130,
+    "Onslaught": 131,
+    "Pierce": 130
+  },
+  "doomplantern": {
+    "Agility": 162,
+    "Composure": 163,
+    "Ferocity": 163,
+    "Focus": 350,
+    "Vigor": 162
+  },
+  "doompumpkin": {
+    "Ferocity": 115,
+    "Focus": 539,
+    "Might": 115,
+    "Onslaught": 116,
+    "Pierce": 115
+  },
+  "doomseashroom": {
+    "Composure": 113,
+    "Focus": 548,
+    "Might": 113,
+    "Onslaught": 113,
+    "Pierce": 113
+  },
+  "doomseed": {
+    "Agility": 162,
+    "Composure": 162,
+    "Fortitude": 163,
+    "Retribution": 350,
+    "Vigor": 163
+  },
+  "doomshroom": {
+    "Ferocity": 574,
+    "Fortitude": 106,
+    "Might": 107,
+    "Onslaught": 107,
+    "Pierce": 106
+  },
+  "doomsniper": {
+    "Agility": 135,
+    "Composure": 135,
+    "Pierce": 174,
+    "Precision": 420,
+    "Vigor": 136
+  },
+  "doomsquash": {
+    "Fortitude": 112,
+    "Might": 112,
+    "Onslaught": 112,
+    "Retribution": 552,
+    "Vigor": 112
+  },
+  "doomstar": {
+    "Agility": 118,
+    "Composure": 118,
+    "Might": 118,
+    "Onslaught": 529,
+    "Pierce": 117
+  },
+  "doomsunflower": {
+    "Agility": 162,
+    "Fortitude": 163,
+    "Might": 162,
+    "Retribution": 350,
+    "Vigor": 163
+  },
+  "doomthreepeater": {
+    "Composure": 143,
+    "Fortitude": 142,
+    "Onslaught": 183,
+    "Pierce": 390,
+    "Vigor": 142
+  },
+  "doomtorch": {
+    "Agility": 162,
+    "Composure": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Might": 163
+  },
+  "doomzombie": {
+    "Bulwark": 141,
+    "Composure": 141,
+    "Fortitude": 141,
+    "Retribution": 436,
+    "Vigor": 141
+  },
+  "doorzombie": {
+    "Agility": 162,
+    "Bulwark": 350,
+    "Ferocity": 163,
+    "Fortitude": 162,
+    "Might": 163
+  },
+  "doublecherry": {
+    "Composure": 130,
+    "Ferocity": 129,
+    "Pierce": 129,
+    "Precision": 482,
+    "Vigor": 130
+  },
+  "doublepuff": {
+    "Agility": 141,
+    "Fortitude": 140,
+    "Might": 141,
+    "Precision": 438,
+    "Vigor": 140
+  },
+  "doubleshooter": {
+    "Composure": 141,
+    "Ferocity": 140,
+    "Onslaught": 140,
+    "Pierce": 141,
+    "Precision": 438
+  },
+  "doublesnow": {
+    "Agility": 141,
+    "Bulwark": 140,
+    "Fortitude": 140,
+    "Might": 141,
+    "Precision": 438
+  },
+  "driver_a": {
+    "Bulwark": 350,
+    "Composure": 163,
+    "Onslaught": 162,
+    "Pierce": 162,
+    "Vigor": 163
+  },
+  "driver_b": {
+    "Agility": 161,
+    "Bulwark": 356,
+    "Ferocity": 161,
+    "Fortitude": 161,
+    "Might": 161
+  },
+  "driver_c": {
+    "Bulwark": 381,
+    "Composure": 155,
+    "Onslaught": 154,
+    "Pierce": 155,
+    "Vigor": 155
+  },
+  "driverzombie": {
+    "Agility": 149,
+    "Bulwark": 403,
+    "Ferocity": 150,
+    "Fortitude": 149,
+    "Might": 149
+  },
+  "drown_a": {
+    "Composure": 132,
+    "Ferocity": 132,
+    "Onslaught": 132,
+    "Pierce": 472,
+    "Vigor": 132
+  },
+  "drown_b": {
+    "Agility": 125,
+    "Fortitude": 124,
+    "Might": 125,
+    "Precision": 502,
+    "Vigor": 124
+  },
+  "drown_c": {
+    "Composure": 132,
+    "Ferocity": 131,
+    "Might": 131,
+    "Onslaught": 168,
+    "Pierce": 438
+  },
+  "drowngargantuar": {
+    "Agility": 140,
+    "Composure": 139,
+    "Fortitude": 140,
+    "Pierce": 441,
+    "Vigor": 140
+  },
+  "drownpult_a": {
+    "Agility": 155,
+    "Ferocity": 155,
+    "Might": 155,
+    "Onslaught": 154,
+    "Pierce": 381
+  },
+  "drownpult_b": {
+    "Composure": 157,
+    "Ferocity": 156,
+    "Fortitude": 157,
+    "Precision": 373,
+    "Vigor": 157
+  },
+  "drownpult_c": {
+    "Agility": 152,
+    "Fortitude": 151,
+    "Might": 152,
+    "Onslaught": 350,
+    "Retribution": 195
+  },
+  "drownpultzombie": {
+    "Composure": 142,
+    "Ferocity": 142,
+    "Might": 142,
+    "Pierce": 432,
+    "Vigor": 142
+  },
+  "drownzombie": {
+    "Agility": 155,
+    "Composure": 154,
+    "Fortitude": 154,
+    "Precision": 383,
+    "Vigor": 154
+  },
+  "electriconion": {
+    "Agility": 122,
+    "Ferocity": 122,
+    "Might": 122,
+    "Onslaught": 122,
+    "Retribution": 512
+  },
+  "elephantzombie": {
+    "Bulwark": 384,
+    "Composure": 154,
+    "Ferocity": 154,
+    "Fortitude": 154,
+    "Vigor": 154
+  },
+  "elephantzombie_a": {
+    "Agility": 160,
+    "Fortitude": 159,
+    "Might": 361,
+    "Onslaught": 160,
+    "Vigor": 160
+  },
+  "elephantzombie_b": {
+    "Agility": 151,
+    "Bulwark": 350,
+    "Composure": 152,
+    "Ferocity": 152,
+    "Onslaught": 195
+  },
+  "elephantzombie_c": {
+    "Bulwark": 350,
+    "Composure": 151,
+    "Fortitude": 152,
+    "Onslaught": 195,
+    "Vigor": 152
+  },
+  "elitepaperzombie": {
+    "Agility": 135,
+    "Composure": 461,
+    "Ferocity": 135,
+    "Fortitude": 134,
+    "Might": 135
+  },
+  "emeraldumbrella": {
+    "Agility": 116,
+    "Ferocity": 116,
+    "Might": 116,
+    "Retribution": 535,
+    "Vigor": 117
+  },
+  "endoflame": {
+    "Agility": 162,
+    "Ferocity": 163,
+    "Fortitude": 162,
+    "Retribution": 350,
+    "Vigor": 163
+  },
+  "endoflamegirl": {
+    "Ferocity": 161,
+    "Focus": 355,
+    "Might": 162,
+    "Onslaught": 161,
+    "Vigor": 161
+  },
+  "endoflamezombie": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Fortitude": 163,
+    "Might": 162,
+    "Onslaught": 162
+  },
+  "endpumpiner": {
+    "Bulwark": 571,
+    "Composure": 107,
+    "Ferocity": 107,
+    "Fortitude": 107,
+    "Vigor": 108
+  },
+  "enumvalue261": {
+    "Agility": 143,
+    "Ferocity": 142,
+    "Might": 143,
+    "Onslaught": 430,
+    "Vigor": 142
+  },
+  "enumvalue262": {
+    "Agility": 471,
+    "Composure": 132,
+    "Fortitude": 133,
+    "Might": 132,
+    "Vigor": 132
+  },
+  "enumvalue263": {
+    "Composure": 142,
+    "Ferocity": 143,
+    "Focus": 142,
+    "Fortitude": 143,
+    "Onslaught": 430
+  },
+  "enumvalue264": {
+    "Ferocity": 142,
+    "Fortitude": 142,
+    "Might": 143,
+    "Onslaught": 430,
+    "Vigor": 143
+  },
+  "enumvalue265": {
+    "Composure": 143,
+    "Focus": 142,
+    "Might": 142,
+    "Onslaught": 430,
+    "Pierce": 143
+  },
+  "enumvalue266": {
+    "Composure": 133,
+    "Ferocity": 134,
+    "Fortitude": 466,
+    "Pierce": 133,
+    "Vigor": 134
+  },
+  "enumvalue267": {
+    "Agility": 142,
+    "Focus": 143,
+    "Might": 143,
+    "Onslaught": 430,
+    "Vigor": 142
+  },
+  "enumvalue268": {
+    "Composure": 143,
+    "Ferocity": 143,
+    "Focus": 142,
+    "Onslaught": 430,
+    "Pierce": 142
+  },
+  "eternalzombie_a": {
+    "Agility": 152,
+    "Fortitude": 350,
+    "Might": 152,
+    "Retribution": 195,
+    "Vigor": 151
+  },
+  "eternalzombie_b": {
+    "Composure": 152,
+    "Ferocity": 152,
+    "Focus": 151,
+    "Onslaught": 195,
+    "Pierce": 350
+  },
+  "eternalzombie_c": {
+    "Agility": 350,
+    "Ferocity": 151,
+    "Might": 152,
+    "Onslaught": 195,
+    "Vigor": 152
+  },
+  "extract_single": {
+    "Composure": 143,
+    "Focus": 143,
+    "Might": 142,
+    "Onslaught": 430,
+    "Vigor": 142
+  },
+  "extract_ten": {
+    "Agility": 471,
+    "Composure": 132,
+    "Ferocity": 133,
+    "Focus": 132,
+    "Pierce": 132
+  },
+  "firecabbage": {
+    "Composure": 123,
+    "Ferocity": 124,
+    "Might": 124,
+    "Precision": 505,
+    "Vigor": 124
+  },
+  "firecaltrop": {
+    "Focus": 139,
+    "Fortitude": 138,
+    "Might": 139,
+    "Pierce": 446,
+    "Vigor": 138
+  },
+  "firecannon": {
+    "Composure": 106,
+    "Ferocity": 106,
+    "Focus": 578,
+    "Fortitude": 105,
+    "Might": 105
+  },
+  "firecattail": {
+    "Bulwark": 129,
+    "Composure": 130,
+    "Ferocity": 130,
+    "Precision": 482,
+    "Vigor": 129
+  },
+  "firecracker": {
+    "Composure": 115,
+    "Ferocity": 116,
+    "Fortitude": 116,
+    "Might": 116,
+    "Precision": 537
+  },
+  "firefume": {
+    "Bulwark": 143,
+    "Focus": 427,
+    "Fortitude": 143,
+    "Might": 143,
+    "Vigor": 144
+  },
+  "firegloom": {
+    "Agility": 131,
+    "Composure": 132,
+    "Ferocity": 132,
+    "Pierce": 131,
+    "Retribution": 474
+  },
+  "firekelp": {
+    "Bulwark": 163,
+    "Fortitude": 162,
+    "Might": 162,
+    "Precision": 350,
+    "Vigor": 163
+  },
+  "firemelon": {
+    "Agility": 126,
+    "Composure": 127,
+    "Ferocity": 127,
+    "Onslaught": 494,
+    "Pierce": 126
+  },
+  "firemine": {
+    "Bulwark": 118,
+    "Composure": 117,
+    "Ferocity": 118,
+    "Onslaught": 529,
+    "Vigor": 118
+  },
+  "firenut": {
+    "Agility": 116,
+    "Fortitude": 116,
+    "Might": 117,
+    "Pierce": 116,
+    "Retribution": 535
+  },
+  "fireseashroom": {
+    "Bulwark": 142,
+    "Composure": 141,
+    "Ferocity": 141,
+    "Focus": 434,
+    "Vigor": 142
+  },
+  "firesniper": {
+    "Agility": 131,
+    "Fortitude": 132,
+    "Might": 132,
+    "Onslaught": 168,
+    "Precision": 437
+  },
+  "firespikerock": {
+    "Bulwark": 157,
+    "Ferocity": 157,
+    "Pierce": 158,
+    "Retribution": 371,
+    "Vigor": 157
+  },
+  "firesquash": {
+    "Agility": 107,
+    "Composure": 107,
+    "Fortitude": 107,
+    "Might": 573,
+    "Pierce": 106
+  },
+  "firesunshroom_a": {
+    "Agility": 162,
+    "Bulwark": 162,
+    "Composure": 163,
+    "Focus": 350,
+    "Vigor": 163
+  },
+  "firesunshroom_b": {
+    "Composure": 162,
+    "Ferocity": 163,
+    "Fortitude": 163,
+    "Pierce": 162,
+    "Retribution": 350
+  },
+  "firesunshroom_c": {
+    "Agility": 163,
+    "Bulwark": 162,
+    "Fortitude": 162,
+    "Retribution": 350,
+    "Vigor": 163
+  },
+  "flagfootball": {
+    "Agility": 393,
+    "Composure": 152,
+    "Ferocity": 152,
+    "Pierce": 152,
+    "Vigor": 151
+  },
+  "flagzombie": {
+    "Bulwark": 163,
+    "Ferocity": 162,
+    "Fortitude": 163,
+    "Onslaught": 350,
+    "Pierce": 162
+  },
+  "flyingthreepeater": {
+    "Composure": 132,
+    "Might": 132,
+    "Onslaught": 168,
+    "Pierce": 437,
+    "Vigor": 131
+  },
+  "flyingthreepeater_sp": {
+    "Bulwark": 131,
+    "Ferocity": 131,
+    "Fortitude": 131,
+    "Onslaught": 168,
+    "Pierce": 439
+  },
+  "footballboss": {
+    "Bulwark": 149,
+    "Composure": 149,
+    "Might": 150,
+    "Retribution": 403,
+    "Vigor": 149
+  },
+  "footballdolphin": {
+    "Agility": 350,
+    "Composure": 151,
+    "Ferocity": 152,
+    "Fortitude": 195,
+    "Might": 152
+  },
+  "footballdrown": {
+    "Bulwark": 152,
+    "Ferocity": 151,
+    "Onslaught": 195,
+    "Precision": 350,
+    "Vigor": 152
+  },
+  "footballzombie": {
+    "Agility": 195,
+    "Composure": 151,
+    "Focus": 152,
+    "Fortitude": 350,
+    "Might": 152
+  },
+  "frozenpear": {
+    "Bulwark": 142,
+    "Ferocity": 141,
+    "Focus": 141,
+    "Retribution": 434,
+    "Vigor": 142
+  },
+  "fumepumpkin": {
+    "Composure": 151,
+    "Might": 152,
+    "Onslaught": 195,
+    "Pierce": 350,
+    "Vigor": 152
+  },
+  "fumeshroom": {
+    "Bulwark": 139,
+    "Ferocity": 139,
+    "Focus": 138,
+    "Fortitude": 138,
+    "Pierce": 446
+  },
+  "gargantuar": {
+    "Bulwark": 138,
+    "Composure": 139,
+    "Ferocity": 138,
+    "Might": 446,
+    "Vigor": 139
+  },
+  "garlic": {
+    "Agility": 163,
+    "Focus": 163,
+    "Fortitude": 162,
+    "Retribution": 350,
+    "Vigor": 162
+  },
+  "garlicblover": {
+    "Agility": 162,
+    "Bulwark": 163,
+    "Composure": 163,
+    "Ferocity": 162,
+    "Focus": 350
+  },
+  "garliccabbage": {
+    "Bulwark": 129,
+    "Composure": 129,
+    "Fortitude": 130,
+    "Precision": 482,
+    "Vigor": 130
+  },
+  "garliccorn": {
+    "Agility": 131,
+    "Ferocity": 131,
+    "Focus": 478,
+    "Fortitude": 130,
+    "Vigor": 130
+  },
+  "garlicfume": {
+    "Bulwark": 133,
+    "Composure": 134,
+    "Ferocity": 133,
+    "Focus": 467,
+    "Might": 133
+  },
+  "garlicgatling": {
+    "Agility": 133,
+    "Composure": 132,
+    "Fortitude": 132,
+    "Precision": 471,
+    "Vigor": 132
+  },
+  "garlicmelon": {
+    "Agility": 121,
+    "Bulwark": 121,
+    "Ferocity": 121,
+    "Focus": 516,
+    "Might": 121
+  },
+  "garlicnut": {
+    "Bulwark": 116,
+    "Fortitude": 117,
+    "Might": 116,
+    "Retribution": 535,
+    "Vigor": 116
+  },
+  "garlicpea": {
+    "Agility": 134,
+    "Composure": 135,
+    "Ferocity": 134,
+    "Fortitude": 134,
+    "Retribution": 463
+  },
+  "garlicpot": {
+    "Bulwark": 350,
+    "Composure": 162,
+    "Ferocity": 162,
+    "Might": 163,
+    "Vigor": 163
+  },
+  "garlicpumpkin": {
+    "Agility": 117,
+    "Fortitude": 116,
+    "Might": 116,
+    "Retribution": 535,
+    "Vigor": 116
+  },
+  "garlicrepeater": {
+    "Composure": 132,
+    "Ferocity": 132,
+    "Fortitude": 132,
+    "Pierce": 133,
+    "Precision": 471
+  },
+  "garlicsniper": {
+    "Agility": 113,
+    "Might": 112,
+    "Pierce": 112,
+    "Precision": 550,
+    "Vigor": 113
+  },
+  "garlicsplit": {
+    "Agility": 132,
+    "Bulwark": 132,
+    "Composure": 133,
+    "Ferocity": 132,
+    "Precision": 471
+  },
+  "garlicthreepeater": {
+    "Fortitude": 149,
+    "Might": 148,
+    "Onslaught": 191,
+    "Retribution": 363,
+    "Vigor": 149
+  },
+  "garlictorch": {
+    "Agility": 162,
+    "Composure": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Pierce": 163
+  },
+  "garlicultimatechomper": {
+    "Bulwark": 350,
+    "Fortitude": 152,
+    "Might": 151,
+    "Onslaught": 195,
+    "Vigor": 152
+  },
+  "garlicumbrella": {
+    "Agility": 121,
+    "Bulwark": 516,
+    "Composure": 121,
+    "Ferocity": 121,
+    "Pierce": 121
+  },
+  "gatlingblackfootball": {
+    "Bulwark": 350,
+    "Fortitude": 163,
+    "Might": 162,
+    "Pierce": 162,
+    "Vigor": 163
+  },
+  "gatlingdoomscaredy": {
+    "Agility": 116,
+    "Composure": 116,
+    "Ferocity": 116,
+    "Fortitude": 115,
+    "Precision": 537
+  },
+  "gatlingfootballzombie": {
+    "Composure": 163,
+    "Ferocity": 162,
+    "Might": 162,
+    "Precision": 350,
+    "Vigor": 163
+  },
+  "gatlingpaper_a": {
+    "Agility": 162,
+    "Composure": 161,
+    "Fortitude": 161,
+    "Onslaught": 355,
+    "Pierce": 161
+  },
+  "gatlingpaper_b": {
+    "Agility": 162,
+    "Ferocity": 162,
+    "Might": 163,
+    "Onslaught": 350,
+    "Vigor": 163
+  },
+  "gatlingpaper_c": {
+    "Composure": 162,
+    "Fortitude": 163,
+    "Might": 162,
+    "Onslaught": 350,
+    "Pierce": 163
+  },
+  "gatlingpea": {
+    "Agility": 148,
+    "Ferocity": 148,
+    "Onslaught": 407,
+    "Pierce": 148,
+    "Vigor": 149
+  },
+  "gatlingpeazombie": {
+    "Composure": 162,
+    "Ferocity": 162,
+    "Fortitude": 163,
+    "Onslaught": 350,
+    "Vigor": 163
+  },
+  "gatlingpuff": {
+    "Agility": 148,
+    "Fortitude": 148,
+    "Might": 149,
+    "Onslaught": 407,
+    "Pierce": 148
+  },
+  "gloomshroom": {
+    "Agility": 152,
+    "Might": 152,
+    "Onslaught": 350,
+    "Pierce": 195,
+    "Vigor": 151
+  },
+  "goldbungizombie": {
+    "Composure": 146,
+    "Ferocity": 146,
+    "Focus": 146,
+    "Fortitude": 146,
+    "Retribution": 416
+  },
+  "goldcabbage": {
+    "Agility": 146,
+    "Might": 145,
+    "Onslaught": 378,
+    "Precision": 186,
+    "Vigor": 145
+  },
+  "goldcorn": {
+    "Bulwark": 131,
+    "Composure": 132,
+    "Ferocity": 132,
+    "Onslaught": 474,
+    "Pierce": 131
+  },
+  "golddoom": {
+    "Composure": 117,
+    "Ferocity": 118,
+    "Focus": 118,
+    "Fortitude": 118,
+    "Onslaught": 529
+  },
+  "goldgarlic": {
+    "Agility": 117,
+    "Fortitude": 531,
+    "Might": 118,
+    "Pierce": 117,
+    "Vigor": 117
+  },
+  "goldhypnodoom": {
+    "Bulwark": 163,
+    "Composure": 162,
+    "Ferocity": 162,
+    "Focus": 163,
+    "Onslaught": 350
+  },
+  "goldiceshroom": {
+    "Agility": 140,
+    "Might": 140,
+    "Onslaught": 401,
+    "Precision": 179,
+    "Vigor": 140
+  },
+  "goldmagnet": {
+    "Bulwark": 163,
+    "Focus": 162,
+    "Pierce": 163,
+    "Retribution": 350,
+    "Vigor": 162
+  },
+  "goldmelon": {
+    "Agility": 127,
+    "Composure": 126,
+    "Ferocity": 126,
+    "Might": 127,
+    "Onslaught": 494
+  },
+  "goldnut": {
+    "Agility": 106,
+    "Bulwark": 106,
+    "Fortitude": 577,
+    "Might": 105,
+    "Pierce": 106
+  },
+  "goldpot": {
+    "Composure": 163,
+    "Ferocity": 163,
+    "Focus": 350,
+    "Pierce": 162,
+    "Vigor": 162
+  },
+  "goldscarypot": {
+    "Agility": 162,
+    "Bulwark": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Might": 163
+  },
+  "goldsunflower": {
+    "Bulwark": 162,
+    "Composure": 163,
+    "Onslaught": 350,
+    "Pierce": 163,
+    "Vigor": 162
+  },
+  "goldthreeplantern": {
+    "Agility": 163,
+    "Composure": 162,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Might": 163
+  },
+  "goldthreetorch": {
+    "Agility": 151,
+    "Bulwark": 152,
+    "Onslaught": 350,
+    "Pierce": 195,
+    "Vigor": 152
+  },
+  "goldumbrella": {
+    "Bulwark": 516,
+    "Composure": 121,
+    "Ferocity": 121,
+    "Might": 121,
+    "Vigor": 121
+  },
+  "goldzombie": {
+    "Agility": 158,
+    "Bulwark": 368,
+    "Ferocity": 158,
+    "Might": 158,
+    "Pierce": 158
+  },
+  "gravebuster": {
+    "Composure": 163,
+    "Fortitude": 350,
+    "Might": 162,
+    "Pierce": 162,
+    "Vigor": 163
+  },
+  "greengargantuar": {
+    "Agility": 150,
+    "Composure": 149,
+    "Ferocity": 150,
+    "Onslaught": 402,
+    "Vigor": 149
+  },
+  "hamburger": {
+    "Agility": 151,
+    "Ferocity": 151,
+    "Might": 152,
+    "Onslaught": 394,
+    "Pierce": 152
+  },
+  "helmetfume": {
+    "Composure": 152,
+    "Fortitude": 195,
+    "Might": 151,
+    "Pierce": 350,
+    "Vigor": 152
+  },
+  "helmetgatling": {
+    "Agility": 152,
+    "Bulwark": 195,
+    "Ferocity": 152,
+    "Focus": 151,
+    "Onslaught": 350
+  },
+  "helmetplant": {
+    "Bulwark": 433,
+    "Composure": 133,
+    "Fortitude": 170,
+    "Might": 132,
+    "Vigor": 132
+  },
+  "holographicplant": {
+    "Agility": 117,
+    "Bulwark": 533,
+    "Composure": 117,
+    "Ferocity": 116,
+    "Vigor": 117
+  },
+  "horseboss": {
+    "Agility": 155,
+    "Composure": 155,
+    "Focus": 155,
+    "Might": 155,
+    "Onslaught": 380
+  },
+  "horsezombie": {
+    "Ferocity": 162,
+    "Focus": 162,
+    "Onslaught": 352,
+    "Pierce": 162,
+    "Vigor": 162
+  },
+  "hugewallnut": {
+    "Agility": 107,
+    "Bulwark": 573,
+    "Composure": 106,
+    "Fortitude": 107,
+    "Might": 107
+  },
+  "hurricaneblover": {
+    "Ferocity": 163,
+    "Focus": 162,
+    "Pierce": 162,
+    "Retribution": 350,
+    "Vigor": 163
+  },
+  "hypnoblover": {
+    "Agility": 163,
+    "Composure": 162,
+    "Focus": 350,
+    "Fortitude": 162,
+    "Might": 163
+  },
+  "hypnocattailgirl": {
+    "Ferocity": 117,
+    "Focus": 533,
+    "Might": 116,
+    "Pierce": 117,
+    "Vigor": 117
+  },
+  "hypnocattailgirl_land": {
+    "Agility": 139,
+    "Composure": 138,
+    "Focus": 178,
+    "Fortitude": 139,
+    "Onslaught": 406
+  },
+  "hypnochomper": {
+    "Ferocity": 163,
+    "Might": 162,
+    "Pierce": 162,
+    "Retribution": 350,
+    "Vigor": 163
+  },
+  "hypnodoom": {
+    "Agility": 163,
+    "Composure": 162,
+    "Fortitude": 163,
+    "Retribution": 350,
+    "Vigor": 162
+  },
+  "hypnoemperor": {
+    "Ferocity": 152,
+    "Might": 151,
+    "Onslaught": 350,
+    "Pierce": 152,
+    "Retribution": 195
+  },
+  "hypnofume": {
+    "Agility": 131,
+    "Composure": 130,
+    "Ferocity": 130,
+    "Focus": 478,
+    "Fortitude": 131
+  },
+  "hypnogarlic": {
+    "Agility": 162,
+    "Might": 162,
+    "Pierce": 163,
+    "Retribution": 350,
+    "Vigor": 163
+  },
+  "hypnogatling": {
+    "Composure": 140,
+    "Ferocity": 140,
+    "Fortitude": 140,
+    "Onslaught": 440,
+    "Vigor": 140
+  },
+  "hypnojalapeno": {
+    "Composure": 118,
+    "Fortitude": 117,
+    "Might": 118,
+    "Onslaught": 529,
+    "Pierce": 118
+  },
+  "hypnojalapenopickaxezombie": {
+    "Agility": 139,
+    "Ferocity": 139,
+    "Pierce": 139,
+    "Precision": 444,
+    "Vigor": 139
+  },
+  "hypnojalapenozombie": {
+    "Agility": 156,
+    "Composure": 156,
+    "Fortitude": 156,
+    "Might": 157,
+    "Retribution": 375
+  },
+  "hypnomagnet": {
+    "Ferocity": 163,
+    "Might": 162,
+    "Pierce": 163,
+    "Retribution": 350,
+    "Vigor": 162
+  },
+  "hypnomelon": {
+    "Agility": 121,
+    "Composure": 121,
+    "Ferocity": 120,
+    "Fortitude": 121,
+    "Retribution": 517
+  },
+  "hypnomine": {
+    "Composure": 117,
+    "Fortitude": 118,
+    "Onslaught": 529,
+    "Pierce": 118,
+    "Vigor": 118
+  },
+  "hypnonut": {
+    "Agility": 117,
+    "Bulwark": 533,
+    "Ferocity": 117,
+    "Might": 117,
+    "Pierce": 116
+  },
+  "hypnopeashooter": {
+    "Agility": 140,
+    "Composure": 140,
+    "Fortitude": 140,
+    "Onslaught": 440,
+    "Vigor": 140
+  },
+  "hypnopot": {
+    "Bulwark": 350,
+    "Ferocity": 163,
+    "Might": 163,
+    "Pierce": 162,
+    "Vigor": 162
+  },
+  "hypnopuff": {
+    "Agility": 162,
+    "Composure": 163,
+    "Fortitude": 163,
+    "Might": 162,
+    "Retribution": 350
+  },
+  "hypnopumpkin": {
+    "Bulwark": 533,
+    "Composure": 116,
+    "Ferocity": 117,
+    "Pierce": 117,
+    "Vigor": 117
+  },
+  "hypnoqueen": {
+    "Agility": 163,
+    "Ferocity": 162,
+    "Fortitude": 163,
+    "Might": 162,
+    "Retribution": 350
+  },
+  "hypnorepeater": {
+    "Composure": 132,
+    "Focus": 132,
+    "Pierce": 133,
+    "Precision": 471,
+    "Vigor": 132
+  },
+  "hypnoshroom": {
+    "Agility": 163,
+    "Ferocity": 162,
+    "Fortitude": 163,
+    "Pierce": 162,
+    "Retribution": 350
+  },
+  "hypnosplit": {
+    "Composure": 140,
+    "Focus": 140,
+    "Might": 140,
+    "Onslaught": 440,
+    "Vigor": 140
+  },
+  "hypnosquash": {
+    "Agility": 118,
+    "Ferocity": 117,
+    "Fortitude": 118,
+    "Might": 118,
+    "Onslaught": 529
+  },
+  "hypnotorch": {
+    "Composure": 162,
+    "Focus": 163,
+    "Pierce": 163,
+    "Retribution": 350,
+    "Vigor": 162
+  },
+  "icebean": {
+    "Agility": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Fortitude": 163,
+    "Might": 162
+  },
+  "iceblover": {
+    "Composure": 143,
+    "Focus": 427,
+    "Fortitude": 143,
+    "Pierce": 144,
+    "Vigor": 143
+  },
+  "icecabbage": {
+    "Agility": 138,
+    "Ferocity": 137,
+    "Might": 137,
+    "Onslaught": 451,
+    "Pierce": 137
+  },
+  "icecactus": {
+    "Composure": 152,
+    "Fortitude": 151,
+    "Pierce": 195,
+    "Precision": 350,
+    "Vigor": 152
+  },
+  "icecaltrop": {
+    "Agility": 128,
+    "Ferocity": 127,
+    "Might": 128,
+    "Pierce": 490,
+    "Vigor": 127
+  },
+  "icecannon": {
+    "Agility": 112,
+    "Composure": 113,
+    "Fortitude": 112,
+    "Might": 112,
+    "Onslaught": 551
+  },
+  "icecattail": {
+    "Agility": 129,
+    "Composure": 130,
+    "Ferocity": 130,
+    "Precision": 482,
+    "Vigor": 129
+  },
+  "icecherry": {
+    "Composure": 112,
+    "Ferocity": 112,
+    "Fortitude": 112,
+    "Might": 112,
+    "Retribution": 552
+  },
+  "iceclawzombie": {
+    "Agility": 133,
+    "Fortitude": 134,
+    "Might": 134,
+    "Onslaught": 465,
+    "Vigor": 134
+  },
+  "icecorn": {
+    "Composure": 152,
+    "Ferocity": 152,
+    "Focus": 350,
+    "Precision": 195,
+    "Vigor": 151
+  },
+  "icedoom": {
+    "Agility": 118,
+    "Ferocity": 117,
+    "Fortitude": 118,
+    "Might": 118,
+    "Onslaught": 529
+  },
+  "icefumeshroom": {
+    "Composure": 131,
+    "Focus": 478,
+    "Fortitude": 131,
+    "Might": 130,
+    "Vigor": 130
+  },
+  "icefurnace": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Composure": 162,
+    "Ferocity": 163,
+    "Pierce": 162
+  },
+  "icegloom": {
+    "Agility": 137,
+    "Fortitude": 138,
+    "Might": 137,
+    "Onslaught": 451,
+    "Vigor": 137
+  },
+  "icehypno": {
+    "Composure": 163,
+    "Ferocity": 163,
+    "Fortitude": 162,
+    "Retribution": 350,
+    "Vigor": 162
+  },
+  "icelaserumbrella": {
+    "Agility": 151,
+    "Focus": 350,
+    "Might": 152,
+    "Pierce": 152,
+    "Precision": 195
+  },
+  "icelotus": {
+    "Composure": 162,
+    "Ferocity": 163,
+    "Fortitude": 162,
+    "Might": 163,
+    "Vigor": 350
+  },
+  "icemine": {
+    "Agility": 118,
+    "Bulwark": 118,
+    "Ferocity": 117,
+    "Onslaught": 529,
+    "Pierce": 118
+  },
+  "icenut": {
+    "Agility": 116,
+    "Bulwark": 117,
+    "Might": 116,
+    "Pierce": 116,
+    "Retribution": 535
+  },
+  "icepeach": {
+    "Composure": 152,
+    "Ferocity": 151,
+    "Fortitude": 152,
+    "Onslaught": 350,
+    "Pierce": 195
+  },
+  "iceplantern": {
+    "Agility": 163,
+    "Bulwark": 163,
+    "Composure": 162,
+    "Focus": 350,
+    "Might": 162
+  },
+  "icepot": {
+    "Bulwark": 162,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Fortitude": 163,
+    "Vigor": 163
+  },
+  "icepuff": {
+    "Agility": 139,
+    "Composure": 138,
+    "Fortitude": 138,
+    "Might": 139,
+    "Pierce": 446
+  },
+  "icepumpkin": {
+    "Agility": 115,
+    "Bulwark": 115,
+    "Ferocity": 115,
+    "Focus": 539,
+    "Vigor": 116
+  },
+  "icescaredyshroom": {
+    "Composure": 132,
+    "Fortitude": 131,
+    "Might": 132,
+    "Retribution": 474,
+    "Vigor": 131
+  },
+  "iceseashroom": {
+    "Agility": 162,
+    "Bulwark": 163,
+    "Ferocity": 163,
+    "Might": 162,
+    "Onslaught": 350
+  },
+  "iceshroom": {
+    "Composure": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Fortitude": 163,
+    "Vigor": 162
+  },
+  "icespikerock": {
+    "Agility": 153,
+    "Bulwark": 154,
+    "Composure": 153,
+    "Might": 153,
+    "Pierce": 387
+  },
+  "icesquash": {
+    "Bulwark": 117,
+    "Ferocity": 118,
+    "Fortitude": 118,
+    "Onslaught": 529,
+    "Vigor": 118
+  },
+  "icetorch": {
+    "Agility": 163,
+    "Focus": 350,
+    "Fortitude": 162,
+    "Might": 163,
+    "Vigor": 162
+  },
+  "ifvblover": {
+    "Agility": 195,
+    "Bulwark": 151,
+    "Composure": 152,
+    "Ferocity": 152,
+    "Onslaught": 350
+  },
+  "ifvironpuff": {
+    "Composure": 150,
+    "Fortitude": 151,
+    "Might": 151,
+    "Precision": 398,
+    "Vigor": 150
+  },
+  "ifvpumpkin": {
+    "Bulwark": 562,
+    "Ferocity": 110,
+    "Fortitude": 109,
+    "Might": 109,
+    "Pierce": 110
+  },
+  "ifvstar": {
+    "Agility": 126,
+    "Composure": 125,
+    "Ferocity": 125,
+    "Onslaught": 498,
+    "Vigor": 126
+  },
+  "imitater": {
+    "Focus": 350,
+    "Fortitude": 162,
+    "Might": 163,
+    "Pierce": 163,
+    "Vigor": 162
+  },
+  "imitatewheat": {
+    "Agility": 152,
+    "Composure": 151,
+    "Ferocity": 152,
+    "Focus": 350,
+    "Onslaught": 195
+  },
+  "impking": {
+    "Agility": 116,
+    "Ferocity": 116,
+    "Fortitude": 535,
+    "Might": 116,
+    "Pierce": 117
+  },
+  "impzombie": {
+    "Composure": 163,
+    "Might": 162,
+    "Onslaught": 350,
+    "Pierce": 162,
+    "Vigor": 163
+  },
+  "ironballoonzombie": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Composure": 162,
+    "Ferocity": 163,
+    "Vigor": 162
+  },
+  "ironballoonzombie2": {
+    "Agility": 146,
+    "Bulwark": 414,
+    "Ferocity": 146,
+    "Might": 147,
+    "Pierce": 147
+  },
+  "ironconezombie": {
+    "Bulwark": 350,
+    "Composure": 163,
+    "Might": 162,
+    "Pierce": 162,
+    "Vigor": 163
+  },
+  "ironcorn": {
+    "Agility": 152,
+    "Composure": 151,
+    "Ferocity": 152,
+    "Fortitude": 350,
+    "Pierce": 195
+  },
+  "ironfume": {
+    "Agility": 151,
+    "Bulwark": 350,
+    "Might": 152,
+    "Onslaught": 195,
+    "Vigor": 152
+  },
+  "irongargantuar": {
+    "Bulwark": 350,
+    "Composure": 152,
+    "Ferocity": 152,
+    "Fortitude": 195,
+    "Vigor": 151
+  },
+  "ironmelon": {
+    "Agility": 161,
+    "Composure": 161,
+    "Ferocity": 161,
+    "Might": 355,
+    "Pierce": 162
+  },
+  "ironnut": {
+    "Agility": 109,
+    "Bulwark": 562,
+    "Ferocity": 109,
+    "Pierce": 110,
+    "Vigor": 110
+  },
+  "ironpea": {
+    "Agility": 161,
+    "Bulwark": 355,
+    "Composure": 161,
+    "Pierce": 161,
+    "Vigor": 162
+  },
+  "ironpeadoorzombie": {
+    "Bulwark": 414,
+    "Ferocity": 147,
+    "Fortitude": 147,
+    "Might": 146,
+    "Vigor": 146
+  },
+  "ironpeazombie": {
+    "Agility": 146,
+    "Bulwark": 414,
+    "Composure": 147,
+    "Ferocity": 146,
+    "Pierce": 147
+  },
+  "ironpuff": {
+    "Fortitude": 152,
+    "Might": 152,
+    "Onslaught": 350,
+    "Pierce": 195,
+    "Vigor": 151
+  },
+  "ironpumpkin": {
+    "Agility": 109,
+    "Bulwark": 562,
+    "Composure": 110,
+    "Ferocity": 110,
+    "Precision": 109
+  },
+  "ironredgargantuar": {
+    "Composure": 162,
+    "Ferocity": 162,
+    "Fortitude": 350,
+    "Might": 163,
+    "Vigor": 163
+  },
+  "ironsquash": {
+    "Agility": 155,
+    "Bulwark": 383,
+    "Might": 154,
+    "Pierce": 154,
+    "Precision": 154
+  },
+  "ironstar": {
+    "Bulwark": 350,
+    "Composure": 152,
+    "Ferocity": 151,
+    "Onslaught": 195,
+    "Vigor": 152
+  },
+  "jackbox_a": {
+    "Agility": 136,
+    "Might": 136,
+    "Pierce": 136,
+    "Precision": 136,
+    "Retribution": 456
+  },
+  "jackbox_b": {
+    "Agility": 188,
+    "Composure": 147,
+    "Focus": 147,
+    "Onslaught": 371,
+    "Vigor": 147
+  },
+  "jackbox_c": {
+    "Ferocity": 119,
+    "Fortitude": 120,
+    "Pierce": 119,
+    "Precision": 120,
+    "Retribution": 522
+  },
+  "jackboxdoom": {
+    "Fortitude": 123,
+    "Might": 123,
+    "Onslaught": 157,
+    "Retribution": 474,
+    "Vigor": 123
+  },
+  "jackboxjumpzombie": {
+    "Composure": 156,
+    "Ferocity": 156,
+    "Focus": 156,
+    "Precision": 157,
+    "Retribution": 375
+  },
+  "jackboxplant": {
+    "Agility": 121,
+    "Bulwark": 516,
+    "Fortitude": 121,
+    "Might": 121,
+    "Pierce": 121
+  },
+  "jackboxpumpkin": {
+    "Bulwark": 533,
+    "Composure": 116,
+    "Ferocity": 117,
+    "Precision": 117,
+    "Vigor": 117
+  },
+  "jackboxstar": {
+    "Agility": 137,
+    "Focus": 138,
+    "Might": 137,
+    "Onslaught": 451,
+    "Pierce": 137
+  },
+  "jackboxzombie": {
+    "Ferocity": 162,
+    "Fortitude": 162,
+    "Onslaught": 352,
+    "Precision": 162,
+    "Vigor": 162
+  },
+  "jackson_a": {
+    "Agility": 474,
+    "Composure": 132,
+    "Focus": 132,
+    "Might": 131,
+    "Pierce": 131
+  },
+  "jackson_b": {
+    "Agility": 512,
+    "Composure": 122,
+    "Focus": 122,
+    "Fortitude": 122,
+    "Vigor": 122
+  },
+  "jackson_c": {
+    "Ferocity": 125,
+    "Might": 125,
+    "Onslaught": 499,
+    "Pierce": 126,
+    "Precision": 125
+  },
+  "jacksondriver": {
+    "Composure": 162,
+    "Focus": 162,
+    "Fortitude": 163,
+    "Onslaught": 350,
+    "Vigor": 163
+  },
+  "jacksondriverboss": {
+    "Ferocity": 146,
+    "Fortitude": 416,
+    "Might": 146,
+    "Pierce": 146,
+    "Precision": 146
+  },
+  "jacksonzombie": {
+    "Composure": 162,
+    "Ferocity": 162,
+    "Onslaught": 352,
+    "Precision": 162,
+    "Vigor": 162
+  },
+  "jalacaltrop": {
+    "Focus": 137,
+    "Might": 137,
+    "Onslaught": 451,
+    "Pierce": 138,
+    "Vigor": 137
+  },
+  "jalacorn": {
+    "Composure": 140,
+    "Focus": 140,
+    "Onslaught": 440,
+    "Pierce": 140,
+    "Precision": 140
+  },
+  "jaladoubleshooter": {
+    "Ferocity": 140,
+    "Might": 140,
+    "Onslaught": 440,
+    "Pierce": 140,
+    "Vigor": 140
+  },
+  "jalagatling": {
+    "Composure": 140,
+    "Ferocity": 140,
+    "Focus": 140,
+    "Onslaught": 440,
+    "Precision": 140
+  },
+  "jalakelp": {
+    "Fortitude": 112,
+    "Might": 112,
+    "Pierce": 112,
+    "Retribution": 552,
+    "Vigor": 112
+  },
+  "jalamine": {
+    "Composure": 163,
+    "Ferocity": 162,
+    "Focus": 163,
+    "Precision": 162,
+    "Retribution": 350
+  },
+  "jalapeashooter": {
+    "Fortitude": 140,
+    "Might": 140,
+    "Onslaught": 440,
+    "Pierce": 140,
+    "Vigor": 140
+  },
+  "jalapeno": {
+    "Agility": 117,
+    "Composure": 118,
+    "Focus": 118,
+    "Might": 118,
+    "Onslaught": 529
+  },
+  "jalapenozombie": {
+    "Ferocity": 163,
+    "Fortitude": 162,
+    "Onslaught": 350,
+    "Precision": 163,
+    "Vigor": 162
+  },
+  "jalapumpkin": {
+    "Composure": 151,
+    "Might": 152,
+    "Onslaught": 195,
+    "Pierce": 152,
+    "Retribution": 350
+  },
+  "jalasplit": {
+    "Agility": 140,
+    "Ferocity": 140,
+    "Focus": 140,
+    "Onslaught": 440,
+    "Precision": 140
+  },
+  "jalasquash": {
+    "Focus": 117,
+    "Fortitude": 118,
+    "Onslaught": 529,
+    "Pierce": 118,
+    "Vigor": 118
+  },
+  "jalasquashzombie": {
+    "Agility": 147,
+    "Composure": 147,
+    "Might": 147,
+    "Onslaught": 413,
+    "Precision": 146
+  },
+  "jalastar": {
+    "Ferocity": 118,
+    "Fortitude": 118,
+    "Onslaught": 529,
+    "Pierce": 118,
+    "Vigor": 117
+  },
+  "jalatorch": {
+    "Agility": 163,
+    "Composure": 162,
+    "Focus": 163,
+    "Might": 162,
+    "Retribution": 350
+  },
+  "kelpfume": {
+    "Ferocity": 140,
+    "Fortitude": 140,
+    "Onslaught": 440,
+    "Pierce": 140,
+    "Precision": 140
+  },
+  "kelpmine_land": {
+    "Agility": 114,
+    "Ferocity": 114,
+    "Focus": 114,
+    "Retribution": 544,
+    "Vigor": 114
+  },
+  "kelpmine_water": {
+    "Composure": 114,
+    "Fortitude": 114,
+    "Might": 114,
+    "Retribution": 544,
+    "Vigor": 114
+  },
+  "kelpnut": {
+    "Agility": 116,
+    "Bulwark": 533,
+    "Focus": 117,
+    "Pierce": 117,
+    "Precision": 117
+  },
+  "kelppuff": {
+    "Composure": 143,
+    "Ferocity": 143,
+    "Might": 142,
+    "Retribution": 430,
+    "Vigor": 142
+  },
+  "kelptorch": {
+    "Focus": 162,
+    "Fortitude": 163,
+    "Onslaught": 350,
+    "Pierce": 162,
+    "Precision": 163
+  },
+  "kirov_a": {
+    "Agility": 163,
+    "Composure": 162,
+    "Ferocity": 163,
+    "Might": 162,
+    "Onslaught": 350
+  },
+  "kirov_b": {
+    "Fortitude": 155,
+    "Onslaught": 380,
+    "Pierce": 155,
+    "Precision": 155,
+    "Vigor": 155
+  },
+  "kirov_c": {
+    "Agility": 163,
+    "Ferocity": 162,
+    "Focus": 163,
+    "Might": 162,
+    "Onslaught": 350
+  },
+  "kirovzombie": {
+    "Composure": 155,
+    "Fortitude": 154,
+    "Onslaught": 382,
+    "Precision": 154,
+    "Vigor": 155
+  },
+  "ladderzombie": {
+    "Agility": 152,
+    "Composure": 152,
+    "Focus": 153,
+    "Pierce": 391,
+    "Vigor": 152
+  },
+  "landsubmarine": {
+    "Bulwark": 363,
+    "Ferocity": 160,
+    "Fortitude": 159,
+    "Might": 159,
+    "Precision": 159
+  },
+  "lanternblover": {
+    "Agility": 163,
+    "Composure": 163,
+    "Focus": 350,
+    "Might": 162,
+    "Vigor": 162
+  },
+  "lanterncactus": {
+    "Ferocity": 152,
+    "Fortitude": 152,
+    "Onslaught": 350,
+    "Pierce": 195,
+    "Precision": 151
+  },
+  "lanternchomper": {
+    "Agility": 163,
+    "Composure": 163,
+    "Ferocity": 162,
+    "Onslaught": 350,
+    "Vigor": 162
+  },
+  "lanternfume": {
+    "Focus": 139,
+    "Fortitude": 139,
+    "Might": 140,
+    "Pierce": 443,
+    "Precision": 139
+  },
+  "lanterngatling": {
+    "Agility": 152,
+    "Focus": 195,
+    "Fortitude": 151,
+    "Might": 152,
+    "Onslaught": 350
+  },
+  "lanternmagnet": {
+    "Composure": 118,
+    "Ferocity": 118,
+    "Focus": 528,
+    "Precision": 118,
+    "Vigor": 118
+  },
+  "lanternnut": {
+    "Agility": 132,
+    "Bulwark": 433,
+    "Composure": 133,
+    "Ferocity": 132,
+    "Vigor": 170
+  },
+  "lanternpea": {
+    "Composure": 151,
+    "Focus": 350,
+    "Fortitude": 152,
+    "Might": 152,
+    "Precision": 195
+  },
+  "lanternpot": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Ferocity": 163,
+    "Might": 162,
+    "Vigor": 162
+  },
+  "lanternpumpkin": {
+    "Agility": 113,
+    "Composure": 113,
+    "Ferocity": 113,
+    "Fortitude": 548,
+    "Precision": 113
+  },
+  "lanternrepeater": {
+    "Might": 151,
+    "Onslaught": 350,
+    "Pierce": 152,
+    "Precision": 195,
+    "Vigor": 152
+  },
+  "lanternsplit": {
+    "Agility": 141,
+    "Composure": 142,
+    "Ferocity": 141,
+    "Pierce": 141,
+    "Precision": 435
+  },
+  "lanternstar": {
+    "Composure": 124,
+    "Ferocity": 123,
+    "Might": 124,
+    "Precision": 505,
+    "Vigor": 124
+  },
+  "lanternumbrella": {
+    "Agility": 121,
+    "Bulwark": 516,
+    "Might": 121,
+    "Pierce": 121,
+    "Vigor": 121
+  },
+  "laserumbrella": {
+    "Agility": 151,
+    "Composure": 152,
+    "Ferocity": 152,
+    "Focus": 350,
+    "Vigor": 195
+  },
+  "legionsniperzombie": {
+    "Composure": 156,
+    "Fortitude": 157,
+    "Might": 157,
+    "Pierce": 157,
+    "Precision": 373
+  },
+  "legionzombie": {
+    "Agility": 152,
+    "Ferocity": 152,
+    "Fortitude": 350,
+    "Might": 151,
+    "Retribution": 195
+  },
+  "levatationzombie": {
+    "Composure": 156,
+    "Ferocity": 156,
+    "Pierce": 157,
+    "Retribution": 375,
+    "Vigor": 156
+  },
+  "lilypad": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Might": 163,
+    "Pierce": 162,
+    "Vigor": 162
+  },
+  "lotusaloes": {
+    "Agility": 151,
+    "Composure": 152,
+    "Ferocity": 152,
+    "Focus": 350,
+    "Vigor": 195
+  },
+  "lotusbamboo": {
+    "Bulwark": 426,
+    "Fortitude": 134,
+    "Might": 134,
+    "Pierce": 134,
+    "Vigor": 172
+  },
+  "lotusspruce": {
+    "Agility": 136,
+    "Composure": 137,
+    "Ferocity": 136,
+    "Focus": 416,
+    "Vigor": 175
+  },
+  "luckyblover": {
+    "Composure": 162,
+    "Focus": 350,
+    "Fortitude": 162,
+    "Might": 163,
+    "Pierce": 163
+  },
+  "machinelevatation": {
+    "Agility": 152,
+    "Bulwark": 350,
+    "Ferocity": 152,
+    "Fortitude": 195,
+    "Might": 151
+  },
+  "machinenut": {
+    "Bulwark": 433,
+    "Composure": 132,
+    "Ferocity": 132,
+    "Fortitude": 170,
+    "Pierce": 133
+  },
+  "machinenutzombie": {
+    "Agility": 142,
+    "Ferocity": 141,
+    "Might": 141,
+    "Onslaught": 434,
+    "Pierce": 142
+  },
+  "machineshardplant": {
+    "Agility": 121,
+    "Bulwark": 516,
+    "Composure": 121,
+    "Pierce": 121,
+    "Vigor": 121
+  },
+  "magicsnowpea": {
+    "Agility": 129,
+    "Composure": 130,
+    "Ferocity": 129,
+    "Might": 130,
+    "Precision": 482
+  },
+  "magicsnowpea2": {
+    "Composure": 127,
+    "Fortitude": 128,
+    "Might": 127,
+    "Pierce": 490,
+    "Vigor": 128
+  },
+  "magnetblover": {
+    "Agility": 163,
+    "Ferocity": 163,
+    "Focus": 350,
+    "Fortitude": 162,
+    "Vigor": 162
+  },
+  "magnetbox": {
+    "Agility": 350,
+    "Composure": 163,
+    "Ferocity": 162,
+    "Fortitude": 162,
+    "Might": 163
+  },
+  "magnetcactus": {
+    "Composure": 127,
+    "Ferocity": 127,
+    "Might": 128,
+    "Pierce": 490,
+    "Vigor": 128
+  },
+  "magnetcorn": {
+    "Fortitude": 131,
+    "Might": 131,
+    "Onslaught": 474,
+    "Precision": 132,
+    "Vigor": 132
+  },
+  "magnetdoom": {
+    "Bulwark": 195,
+    "Composure": 152,
+    "Ferocity": 152,
+    "Focus": 350,
+    "Precision": 151
+  },
+  "magnetfume": {
+    "Agility": 137,
+    "Fortitude": 137,
+    "Might": 137,
+    "Onslaught": 451,
+    "Vigor": 138
+  },
+  "magnetinterface": {
+    "Composure": 163,
+    "Ferocity": 163,
+    "Onslaught": 350,
+    "Precision": 162,
+    "Vigor": 162
+  },
+  "magnetmelon": {
+    "Agility": 134,
+    "Composure": 134,
+    "Fortitude": 135,
+    "Might": 172,
+    "Precision": 425
+  },
+  "magnetnut": {
+    "Agility": 116,
+    "Bulwark": 533,
+    "Ferocity": 117,
+    "Fortitude": 117,
+    "Vigor": 117
+  },
+  "magnetpumpkin": {
+    "Bulwark": 432,
+    "Composure": 142,
+    "Ferocity": 142,
+    "Might": 142,
+    "Vigor": 142
+  },
+  "magnetshroom": {
+    "Agility": 163,
+    "Focus": 350,
+    "Fortitude": 163,
+    "Might": 162,
+    "Pierce": 162
+  },
+  "magnetstar": {
+    "Composure": 152,
+    "Ferocity": 152,
+    "Onslaught": 351,
+    "Pierce": 194,
+    "Vigor": 151
+  },
+  "marigold": {
+    "Agility": 163,
+    "Composure": 162,
+    "Focus": 350,
+    "Fortitude": 163,
+    "Might": 162
+  },
+  "melonblover": {
+    "Ferocity": 131,
+    "Fortitude": 130,
+    "Onslaught": 478,
+    "Precision": 130,
+    "Vigor": 131
+  },
+  "meloncaltrop": {
+    "Agility": 125,
+    "Composure": 124,
+    "Might": 125,
+    "Pierce": 125,
+    "Retribution": 501
+  },
+  "meloncannon": {
+    "Agility": 162,
+    "Ferocity": 163,
+    "Onslaught": 350,
+    "Precision": 162,
+    "Vigor": 163
+  },
+  "melonfume": {
+    "Composure": 135,
+    "Focus": 421,
+    "Fortitude": 136,
+    "Might": 173,
+    "Pierce": 135
+  },
+  "melonnut": {
+    "Ferocity": 109,
+    "Fortitude": 109,
+    "Precision": 109,
+    "Retribution": 564,
+    "Vigor": 109
+  },
+  "melonpot": {
+    "Agility": 163,
+    "Composure": 162,
+    "Focus": 350,
+    "Might": 162,
+    "Pierce": 163
+  },
+  "melonpuff": {
+    "Ferocity": 138,
+    "Fortitude": 138,
+    "Pierce": 177,
+    "Precision": 409,
+    "Vigor": 138
+  },
+  "melonpult": {
+    "Agility": 131,
+    "Composure": 130,
+    "Ferocity": 131,
+    "Onslaught": 478,
+    "Vigor": 130
+  },
+  "melonpumpkin": {
+    "Agility": 159,
+    "Ferocity": 159,
+    "Fortitude": 160,
+    "Might": 160,
+    "Retribution": 362
+  },
+  "melonumbrella": {
+    "Composure": 161,
+    "Might": 160,
+    "Pierce": 161,
+    "Retribution": 357,
+    "Vigor": 161
+  },
+  "minerzombie": {
+    "Agility": 152,
+    "Ferocity": 152,
+    "Fortitude": 153,
+    "Pierce": 391,
+    "Precision": 152
+  },
+  "minisandmonster": {
+    "Agility": 381,
+    "Composure": 155,
+    "Fortitude": 155,
+    "Might": 154,
+    "Vigor": 155
+  },
+  "minisnowmonster": {
+    "Agility": 195,
+    "Composure": 151,
+    "Ferocity": 152,
+    "Onslaught": 350,
+    "Precision": 152
+  },
+  "mixanim": {
+    "Ferocity": 162,
+    "Fortitude": 163,
+    "Might": 162,
+    "Onslaught": 350,
+    "Vigor": 163
+  },
+  "mixbomb": {
+    "Composure": 163,
+    "Focus": 350,
+    "Fortitude": 162,
+    "Precision": 163,
+    "Vigor": 162
+  },
+  "newyearzombie": {
+    "Ferocity": 118,
+    "Fortitude": 528,
+    "Might": 118,
+    "Pierce": 118,
+    "Precision": 118
+  },
+  "normalzombie": {
+    "Composure": 161,
+    "Ferocity": 161,
+    "Might": 162,
+    "Pierce": 161,
+    "Vigor": 355
+  },
+  "nucleardoomcherry": {
+    "Composure": 127,
+    "Might": 128,
+    "Onslaught": 454,
+    "Pierce": 163,
+    "Precision": 128
+  },
+  "nuclearsquash": {
+    "Agility": 112,
+    "Ferocity": 111,
+    "Might": 111,
+    "Onslaught": 554,
+    "Precision": 112
+  },
+  "nutblover": {
+    "Agility": 132,
+    "Bulwark": 433,
+    "Composure": 133,
+    "Precision": 132,
+    "Vigor": 170
+  },
+  "nutchomper": {
+    "Composure": 111,
+    "Ferocity": 111,
+    "Might": 111,
+    "Pierce": 111,
+    "Vigor": 556
+  },
+  "nutfume": {
+    "Agility": 152,
+    "Bulwark": 350,
+    "Ferocity": 151,
+    "Pierce": 195,
+    "Precision": 152
+  },
+  "nutpot": {
+    "Bulwark": 350,
+    "Composure": 163,
+    "Focus": 162,
+    "Fortitude": 162,
+    "Might": 163
+  },
+  "nutpumpkin": {
+    "Agility": 106,
+    "Ferocity": 106,
+    "Fortitude": 577,
+    "Might": 105,
+    "Precision": 106
+  },
+  "nuttorch": {
+    "Agility": 162,
+    "Composure": 163,
+    "Onslaught": 350,
+    "Pierce": 163,
+    "Precision": 162
+  },
+  "nutumbrella": {
+    "Bulwark": 533,
+    "Ferocity": 117,
+    "Focus": 117,
+    "Might": 117,
+    "Pierce": 116
+  },
+  "obsidianclawzombie": {
+    "Agility": 131,
+    "Composure": 132,
+    "Ferocity": 131,
+    "Focus": 131,
+    "Onslaught": 475
+  },
+  "obsidianimpzombie": {
+    "Composure": 162,
+    "Might": 163,
+    "Onslaught": 350,
+    "Pierce": 162,
+    "Precision": 163
+  },
+  "obsidianjalapeno": {
+    "Agility": 162,
+    "Bulwark": 350,
+    "Ferocity": 163,
+    "Focus": 163,
+    "Might": 162
+  },
+  "obsidianspike": {
+    "Bulwark": 350,
+    "Fortitude": 195,
+    "Pierce": 151,
+    "Precision": 152,
+    "Vigor": 152
+  },
+  "obsidiantallnutzombie": {
+    "Bulwark": 195,
+    "Composure": 152,
+    "Ferocity": 152,
+    "Focus": 151,
+    "Fortitude": 350
+  },
+  "obsidianwallnut": {
+    "Agility": 107,
+    "Might": 107,
+    "Precision": 107,
+    "Retribution": 573,
+    "Vigor": 106
+  },
+  "obsidianwheat": {
+    "Agility": 122,
+    "Composure": 122,
+    "Ferocity": 122,
+    "Onslaught": 512,
+    "Pierce": 122
+  },
+  "paperzombie": {
+    "Agility": 162,
+    "Focus": 350,
+    "Might": 163,
+    "Precision": 163,
+    "Vigor": 162
+  },
+  "passionfruit": {
+    "Composure": 143,
+    "Ferocity": 142,
+    "Might": 142,
+    "Pierce": 390,
+    "Precision": 183
+  },
+  "peablover": {
+    "Agility": 142,
+    "Composure": 141,
+    "Ferocity": 141,
+    "Focus": 434,
+    "Vigor": 142
+  },
+  "peachomper": {
+    "Might": 146,
+    "Onslaught": 378,
+    "Pierce": 186,
+    "Precision": 145,
+    "Vigor": 145
+  },
+  "peafume": {
+    "Agility": 152,
+    "Composure": 152,
+    "Ferocity": 151,
+    "Onslaught": 350,
+    "Precision": 195
+  },
+  "peamine": {
+    "Agility": 151,
+    "Might": 152,
+    "Onslaught": 350,
+    "Retribution": 195,
+    "Vigor": 152
+  },
+  "peanut": {
+    "Composure": 138,
+    "Ferocity": 137,
+    "Fortitude": 138,
+    "Might": 137,
+    "Pierce": 450
+  },
+  "peapot": {
+    "Agility": 162,
+    "Composure": 162,
+    "Fortitude": 163,
+    "Onslaught": 350,
+    "Vigor": 163
+  },
+  "peapuff": {
+    "Ferocity": 149,
+    "Focus": 148,
+    "Might": 148,
+    "Onslaught": 407,
+    "Precision": 148
+  },
+  "peapumpkin": {
+    "Bulwark": 533,
+    "Ferocity": 117,
+    "Fortitude": 117,
+    "Precision": 116,
+    "Vigor": 117
+  },
+  "peascaredy": {
+    "Agility": 149,
+    "Composure": 148,
+    "Might": 148,
+    "Onslaught": 407,
+    "Vigor": 148
+  },
+  "peashooter": {
+    "Ferocity": 148,
+    "Focus": 149,
+    "Fortitude": 148,
+    "Onslaught": 407,
+    "Precision": 148
+  },
+  "peashooterzombie": {
+    "Agility": 163,
+    "Composure": 163,
+    "Might": 162,
+    "Precision": 350,
+    "Vigor": 162
+  },
+  "peasquash": {
+    "Ferocity": 118,
+    "Focus": 118,
+    "Fortitude": 118,
+    "Onslaught": 529,
+    "Pierce": 117
+  },
+  "peasunflower": {
+    "Agility": 133,
+    "Composure": 134,
+    "Ferocity": 133,
+    "Focus": 467,
+    "Might": 133
+  },
+  "penguinzombie": {
+    "Agility": 195,
+    "Fortitude": 152,
+    "Onslaught": 350,
+    "Pierce": 152,
+    "Vigor": 151
+  },
+  "pickaxe_a": {
+    "Composure": 142,
+    "Ferocity": 142,
+    "Fortitude": 141,
+    "Might": 142,
+    "Onslaught": 433
+  },
+  "pickaxe_b": {
+    "Composure": 123,
+    "Fortitude": 507,
+    "Pierce": 124,
+    "Precision": 123,
+    "Vigor": 123
+  },
+  "pickaxe_c": {
+    "Agility": 120,
+    "Bulwark": 520,
+    "Ferocity": 120,
+    "Might": 120,
+    "Pierce": 120
+  },
+  "pickaxeplant": {
+    "Bulwark": 516,
+    "Composure": 121,
+    "Might": 121,
+    "Precision": 121,
+    "Vigor": 121
+  },
+  "pickaxepumpkin": {
+    "Agility": 133,
+    "Bulwark": 433,
+    "Ferocity": 132,
+    "Pierce": 132,
+    "Vigor": 170
+  },
+  "pickaxestar": {
+    "Agility": 129,
+    "Composure": 130,
+    "Focus": 130,
+    "Might": 129,
+    "Precision": 482
+  },
+  "pickaxezombie": {
+    "Composure": 152,
+    "Ferocity": 153,
+    "Focus": 152,
+    "Pierce": 391,
+    "Vigor": 152
+  },
+  "pinefurnace": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Ferocity": 162,
+    "Focus": 162,
+    "Might": 163
+  },
+  "pinkonion": {
+    "Composure": 128,
+    "Fortitude": 127,
+    "Might": 128,
+    "Onslaught": 489,
+    "Vigor": 128
+  },
+  "pit": {
+    "Agility": 143,
+    "Composure": 142,
+    "Ferocity": 143,
+    "Onslaught": 430,
+    "Vigor": 142
+  },
+  "plantern": {
+    "Agility": 162,
+    "Focus": 350,
+    "Fortitude": 162,
+    "Might": 163,
+    "Pierce": 163
+  },
+  "pogozombie": {
+    "Agility": 393,
+    "Composure": 151,
+    "Ferocity": 152,
+    "Precision": 152,
+    "Vigor": 152
+  },
+  "polevaulterzombie": {
+    "Agility": 393,
+    "Fortitude": 152,
+    "Might": 152,
+    "Pierce": 152,
+    "Precision": 151
+  },
+  "polfootballzombie": {
+    "Agility": 393,
+    "Composure": 152,
+    "Ferocity": 152,
+    "Focus": 151,
+    "Vigor": 152
+  },
+  "portalballoonzombie": {
+    "Bulwark": 454,
+    "Fortitude": 136,
+    "Might": 137,
+    "Pierce": 137,
+    "Precision": 136
+  },
+  "portalcorn": {
+    "Composure": 130,
+    "Ferocity": 131,
+    "Onslaught": 478,
+    "Pierce": 130,
+    "Vigor": 131
+  },
+  "portaldoom": {
+    "Agility": 164,
+    "Focus": 128,
+    "Fortitude": 128,
+    "Might": 129,
+    "Onslaught": 451
+  },
+  "portalmelon": {
+    "Composure": 130,
+    "Ferocity": 131,
+    "Onslaught": 478,
+    "Precision": 131,
+    "Vigor": 130
+  },
+  "portalnut": {
+    "Focus": 129,
+    "Fortitude": 448,
+    "Might": 129,
+    "Pierce": 129,
+    "Retribution": 165
+  },
+  "portalpea": {
+    "Composure": 151,
+    "Ferocity": 152,
+    "Focus": 350,
+    "Precision": 195,
+    "Vigor": 152
+  },
+  "portalplant": {
+    "Ferocity": 119,
+    "Focus": 522,
+    "Might": 120,
+    "Pierce": 120,
+    "Vigor": 119
+  },
+  "portalpolevaulter": {
+    "Agility": 393,
+    "Composure": 152,
+    "Might": 151,
+    "Pierce": 152,
+    "Precision": 152
+  },
+  "pot": {
+    "Bulwark": 350,
+    "Composure": 162,
+    "Ferocity": 163,
+    "Precision": 162,
+    "Vigor": 163
+  },
+  "potatochomper": {
+    "Ferocity": 162,
+    "Fortitude": 162,
+    "Might": 163,
+    "Pierce": 163,
+    "Retribution": 350
+  },
+  "potatodoom": {
+    "Composure": 118,
+    "Onslaught": 529,
+    "Pierce": 117,
+    "Precision": 118,
+    "Vigor": 118
+  },
+  "potatofume": {
+    "Fortitude": 151,
+    "Might": 152,
+    "Onslaught": 350,
+    "Retribution": 195,
+    "Vigor": 152
+  },
+  "potatomine": {
+    "Composure": 112,
+    "Ferocity": 112,
+    "Pierce": 112,
+    "Precision": 112,
+    "Retribution": 552
+  },
+  "potatonut": {
+    "Ferocity": 116,
+    "Fortitude": 116,
+    "Might": 117,
+    "Retribution": 535,
+    "Vigor": 116
+  },
+  "potatopuff": {
+    "Composure": 149,
+    "Might": 148,
+    "Onslaught": 407,
+    "Pierce": 148,
+    "Precision": 148
+  },
+  "potatopumpkin": {
+    "Composure": 116,
+    "Ferocity": 117,
+    "Fortitude": 116,
+    "Retribution": 535,
+    "Vigor": 116
+  },
+  "potatosquash": {
+    "Ferocity": 112,
+    "Might": 112,
+    "Pierce": 112,
+    "Precision": 112,
+    "Retribution": 552
+  },
+  "potatosquashbody": {
+    "Focus": 112,
+    "Fortitude": 112,
+    "Precision": 112,
+    "Retribution": 552,
+    "Vigor": 112
+  },
+  "present": {
+    "Composure": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Might": 162,
+    "Pierce": 163
+  },
+  "presentzombie": {
+    "Bulwark": 350,
+    "Composure": 162,
+    "Fortitude": 163,
+    "Precision": 162,
+    "Vigor": 163
+  },
+  "projectilezombie": {
+    "Ferocity": 150,
+    "Might": 150,
+    "Onslaught": 399,
+    "Pierce": 151,
+    "Vigor": 150
+  },
+  "protalzombie": {
+    "Agility": 162,
+    "Composure": 162,
+    "Fortitude": 163,
+    "Onslaught": 350,
+    "Precision": 163
+  },
+  "pudding": {
+    "Ferocity": 162,
+    "Might": 163,
+    "Pierce": 163,
+    "Retribution": 350,
+    "Vigor": 162
+  },
+  "puffdoom": {
+    "Agility": 117,
+    "Focus": 118,
+    "Fortitude": 118,
+    "Onslaught": 529,
+    "Precision": 118
+  },
+  "puffjalapeno": {
+    "Composure": 114,
+    "Fortitude": 114,
+    "Might": 114,
+    "Pierce": 114,
+    "Retribution": 544
+  },
+  "puffnut": {
+    "Ferocity": 115,
+    "Focus": 114,
+    "Fortitude": 543,
+    "Precision": 114,
+    "Vigor": 114
+  },
+  "puffpumpkin": {
+    "Agility": 117,
+    "Bulwark": 533,
+    "Composure": 117,
+    "Might": 116,
+    "Pierce": 117
+  },
+  "puffseashroom": {
+    "Ferocity": 149,
+    "Focus": 148,
+    "Onslaught": 407,
+    "Precision": 148,
+    "Vigor": 148
+  },
+  "puffsquash": {
+    "Agility": 124,
+    "Composure": 124,
+    "Might": 123,
+    "Onslaught": 506,
+    "Pierce": 123
+  },
+  "pumpiner": {
+    "Ferocity": 106,
+    "Focus": 105,
+    "Fortitude": 577,
+    "Precision": 106,
+    "Vigor": 106
+  },
+  "pumpkin": {
+    "Agility": 117,
+    "Bulwark": 533,
+    "Composure": 117,
+    "Might": 116,
+    "Pierce": 117
+  },
+  "qingzombie": {
+    "Ferocity": 163,
+    "Focus": 162,
+    "Onslaught": 350,
+    "Precision": 162,
+    "Vigor": 163
+  },
+  "quickjacksonzombie": {
+    "Agility": 474,
+    "Composure": 132,
+    "Ferocity": 131,
+    "Might": 131,
+    "Pierce": 132
+  },
+  "randomgargantuar": {
+    "Composure": 138,
+    "Focus": 138,
+    "Might": 446,
+    "Precision": 139,
+    "Vigor": 139
+  },
+  "randompluszombie": {
+    "Ferocity": 163,
+    "Fortitude": 350,
+    "Pierce": 163,
+    "Precision": 162,
+    "Vigor": 162
+  },
+  "randomzombie": {
+    "Composure": 163,
+    "Ferocity": 162,
+    "Focus": 163,
+    "Fortitude": 350,
+    "Pierce": 162
+  },
+  "redemeraldumbrella": {
+    "Composure": 159,
+    "Focus": 159,
+    "Precision": 160,
+    "Retribution": 362,
+    "Vigor": 160
+  },
+  "redgargantuar": {
+    "Agility": 159,
+    "Ferocity": 159,
+    "Onslaught": 363,
+    "Pierce": 160,
+    "Vigor": 159
+  },
+  "redzombieloonnut": {
+    "Composure": 163,
+    "Focus": 162,
+    "Might": 162,
+    "Onslaught": 350,
+    "Precision": 163
+  },
+  "refrash": {
+    "Agility": 143,
+    "Ferocity": 142,
+    "Onslaught": 430,
+    "Pierce": 143,
+    "Vigor": 142
+  },
+  "sandjackson": {
+    "Composure": 156,
+    "Focus": 156,
+    "Pierce": 156,
+    "Precision": 157,
+    "Retribution": 375
+  },
+  "scaredfume": {
+    "Agility": 133,
+    "Ferocity": 132,
+    "Might": 132,
+    "Precision": 471,
+    "Vigor": 132
+  },
+  "scaredsun": {
+    "Agility": 163,
+    "Composure": 163,
+    "Focus": 350,
+    "Might": 162,
+    "Pierce": 162
+  },
+  "scaredyblover": {
+    "Agility": 162,
+    "Bulwark": 350,
+    "Composure": 162,
+    "Ferocity": 163,
+    "Vigor": 163
+  },
+  "scaredydoom": {
+    "Ferocity": 148,
+    "Might": 149,
+    "Onslaught": 407,
+    "Pierce": 148,
+    "Vigor": 148
+  },
+  "scaredyhypno": {
+    "Agility": 131,
+    "Composure": 130,
+    "Focus": 478,
+    "Might": 131,
+    "Pierce": 130
+  },
+  "scaredynut": {
+    "Agility": 116,
+    "Ferocity": 117,
+    "Might": 116,
+    "Retribution": 535,
+    "Vigor": 116
+  },
+  "scaredypot": {
+    "Composure": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Pierce": 163,
+    "Precision": 162
+  },
+  "scaredypotato": {
+    "Agility": 120,
+    "Fortitude": 119,
+    "Might": 120,
+    "Onslaught": 521,
+    "Vigor": 120
+  },
+  "scaredypumpkin": {
+    "Composure": 552,
+    "Ferocity": 112,
+    "Pierce": 112,
+    "Precision": 112,
+    "Vigor": 112
+  },
+  "scaredyshroom": {
+    "Agility": 141,
+    "Fortitude": 140,
+    "Might": 141,
+    "Pierce": 140,
+    "Precision": 438
+  },
+  "scaredystar": {
+    "Agility": 148,
+    "Ferocity": 148,
+    "Might": 148,
+    "Onslaught": 407,
+    "Vigor": 149
+  },
+  "seablover": {
+    "Ferocity": 162,
+    "Fortitude": 163,
+    "Pierce": 163,
+    "Retribution": 350,
+    "Vigor": 162
+  },
+  "seacactus": {
+    "Agility": 152,
+    "Fortitude": 151,
+    "Might": 152,
+    "Onslaught": 350,
+    "Pierce": 195
+  },
+  "seafume": {
+    "Agility": 148,
+    "Ferocity": 148,
+    "Might": 148,
+    "Onslaught": 407,
+    "Vigor": 149
+  },
+  "seahypno": {
+    "Composure": 163,
+    "Focus": 350,
+    "Fortitude": 163,
+    "Precision": 162,
+    "Vigor": 162
+  },
+  "sealantern": {
+    "Agility": 162,
+    "Ferocity": 163,
+    "Fortitude": 350,
+    "Might": 162,
+    "Pierce": 163
+  },
+  "seamagnet": {
+    "Composure": 163,
+    "Fortitude": 350,
+    "Pierce": 162,
+    "Precision": 163,
+    "Vigor": 162
+  },
+  "seamine_land": {
+    "Agility": 118,
+    "Composure": 117,
+    "Ferocity": 118,
+    "Might": 118,
+    "Onslaught": 529
+  },
+  "seamine_water": {
+    "Ferocity": 118,
+    "Focus": 118,
+    "Onslaught": 529,
+    "Precision": 118,
+    "Vigor": 117
+  },
+  "seanut": {
+    "Agility": 163,
+    "Composure": 162,
+    "Might": 162,
+    "Onslaught": 350,
+    "Pierce": 163
+  },
+  "seapumpkin": {
+    "Ferocity": 113,
+    "Focus": 113,
+    "Fortitude": 548,
+    "Precision": 113,
+    "Vigor": 113
+  },
+  "seascaredyshroom": {
+    "Agility": 137,
+    "Composure": 452,
+    "Might": 137,
+    "Pierce": 137,
+    "Precision": 137
+  },
+  "seashroom": {
+    "Ferocity": 142,
+    "Focus": 434,
+    "Might": 141,
+    "Pierce": 141,
+    "Vigor": 142
+  },
+  "seasquash": {
+    "Agility": 118,
+    "Ferocity": 118,
+    "Onslaught": 529,
+    "Precision": 118,
+    "Vigor": 117
+  },
+  "seastarfruit": {
+    "Agility": 149,
+    "Might": 148,
+    "Onslaught": 407,
+    "Pierce": 148,
+    "Precision": 148
+  },
+  "seasunshroom": {
+    "Agility": 163,
+    "Ferocity": 163,
+    "Pierce": 162,
+    "Precision": 162,
+    "Vigor": 350
+  },
+  "shulkbamboo": {
+    "Bulwark": 526,
+    "Composure": 118,
+    "Ferocity": 119,
+    "Focus": 118,
+    "Might": 119
+  },
+  "shulkflower": {
+    "Agility": 144,
+    "Might": 144,
+    "Pierce": 143,
+    "Precision": 143,
+    "Retribution": 426
+  },
+  "shulkfurnace": {
+    "Bulwark": 350,
+    "Composure": 162,
+    "Ferocity": 163,
+    "Focus": 163,
+    "Vigor": 162
+  },
+  "shulklotus": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Might": 163,
+    "Pierce": 162,
+    "Precision": 162
+  },
+  "silvercabbage": {
+    "Composure": 131,
+    "Ferocity": 132,
+    "Focus": 132,
+    "Onslaught": 474,
+    "Vigor": 131
+  },
+  "silvercorn": {
+    "Agility": 137,
+    "Ferocity": 137,
+    "Fortitude": 138,
+    "Might": 137,
+    "Onslaught": 451
+  },
+  "silverdoom": {
+    "Composure": 574,
+    "Focus": 107,
+    "Pierce": 106,
+    "Precision": 107,
+    "Vigor": 106
+  },
+  "silvergarlic": {
+    "Focus": 117,
+    "Fortitude": 530,
+    "Might": 118,
+    "Pierce": 117,
+    "Precision": 118
+  },
+  "silvericeshroom": {
+    "Agility": 163,
+    "Ferocity": 163,
+    "Focus": 350,
+    "Might": 162,
+    "Vigor": 162
+  },
+  "silvermelon": {
+    "Agility": 128,
+    "Ferocity": 127,
+    "Onslaught": 489,
+    "Pierce": 128,
+    "Precision": 128
+  },
+  "silvernut": {
+    "Fortitude": 576,
+    "Might": 106,
+    "Pierce": 106,
+    "Precision": 106,
+    "Vigor": 106
+  },
+  "silverpot": {
+    "Agility": 163,
+    "Ferocity": 163,
+    "Fortitude": 350,
+    "Precision": 162,
+    "Vigor": 162
+  },
+  "silversunflower": {
+    "Agility": 162,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Might": 163,
+    "Pierce": 163
+  },
+  "silverumbrella": {
+    "Bulwark": 516,
+    "Composure": 121,
+    "Pierce": 121,
+    "Precision": 121,
+    "Vigor": 121
+  },
+  "silverzombie": {
+    "Composure": 163,
+    "Fortitude": 350,
+    "Might": 163,
+    "Precision": 162,
+    "Vigor": 162
+  },
+  "smalliceshroom": {
+    "Agility": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Might": 162,
+    "Pierce": 163
+  },
+  "smallpuff": {
+    "Agility": 148,
+    "Composure": 149,
+    "Onslaught": 407,
+    "Precision": 148,
+    "Vigor": 148
+  },
+  "smallumbrella": {
+    "Bulwark": 350,
+    "Composure": 162,
+    "Ferocity": 163,
+    "Might": 162,
+    "Pierce": 163
+  },
+  "sniperchomper": {
+    "Agility": 128,
+    "Onslaught": 165,
+    "Pierce": 128,
+    "Precision": 450,
+    "Vigor": 129
+  },
+  "sniperpea": {
+    "Agility": 112,
+    "Ferocity": 113,
+    "Might": 113,
+    "Precision": 550,
+    "Vigor": 112
+  },
+  "sniperpot": {
+    "Composure": 162,
+    "Ferocity": 163,
+    "Might": 162,
+    "Pierce": 163,
+    "Precision": 350
+  },
+  "sniperpuff": {
+    "Agility": 128,
+    "Focus": 129,
+    "Onslaught": 165,
+    "Precision": 450,
+    "Vigor": 128
+  },
+  "snorklezombie": {
+    "Composure": 162,
+    "Ferocity": 163,
+    "Focus": 162,
+    "Onslaught": 350,
+    "Pierce": 163
+  },
+  "snowbucketzombie": {
+    "Agility": 162,
+    "Bulwark": 350,
+    "Ferocity": 162,
+    "Might": 163,
+    "Vigor": 163
+  },
+  "snowconezombie": {
+    "Bulwark": 350,
+    "Composure": 163,
+    "Focus": 162,
+    "Pierce": 162,
+    "Retribution": 163
+  },
+  "snowdolphinrider": {
+    "Agility": 393,
+    "Ferocity": 152,
+    "Might": 152,
+    "Retribution": 151,
+    "Vigor": 152
+  },
+  "snowdrownzombie": {
+    "Composure": 154,
+    "Focus": 154,
+    "Pierce": 155,
+    "Precision": 383,
+    "Vigor": 154
+  },
+  "snowgatling": {
+    "Composure": 148,
+    "Ferocity": 148,
+    "Might": 149,
+    "Onslaught": 407,
+    "Retribution": 148
+  },
+  "snowgatlingpeazombie": {
+    "Focus": 162,
+    "Might": 163,
+    "Onslaught": 350,
+    "Pierce": 163,
+    "Vigor": 162
+  },
+  "snowgatlingpuff": {
+    "Agility": 152,
+    "Ferocity": 151,
+    "Fortitude": 152,
+    "Onslaught": 350,
+    "Pierce": 195
+  },
+  "snowgunzombie": {
+    "Composure": 155,
+    "Focus": 379,
+    "Might": 155,
+    "Retribution": 156,
+    "Vigor": 155
+  },
+  "snowmonsterrider": {
+    "Agility": 163,
+    "Ferocity": 162,
+    "Fortitude": 163,
+    "Onslaught": 350,
+    "Retribution": 162
+  },
+  "snowmonsterzombie": {
+    "Composure": 144,
+    "Fortitude": 143,
+    "Might": 426,
+    "Pierce": 143,
+    "Vigor": 144
+  },
+  "snownormalzombie": {
+    "Agility": 162,
+    "Composure": 163,
+    "Ferocity": 163,
+    "Fortitude": 350,
+    "Retribution": 162
+  },
+  "snowpeashooter": {
+    "Agility": 140,
+    "Focus": 140,
+    "Pierce": 141,
+    "Precision": 438,
+    "Vigor": 141
+  },
+  "snowpresent": {
+    "Composure": 163,
+    "Ferocity": 163,
+    "Focus": 350,
+    "Retribution": 162,
+    "Vigor": 162
+  },
+  "snowshieldzombie": {
+    "Agility": 157,
+    "Bulwark": 373,
+    "Composure": 157,
+    "Ferocity": 156,
+    "Pierce": 157
+  },
+  "snowsplit": {
+    "Might": 141,
+    "Pierce": 140,
+    "Precision": 438,
+    "Retribution": 141,
+    "Vigor": 140
+  },
+  "snowzombie": {
+    "Agility": 143,
+    "Ferocity": 142,
+    "Fortitude": 429,
+    "Might": 143,
+    "Retribution": 143
+  },
+  "solarlily": {
+    "Agility": 162,
+    "Composure": 163,
+    "Focus": 350,
+    "Pierce": 163,
+    "Vigor": 162
+  },
+  "solarpot": {
+    "Composure": 162,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Might": 163,
+    "Retribution": 163
+  },
+  "solarsunflower": {
+    "Agility": 118,
+    "Might": 117,
+    "Onslaught": 529,
+    "Pierce": 118,
+    "Vigor": 118
+  },
+  "spikerock": {
+    "Composure": 151,
+    "Ferocity": 152,
+    "Pierce": 195,
+    "Retribution": 350,
+    "Vigor": 152
+  },
+  "splitpea": {
+    "Agility": 141,
+    "Fortitude": 141,
+    "Might": 140,
+    "Precision": 438,
+    "Vigor": 140
+  },
+  "splitpuff": {
+    "Bulwark": 148,
+    "Composure": 148,
+    "Ferocity": 149,
+    "Onslaught": 407,
+    "Pierce": 148
+  },
+  "spreadfume": {
+    "Agility": 148,
+    "Fortitude": 149,
+    "Might": 148,
+    "Onslaught": 407,
+    "Vigor": 148
+  },
+  "spreadscaredyshroom": {
+    "Composure": 163,
+    "Ferocity": 163,
+    "Onslaught": 350,
+    "Pierce": 162,
+    "Retribution": 162
+  },
+  "spruceballista": {
+    "Agility": 145,
+    "Bulwark": 146,
+    "Fortitude": 145,
+    "Onslaught": 378,
+    "Pierce": 186
+  },
+  "sprucefurnace": {
+    "Bulwark": 350,
+    "Composure": 162,
+    "Ferocity": 162,
+    "Might": 163,
+    "Vigor": 163
+  },
+  "spruceshooter": {
+    "Agility": 152,
+    "Focus": 151,
+    "Fortitude": 195,
+    "Pierce": 350,
+    "Retribution": 152
+  },
+  "spruceshulk": {
+    "Ferocity": 136,
+    "Might": 137,
+    "Onslaught": 174,
+    "Pierce": 417,
+    "Vigor": 136
+  },
+  "squalour": {
+    "Agility": 112,
+    "Composure": 112,
+    "Focus": 112,
+    "Might": 112,
+    "Retribution": 552
+  },
+  "squalourzombie": {
+    "Composure": 147,
+    "Ferocity": 146,
+    "Fortitude": 147,
+    "Onslaught": 413,
+    "Vigor": 147
+  },
+  "squash": {
+    "Agility": 118,
+    "Focus": 118,
+    "Fortitude": 117,
+    "Might": 118,
+    "Onslaught": 529
+  },
+  "squashblover": {
+    "Bulwark": 128,
+    "Composure": 128,
+    "Ferocity": 127,
+    "Onslaught": 489,
+    "Vigor": 128
+  },
+  "squashcorn": {
+    "Agility": 147,
+    "Focus": 146,
+    "Might": 146,
+    "Onslaught": 374,
+    "Precision": 187
+  },
+  "squashkelp": {
+    "Bulwark": 120,
+    "Composure": 119,
+    "Fortitude": 120,
+    "Onslaught": 521,
+    "Vigor": 120
+  },
+  "squashmelon": {
+    "Agility": 127,
+    "Ferocity": 127,
+    "Focus": 126,
+    "Might": 126,
+    "Onslaught": 494
+  },
+  "squashnut": {
+    "Bulwark": 163,
+    "Composure": 162,
+    "Fortitude": 163,
+    "Retribution": 350,
+    "Vigor": 162
+  },
+  "squashpumpkin": {
+    "Agility": 122,
+    "Ferocity": 122,
+    "Focus": 122,
+    "Might": 122,
+    "Onslaught": 512
+  },
+  "squashspike": {
+    "Bulwark": 143,
+    "Ferocity": 142,
+    "Fortitude": 143,
+    "Retribution": 430,
+    "Vigor": 142
+  },
+  "squashtorch": {
+    "Agility": 163,
+    "Composure": 162,
+    "Focus": 163,
+    "Might": 162,
+    "Onslaught": 350
+  },
+  "squashzombie": {
+    "Bulwark": 163,
+    "Ferocity": 162,
+    "Fortitude": 163,
+    "Onslaught": 350,
+    "Vigor": 162
+  },
+  "starblover": {
+    "Agility": 163,
+    "Composure": 162,
+    "Focus": 162,
+    "Pierce": 163,
+    "Retribution": 350
+  },
+  "starfruit": {
+    "Bulwark": 148,
+    "Fortitude": 148,
+    "Might": 149,
+    "Onslaught": 407,
+    "Vigor": 148
+  },
+  "starfume": {
+    "Agility": 151,
+    "Ferocity": 152,
+    "Might": 152,
+    "Onslaught": 195,
+    "Pierce": 350
+  },
+  "starhypno": {
+    "Composure": 152,
+    "Focus": 152,
+    "Onslaught": 195,
+    "Precision": 151,
+    "Retribution": 350
+  },
+  "starnut": {
+    "Bulwark": 142,
+    "Ferocity": 141,
+    "Fortitude": 142,
+    "Retribution": 434,
+    "Vigor": 141
+  },
+  "starpea": {
+    "Agility": 152,
+    "Focus": 151,
+    "Might": 152,
+    "Onslaught": 350,
+    "Pierce": 195
+  },
+  "starpuff": {
+    "Bulwark": 148,
+    "Composure": 149,
+    "Fortitude": 148,
+    "Onslaught": 407,
+    "Precision": 148
+  },
+  "starpumpkin": {
+    "Agility": 116,
+    "Bulwark": 533,
+    "Ferocity": 117,
+    "Might": 117,
+    "Vigor": 117
+  },
+  "starsniper": {
+    "Composure": 129,
+    "Focus": 128,
+    "Fortitude": 128,
+    "Onslaught": 165,
+    "Precision": 450
+  },
+  "starsquash": {
+    "Agility": 119,
+    "Ferocity": 119,
+    "Might": 118,
+    "Onslaught": 525,
+    "Vigor": 119
+  },
+  "startorch": {
+    "Composure": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Fortitude": 162,
+    "Vigor": 163
+  },
+  "stonedancer": {
+    "Agility": 159,
+    "Bulwark": 364,
+    "Composure": 159,
+    "Might": 159,
+    "Pierce": 159
+  },
+  "submarine_a": {
+    "Agility": 195,
+    "Ferocity": 152,
+    "Fortitude": 151,
+    "Onslaught": 350,
+    "Vigor": 152
+  },
+  "submarine_b": {
+    "Composure": 162,
+    "Might": 163,
+    "Onslaught": 350,
+    "Pierce": 163,
+    "Precision": 162
+  },
+  "submarine_b2": {
+    "Agility": 195,
+    "Ferocity": 151,
+    "Focus": 152,
+    "Onslaught": 350,
+    "Vigor": 152
+  },
+  "submarine_c": {
+    "Fortitude": 152,
+    "Might": 151,
+    "Onslaught": 350,
+    "Pierce": 152,
+    "Precision": 195
+  },
+  "submarine_c2": {
+    "Agility": 195,
+    "Composure": 152,
+    "Focus": 152,
+    "Onslaught": 350,
+    "Vigor": 151
+  },
+  "submarinezombie": {
+    "Ferocity": 155,
+    "Fortitude": 155,
+    "Might": 154,
+    "Onslaught": 382,
+    "Pierce": 154
+  },
+  "summonedhorse": {
+    "Composure": 152,
+    "Focus": 152,
+    "Onslaught": 350,
+    "Pierce": 195,
+    "Vigor": 151
+  },
+  "sunblover": {
+    "Ferocity": 149,
+    "Fortitude": 149,
+    "Might": 149,
+    "Onslaught": 404,
+    "Precision": 149
+  },
+  "sunbomb": {
+    "Composure": 118,
+    "Ferocity": 117,
+    "Focus": 118,
+    "Onslaught": 529,
+    "Vigor": 118
+  },
+  "suncabbage": {
+    "Agility": 124,
+    "Bulwark": 124,
+    "Fortitude": 124,
+    "Might": 124,
+    "Precision": 504
+  },
+  "suncaltrop": {
+    "Composure": 149,
+    "Focus": 148,
+    "Onslaught": 407,
+    "Pierce": 148,
+    "Vigor": 148
+  },
+  "sunchomper": {
+    "Agility": 162,
+    "Bulwark": 162,
+    "Ferocity": 163,
+    "Fortitude": 163,
+    "Onslaught": 350
+  },
+  "sunflower": {
+    "Composure": 163,
+    "Focus": 350,
+    "Might": 163,
+    "Pierce": 162,
+    "Retribution": 162
+  },
+  "sungatlingpuff": {
+    "Ferocity": 152,
+    "Fortitude": 151,
+    "Onslaught": 350,
+    "Pierce": 195,
+    "Vigor": 152
+  },
+  "sunhypno": {
+    "Agility": 119,
+    "Bulwark": 119,
+    "Composure": 119,
+    "Might": 119,
+    "Retribution": 524
+  },
+  "suniceshroom": {
+    "Agility": 162,
+    "Bulwark": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Vigor": 163
+  },
+  "sunjalapeno": {
+    "Composure": 118,
+    "Fortitude": 118,
+    "Might": 118,
+    "Onslaught": 529,
+    "Precision": 117
+  },
+  "sunmagnet": {
+    "Bulwark": 162,
+    "Focus": 350,
+    "Fortitude": 163,
+    "Might": 162,
+    "Vigor": 163
+  },
+  "sunmine": {
+    "Agility": 112,
+    "Composure": 112,
+    "Ferocity": 112,
+    "Pierce": 112,
+    "Retribution": 552
+  },
+  "sunnut": {
+    "Agility": 111,
+    "Ferocity": 111,
+    "Pierce": 111,
+    "Precision": 111,
+    "Vigor": 556
+  },
+  "sunnutzombie": {
+    "Bulwark": 163,
+    "Composure": 162,
+    "Fortitude": 350,
+    "Might": 163,
+    "Precision": 162
+  },
+  "sunpot": {
+    "Agility": 162,
+    "Composure": 162,
+    "Ferocity": 163,
+    "Focus": 350,
+    "Pierce": 163
+  },
+  "sunpumpkin": {
+    "Bulwark": 533,
+    "Ferocity": 117,
+    "Might": 117,
+    "Pierce": 116,
+    "Precision": 117
+  },
+  "sunshroom": {
+    "Agility": 163,
+    "Fortitude": 162,
+    "Might": 163,
+    "Precision": 162,
+    "Vigor": 350
+  },
+  "sunsquash": {
+    "Agility": 112,
+    "Composure": 112,
+    "Ferocity": 112,
+    "Pierce": 112,
+    "Retribution": 552
+  },
+  "sunstar": {
+    "Composure": 128,
+    "Ferocity": 127,
+    "Might": 128,
+    "Onslaught": 489,
+    "Precision": 128
+  },
+  "superblackfootball": {
+    "Agility": 162,
+    "Composure": 162,
+    "Fortitude": 163,
+    "Onslaught": 350,
+    "Pierce": 163
+  },
+  "superblackhorse": {
+    "Bulwark": 350,
+    "Ferocity": 162,
+    "Might": 163,
+    "Pierce": 162,
+    "Precision": 163
+  },
+  "superbombthrower": {
+    "Agility": 142,
+    "Composure": 142,
+    "Fortitude": 143,
+    "Might": 142,
+    "Onslaught": 431
+  },
+  "supercaltrop": {
+    "Ferocity": 132,
+    "Fortitude": 131,
+    "Pierce": 131,
+    "Precision": 132,
+    "Retribution": 474
+  },
+  "supercaltroppot": {
+    "Agility": 117,
+    "Composure": 117,
+    "Focus": 533,
+    "Might": 117,
+    "Precision": 116
+  },
+  "supercherrygatling": {
+    "Ferocity": 149,
+    "Fortitude": 148,
+    "Onslaught": 407,
+    "Pierce": 148,
+    "Vigor": 148
+  },
+  "supercherryshooter": {
+    "Agility": 124,
+    "Composure": 124,
+    "Might": 123,
+    "Onslaught": 506,
+    "Precision": 123
+  },
+  "supercherryshooterzombie": {
+    "Agility": 162,
+    "Bulwark": 162,
+    "Ferocity": 162,
+    "Onslaught": 352,
+    "Vigor": 162
+  },
+  "superchomper": {
+    "Bulwark": 350,
+    "Composure": 151,
+    "Fortitude": 152,
+    "Onslaught": 195,
+    "Pierce": 152
+  },
+  "superdancepolzombie": {
+    "Agility": 474,
+    "Ferocity": 131,
+    "Might": 132,
+    "Precision": 132,
+    "Vigor": 131
+  },
+  "superdriver": {
+    "Agility": 195,
+    "Fortitude": 152,
+    "Onslaught": 350,
+    "Pierce": 152,
+    "Precision": 151
+  },
+  "superfume": {
+    "Composure": 152,
+    "Ferocity": 151,
+    "Might": 152,
+    "Onslaught": 350,
+    "Pierce": 195
+  },
+  "superfurnace": {
+    "Bulwark": 350,
+    "Fortitude": 152,
+    "Might": 151,
+    "Precision": 152,
+    "Vigor": 195
+  },
+  "supergargantuar": {
+    "Bulwark": 375,
+    "Composure": 157,
+    "Ferocity": 156,
+    "Focus": 156,
+    "Fortitude": 156
+  },
+  "supergatling": {
+    "Might": 148,
+    "Onslaught": 407,
+    "Pierce": 148,
+    "Precision": 148,
+    "Vigor": 149
+  },
+  "supergatlingpeamine": {
+    "Composure": 140,
+    "Ferocity": 140,
+    "Focus": 140,
+    "Fortitude": 140,
+    "Onslaught": 440
+  },
+  "supergatlingpumpkin": {
+    "Composure": 147,
+    "Might": 147,
+    "Onslaught": 411,
+    "Precision": 147,
+    "Vigor": 148
+  },
+  "superhorse": {
+    "Ferocity": 143,
+    "Focus": 144,
+    "Onslaught": 426,
+    "Pierce": 144,
+    "Retribution": 143
+  },
+  "superhurricaneblover": {
+    "Fortitude": 163,
+    "Might": 162,
+    "Precision": 162,
+    "Retribution": 350,
+    "Vigor": 163
+  },
+  "superhypno": {
+    "Composure": 142,
+    "Focus": 141,
+    "Onslaught": 394,
+    "Pierce": 142,
+    "Retribution": 181
+  },
+  "superhypnodoom": {
+    "Agility": 152,
+    "Ferocity": 152,
+    "Fortitude": 151,
+    "Onslaught": 195,
+    "Retribution": 350
+  },
+  "superhypnogatling": {
+    "Composure": 140,
+    "Onslaught": 440,
+    "Pierce": 140,
+    "Precision": 140,
+    "Vigor": 140
+  },
+  "superjackboxzombie": {
+    "Agility": 156,
+    "Ferocity": 156,
+    "Focus": 156,
+    "Might": 157,
+    "Retribution": 375
+  },
+  "superjalanut": {
+    "Bulwark": 533,
+    "Composure": 116,
+    "Fortitude": 117,
+    "Pierce": 117,
+    "Vigor": 117
+  },
+  "superkelp": {
+    "Agility": 137,
+    "Focus": 137,
+    "Might": 137,
+    "Onslaught": 451,
+    "Precision": 138
+  },
+  "superkirov": {
+    "Bulwark": 350,
+    "Ferocity": 152,
+    "Fortitude": 151,
+    "Onslaught": 195,
+    "Vigor": 152
+  },
+  "superladderzombie": {
+    "Composure": 162,
+    "Might": 162,
+    "Onslaught": 352,
+    "Pierce": 162,
+    "Precision": 162
+  },
+  "superlevatation": {
+    "Agility": 152,
+    "Ferocity": 152,
+    "Focus": 350,
+    "Precision": 195,
+    "Vigor": 151
+  },
+  "supermachinenut": {
+    "Bulwark": 562,
+    "Composure": 110,
+    "Fortitude": 110,
+    "Might": 109,
+    "Pierce": 109
+  },
+  "supermachinenutzombie": {
+    "Agility": 137,
+    "Bulwark": 455,
+    "Ferocity": 136,
+    "Fortitude": 136,
+    "Pierce": 136
+  },
+  "supermachineshardplant": {
+    "Agility": 121,
+    "Bulwark": 516,
+    "Composure": 121,
+    "Might": 121,
+    "Vigor": 121
+  },
+  "supermelon": {
+    "Composure": 126,
+    "Ferocity": 125,
+    "Fortitude": 125,
+    "Onslaught": 498,
+    "Precision": 126
+  },
+  "supernutshooter": {
+    "Bulwark": 195,
+    "Focus": 152,
+    "Onslaught": 350,
+    "Pierce": 152,
+    "Vigor": 151
+  },
+  "superpenguinzombie": {
+    "Agility": 159,
+    "Composure": 159,
+    "Might": 160,
+    "Onslaught": 363,
+    "Precision": 159
+  },
+  "superpogozombie": {
+    "Agility": 393,
+    "Ferocity": 152,
+    "Focus": 152,
+    "Fortitude": 152,
+    "Pierce": 151
+  },
+  "superpolevaulter": {
+    "Agility": 434,
+    "Fortitude": 141,
+    "Might": 142,
+    "Precision": 141,
+    "Vigor": 142
+  },
+  "superpumpkin": {
+    "Composure": 117,
+    "Ferocity": 116,
+    "Focus": 116,
+    "Pierce": 116,
+    "Retribution": 535
+  },
+  "supersnowgatling": {
+    "Bulwark": 195,
+    "Composure": 151,
+    "Might": 152,
+    "Onslaught": 350,
+    "Vigor": 152
+  },
+  "supersnowmonsterzombie": {
+    "Agility": 195,
+    "Ferocity": 152,
+    "Fortitude": 152,
+    "Might": 350,
+    "Precision": 151
+  },
+  "superspruce": {
+    "Composure": 140,
+    "Ferocity": 140,
+    "Focus": 140,
+    "Pierce": 440,
+    "Vigor": 140
+  },
+  "superstar": {
+    "Focus": 131,
+    "Fortitude": 132,
+    "Onslaught": 474,
+    "Precision": 132,
+    "Vigor": 131
+  },
+  "supersubmarine": {
+    "Agility": 195,
+    "Bulwark": 350,
+    "Composure": 152,
+    "Ferocity": 152,
+    "Precision": 151
+  },
+  "supersunnut": {
+    "Composure": 116,
+    "Focus": 116,
+    "Fortitude": 117,
+    "Retribution": 535,
+    "Vigor": 116
+  },
+  "supersunnutzombie": {
+    "Bulwark": 350,
+    "Ferocity": 162,
+    "Focus": 163,
+    "Fortitude": 163,
+    "Might": 162
+  },
+  "superthreegatling": {
+    "Composure": 148,
+    "Onslaught": 407,
+    "Pierce": 148,
+    "Precision": 149,
+    "Vigor": 148
+  },
+  "superthreepeater": {
+    "Focus": 141,
+    "Fortitude": 141,
+    "Onslaught": 398,
+    "Pierce": 180,
+    "Precision": 140
+  },
+  "superthreepeater_sp": {
+    "Ferocity": 140,
+    "Might": 140,
+    "Onslaught": 400,
+    "Pierce": 180,
+    "Vigor": 140
+  },
+  "supertorch": {
+    "Composure": 138,
+    "Focus": 137,
+    "Fortitude": 137,
+    "Onslaught": 451,
+    "Precision": 137
+  },
+  "superumbrella": {
+    "Bulwark": 533,
+    "Composure": 116,
+    "Ferocity": 117,
+    "Might": 117,
+    "Vigor": 117
+  },
+  "swordstar": {
+    "Focus": 140,
+    "Fortitude": 140,
+    "Onslaught": 401,
+    "Pierce": 179,
+    "Vigor": 140
+  },
+  "tallfirenut": {
+    "Composure": 109,
+    "Ferocity": 109,
+    "Might": 109,
+    "Precision": 109,
+    "Retribution": 564
+  },
+  "tallfirenutzombie": {
+    "Ferocity": 130,
+    "Focus": 130,
+    "Fortitude": 480,
+    "Might": 130,
+    "Precision": 130
+  },
+  "tallicenut": {
+    "Agility": 122,
+    "Composure": 122,
+    "Fortitude": 477,
+    "Retribution": 156,
+    "Vigor": 123
+  },
+  "tallicenutzombie": {
+    "Ferocity": 163,
+    "Fortitude": 350,
+    "Might": 163,
+    "Precision": 162,
+    "Vigor": 162
+  },
+  "tallnut": {
+    "Agility": 109,
+    "Bulwark": 562,
+    "Composure": 109,
+    "Focus": 110,
+    "Pierce": 110
+  },
+  "tallnutfootball": {
+    "Bulwark": 571,
+    "Ferocity": 107,
+    "Focus": 108,
+    "Might": 107,
+    "Pierce": 107
+  },
+  "tallnutfootballzombie": {
+    "Agility": 162,
+    "Bulwark": 350,
+    "Composure": 162,
+    "Precision": 163,
+    "Vigor": 163
+  },
+  "tanglekelp": {
+    "Ferocity": 162,
+    "Focus": 163,
+    "Might": 162,
+    "Pierce": 163,
+    "Retribution": 350
+  },
+  "thorns": {
+    "Agility": 120,
+    "Composure": 119,
+    "Onslaught": 521,
+    "Precision": 120,
+    "Vigor": 120
+  },
+  "thornsbamboo": {
+    "Ferocity": 162,
+    "Focus": 163,
+    "Might": 163,
+    "Pierce": 162,
+    "Retribution": 350
+  },
+  "thornslotus": {
+    "Agility": 162,
+    "Composure": 162,
+    "Focus": 350,
+    "Precision": 163,
+    "Vigor": 163
+  },
+  "thornsshulk": {
+    "Ferocity": 150,
+    "Might": 150,
+    "Onslaught": 401,
+    "Pierce": 150,
+    "Precision": 149
+  },
+  "thornsspruce": {
+    "Agility": 119,
+    "Composure": 119,
+    "Pierce": 119,
+    "Retribution": 524,
+    "Vigor": 119
+  },
+  "threecabbage": {
+    "Ferocity": 152,
+    "Might": 152,
+    "Onslaught": 351,
+    "Pierce": 194,
+    "Vigor": 151
+  },
+  "threecorn": {
+    "Agility": 149,
+    "Composure": 148,
+    "Onslaught": 407,
+    "Precision": 148,
+    "Vigor": 148
+  },
+  "threekelp": {
+    "Agility": 140,
+    "Composure": 140,
+    "Ferocity": 140,
+    "Might": 140,
+    "Onslaught": 440
+  },
+  "threemelon": {
+    "Ferocity": 130,
+    "Focus": 131,
+    "Might": 130,
+    "Onslaught": 478,
+    "Precision": 131
+  },
+  "threemine": {
+    "Agility": 140,
+    "Composure": 140,
+    "Onslaught": 440,
+    "Precision": 140,
+    "Vigor": 140
+  },
+  "threenut": {
+    "Agility": 128,
+    "Ferocity": 128,
+    "Focus": 129,
+    "Might": 128,
+    "Pierce": 487
+  },
+  "threepeater": {
+    "Composure": 140,
+    "Focus": 141,
+    "Fortitude": 140,
+    "Precision": 438,
+    "Vigor": 141
+  },
+  "threeplantern": {
+    "Agility": 147,
+    "Ferocity": 147,
+    "Might": 147,
+    "Pierce": 188,
+    "Precision": 371
+  },
+  "threepot": {
+    "Composure": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Fortitude": 162,
+    "Vigor": 163
+  },
+  "threepumpkin": {
+    "Agility": 116,
+    "Composure": 116,
+    "Might": 117,
+    "Retribution": 535,
+    "Vigor": 116
+  },
+  "threespike": {
+    "Agility": 151,
+    "Fortitude": 152,
+    "Might": 152,
+    "Pierce": 350,
+    "Precision": 195
+  },
+  "threesquash": {
+    "Composure": 138,
+    "Ferocity": 137,
+    "Fortitude": 137,
+    "Onslaught": 451,
+    "Vigor": 137
+  },
+  "threetorch": {
+    "Agility": 162,
+    "Ferocity": 162,
+    "Focus": 163,
+    "Might": 163,
+    "Onslaught": 350
+  },
+  "thronsaloes": {
+    "Composure": 137,
+    "Focus": 137,
+    "Fortitude": 137,
+    "Onslaught": 451,
+    "Vigor": 138
+  },
+  "torchfirenut": {
+    "Agility": 113,
+    "Composure": 113,
+    "Fortitude": 548,
+    "Might": 113,
+    "Vigor": 113
+  },
+  "torchfirepumpkin": {
+    "Composure": 113,
+    "Ferocity": 113,
+    "Focus": 113,
+    "Fortitude": 548,
+    "Might": 113
+  },
+  "torchfume": {
+    "Agility": 152,
+    "Ferocity": 151,
+    "Pierce": 195,
+    "Retribution": 350,
+    "Vigor": 152
+  },
+  "torchmine": {
+    "Composure": 118,
+    "Focus": 118,
+    "Might": 118,
+    "Onslaught": 529,
+    "Vigor": 117
+  },
+  "torchpumpkin": {
+    "Agility": 116,
+    "Ferocity": 115,
+    "Focus": 539,
+    "Might": 115,
+    "Precision": 115
+  },
+  "torchseashroom": {
+    "Agility": 162,
+    "Composure": 163,
+    "Focus": 350,
+    "Pierce": 162,
+    "Vigor": 163
+  },
+  "torchspike": {
+    "Composure": 137,
+    "Ferocity": 138,
+    "Might": 137,
+    "Onslaught": 451,
+    "Precision": 137
+  },
+  "torchsunflower": {
+    "Agility": 162,
+    "Ferocity": 163,
+    "Focus": 350,
+    "Pierce": 162,
+    "Vigor": 163
+  },
+  "torchwood": {
+    "Composure": 162,
+    "Ferocity": 162,
+    "Might": 163,
+    "Onslaught": 350,
+    "Precision": 163
+  },
+  "tower_bigsunshroom": {
+    "Agility": 163,
+    "Focus": 350,
+    "Pierce": 162,
+    "Precision": 162,
+    "Vigor": 163
+  },
+  "tower_cherrychomper": {
+    "Composure": 113,
+    "Ferocity": 113,
+    "Might": 113,
+    "Retribution": 549,
+    "Vigor": 112
+  },
+  "tower_cherryshooter": {
+    "Agility": 148,
+    "Might": 149,
+    "Onslaught": 407,
+    "Pierce": 148,
+    "Precision": 148
+  },
+  "tower_doomfume": {
+    "Composure": 134,
+    "Ferocity": 134,
+    "Onslaught": 426,
+    "Pierce": 172,
+    "Vigor": 134
+  },
+  "tower_doomstar": {
+    "Agility": 119,
+    "Composure": 118,
+    "Might": 119,
+    "Onslaught": 526,
+    "Precision": 118
+  },
+  "tower_electriconion": {
+    "Agility": 148,
+    "Ferocity": 149,
+    "Might": 148,
+    "Onslaught": 407,
+    "Vigor": 148
+  },
+  "tower_gravebuster": {
+    "Bulwark": 350,
+    "Composure": 162,
+    "Fortitude": 163,
+    "Pierce": 162,
+    "Precision": 163
+  },
+  "tower_iceblover": {
+    "Agility": 143,
+    "Ferocity": 144,
+    "Focus": 427,
+    "Might": 143,
+    "Vigor": 143
+  },
+  "tower_icegloom": {
+    "Composure": 150,
+    "Fortitude": 150,
+    "Onslaught": 401,
+    "Pierce": 149,
+    "Precision": 150
+  },
+  "tower_lilypad": {
+    "Agility": 162,
+    "Bulwark": 350,
+    "Ferocity": 163,
+    "Might": 162,
+    "Vigor": 163
+  },
+  "tower_peapuff": {
+    "Composure": 149,
+    "Fortitude": 149,
+    "Onslaught": 404,
+    "Pierce": 149,
+    "Precision": 149
+  },
+  "tower_peasunflower": {
+    "Ferocity": 141,
+    "Might": 140,
+    "Precision": 438,
+    "Retribution": 141,
+    "Vigor": 140
+  },
+  "tower_scaredyfume": {
+    "Agility": 139,
+    "Composure": 138,
+    "Ferocity": 138,
+    "Fortitude": 139,
+    "Pierce": 446
+  },
+  "tower_squashnut": {
+    "Agility": 162,
+    "Fortitude": 162,
+    "Might": 163,
+    "Retribution": 350,
+    "Vigor": 163
+  },
+  "tower_starnut": {
+    "Composure": 141,
+    "Ferocity": 141,
+    "Might": 140,
+    "Retribution": 437,
+    "Vigor": 141
+  },
+  "tower_sunmine": {
+    "Agility": 119,
+    "Composure": 118,
+    "Ferocity": 118,
+    "Fortitude": 119,
+    "Onslaught": 526
+  },
+  "tower_sunshroom": {
+    "Agility": 163,
+    "Composure": 162,
+    "Focus": 350,
+    "Fortitude": 162,
+    "Vigor": 163
+  },
+  "tower_threemine": {
+    "Ferocity": 148,
+    "Might": 149,
+    "Onslaught": 407,
+    "Pierce": 148,
+    "Precision": 148
+  },
+  "tower_watercan": {
+    "Agility": 132,
+    "Fortitude": 131,
+    "Might": 131,
+    "Retribution": 474,
+    "Vigor": 132
+  },
+  "trainingdummy": {
+    "Composure": 115,
+    "Ferocity": 115,
+    "Fortitude": 540,
+    "Pierce": 115,
+    "Precision": 115
+  },
+  "treasuremine": {
+    "Agility": 112,
+    "Composure": 112,
+    "Might": 112,
+    "Retribution": 552,
+    "Vigor": 112
+  },
+  "twinflower": {
+    "Composure": 162,
+    "Ferocity": 163,
+    "Focus": 350,
+    "Pierce": 162,
+    "Precision": 163
+  },
+  "twinmarigold": {
+    "Agility": 162,
+    "Bulwark": 162,
+    "Focus": 350,
+    "Might": 163,
+    "Vigor": 163
+  },
+  "twinshulk": {
+    "Composure": 151,
+    "Ferocity": 152,
+    "Onslaught": 350,
+    "Pierce": 195,
+    "Precision": 152
+  },
+  "ulti_cherrygatling": {
+    "Agility": 150,
+    "Bulwark": 150,
+    "Might": 150,
+    "Onslaught": 400,
+    "Vigor": 150
+  },
+  "ultimatebamboo": {
+    "Bulwark": 562,
+    "Composure": 109,
+    "Ferocity": 110,
+    "Pierce": 109,
+    "Precision": 110
+  },
+  "ultimatebigchomper": {
+    "Agility": 115,
+    "Might": 115,
+    "Onslaught": 541,
+    "Precision": 114,
+    "Vigor": 115
+  },
+  "ultimatebiggatling": {
+    "Composure": 158,
+    "Ferocity": 158,
+    "Onslaught": 368,
+    "Pierce": 158,
+    "Vigor": 158
+  },
+  "ultimatebigsniper": {
+    "Agility": 163,
+    "Fortitude": 162,
+    "Might": 163,
+    "Onslaught": 350,
+    "Precision": 162
+  },
+  "ultimateblover": {
+    "Composure": 151,
+    "Ferocity": 152,
+    "Focus": 195,
+    "Pierce": 152,
+    "Retribution": 350
+  },
+  "ultimatecabbage": {
+    "Agility": 124,
+    "Might": 123,
+    "Onslaught": 506,
+    "Precision": 123,
+    "Vigor": 124
+  },
+  "ultimatecabbagecannon": {
+    "Ferocity": 124,
+    "Fortitude": 124,
+    "Might": 123,
+    "Onslaught": 506,
+    "Vigor": 123
+  },
+  "ultimatecactus": {
+    "Agility": 139,
+    "Fortitude": 138,
+    "Onslaught": 406,
+    "Pierce": 178,
+    "Precision": 139
+  },
+  "ultimatecannon": {
+    "Composure": 118,
+    "Ferocity": 118,
+    "Might": 117,
+    "Onslaught": 529,
+    "Vigor": 118
+  },
+  "ultimatecattail": {
+    "Agility": 139,
+    "Composure": 139,
+    "Onslaught": 406,
+    "Pierce": 178,
+    "Precision": 138
+  },
+  "ultimatechomper": {
+    "Bulwark": 350,
+    "Ferocity": 152,
+    "Fortitude": 152,
+    "Might": 151,
+    "Vigor": 195
+  },
+  "ultimatecorn": {
+    "Agility": 118,
+    "Composure": 118,
+    "Fortitude": 117,
+    "Precision": 118,
+    "Retribution": 529
+  },
+  "ultimatecornfume": {
+    "Composure": 162,
+    "Ferocity": 163,
+    "Might": 162,
+    "Onslaught": 350,
+    "Pierce": 163
+  },
+  "ultimatedolphin": {
+    "Agility": 155,
+    "Fortitude": 154,
+    "Onslaught": 382,
+    "Precision": 155,
+    "Vigor": 154
+  },
+  "ultimatedoomgatling": {
+    "Composure": 138,
+    "Ferocity": 139,
+    "Focus": 139,
+    "Onslaught": 406,
+    "Pierce": 178
+  },
+  "ultimatedoomscaredy": {
+    "Agility": 139,
+    "Focus": 178,
+    "Might": 139,
+    "Onslaught": 406,
+    "Precision": 138
+  },
+  "ultimateendoflamezombie": {
+    "Bulwark": 424,
+    "Composure": 144,
+    "Ferocity": 144,
+    "Fortitude": 144,
+    "Vigor": 144
+  },
+  "ultimateexplodecannon": {
+    "Agility": 112,
+    "Might": 112,
+    "Onslaught": 554,
+    "Pierce": 111,
+    "Precision": 111
+  },
+  "ultimatefireseashroom": {
+    "Agility": 127,
+    "Focus": 128,
+    "Fortitude": 128,
+    "Onslaught": 489,
+    "Vigor": 128
+  },
+  "ultimatefly": {
+    "Composure": 130,
+    "Ferocity": 131,
+    "Might": 131,
+    "Pierce": 440,
+    "Precision": 168
+  },
+  "ultimatefootballdrown": {
+    "Agility": 119,
+    "Focus": 119,
+    "Fortitude": 120,
+    "Onslaught": 523,
+    "Vigor": 119
+  },
+  "ultimatefootballzombie": {
+    "Bulwark": 195,
+    "Composure": 151,
+    "Ferocity": 152,
+    "Might": 152,
+    "Onslaught": 350
+  },
+  "ultimatefume": {
+    "Fortitude": 143,
+    "Onslaught": 389,
+    "Pierce": 183,
+    "Precision": 143,
+    "Vigor": 142
+  },
+  "ultimategargantuar": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Ferocity": 162,
+    "Focus": 163,
+    "Might": 162
+  },
+  "ultimategarlicsplit": {
+    "Composure": 142,
+    "Fortitude": 143,
+    "Onslaught": 183,
+    "Pierce": 390,
+    "Precision": 142
+  },
+  "ultimategatling": {
+    "Agility": 123,
+    "Focus": 124,
+    "Fortitude": 123,
+    "Onslaught": 506,
+    "Vigor": 124
+  },
+  "ultimategatlingblover": {
+    "Composure": 123,
+    "Ferocity": 123,
+    "Might": 124,
+    "Onslaught": 506,
+    "Vigor": 124
+  },
+  "ultimategloom": {
+    "Agility": 127,
+    "Focus": 128,
+    "Onslaught": 489,
+    "Precision": 128,
+    "Retribution": 128
+  },
+  "ultimategoldgargantuar": {
+    "Composure": 157,
+    "Ferocity": 158,
+    "Fortitude": 369,
+    "Might": 158,
+    "Vigor": 158
+  },
+  "ultimatehelmetgatling": {
+    "Agility": 162,
+    "Focus": 162,
+    "Onslaught": 350,
+    "Precision": 163,
+    "Retribution": 163
+  },
+  "ultimatehorse": {
+    "Bulwark": 158,
+    "Composure": 158,
+    "Might": 158,
+    "Onslaught": 367,
+    "Vigor": 159
+  },
+  "ultimatehorse2": {
+    "Bulwark": 195,
+    "Ferocity": 152,
+    "Onslaught": 350,
+    "Precision": 152,
+    "Retribution": 151
+  },
+  "ultimatehugenut": {
+    "Agility": 106,
+    "Bulwark": 575,
+    "Ferocity": 106,
+    "Focus": 107,
+    "Vigor": 106
+  },
+  "ultimatehypno": {
+    "Composure": 121,
+    "Focus": 121,
+    "Might": 121,
+    "Precision": 120,
+    "Retribution": 517
+  },
+  "ultimatehypnodoom": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Ferocity": 162,
+    "Fortitude": 163,
+    "Vigor": 162
+  },
+  "ultimatehypnopumpkin": {
+    "Composure": 163,
+    "Focus": 162,
+    "Might": 163,
+    "Precision": 162,
+    "Retribution": 350
+  },
+  "ultimateicedoom": {
+    "Agility": 112,
+    "Fortitude": 111,
+    "Onslaught": 554,
+    "Pierce": 112,
+    "Vigor": 111
+  },
+  "ultimateiceshroom": {
+    "Composure": 123,
+    "Ferocity": 124,
+    "Might": 123,
+    "Onslaught": 506,
+    "Pierce": 124
+  },
+  "ultimateiceshroom2": {
+    "Agility": 139,
+    "Focus": 139,
+    "Fortitude": 138,
+    "Onslaught": 406,
+    "Precision": 178
+  },
+  "ultimateimpking": {
+    "Agility": 413,
+    "Ferocity": 147,
+    "Might": 146,
+    "Pierce": 147,
+    "Vigor": 147
+  },
+  "ultimatejackboxzombie": {
+    "Composure": 157,
+    "Focus": 157,
+    "Fortitude": 157,
+    "Onslaught": 372,
+    "Precision": 157
+  },
+  "ultimatejacksondriver": {
+    "Bulwark": 393,
+    "Ferocity": 152,
+    "Might": 151,
+    "Pierce": 152,
+    "Vigor": 152
+  },
+  "ultimatejalanut": {
+    "Composure": 138,
+    "Focus": 137,
+    "Fortitude": 137,
+    "Onslaught": 412,
+    "Retribution": 176
+  },
+  "ultimatejalapeno": {
+    "Ferocity": 162,
+    "Pierce": 162,
+    "Precision": 163,
+    "Retribution": 350,
+    "Vigor": 163
+  },
+  "ultimatejalapuff": {
+    "Bulwark": 350,
+    "Composure": 163,
+    "Focus": 162,
+    "Fortitude": 162,
+    "Might": 163
+  },
+  "ultimatekelp": {
+    "Focus": 378,
+    "Onslaught": 186,
+    "Pierce": 145,
+    "Precision": 146,
+    "Vigor": 145
+  },
+  "ultimatekirovzombie": {
+    "Agility": 162,
+    "Composure": 162,
+    "Ferocity": 163,
+    "Might": 163,
+    "Onslaught": 350
+  },
+  "ultimatelanternsplit": {
+    "Focus": 378,
+    "Fortitude": 146,
+    "Pierce": 145,
+    "Precision": 186,
+    "Vigor": 145
+  },
+  "ultimatelegionzombie": {
+    "Agility": 152,
+    "Bulwark": 195,
+    "Composure": 151,
+    "Ferocity": 152,
+    "Fortitude": 350
+  },
+  "ultimatelunarcabbage": {
+    "Ferocity": 112,
+    "Might": 113,
+    "Pierce": 112,
+    "Precision": 113,
+    "Vigor": 550
+  },
+  "ultimatemachinenut": {
+    "Agility": 122,
+    "Bulwark": 475,
+    "Composure": 123,
+    "Might": 123,
+    "Vigor": 157
+  },
+  "ultimatemachinenutzombie": {
+    "Bulwark": 569,
+    "Ferocity": 107,
+    "Might": 108,
+    "Pierce": 108,
+    "Precision": 108
+  },
+  "ultimatemagnet": {
+    "Agility": 124,
+    "Composure": 124,
+    "Onslaught": 506,
+    "Pierce": 123,
+    "Precision": 123
+  },
+  "ultimatemelon": {
+    "Ferocity": 142,
+    "Might": 142,
+    "Onslaught": 394,
+    "Pierce": 181,
+    "Retribution": 141
+  },
+  "ultimatemeloncannon": {
+    "Agility": 133,
+    "Composure": 133,
+    "Fortitude": 134,
+    "Onslaught": 429,
+    "Precision": 171
+  },
+  "ultimatemelonpuff": {
+    "Ferocity": 146,
+    "Fortitude": 146,
+    "Might": 147,
+    "Onslaught": 374,
+    "Precision": 187
+  },
+  "ultimateminigun": {
+    "Agility": 124,
+    "Composure": 123,
+    "Focus": 123,
+    "Onslaught": 506,
+    "Retribution": 124
+  },
+  "ultimatepaperzombie": {
+    "Bulwark": 350,
+    "Ferocity": 162,
+    "Might": 163,
+    "Pierce": 163,
+    "Retribution": 162
+  },
+  "ultimateplantern": {
+    "Agility": 129,
+    "Composure": 129,
+    "Focus": 448,
+    "Fortitude": 129,
+    "Onslaught": 165
+  },
+  "ultimatepoisonfume": {
+    "Agility": 152,
+    "Composure": 152,
+    "Fortitude": 151,
+    "Onslaught": 350,
+    "Pierce": 195
+  },
+  "ultimateportalnut": {
+    "Bulwark": 571,
+    "Ferocity": 107,
+    "Might": 107,
+    "Precision": 108,
+    "Vigor": 107
+  },
+  "ultimateportalsniper": {
+    "Might": 127,
+    "Onslaught": 163,
+    "Precision": 456,
+    "Retribution": 127,
+    "Vigor": 127
+  },
+  "ultimatepotatonut": {
+    "Agility": 106,
+    "Bulwark": 573,
+    "Composure": 107,
+    "Ferocity": 107,
+    "Retribution": 107
+  },
+  "ultimatepumpkin": {
+    "Ferocity": 152,
+    "Fortitude": 152,
+    "Might": 151,
+    "Pierce": 195,
+    "Retribution": 350
+  },
+  "ultimateredlunar": {
+    "Agility": 124,
+    "Composure": 123,
+    "Fortitude": 123,
+    "Onslaught": 506,
+    "Vigor": 124
+  },
+  "ultimateseashroom": {
+    "Agility": 156,
+    "Composure": 156,
+    "Ferocity": 155,
+    "Fortitude": 377,
+    "Vigor": 156
+  },
+  "ultimatesnipergatling": {
+    "Focus": 152,
+    "Might": 151,
+    "Onslaught": 195,
+    "Pierce": 152,
+    "Precision": 350
+  },
+  "ultimatesnowgatlingpuff": {
+    "Agility": 127,
+    "Composure": 128,
+    "Ferocity": 127,
+    "Pierce": 490,
+    "Vigor": 128
+  },
+  "ultimatesnowzombie": {
+    "Focus": 163,
+    "Might": 163,
+    "Onslaught": 350,
+    "Retribution": 162,
+    "Vigor": 162
+  },
+  "ultimatespring": {
+    "Agility": 152,
+    "Composure": 152,
+    "Ferocity": 151,
+    "Focus": 350,
+    "Onslaught": 195
+  },
+  "ultimatespruce": {
+    "Agility": 126,
+    "Bulwark": 495,
+    "Fortitude": 126,
+    "Might": 127,
+    "Retribution": 126
+  },
+  "ultimatestar": {
+    "Composure": 152,
+    "Ferocity": 152,
+    "Onslaught": 350,
+    "Precision": 195,
+    "Vigor": 151
+  },
+  "ultimatestartorch": {
+    "Agility": 117,
+    "Fortitude": 118,
+    "Might": 118,
+    "Onslaught": 529,
+    "Retribution": 118
+  },
+  "ultimatesunflower": {
+    "Composure": 127,
+    "Ferocity": 127,
+    "Focus": 456,
+    "Might": 127,
+    "Onslaught": 163
+  },
+  "ultimatesungatlingpuff": {
+    "Agility": 127,
+    "Fortitude": 127,
+    "Pierce": 490,
+    "Retribution": 128,
+    "Vigor": 128
+  },
+  "ultimatesunmagnet": {
+    "Composure": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Might": 163,
+    "Vigor": 162
+  },
+  "ultimatesunnut": {
+    "Bulwark": 433,
+    "Fortitude": 132,
+    "Onslaught": 170,
+    "Precision": 133,
+    "Retribution": 132
+  },
+  "ultimateswordzombie": {
+    "Agility": 163,
+    "Bulwark": 350,
+    "Composure": 162,
+    "Might": 163,
+    "Precision": 162
+  },
+  "ultimatetallnut": {
+    "Bulwark": 473,
+    "Ferocity": 123,
+    "Fortitude": 158,
+    "Retribution": 123,
+    "Vigor": 123
+  },
+  "ultimatetorch": {
+    "Agility": 118,
+    "Ferocity": 118,
+    "Onslaught": 529,
+    "Retribution": 117,
+    "Vigor": 118
+  },
+  "ultimatewintermelon": {
+    "Agility": 123,
+    "Composure": 123,
+    "Might": 124,
+    "Onslaught": 506,
+    "Precision": 124
+  },
+  "ultiwatergargantuar": {
+    "Bulwark": 350,
+    "Ferocity": 163,
+    "Fortitude": 163,
+    "Retribution": 162,
+    "Vigor": 162
+  },
+  "umbrellaleaf": {
+    "Bulwark": 516,
+    "Composure": 121,
+    "Might": 121,
+    "Pierce": 121,
+    "Precision": 121
+  },
+  "umbrellapot": {
+    "Agility": 163,
+    "Focus": 350,
+    "Fortitude": 163,
+    "Might": 162,
+    "Pierce": 162
+  },
+  "vectorplant": {
+    "Composure": 162,
+    "Ferocity": 163,
+    "Focus": 350,
+    "Precision": 163,
+    "Vigor": 162
+  },
+  "voodoodollzombie": {
+    "Agility": 126,
+    "Fortitude": 126,
+    "Onslaught": 497,
+    "Pierce": 125,
+    "Retribution": 126
+  },
+  "wallnut": {
+    "Bulwark": 533,
+    "Composure": 116,
+    "Might": 117,
+    "Precision": 117,
+    "Retribution": 117
+  },
+  "wallnutzombie": {
+    "Agility": 162,
+    "Bulwark": 350,
+    "Ferocity": 163,
+    "Retribution": 162,
+    "Vigor": 163
+  },
+  "wateraloes": {
+    "Fortitude": 149,
+    "Might": 148,
+    "Onslaught": 407,
+    "Pierce": 148,
+    "Precision": 148
+  },
+  "waterballista": {
+    "Agility": 130,
+    "Composure": 131,
+    "Ferocity": 131,
+    "Onslaught": 478,
+    "Vigor": 130
+  },
+  "waterbamboo": {
+    "Bulwark": 526,
+    "Composure": 119,
+    "Fortitude": 119,
+    "Might": 118,
+    "Retribution": 118
+  },
+  "waterfurnace": {
+    "Bulwark": 350,
+    "Ferocity": 162,
+    "Pierce": 163,
+    "Precision": 163,
+    "Vigor": 162
+  },
+  "waterjackboxjumpzombie": {
+    "Agility": 188,
+    "Composure": 147,
+    "Fortitude": 147,
+    "Might": 147,
+    "Onslaught": 371
+  },
+  "watershulk": {
+    "Ferocity": 448,
+    "Pierce": 138,
+    "Precision": 138,
+    "Retribution": 138,
+    "Vigor": 138
+  },
+  "waterspruce": {
+    "Composure": 139,
+    "Fortitude": 139,
+    "Pierce": 178,
+    "Precision": 404,
+    "Retribution": 140
+  },
+  "wheat": {
+    "Agility": 163,
+    "Focus": 350,
+    "Might": 163,
+    "Retribution": 162,
+    "Vigor": 162
+  },
+  "whitefootball": {
+    "Agility": 162,
+    "Composure": 163,
+    "Fortitude": 350,
+    "Might": 163,
+    "Pierce": 162
+  },
+  "wintermelon": {
+    "Composure": 130,
+    "Might": 130,
+    "Onslaught": 478,
+    "Retribution": 131,
+    "Vigor": 131
+  },
+  "xxspot": {
+    "Agility": 163,
+    "Ferocity": 162,
+    "Focus": 350,
+    "Pierce": 162,
+    "Vigor": 163
+  },
+  "yellowfootball": {
+    "Agility": 352,
+    "Composure": 162,
+    "Might": 162,
+    "Precision": 162,
+    "Retribution": 162
+  },
+  "yellowgargantuar": {
+    "Ferocity": 143,
+    "Fortitude": 144,
+    "Pierce": 144,
+    "Retribution": 425,
+    "Vigor": 144
+  },
+  "zombie9527": {
+    "Agility": 437,
+    "Composure": 132,
+    "Fortitude": 168,
+    "Might": 131,
+    "Precision": 132
+  },
+  "zombieboss": {
+    "Composure": 114,
+    "Ferocity": 115,
+    "Onslaught": 541,
+    "Pierce": 115,
+    "Vigor": 115
+  },
+  "zombieboss2": {
+    "Fortitude": 577,
+    "Might": 106,
+    "Pierce": 105,
+    "Precision": 106,
+    "Vigor": 106
+  },
+  "zombieduck": {
+    "Composure": 163,
+    "Ferocity": 163,
+    "Fortitude": 350,
+    "Might": 162,
+    "Precision": 162
+  },
+  "zombieendoflame": {
+    "Ferocity": 162,
+    "Focus": 162,
+    "Onslaught": 350,
+    "Pierce": 163,
+    "Vigor": 163
+  },
+  "zombieloonnut": {
+    "Composure": 163,
+    "Might": 162,
+    "Onslaught": 351,
+    "Precision": 162,
+    "Retribution": 162
+  }
+}

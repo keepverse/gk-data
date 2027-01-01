@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "entityFamilies": {
+    "lead": {
+      "pattern": "^lead_[a-z][a-z0-9_]*$",
+      "description": "one of the three leads the story follows; the token stands for a names-registry row",
+      "negative": "not a character this seed declares and not a role the game casts"
+    },
+    "character": {
+      "pattern": "^c_[a-z][a-z0-9_]*$",
+      "description": "a named creature this seed declares, written as {c_<slug>} over the body of its character id",
+      "negative": "never a species name and never a person the seed does not declare"
+    },
+    "role": {
+      "pattern": "^role_[a-z][a-z_]*$",
+      "description": "whoever the game casts into a role this storylet declares",
+      "negative": "not a specific creature; you do not know who fills it"
+    }
+  },
+  "leads": {
+    "lead_summoner": {
+      "description": "the player's own summoner, the one the story follows",
+      "negative": "write the token; it is not a name, and you never invent one for it"
+    },
+    "lead_companion": {
+      "description": "the time-travelling companion at the summoner's side",
+      "negative": "not a creature from the roster; never name it"
+    },
+    "lead_antagonist": {
+      "description": "the villain of the chase, whose broken time engine scattered the pieces",
+      "negative": "write the token itself; it is not a name, and you never invent one for it"
+    }
+  },
+  "forms": {
+    "start": {
+      "description": "the name capitalised for the start of a sentence, with its article if it has one",
+      "negative": "not for mid-sentence use"
+    },
+    "bare": {
+      "description": "the name without its article, for address",
+      "negative": "not a nickname; it is the same name without \"the\""
+    },
+    "epithet": {
+      "description": "a character's title-like epithet, for variety in place of its name",
+      "negative": "not a second name; use it for variety, not to introduce someone new"
+    }
+  },
+  "pronouns": {
+    "subj": {
+      "description": "the subject pronoun agreeing with the entity's gender tag",
+      "negative": "a pronoun token stands for this entity only; it is not a pronoun you choose"
+    },
+    "obj": {
+      "description": "the object pronoun agreeing with the entity's gender tag",
+      "negative": "a pronoun token stands for this entity only; it is not a pronoun you choose"
+    },
+    "poss": {
+      "description": "the possessive pronoun agreeing with the entity's gender tag",
+      "negative": "a pronoun token stands for this entity only; it is not a pronoun you choose"
+    }
+  },
+  "slots": {
+    "place": {
+      "description": "where this happens, filled by the game",
+      "negative": "never write a place name"
+    },
+    "supply": {
+      "description": "the supply a use choice spends, filled by the game",
+      "negative": "never name an item"
+    },
+    "reward": {
+      "description": "what the player gains, filled by the game",
+      "negative": "never write an amount; the game fills it"
+    },
+    "cost": {
+      "description": "what the player pays, filled by the game",
+      "negative": "never write an amount; the game fills it"
+    }
+  },
+  "features": {
+    "gender": ["male", "female", "neuter", "none"],
+    "number": ["singular", "plural", "none"],
+    "article": ["definite", "none"]
+  },
+  "markup": {
+    "em": {
+      "shape": "paired",
+      "description": "stress on the enclosed words",
+      "negative": "not bold or colour; the presentation layer owns style"
+    },
+    "whisper": {
+      "shape": "paired",
+      "description": "spoken quietly",
+      "negative": "not a secret the player cannot read"
+    },
+    "shout": {
+      "shape": "paired",
+      "description": "spoken loudly",
+      "negative": "not capital letters"
+    },
+    "pause": {
+      "shape": "empty",
+      "description": "a beat of silence in speech",
+      "negative": "not a line break; never at the start or end of a string"
+    }
+  }
+}

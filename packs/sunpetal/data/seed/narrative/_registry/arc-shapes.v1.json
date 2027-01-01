@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "shapes": {
+    "rescue": {
+      "description": "Someone is held; the party hears of it, finds them, frees them and settles what it cost.",
+      "negative": "NOT an escort mission: the captive is not a party member until a `recruit` outcome, which this shape does not carry.",
+      "antagonistRules": false,
+      "roles": [
+        {
+          "roleId": "captive",
+          "kind": "required",
+          "allegiance": "independent",
+          "requires": ["source:named", "source:wild", "characterRole:captive"]
+        }
+      ],
+      "links": [
+        {
+          "linkId": "rescue.rumor",
+          "host": "delve.wild",
+          "storyletKind": "story",
+          "requiredChoiceKinds": [],
+          "rolesUsed": [],
+          "flagsSet": [{"flag": "rescue.heard", "kind": "progress"}],
+          "flagsRead": []
+        },
+        {
+          "linkId": "rescue.search",
+          "host": "delve.curio",
+          "storyletKind": "curio",
+          "requiredChoiceKinds": [],
+          "rolesUsed": ["captive"],
+          "flagsSet": [{"flag": "rescue.found", "kind": "progress"}],
+          "flagsRead": ["rescue.heard"]
+        },
+        {
+          "linkId": "rescue.confrontation",
+          "host": "delve.wild",
+          "storyletKind": "story",
+          "requiredChoiceKinds": ["fight"],
+          "rolesUsed": ["captive"],
+          "flagsSet": [{"flag": "rescue.freed", "kind": "outcome"}],
+          "flagsRead": ["rescue.found"]
+        },
+        {
+          "linkId": "rescue.aftermath",
+          "host": "delve.shrine",
+          "storyletKind": "shrine",
+          "requiredChoiceKinds": [],
+          "rolesUsed": ["captive"],
+          "flagsSet": [],
+          "flagsRead": ["rescue.freed"]
+        }
+      ]
+    },
+    "debt": {
+      "description": "A deal made now is collected later, and the player chooses how it is settled.",
+      "negative": "NOT a loan with an amount: the cost is priced by the runtime, never by the shape or the text.",
+      "antagonistRules": false,
+      "roles": [
+        {
+          "roleId": "creditor",
+          "kind": "required",
+          "allegiance": "independent",
+          "requires": ["characterRole:trader"]
+        }
+      ],
+      "links": [
+        {
+          "linkId": "debt.bargain",
+          "host": "delve.merchant",
+          "storyletKind": "bargain",
+          "requiredChoiceKinds": ["offer"],
+          "rolesUsed": ["creditor"],
+          "flagsSet": [{"flag": "debt.owed", "kind": "progress"}],
+          "flagsRead": []
+        },
+        {
+          "linkId": "debt.collection",
+          "host": "delve.unknown",
+          "storyletKind": "story",
+          "requiredChoiceKinds": [],
+          "rolesUsed": ["creditor"],
+          "flagsSet": [{"flag": "debt.called", "kind": "progress"}],
+          "flagsRead": ["debt.owed"]
+        },
+        {
+          "linkId": "debt.repay-or-betray",
+          "host": "delve.merchant",
+          "storyletKind": "bargain",
+          "requiredChoiceKinds": ["offer"],
+          "rolesUsed": ["creditor"],
+          "flagsSet": [{"flag": "debt.settled", "kind": "outcome"}],
+          "flagsRead": ["debt.called"]
+        }
+      ]
+    },
+    "rival": {
+      "description": "A fixed three-beat rivalry: the rival taunts, races the party and finally duels them.",
+      "negative": "NOT a nemesis: the rival never grows, ranks up or remembers an encounter (owner ruling R13).",
+      "antagonistRules": true,
+      "roles": [
+        {
+          "roleId": "rival",
+          "kind": "required",
+          "allegiance": "antagonist",
+          "requires": ["source:named"]
+        }
+      ],
+      "links": [
+        {
+          "linkId": "rival.taunt",
+          "host": "delve.wild",
+          "storyletKind": "story",
+          "requiredChoiceKinds": [],
+          "rolesUsed": ["rival"],
+          "flagsSet": [{"flag": "rival.met", "kind": "progress"}],
+          "flagsRead": []
+        },
+        {
+          "linkId": "rival.race",
+          "host": "delve.trap",
+          "storyletKind": "trap",
+          "requiredChoiceKinds": [],
+          "rolesUsed": ["rival"],
+          "flagsSet": [{"flag": "rival.raced", "kind": "progress"}],
+          "flagsRead": ["rival.met"]
+        },
+        {
+          "linkId": "rival.duel",
+          "host": "delve.wild",
+          "storyletKind": "story",
+          "requiredChoiceKinds": ["fight"],
+          "rolesUsed": ["rival"],
+          "flagsSet": [],
+          "flagsRead": ["rival.raced"]
+        }
+      ]
+    },
+    "lost-piece": {
+      "description": "A fragment of the time machine's history, found out of order and followed to what it opens.",
+      "negative": "NOT a spine chapter: it is texture that points at the spine and never advances it.",
+      "antagonistRules": false,
+      "roles": [],
+      "links": [
+        {
+          "linkId": "lost-piece.fragment",
+          "host": "delve.curio",
+          "storyletKind": "curio",
+          "requiredChoiceKinds": [],
+          "rolesUsed": [],
+          "flagsSet": [{"flag": "lost-piece.found", "kind": "progress"}],
+          "flagsRead": []
+        },
+        {
+          "linkId": "lost-piece.trail",
+          "host": "delve.unknown",
+          "storyletKind": "story",
+          "requiredChoiceKinds": [],
+          "rolesUsed": [],
+          "flagsSet": [{"flag": "lost-piece.traced", "kind": "progress"}],
+          "flagsRead": ["lost-piece.found"]
+        },
+        {
+          "linkId": "lost-piece.vault",
+          "host": "delve.shrine",
+          "storyletKind": "shrine",
+          "requiredChoiceKinds": [],
+          "rolesUsed": [],
+          "flagsSet": [{"flag": "lost-piece.opened", "kind": "progress"}],
+          "flagsRead": ["lost-piece.traced"]
+        },
+        {
+          "linkId": "lost-piece.revelation",
+          "host": "delve.shrine",
+          "storyletKind": "shrine",
+          "requiredChoiceKinds": [],
+          "rolesUsed": [],
+          "flagsSet": [],
+          "flagsRead": ["lost-piece.opened"]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "climate": "none",
+  "dispositionBase": "none",
+  "encounterRef": "none",
+  "eventPool": [
+    "event.shrine-creature.allpeater-001",
+    "event.shrine-creature.allpeater-002",
+    "event.shrine-creature.ashthreepeater-001",
+    "event.shrine-creature.ashthreepeater-002",
+    "event.shrine-creature.bucketnutzombie-001",
+    "event.shrine-creature.bucketzombie-001",
+    "event.shrine-creature.cabbagepult-001",
+    "event.shrine-creature.cactus-001",
+    "event.shrine-creature.cherrypaperzombie-001",
+    "event.shrine-creature.dolldiamond-001"
+  ],
+  "flavor": "A single, monolithic slab of polished obsidian stands in the center of a perfectly circular chamber. No light source is visible, yet the air hums with a rhythmic, low-frequency vibration that resonates in the marrow of your bones.",
+  "hazardBand": "light",
+  "kind": "shrine",
+  "name": "The Altar of the Unseen Pulse",
+  "reason": "The party must offer a memory or a drop of blood to the obsidian slab to unlock the heavy stone door on the far side.",
+  "roomId": "room.shrine-none-001",
+  "secretEligible": "no",
+  "sightBand": "dim",
+  "tags": []
+}

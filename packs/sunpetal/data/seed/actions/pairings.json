@@ -1,0 +1,4 @@
+{
+  "atom.chill-punisher": ["atom.freezing"],
+  "atom.rot-punisher": ["atom.venomous", "atom.withering", "atom.bloodletting", "atom.sporing"]
+}

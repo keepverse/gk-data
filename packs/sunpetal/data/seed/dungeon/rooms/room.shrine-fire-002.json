@@ -1,0 +1,26 @@
+{
+  "climate": "fire",
+  "dispositionBase": "none",
+  "encounterRef": "none",
+  "eventPool": [
+    "event.shrine-creature.allpeater-001",
+    "event.shrine-creature.allpeater-002",
+    "event.shrine-creature.ashthreepeater-001",
+    "event.shrine-creature.ashthreepeater-002",
+    "event.shrine-creature.bucketnutzombie-001",
+    "event.shrine-creature.bucketzombie-001",
+    "event.shrine-creature.cabbagepult-001",
+    "event.shrine-creature.cactus-001",
+    "event.shrine-creature.cherrypaperzombie-001",
+    "event.shrine-creature.dolldiamond-001"
+  ],
+  "flavor": "A single, massive obsidian pillar rises from a pool of white-hot slag, its surface etched with weeping runes that glow with a rhythmic, pulsing heat.",
+  "hazardBand": "heavy",
+  "kind": "shrine",
+  "name": "The Crucible of the First Spark",
+  "reason": "A ritual site dedicated to the primordial flame, where offerings are cast into the molten core to ensure the sun's return.",
+  "roomId": "room.shrine-fire-002",
+  "secretEligible": "yes",
+  "sightBand": "dim",
+  "tags": []
+}

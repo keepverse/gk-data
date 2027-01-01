@@ -1,0 +1,12 @@
+{
+  "_meta": { "schemaVersion": 1, "kind": "legion-tier-bands", "partition": "legion" },
+  "bands": {
+    "1": { "hp": 12, "attack": 4, "defense": 4, "damageMin": 1, "damageMax": 2, "speed": 4, "shots": 0 },
+    "2": { "hp": 10, "attack": 5, "defense": 3, "damageMin": 1, "damageMax": 3, "speed": 4, "shots": 12 },
+    "3": { "hp": 20, "attack": 7, "defense": 5, "damageMin": 3, "damageMax": 5, "speed": 7, "shots": 0 },
+    "4": { "hp": 35, "attack": 9, "defense": 9, "damageMin": 4, "damageMax": 7, "speed": 5, "shots": 0 },
+    "5": { "hp": 25, "attack": 8, "defense": 5, "damageMin": 3, "damageMax": 6, "speed": 5, "shots": 12 },
+    "6": { "hp": 55, "attack": 12, "defense": 12, "damageMin": 6, "damageMax": 9, "speed": 7, "shots": 0 },
+    "7": { "hp": 80, "attack": 16, "defense": 16, "damageMin": 12, "damageMax": 18, "speed": 12, "shots": 0 }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "choiceKinds": [
+    {
+      "id": "interact",
+      "gate": "none",
+      "argFamily": "none",
+      "description": "The player interacts — resolved by machinery that already exists.",
+      "negative": "NOT a free-form verb: every choice kind maps to one resolver. NOT a gate of its own when `gate` is `none`: only `use`/`offer`/`bring` carry an intrinsic condition."
+    },
+    {
+      "id": "leave",
+      "gate": "none",
+      "argFamily": "none",
+      "description": "The player leaves — resolved by machinery that already exists.",
+      "negative": "NOT a free-form verb: every choice kind maps to one resolver. NOT a gate of its own when `gate` is `none`: only `use`/`offer`/`bring` carry an intrinsic condition."
+    },
+    {
+      "id": "use",
+      "gate": "intrinsic",
+      "argFamily": "supplyTag",
+      "description": "The player uses — resolved by machinery that already exists.",
+      "negative": "NOT a free-form verb: every choice kind maps to one resolver. NOT a gate of its own when `gate` is `none`: only `use`/`offer`/`bring` carry an intrinsic condition."
+    },
+    {
+      "id": "offer",
+      "gate": "intrinsic",
+      "argFamily": "stock",
+      "description": "The player offers — resolved by machinery that already exists.",
+      "negative": "NOT a free-form verb: every choice kind maps to one resolver. NOT a gate of its own when `gate` is `none`: only `use`/`offer`/`bring` carry an intrinsic condition."
+    },
+    {
+      "id": "fight",
+      "gate": "none",
+      "argFamily": "none",
+      "description": "The player fights — resolved by machinery that already exists.",
+      "negative": "NOT a free-form verb: every choice kind maps to one resolver. NOT a gate of its own when `gate` is `none`: only `use`/`offer`/`bring` carry an intrinsic condition."
+    },
+    {
+      "id": "bring",
+      "gate": "intrinsic",
+      "argFamily": "element",
+      "description": "The player brings — resolved by machinery that already exists.",
+      "negative": "NOT a free-form verb: every choice kind maps to one resolver. NOT a gate of its own when `gate` is `none`: only `use`/`offer`/`bring` carry an intrinsic condition."
+    },
+    {
+      "id": "persuade",
+      "gate": "none",
+      "argFamily": "none",
+      "description": "The player persuades — resolved by machinery that already exists.",
+      "negative": "NOT a free-form verb: every choice kind maps to one resolver. NOT a gate of its own when `gate` is `none`: only `use`/`offer`/`bring` carry an intrinsic condition."
+    },
+    {
+      "id": "threaten",
+      "gate": "none",
+      "argFamily": "none",
+      "description": "The player threatens — resolved by machinery that already exists.",
+      "negative": "NOT a free-form verb: every choice kind maps to one resolver. NOT a gate of its own when `gate` is `none`: only `use`/`offer`/`bring` carry an intrinsic condition."
+    }
+  ]
+}

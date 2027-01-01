@@ -1,0 +1,43 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Fire",
+  "elementSecondary": "Air",
+  "gameTypeId": 313,
+  "magnitudes": {
+    "combat.block.shred.omni": 1210,
+    "combat.parry.shred.omni": 1210,
+    "combat.power.omni": 806,
+    "resource.max.hp": 8640,
+    "resource.max.hunger": 7200,
+    "resource.max.qi": 11232,
+    "resource.max.spirit": 6048,
+    "resource.max.stamina": 17568,
+    "resource.regen.hp": 311,
+    "resource.regen.hunger": 432,
+    "resource.regen.qi": 792,
+    "resource.regen.spirit": 288,
+    "resource.regen.stamina": 720
+  },
+  "pTheta": 1440,
+  "rangeCells": 5,
+  "rank": "Heirloom",
+  "rarity": "Heirloom",
+  "side": "zombie",
+  "speciesId": "Submarine_c",
+  "theta": 40,
+  "traitPool": [
+    "crushing-momentum",
+    "explosive-payload",
+    "missile-launching",
+    "submersible"
+  ],
+  "variantCount": 3,
+  "variants": [
+    "cursed",
+    "mutated",
+    "normal"
+  ]
+}

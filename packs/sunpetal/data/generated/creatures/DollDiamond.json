@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 3000,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Light",
+  "elementSecondary": null,
+  "gameTypeId": 21,
+  "magnitudes": {
+    "combat.defense.omni": 2784,
+    "progression.bonus.defense": 9280,
+    "progression.bonus.maxHp": 7424,
+    "resource.max.hp": 9280,
+    "resource.max.hunger": 9280,
+    "resource.max.qi": 5568,
+    "resource.max.spirit": 2784,
+    "resource.max.stamina": 7424,
+    "resource.regen.hp": 19,
+    "resource.regen.hunger": 278,
+    "resource.regen.qi": 371,
+    "resource.regen.spirit": 186,
+    "resource.regen.stamina": 464
+  },
+  "pTheta": 928,
+  "rangeCells": 1,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "zombie",
+  "speciesId": "DollDiamond",
+  "theta": 27,
+  "traitPool": [
+    "layered-armor",
+    "material-transition",
+    "matryoshka-mechanic"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "normal",
+    "shiny"
+  ]
+}

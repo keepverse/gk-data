@@ -1,0 +1,4047 @@
+{
+  "abyssswordstar": [
+    "immortal",
+    "plant"
+  ],
+  "acientsunnut": [
+    "converter",
+    "nut",
+    "plant"
+  ],
+  "allpeater": [
+    "pea",
+    "shooter"
+  ],
+  "apple": [
+    "guardian",
+    "plant"
+  ],
+  "armedgargantuar": [
+    "undead",
+    "zombie"
+  ],
+  "armoredimpzombie": [
+    "armored-biter",
+    "imp",
+    "minion",
+    "zombie"
+  ],
+  "ashthreepeater": [
+    "plant",
+    "trifid"
+  ],
+  "balloonzombie": [
+    "flyer",
+    "undead",
+    "zombie"
+  ],
+  "bamboo": [
+    "barrier",
+    "plant"
+  ],
+  "bamboodragon": [
+    "dragon",
+    "fire-breathing-summon",
+    "plant"
+  ],
+  "bamboofurnace": [
+    "plant",
+    "protector"
+  ],
+  "bamboospruce": [
+    "archer",
+    "hybrid",
+    "plant",
+    "ranged",
+    "shoot"
+  ],
+  "bedrocksnowzombie": [
+    "undead",
+    "zombie"
+  ],
+  "bedrocktallnut": [
+    "nut",
+    "plant"
+  ],
+  "bigchomper": [
+    "devourer",
+    "plant"
+  ],
+  "biggatling": [
+    "emplacement",
+    "plant"
+  ],
+  "biggloom": [
+    "mushroom",
+    "plant"
+  ],
+  "bigpumpkin": [
+    "guardian-armor",
+    "plant",
+    "pumpkin-shell"
+  ],
+  "bigseashroom": [
+    "fungal",
+    "mushroom"
+  ],
+  "bigsunnut": [
+    "nut",
+    "plant"
+  ],
+  "bigsunshroom": [
+    "economy",
+    "mushroom",
+    "plant"
+  ],
+  "bigwallnut": [
+    "nut",
+    "plant"
+  ],
+  "blackelephantzombie": [
+    "colossus",
+    "commander-bodyguard",
+    "elephant",
+    "guard",
+    "zombie"
+  ],
+  "blackflagfootball": [
+    "athlete",
+    "line"
+  ],
+  "blackfootball": [
+    "charger",
+    "hybrid",
+    "zombie"
+  ],
+  "blackfootball_a": [
+    "zombie"
+  ],
+  "blackfootball_b": [
+    "charger",
+    "elite-zombie-officer"
+  ],
+  "blackfootball_c": [
+    "elite",
+    "zombie-officer"
+  ],
+  "blackfootball_c2": [
+    "gunner",
+    "zombie-army-officer"
+  ],
+  "blackhorse": [
+    "cavalry",
+    "charger",
+    "zombie"
+  ],
+  "blackjackboxzombie": [
+    "bringer",
+    "zombie"
+  ],
+  "blacktrainzombie": [
+    "sled",
+    "transport",
+    "vehicle"
+  ],
+  "blover": [
+    "plant"
+  ],
+  "blovermine": [
+    "mine",
+    "plant"
+  ],
+  "bloverpot": [
+    "carrier",
+    "support-platform"
+  ],
+  "bloverumbrella": [
+    "plant"
+  ],
+  "blowerpumpkin": [
+    "gourd",
+    "hybrid",
+    "pumpkin"
+  ],
+  "bluegargantuar": [
+    "bruiser",
+    "warrior",
+    "zombie"
+  ],
+  "boatimp": [
+    "imp"
+  ],
+  "bucketdoom": [
+    "mushroom",
+    "shroom"
+  ],
+  "bucketnutzombie": [
+    "hybrid",
+    "zombie"
+  ],
+  "bucketpaper": [
+    "plant",
+    "support"
+  ],
+  "bucketplant": [
+    "bucket"
+  ],
+  "bucketzombie": [
+    "armored",
+    "zombie"
+  ],
+  "bucketzombieduck": [
+    "aquatic-amphibian",
+    "zombie"
+  ],
+  "bungizombie": [
+    "paratrooper",
+    "raider",
+    "zombie"
+  ],
+  "cabbageblover": [
+    "plant",
+    "support"
+  ],
+  "cabbagecaltrop": [
+    "interceptor",
+    "plant"
+  ],
+  "cabbagecannon": [
+    "lobber",
+    "plant"
+  ],
+  "cabbagefume": [
+    "hybrid",
+    "plant"
+  ],
+  "cabbagemelon": [
+    "hybrid",
+    "lobber",
+    "plant",
+    "thrower"
+  ],
+  "cabbagenut": [
+    "defensive-tank",
+    "nut"
+  ],
+  "cabbagepot": [
+    "base",
+    "booster",
+    "carrier",
+    "hybrid",
+    "plant"
+  ],
+  "cabbagepuff": [
+    "cannoneer",
+    "plant"
+  ],
+  "cabbagepult": [
+    "basic",
+    "lobber",
+    "plant",
+    "thrower"
+  ],
+  "cabbagesquash": [
+    "plant",
+    "thrower",
+    "volley"
+  ],
+  "cabbageumbrella": [
+    "plant",
+    "projectile-amplifier"
+  ],
+  "cacstusstar": [
+    "hybrid",
+    "plant",
+    "ranged",
+    "specialist"
+  ],
+  "cactus": [
+    "plant",
+    "ranged-thorn-shooter"
+  ],
+  "cactusblover": [
+    "air",
+    "cactus",
+    "plant"
+  ],
+  "cactuscaltrop": [
+    "plant",
+    "wall"
+  ],
+  "cactusfume": [
+    "cactus",
+    "fungus-artillery",
+    "lancer",
+    "plant"
+  ],
+  "cactusnut": [
+    "plant",
+    "wall"
+  ],
+  "cactuspumpkin": [
+    "plant",
+    "pumpkin"
+  ],
+  "cactusumbrella": [
+    "defender",
+    "defensive",
+    "plant"
+  ],
+  "caltrop": [
+    "plant",
+    "trap"
+  ],
+  "caltropfume": [
+    "fungal",
+    "hazard",
+    "vehicle"
+  ],
+  "caltropkelp_land": [
+    "plant",
+    "spike",
+    "thorn"
+  ],
+  "caltropkelp_water": [
+    "aquatic-thorn",
+    "plant"
+  ],
+  "caltropnut": [
+    "plant",
+    "wall"
+  ],
+  "caltroppot": [
+    "amplifier",
+    "carrier",
+    "plant"
+  ],
+  "catapultzombie": [
+    "athlete",
+    "ranged",
+    "vehicle-rider",
+    "zombie"
+  ],
+  "cattailgirl": [
+    "aquatic",
+    "artillery",
+    "catgirl",
+    "plant"
+  ],
+  "cattaillour": [
+    "grass",
+    "plant",
+    "summoner-artillery",
+    "tracker"
+  ],
+  "cattailplant": [
+    "bomber",
+    "flyer",
+    "hybrid",
+    "plant"
+  ],
+  "cherryblover": [
+    "bomber",
+    "flyer",
+    "hybrid",
+    "plant"
+  ],
+  "cherrybomb": [
+    "cherry",
+    "demolitionist",
+    "plant"
+  ],
+  "cherrycatapultzombie": [
+    "zombie"
+  ],
+  "cherrychomper": [
+    "devourer",
+    "plant"
+  ],
+  "cherryfume": [
+    "artillery",
+    "fungus",
+    "plant"
+  ],
+  "cherrygatling": [
+    "fire",
+    "gatling",
+    "hybrid",
+    "line",
+    "plant"
+  ],
+  "cherryhypno": [
+    "fungus",
+    "hybrid",
+    "line",
+    "plant",
+    "sacrifice"
+  ],
+  "cherryjalapeno": [
+    "fungus",
+    "hybrid",
+    "line",
+    "plant",
+    "sacrifice"
+  ],
+  "cherrymagnet": [
+    "explosive",
+    "line",
+    "nuke",
+    "plant"
+  ],
+  "cherrymine": [
+    "explosive",
+    "mine-layer",
+    "plant"
+  ],
+  "cherrynut": [
+    "nut"
+  ],
+  "cherrynutzombie": [
+    "nut-wall-tank",
+    "zombie"
+  ],
+  "cherrypaperz95": [
+    "cherry-bomb-sponge",
+    "zombie"
+  ],
+  "cherrypaperzombie": [
+    "thrower",
+    "zombie"
+  ],
+  "cherrypot": [
+    "carrier",
+    "hybrid",
+    "plant",
+    "roof"
+  ],
+  "cherrypuff": [
+    "fungus",
+    "shroom"
+  ],
+  "cherrypumpkin": [
+    "explosive-bulwark",
+    "gourd",
+    "hybrid"
+  ],
+  "cherryscaredy": [
+    "hybrid",
+    "mushroom",
+    "shroom"
+  ],
+  "cherryshooter": [
+    "bomber",
+    "plant"
+  ],
+  "cherryshooterzombie": [
+    "cherkin",
+    "noble",
+    "zombie"
+  ],
+  "cherrysplit": [
+    "explosive",
+    "plant"
+  ],
+  "cherrysquash": [
+    "bomber",
+    "plant"
+  ],
+  "cherrysubmarine": [
+    "aquatic-heavy-craft",
+    "submersible",
+    "vehicle"
+  ],
+  "cherrythreepeater": [
+    "charge",
+    "hybrid",
+    "lane",
+    "line",
+    "plant"
+  ],
+  "cherrytorch": [
+    "cherry-bomb",
+    "plant",
+    "torchwood"
+  ],
+  "cherryultimatepumpkin": [
+    "canopy",
+    "hybrid",
+    "line",
+    "plant",
+    "support"
+  ],
+  "cherryumbrella": [
+    "canopy",
+    "hybrid",
+    "line",
+    "plant",
+    "support"
+  ],
+  "chickenimp": [
+    "imp-spawner",
+    "rider",
+    "zombie"
+  ],
+  "chomper": [
+    "devourer",
+    "plant"
+  ],
+  "chomperpumpkin": [
+    "plant",
+    "pumpkin"
+  ],
+  "chompersquash": [
+    "devourer",
+    "gourd"
+  ],
+  "chrysantheautumn": [
+    "plant",
+    "support-buff-provider"
+  ],
+  "coachpaper": [
+    "coach",
+    "commander",
+    "zombie"
+  ],
+  "cobcannon": [
+    "cannon-artillery",
+    "line",
+    "plant"
+  ],
+  "conezombie": [
+    "zombie"
+  ],
+  "conezombieduck": [
+    "aquatic-traveller",
+    "conehead",
+    "zombie"
+  ],
+  "cornblover": [
+    "lobber",
+    "support"
+  ],
+  "corncabbage": [
+    "fusion",
+    "lobber",
+    "plant"
+  ],
+  "corncaltrop": [
+    "aquatic-traveller",
+    "conehead",
+    "zombie"
+  ],
+  "cornfume": [
+    "hybrid",
+    "mushroom"
+  ],
+  "cornmelon": [
+    "hybrid",
+    "lobber-pult",
+    "ranged-artillery",
+    "thrower"
+  ],
+  "cornnut": [
+    "nut",
+    "pult"
+  ],
+  "cornpot": [
+    "aquatic-traveller",
+    "conehead",
+    "zombie"
+  ],
+  "cornpuff": [
+    "thrower"
+  ],
+  "cornpult": [
+    "corn",
+    "lobber",
+    "plant"
+  ],
+  "cornumbrella": [
+    "plant"
+  ],
+  "dancepolzombie": [
+    "athlete",
+    "dancer",
+    "entourage",
+    "zombie"
+  ],
+  "dancepolzombie2": [
+    "performer",
+    "zombie"
+  ],
+  "darkthreepeater": [
+    "lane",
+    "shooter"
+  ],
+  "deathchomper": [
+    "chomper-lineage",
+    "fusion",
+    "plant",
+    "plant-destroyer",
+    "summoner"
+  ],
+  "deathmine": [
+    "god",
+    "line",
+    "mine"
+  ],
+  "diamondimitater": [
+    "mimic",
+    "plant",
+    "randomizer",
+    "series"
+  ],
+  "diamondpotatonut": [
+    "drop",
+    "nut",
+    "shell"
+  ],
+  "diamondrandomzombie": [
+    "armored-vault",
+    "summoner"
+  ],
+  "dolldiamond": [
+    "doll",
+    "shell",
+    "spawner"
+  ],
+  "dollgold": [
+    "construct",
+    "zombie"
+  ],
+  "dollsilver": [
+    "construct",
+    "zombie"
+  ],
+  "dolphingatlingzombie": [
+    "aquatic-mount",
+    "cherry-ordnance",
+    "zombie"
+  ],
+  "dolphinpaper": [
+    "fusion",
+    "newsreader",
+    "undead"
+  ],
+  "dolphinpeazombie": [
+    "aquatic",
+    "composite",
+    "plant"
+  ],
+  "dolphinrider": [
+    "aquatic",
+    "zombie"
+  ],
+  "doomblover": [
+    "bloom",
+    "caster",
+    "plant"
+  ],
+  "doomcabbage": [
+    "plant",
+    "thrower"
+  ],
+  "doomcactus": [
+    "cactus",
+    "hybrid",
+    "spike-artillery"
+  ],
+  "doomcherry": [
+    "hybrid",
+    "plant"
+  ],
+  "doomchomper": [
+    "devourer",
+    "plant",
+    "predator"
+  ],
+  "doomcorn": [
+    "plant",
+    "shooter"
+  ],
+  "doomfume": [
+    "denial",
+    "mushroom",
+    "plant"
+  ],
+  "doomgarlic": [
+    "garlic"
+  ],
+  "doomgatling": [
+    "gatling",
+    "mushroom",
+    "plant"
+  ],
+  "doomjalapeno": [
+    "annihilator",
+    "explosive",
+    "pepper"
+  ],
+  "doomkelp": [
+    "hybrid",
+    "plant"
+  ],
+  "doommelon": [
+    "denial",
+    "explosive",
+    "thrower"
+  ],
+  "doomnut": [
+    "nut"
+  ],
+  "doompaper": [
+    "gunner",
+    "undead",
+    "zombie"
+  ],
+  "doompeashooter": [
+    "graft",
+    "line",
+    "plant"
+  ],
+  "doomplantern": [
+    "plant"
+  ],
+  "doompumpkin": [
+    "base",
+    "plant",
+    "pumpkin"
+  ],
+  "doomseashroom": [
+    "aquatic",
+    "explosive",
+    "fungal"
+  ],
+  "doomseed": [
+    "bearer",
+    "exploder",
+    "plant"
+  ],
+  "doomshroom": [
+    "mine",
+    "mushroom",
+    "plant",
+    "scarer"
+  ],
+  "doomsniper": [
+    "artillery",
+    "hybrid",
+    "lanesweeper",
+    "sniper"
+  ],
+  "doomsquash": [
+    "denial",
+    "explosive",
+    "melon",
+    "plant"
+  ],
+  "doomstar": [
+    "hybrid",
+    "plant"
+  ],
+  "doomsunflower": [
+    "demolisher",
+    "hybrid",
+    "sunflower"
+  ],
+  "doomthreepeater": [
+    "plant-artillery",
+    "ranged",
+    "shooter"
+  ],
+  "doomtorch": [
+    "torch"
+  ],
+  "doomzombie": [
+    "hybrid",
+    "zombie"
+  ],
+  "doorzombie": [
+    "convert",
+    "zombie"
+  ],
+  "doublecherry": [
+    "shooter"
+  ],
+  "doublepuff": [
+    "plant",
+    "shooter",
+    "shroom"
+  ],
+  "doubleshooter": [
+    "offense",
+    "shooter",
+    "volley"
+  ],
+  "doublesnow": [
+    "frost-element",
+    "plant"
+  ],
+  "driver_a": [
+    "elite",
+    "vehicle-rider",
+    "zombie"
+  ],
+  "driver_b": [
+    "construct",
+    "zombie"
+  ],
+  "driver_c": [
+    "chariot",
+    "zombie"
+  ],
+  "driverzombie": [
+    "machine-rider",
+    "zombie"
+  ],
+  "drown_a": [
+    "fisher",
+    "ranged",
+    "zombie"
+  ],
+  "drown_b": [
+    "aquatic",
+    "thrower",
+    "zombie"
+  ],
+  "drown_c": [
+    "infantry",
+    "undead",
+    "zombie"
+  ],
+  "drowngargantuar": [
+    "zombie"
+  ],
+  "drownpult_a": [
+    "artillery",
+    "engine",
+    "zombie"
+  ],
+  "drownpult_b": [
+    "chariot",
+    "thrower",
+    "vehicle",
+    "zombie"
+  ],
+  "drownpult_c": [
+    "ranged-artillery",
+    "vehicle",
+    "zombie-war-engine"
+  ],
+  "drownpultzombie": [
+    "artillery",
+    "engine",
+    "zombie"
+  ],
+  "drownzombie": [
+    "thrower",
+    "zombie"
+  ],
+  "electriconion": [
+    "bulb",
+    "plant"
+  ],
+  "elephantzombie": [
+    "beast",
+    "elephant"
+  ],
+  "elephantzombie_a": [
+    "beast",
+    "elephant",
+    "forged",
+    "zombie"
+  ],
+  "elephantzombie_b": [
+    "armored-siege-heavy",
+    "elephant",
+    "zombie"
+  ],
+  "elephantzombie_c": [
+    "bruiser",
+    "elephant"
+  ],
+  "elitepaperzombie": [
+    "scholar",
+    "undead"
+  ],
+  "emeraldumbrella": [
+    "plant"
+  ],
+  "endoflame": [
+    "devourer",
+    "sun-leech"
+  ],
+  "endoflamegirl": [
+    "cannon-lily",
+    "collab",
+    "flower"
+  ],
+  "endoflamezombie": [
+    "plant"
+  ],
+  "endpumpiner": [
+    "construct",
+    "storage-artifact"
+  ],
+  "enumvalue261": [
+    "plant"
+  ],
+  "enumvalue262": [
+    "plant"
+  ],
+  "enumvalue263": [
+    "plant"
+  ],
+  "enumvalue264": [
+    "plant"
+  ],
+  "enumvalue265": [
+    "plant"
+  ],
+  "enumvalue266": [
+    "plant"
+  ],
+  "enumvalue267": [
+    "plant"
+  ],
+  "enumvalue268": [
+    "undead",
+    "zombie"
+  ],
+  "eternalzombie_a": [
+    "frost-cultivator",
+    "jiangshi",
+    "undead"
+  ],
+  "eternalzombie_b": [
+    "aerial",
+    "jiangshi",
+    "undead-horror"
+  ],
+  "eternalzombie_c": [
+    "leader",
+    "revenant",
+    "undead-monarch",
+    "zombie"
+  ],
+  "extract_single": [
+    "plant"
+  ],
+  "extract_ten": [
+    "plant"
+  ],
+  "firecabbage": [
+    "explosive-splash",
+    "lobber",
+    "plant"
+  ],
+  "firecaltrop": [
+    "plant",
+    "spike"
+  ],
+  "firecannon": [
+    "cannon",
+    "fire-element",
+    "pepper-infuser"
+  ],
+  "firecattail": [
+    "grass",
+    "hybrid",
+    "plant"
+  ],
+  "firecracker": [
+    "bomb",
+    "plant"
+  ],
+  "firefume": [
+    "fungus",
+    "shroom"
+  ],
+  "firegloom": [
+    "fungus",
+    "line"
+  ],
+  "firekelp": [
+    "vine"
+  ],
+  "firemelon": [
+    "fruit",
+    "plant"
+  ],
+  "firemine": [
+    "plant"
+  ],
+  "firenut": [
+    "fire",
+    "hybrid",
+    "nut",
+    "plant"
+  ],
+  "fireseashroom": [
+    "bioluminescent",
+    "fungus"
+  ],
+  "firesniper": [
+    "fire-element",
+    "plant",
+    "ranged"
+  ],
+  "firespikerock": [
+    "plant"
+  ],
+  "firesquash": [
+    "cucurbit",
+    "squash"
+  ],
+  "firesunshroom_a": [
+    "fungal",
+    "sun",
+    "symbiotic"
+  ],
+  "firesunshroom_b": [
+    "fungal",
+    "solar",
+    "swarm"
+  ],
+  "firesunshroom_c": [
+    "fungus",
+    "plant",
+    "symbiont"
+  ],
+  "flagfootball": [
+    "bearer",
+    "zombie"
+  ],
+  "flagzombie": [
+    "herald",
+    "undead",
+    "zombie"
+  ],
+  "flyingthreepeater": [
+    "fire",
+    "flying",
+    "shot"
+  ],
+  "flyingthreepeater_sp": [
+    "archer",
+    "elemental"
+  ],
+  "footballboss": [
+    "boss",
+    "commander",
+    "undead-war-general"
+  ],
+  "footballdolphin": [
+    "athlete",
+    "rusher"
+  ],
+  "footballdrown": [
+    "king",
+    "zombie"
+  ],
+  "footballzombie": [
+    "athlete",
+    "star"
+  ],
+  "frozenpear": [
+    "blocker",
+    "plant"
+  ],
+  "fumepumpkin": [
+    "hybrid",
+    "pumpkin"
+  ],
+  "fumeshroom": [
+    "fungus",
+    "plant",
+    "ranged"
+  ],
+  "gargantuar": [
+    "giant",
+    "undead-brute"
+  ],
+  "garlic": [
+    "allium",
+    "plant"
+  ],
+  "garlicblover": [
+    "plant",
+    "support-bulb"
+  ],
+  "garliccabbage": [
+    "cabbage",
+    "lobber",
+    "plant"
+  ],
+  "garliccorn": [
+    "hybrid",
+    "plant"
+  ],
+  "garlicfume": [
+    "mushroom",
+    "shroom"
+  ],
+  "garlicgatling": [
+    "gatling",
+    "plant"
+  ],
+  "garlicmelon": [
+    "lobber",
+    "pitcher-plant-artillery"
+  ],
+  "garlicnut": [
+    "fusion",
+    "plant"
+  ],
+  "garlicpea": [
+    "plant",
+    "shooter"
+  ],
+  "garlicpot": [
+    "base",
+    "garlic-herb",
+    "plant",
+    "support"
+  ],
+  "garlicpumpkin": [
+    "gourd",
+    "pumpkin"
+  ],
+  "garlicrepeater": [
+    "garlic-toxin-artillery",
+    "peashooter"
+  ],
+  "garlicsniper": [
+    "plant",
+    "sniper",
+    "vector"
+  ],
+  "garlicsplit": [
+    "pea",
+    "pod"
+  ],
+  "garlicthreepeater": [
+    "bloom",
+    "plant",
+    "shooter"
+  ],
+  "garlictorch": [
+    "hybrid",
+    "projectile-amplifier",
+    "stump"
+  ],
+  "garlicultimatechomper": [
+    "bruiser",
+    "garlic",
+    "warrior"
+  ],
+  "garlicumbrella": [
+    "garlic-repellent",
+    "plant",
+    "support"
+  ],
+  "gatlingblackfootball": [
+    "machine-gun-infantry",
+    "zombie"
+  ],
+  "gatlingdoomscaredy": [
+    "fungal",
+    "thrower"
+  ],
+  "gatlingfootballzombie": [
+    "athlete",
+    "zombie"
+  ],
+  "gatlingpaper_a": [
+    "zombie"
+  ],
+  "gatlingpaper_b": [
+    "gunner",
+    "lecturer"
+  ],
+  "gatlingpaper_c": [
+    "gunner",
+    "scholar",
+    "student"
+  ],
+  "gatlingpea": [
+    "fire",
+    "peashooter"
+  ],
+  "gatlingpeazombie": [
+    "gunner",
+    "ranged",
+    "repeater",
+    "zombie"
+  ],
+  "gatlingpuff": [
+    "burst",
+    "plant",
+    "shroom"
+  ],
+  "gloomshroom": [
+    "mushroom",
+    "plant-graft",
+    "sprayer"
+  ],
+  "goldbungizombie": [
+    "diver",
+    "zombie"
+  ],
+  "goldcabbage": [
+    "line",
+    "thrower"
+  ],
+  "goldcorn": [
+    "corn",
+    "lobber",
+    "plant"
+  ],
+  "golddoom": [
+    "form",
+    "mushroom",
+    "plant"
+  ],
+  "goldgarlic": [
+    "garlic",
+    "line"
+  ],
+  "goldhypnodoom": [
+    "plant",
+    "subtype",
+    "summoner"
+  ],
+  "goldiceshroom": [
+    "caster",
+    "mushroom"
+  ],
+  "goldmagnet": [
+    "plant",
+    "support"
+  ],
+  "goldmelon": [
+    "melon-pult",
+    "plant"
+  ],
+  "goldnut": [
+    "nut",
+    "tank"
+  ],
+  "goldpot": [
+    "carrier-pot",
+    "support"
+  ],
+  "goldscarypot": [
+    "pot",
+    "utility"
+  ],
+  "goldsunflower": [
+    "plant",
+    "sun",
+    "sunflower"
+  ],
+  "goldthreeplantern": [
+    "battery",
+    "light-provider",
+    "support",
+    "torch-stump-lineage"
+  ],
+  "goldthreetorch": [
+    "converter",
+    "torch"
+  ],
+  "goldumbrella": [
+    "deflector",
+    "economy-shield",
+    "plant"
+  ],
+  "goldzombie": [
+    "statue",
+    "zombie"
+  ],
+  "gravebuster": [
+    "clearing",
+    "plant"
+  ],
+  "greengargantuar": [
+    "bruiser",
+    "giant",
+    "summoner"
+  ],
+  "hamburger": [
+    "crossover",
+    "plant"
+  ],
+  "helmetfume": [
+    "plant",
+    "shroom"
+  ],
+  "helmetgatling": [
+    "plant"
+  ],
+  "helmetplant": [
+    "fusion-component",
+    "plating"
+  ],
+  "holographicplant": [
+    "avatar",
+    "construct",
+    "redirector",
+    "wall-nut-lineage"
+  ],
+  "horseboss": [
+    "boss",
+    "commander",
+    "undead-warlord"
+  ],
+  "horsezombie": [
+    "cavalry",
+    "charger",
+    "zombie"
+  ],
+  "hugewallnut": [
+    "nut",
+    "plant",
+    "wall"
+  ],
+  "hurricaneblover": [
+    "clover",
+    "plant"
+  ],
+  "hypnoblover": [
+    "hybrid",
+    "hypno-handler",
+    "plant"
+  ],
+  "hypnocattailgirl": [
+    "caster",
+    "girl",
+    "plant"
+  ],
+  "hypnocattailgirl_land": [
+    "caster",
+    "hybrid"
+  ],
+  "hypnochomper": [
+    "chomper",
+    "devourer",
+    "hypnotist"
+  ],
+  "hypnodoom": [
+    "shroom",
+    "trap"
+  ],
+  "hypnoemperor": [
+    "fungus",
+    "hypno-lineage",
+    "summoner",
+    "zombie-broker"
+  ],
+  "hypnofume": [
+    "shroom"
+  ],
+  "hypnogarlic": [
+    "garlic",
+    "plant"
+  ],
+  "hypnogatling": [
+    "gatling",
+    "plant"
+  ],
+  "hypnojalapeno": [
+    "bomber",
+    "pepper"
+  ],
+  "hypnojalapenopickaxezombie": [
+    "digger",
+    "maker",
+    "zombie"
+  ],
+  "hypnojalapenozombie": [
+    "zombie"
+  ],
+  "hypnomagnet": [
+    "line",
+    "shroom",
+    "summoner"
+  ],
+  "hypnomelon": [
+    "converter",
+    "hybrid",
+    "plant"
+  ],
+  "hypnomine": [
+    "hypno-lineage",
+    "mine",
+    "potato-lineage",
+    "trap"
+  ],
+  "hypnonut": [
+    "broker",
+    "wall"
+  ],
+  "hypnopeashooter": [
+    "plant",
+    "summoner"
+  ],
+  "hypnopot": [
+    "carrier",
+    "plant",
+    "supporter"
+  ],
+  "hypnopuff": [
+    "hypnotist",
+    "mushroom",
+    "plant-graft"
+  ],
+  "hypnopumpkin": [
+    "base",
+    "shield",
+    "ward"
+  ],
+  "hypnoqueen": [
+    "plant",
+    "shroom"
+  ],
+  "hypnorepeater": [
+    "peashooter",
+    "summoner"
+  ],
+  "hypnoshroom": [
+    "converter",
+    "mushroom"
+  ],
+  "hypnosplit": [
+    "peashooter",
+    "pod"
+  ],
+  "hypnosquash": [
+    "plant"
+  ],
+  "hypnotorch": [
+    "projectile-amplifier",
+    "torchwood"
+  ],
+  "icebean": [
+    "amplifier",
+    "provider"
+  ],
+  "iceblover": [
+    "plant",
+    "shroom",
+    "support"
+  ],
+  "icecabbage": [
+    "frost-applier",
+    "lobber-artillery",
+    "plant"
+  ],
+  "icecactus": [
+    "air",
+    "cactus-lineage",
+    "control",
+    "ranged"
+  ],
+  "icecaltrop": [
+    "spike",
+    "spikeweed",
+    "thorn"
+  ],
+  "icecannon": [
+    "plant"
+  ],
+  "icecattail": [
+    "aquatic-reed",
+    "hybrid"
+  ],
+  "icecherry": [
+    "cherry",
+    "fusion"
+  ],
+  "iceclawzombie": [
+    "undead",
+    "zombie"
+  ],
+  "icecorn": [
+    "botanical"
+  ],
+  "icedoom": [
+    "nuke",
+    "shroom"
+  ],
+  "icefumeshroom": [
+    "caster",
+    "fungal"
+  ],
+  "icefurnace": [
+    "plant",
+    "protector"
+  ],
+  "icegloom": [
+    "shroom",
+    "trap"
+  ],
+  "icehypno": [
+    "shroom",
+    "trap"
+  ],
+  "icelaserumbrella": [
+    "homing",
+    "ice-lineage",
+    "lineage",
+    "switcher"
+  ],
+  "icelotus": [
+    "healer",
+    "lotus",
+    "plant"
+  ],
+  "icemine": [
+    "frost-bomb",
+    "mine"
+  ],
+  "icenut": [
+    "line",
+    "plant",
+    "wall"
+  ],
+  "icepeach": [
+    "fan",
+    "lotus",
+    "plant"
+  ],
+  "iceplantern": [
+    "flower",
+    "plant"
+  ],
+  "icepot": [
+    "carrier-structure",
+    "fusion-reagent",
+    "plant",
+    "support"
+  ],
+  "icepuff": [
+    "shroom",
+    "spike"
+  ],
+  "icepumpkin": [
+    "plant",
+    "storage",
+    "wall-turret"
+  ],
+  "icescaredyshroom": [
+    "mushroom",
+    "shroom"
+  ],
+  "iceseashroom": [
+    "frost-puffer",
+    "shroom"
+  ],
+  "iceshroom": [
+    "control",
+    "effect",
+    "mushroom"
+  ],
+  "icespikerock": [
+    "contact",
+    "plant",
+    "spikeweed"
+  ],
+  "icesquash": [
+    "frost-crumpler",
+    "squash"
+  ],
+  "icetorch": [
+    "conduit",
+    "plant",
+    "stump"
+  ],
+  "ifvblover": [
+    "bean",
+    "commander",
+    "mushroom-lineage",
+    "unit"
+  ],
+  "ifvironpuff": [
+    "ordnance",
+    "plant",
+    "squad"
+  ],
+  "ifvpumpkin": [
+    "hub",
+    "plant",
+    "pumpkin"
+  ],
+  "ifvstar": [
+    "hybrid",
+    "magnetic-system-host",
+    "pumpkin-based-artillery"
+  ],
+  "imitater": [
+    "clone",
+    "plant",
+    "utility-implant"
+  ],
+  "imitatewheat": [
+    "barley",
+    "plant"
+  ],
+  "impking": [
+    "zombie",
+    "zombie-leader"
+  ],
+  "impzombie": [
+    "imp",
+    "leaper",
+    "rider"
+  ],
+  "ironballoonzombie": [
+    "armored-blocker",
+    "flyer",
+    "zombie"
+  ],
+  "ironballoonzombie2": [
+    "armored",
+    "zombie"
+  ],
+  "ironconezombie": [
+    "blocker",
+    "roadblock-lineage",
+    "tanker",
+    "zombie"
+  ],
+  "ironcorn": [
+    "breaker",
+    "plant"
+  ],
+  "ironfume": [
+    "fumorium",
+    "fungus",
+    "shroom"
+  ],
+  "irongargantuar": [
+    "collab",
+    "giant",
+    "machine",
+    "zombie"
+  ],
+  "ironmelon": [
+    "breaker",
+    "lobber",
+    "plant"
+  ],
+  "ironnut": [
+    "nut",
+    "plant"
+  ],
+  "ironpea": [
+    "plant"
+  ],
+  "ironpeadoorzombie": [
+    "zombie"
+  ],
+  "ironpeazombie": [
+    "elite",
+    "pea",
+    "zombie"
+  ],
+  "ironpuff": [
+    "pea",
+    "plant"
+  ],
+  "ironpumpkin": [
+    "base",
+    "clad",
+    "plant",
+    "pumpkin-lineage"
+  ],
+  "ironredgargantuar": [
+    "breaker",
+    "lobber",
+    "plant"
+  ],
+  "ironsquash": [
+    "squash",
+    "trap"
+  ],
+  "ironstar": [
+    "iron",
+    "plant",
+    "starfruit"
+  ],
+  "jackbox_a": [
+    "unit",
+    "zombie"
+  ],
+  "jackbox_b": [
+    "hybrid",
+    "zombie"
+  ],
+  "jackbox_c": [
+    "box",
+    "jester",
+    "zombie"
+  ],
+  "jackboxdoom": [
+    "explosion",
+    "mushroom",
+    "plant"
+  ],
+  "jackboxjumpzombie": [
+    "bomber",
+    "clown",
+    "hopper",
+    "zombie"
+  ],
+  "jackboxplant": [
+    "device",
+    "fusion-enabler",
+    "support"
+  ],
+  "jackboxpumpkin": [
+    "magnetic-shell",
+    "ward"
+  ],
+  "jackboxstar": [
+    "base",
+    "clown",
+    "splash",
+    "starfruit-lineage"
+  ],
+  "jackboxzombie": [
+    "carrier",
+    "performer"
+  ],
+  "jackson_a": [
+    "performer",
+    "summoner",
+    "zombie"
+  ],
+  "jackson_b": [
+    "commander",
+    "dancer-lineage",
+    "summoner",
+    "zombie"
+  ],
+  "jackson_c": [
+    "commander",
+    "performer",
+    "summoner"
+  ],
+  "jacksondriver": [
+    "convoy",
+    "ice-vehicle-death-mobile",
+    "performer"
+  ],
+  "jacksondriverboss": [
+    "bus",
+    "showman",
+    "summoner",
+    "vehicle"
+  ],
+  "jacksonzombie": [
+    "dancer",
+    "homage",
+    "summoner",
+    "zombie"
+  ],
+  "jalacaltrop": [
+    "fire-elemental",
+    "plant"
+  ],
+  "jalacorn": [
+    "corn"
+  ],
+  "jaladoubleshooter": [
+    "plant",
+    "shooter"
+  ],
+  "jalagatling": [
+    "fire",
+    "pea",
+    "plant"
+  ],
+  "jalakelp": [
+    "fusion",
+    "plant"
+  ],
+  "jalamine": [
+    "explosive",
+    "mine",
+    "trap"
+  ],
+  "jalapeashooter": [
+    "burn",
+    "peashooter-lineage",
+    "pepper-lineage"
+  ],
+  "jalapeno": [
+    "pepper",
+    "plant"
+  ],
+  "jalapenozombie": [
+    "pyro",
+    "zombie"
+  ],
+  "jalapumpkin": [
+    "hybrid",
+    "plant",
+    "planter"
+  ],
+  "jalasplit": [
+    "plant",
+    "pod",
+    "scorcher"
+  ],
+  "jalasquash": [
+    "flattener",
+    "hybrid",
+    "plant"
+  ],
+  "jalasquashzombie": [
+    "explosive-brute",
+    "hybrid",
+    "zombie"
+  ],
+  "jalastar": [
+    "plant",
+    "starfruit"
+  ],
+  "jalatorch": [
+    "fire",
+    "plant",
+    "stump"
+  ],
+  "kelpfume": [
+    "mushroom",
+    "plant-graft",
+    "whipper"
+  ],
+  "kelpmine_land": [
+    "mine",
+    "weed"
+  ],
+  "kelpmine_water": [
+    "aquatic",
+    "plant",
+    "trap"
+  ],
+  "kelpnut": [
+    "aquatic",
+    "roadblock",
+    "seaweed-covered",
+    "wall-nut-lineage"
+  ],
+  "kelppuff": [
+    "seaweed",
+    "trap"
+  ],
+  "kelptorch": [
+    "aquatic-herb",
+    "vine"
+  ],
+  "kirov_a": [
+    "airship",
+    "machine",
+    "vehicle"
+  ],
+  "kirov_b": [
+    "airship",
+    "carrier",
+    "machine"
+  ],
+  "kirov_c": [
+    "aerial-bomber-platform",
+    "carrier",
+    "craft"
+  ],
+  "kirovzombie": [
+    "aerial",
+    "airship",
+    "zombie"
+  ],
+  "ladderzombie": [
+    "aquatic",
+    "plant",
+    "trap"
+  ],
+  "landsubmarine": [
+    "construct",
+    "minion"
+  ],
+  "lanternblover": [
+    "clover",
+    "light-source",
+    "plant"
+  ],
+  "lanterncactus": [
+    "cactus-suculent",
+    "plant",
+    "solar-flora"
+  ],
+  "lanternchomper": [
+    "bait",
+    "plant"
+  ],
+  "lanternfume": [
+    "emitter",
+    "shroom"
+  ],
+  "lanterngatling": [
+    "array",
+    "conduit",
+    "shooter"
+  ],
+  "lanternmagnet": [
+    "disposal",
+    "magnet",
+    "plant"
+  ],
+  "lanternnut": [
+    "fusion",
+    "light-emitter",
+    "nut",
+    "plant"
+  ],
+  "lanternpea": [
+    "beam",
+    "plant"
+  ],
+  "lanternpot": [
+    "carrier-pot",
+    "light-source",
+    "plant"
+  ],
+  "lanternpumpkin": [
+    "plant"
+  ],
+  "lanternrepeater": [
+    "repeater"
+  ],
+  "lanternsplit": [
+    "conduit",
+    "headed",
+    "shooter"
+  ],
+  "lanternstar": [
+    "fruit",
+    "plant"
+  ],
+  "lanternumbrella": [
+    "plant",
+    "solar-umbrella-canopy-shield"
+  ],
+  "laserumbrella": [
+    "medic",
+    "plant",
+    "platform"
+  ],
+  "legionsniperzombie": [
+    "forces",
+    "hunter",
+    "sniper",
+    "zombie"
+  ],
+  "legionzombie": [
+    "forces",
+    "squad-unit",
+    "zombie"
+  ],
+  "levatationzombie": [
+    "forces",
+    "hunter",
+    "sniper",
+    "zombie"
+  ],
+  "lilypad": [
+    "carrier",
+    "mimic",
+    "plant"
+  ],
+  "lotusaloes": [
+    "aloe",
+    "healer",
+    "succulent"
+  ],
+  "lotusbamboo": [
+    "hardy",
+    "ice",
+    "plant"
+  ],
+  "lotusspruce": [
+    "conifer",
+    "frost-ward",
+    "fusion-sapling"
+  ],
+  "luckyblover": [
+    "amplifier",
+    "charm"
+  ],
+  "machinelevatation": [
+    "airship",
+    "drone"
+  ],
+  "machinenut": [
+    "guardian",
+    "nut",
+    "tank"
+  ],
+  "machinenutzombie": [
+    "crusher",
+    "juggernaut",
+    "zombie"
+  ],
+  "machineshardplant": [
+    "mechanical",
+    "relic",
+    "wall-protector"
+  ],
+  "magicsnowpea": [
+    "pea"
+  ],
+  "magicsnowpea2": [
+    "applier",
+    "form",
+    "ice-shooter-lineage",
+    "ricochet"
+  ],
+  "magnetblover": [
+    "disposal",
+    "magnet",
+    "plant"
+  ],
+  "magnetbox": [
+    "plant"
+  ],
+  "magnetcactus": [
+    "cactus",
+    "plant"
+  ],
+  "magnetcorn": [
+    "magnetic",
+    "plant",
+    "shooter"
+  ],
+  "magnetdoom": [
+    "frost",
+    "peashooter"
+  ],
+  "magnetfume": [
+    "magnetic-corrosion-sprayer",
+    "plant",
+    "shroom"
+  ],
+  "magnetinterface": [
+    "plant"
+  ],
+  "magnetmelon": [
+    "hybrid",
+    "melon-launcher",
+    "plant"
+  ],
+  "magnetnut": [
+    "guardian",
+    "nut",
+    "wall"
+  ],
+  "magnetpumpkin": [
+    "defensive-shield",
+    "pumpkin",
+    "utility"
+  ],
+  "magnetshroom": [
+    "plant",
+    "shroom"
+  ],
+  "magnetstar": [
+    "fuser",
+    "magnet",
+    "shredder",
+    "starfruit-lineage"
+  ],
+  "marigold": [
+    "coin",
+    "flower",
+    "plant"
+  ],
+  "melonblover": [
+    "bomber",
+    "support"
+  ],
+  "meloncaltrop": [
+    "controller",
+    "plant"
+  ],
+  "meloncannon": [
+    "plant",
+    "shroom"
+  ],
+  "melonfume": [
+    "heavy",
+    "lobber",
+    "shroom"
+  ],
+  "melonnut": [
+    "cannon",
+    "fruit",
+    "nut"
+  ],
+  "melonpot": [
+    "carrier",
+    "planter",
+    "support"
+  ],
+  "melonpuff": [
+    "melon"
+  ],
+  "melonpult": [
+    "artillery",
+    "projectile"
+  ],
+  "melonpumpkin": [
+    "defensive-shell",
+    "support"
+  ],
+  "melonumbrella": [
+    "melon"
+  ],
+  "minerzombie": [
+    "laborer",
+    "undead"
+  ],
+  "minisandmonster": [
+    "undead"
+  ],
+  "minisnowmonster": [
+    "snow"
+  ],
+  "mixanim": [
+    "construct"
+  ],
+  "mixbomb": [
+    "flora"
+  ],
+  "newyearzombie": [
+    "undead"
+  ],
+  "normalzombie": [
+    "reanimated",
+    "undead"
+  ],
+  "nucleardoomcherry": [
+    "explosive-botanical",
+    "flora"
+  ],
+  "nuclearsquash": [
+    "botanical"
+  ],
+  "nutblover": [
+    "nut"
+  ],
+  "nutchomper": [
+    "flora"
+  ],
+  "nutfume": [
+    "hybrid"
+  ],
+  "nutpot": [
+    "construct"
+  ],
+  "nutpumpkin": [
+    "cucurbit",
+    "nut-bearing"
+  ],
+  "nuttorch": [
+    "nut"
+  ],
+  "nutumbrella": [
+    "nut"
+  ],
+  "obsidianclawzombie": [
+    "undead",
+    "zombie"
+  ],
+  "obsidianimpzombie": [
+    "imp",
+    "zombie"
+  ],
+  "obsidianjalapeno": [
+    "hybrid"
+  ],
+  "obsidianspike": [
+    "plant",
+    "spike-king"
+  ],
+  "obsidiantallnutzombie": [
+    "nut",
+    "plant",
+    "zombie"
+  ],
+  "obsidianwallnut": [
+    "nut",
+    "plant",
+    "spike"
+  ],
+  "obsidianwheat": [
+    "plant"
+  ],
+  "paperzombie": [
+    "relief",
+    "undead",
+    "zombie"
+  ],
+  "passionfruit": [
+    "artillery",
+    "plant"
+  ],
+  "peablover": [
+    "pea"
+  ],
+  "peachomper": [
+    "flora"
+  ],
+  "peafume": [
+    "hybrid"
+  ],
+  "peamine": [
+    "pea"
+  ],
+  "peanut": [
+    "nut"
+  ],
+  "peapot": [
+    "base",
+    "pea",
+    "plant"
+  ],
+  "peapuff": [
+    "pea"
+  ],
+  "peapumpkin": [
+    "hybrid"
+  ],
+  "peascaredy": [
+    "plant",
+    "ramping"
+  ],
+  "peashooter": [
+    "flora"
+  ],
+  "peashooterzombie": [
+    "peashooter",
+    "ranged",
+    "zombie"
+  ],
+  "peasquash": [
+    "hybrid",
+    "plant"
+  ],
+  "peasunflower": [
+    "hybrid"
+  ],
+  "penguinzombie": [
+    "penguin"
+  ],
+  "pickaxe_a": [
+    "miner",
+    "undead"
+  ],
+  "pickaxe_b": [
+    "miner",
+    "undead"
+  ],
+  "pickaxe_c": [
+    "burrower",
+    "drill",
+    "undead",
+    "zombie"
+  ],
+  "pickaxeplant": [
+    "implement",
+    "plant"
+  ],
+  "pickaxepumpkin": [
+    "pumpkin",
+    "shielder"
+  ],
+  "pickaxestar": [
+    "flora"
+  ],
+  "pickaxezombie": [
+    "zombie"
+  ],
+  "pinefurnace": [
+    "heater",
+    "support",
+    "utility"
+  ],
+  "pinkonion": [
+    "hybrid",
+    "plant"
+  ],
+  "pit": [
+    "plant"
+  ],
+  "plantern": [
+    "flower",
+    "light-source"
+  ],
+  "pogozombie": [
+    "zombie"
+  ],
+  "polevaulterzombie": [
+    "athlete",
+    "bypass",
+    "vaulter"
+  ],
+  "polfootballzombie": [
+    "athlete",
+    "vaulter"
+  ],
+  "portalballoonzombie": [
+    "airborne",
+    "ballooner",
+    "clone",
+    "undead",
+    "zombie"
+  ],
+  "portalcorn": [
+    "lobber",
+    "plant"
+  ],
+  "portaldoom": [
+    "bomber",
+    "mushroom"
+  ],
+  "portalmelon": [
+    "hybrid",
+    "plant"
+  ],
+  "portalnut": [
+    "nut"
+  ],
+  "portalpea": [
+    "plant",
+    "status"
+  ],
+  "portalplant": [
+    "artifact",
+    "fusion-catalyst",
+    "relic"
+  ],
+  "portalpolevaulter": [
+    "mover",
+    "undead",
+    "vaulter",
+    "zombie"
+  ],
+  "pot": [
+    "planter",
+    "support-platform"
+  ],
+  "potatochomper": [
+    "chomper",
+    "plant"
+  ],
+  "potatodoom": [
+    "mine",
+    "plant"
+  ],
+  "potatofume": [
+    "plant",
+    "potato",
+    "shroom"
+  ],
+  "potatomine": [
+    "armature",
+    "explosive",
+    "mine"
+  ],
+  "potatonut": [
+    "plant",
+    "wall"
+  ],
+  "potatopuff": [
+    "plant",
+    "wall"
+  ],
+  "potatopumpkin": [
+    "plant",
+    "wall"
+  ],
+  "potatosquash": [
+    "mine",
+    "squash"
+  ],
+  "potatosquashbody": [
+    "gourd-squash-node",
+    "tuber"
+  ],
+  "present": [
+    "box",
+    "randomiser",
+    "utility-item"
+  ],
+  "presentzombie": [
+    "dispenser",
+    "plant",
+    "undead-vending"
+  ],
+  "projectilezombie": [
+    "cannon-shell",
+    "ordnance",
+    "projectile"
+  ],
+  "protalzombie": [
+    "zombie"
+  ],
+  "pudding": [
+    "cactus",
+    "plant",
+    "reflector",
+    "succulent"
+  ],
+  "puffdoom": [
+    "mine",
+    "plant"
+  ],
+  "puffjalapeno": [
+    "mine",
+    "plant"
+  ],
+  "puffnut": [
+    "fungal",
+    "shroom"
+  ],
+  "puffpumpkin": [
+    "mine",
+    "squash"
+  ],
+  "puffseashroom": [
+    "aquatic",
+    "colony",
+    "mushroom",
+    "plant"
+  ],
+  "puffsquash": [
+    "brawler",
+    "plant",
+    "squash"
+  ],
+  "pumpiner": [
+    "pumpkin",
+    "storage"
+  ],
+  "pumpkin": [
+    "carapace",
+    "plant",
+    "support-platform"
+  ],
+  "qingzombie": [
+    "jiangshi",
+    "king",
+    "zombie"
+  ],
+  "quickjacksonzombie": [
+    "commander",
+    "performer",
+    "undead",
+    "zombie"
+  ],
+  "randomgargantuar": [
+    "giant",
+    "zombie"
+  ],
+  "randompluszombie": [
+    "gacha",
+    "zombie"
+  ],
+  "randomzombie": [
+    "archetype",
+    "body",
+    "box",
+    "gated",
+    "roll",
+    "summoner"
+  ],
+  "redemeraldumbrella": [
+    "plant",
+    "reflector"
+  ],
+  "redgargantuar": [
+    "giant",
+    "undead",
+    "zombie"
+  ],
+  "redzombieloonnut": [
+    "construct",
+    "ram",
+    "undead"
+  ],
+  "refrash": [
+    "entry",
+    "plant"
+  ],
+  "sandjackson": [
+    "dancer",
+    "performer",
+    "summoner",
+    "zombie"
+  ],
+  "scaredfume": [
+    "hybrid",
+    "plant",
+    "smoke"
+  ],
+  "scaredsun": [
+    "mushroom",
+    "sun"
+  ],
+  "scaredyblover": [
+    "fungal",
+    "shielder",
+    "support"
+  ],
+  "scaredydoom": [
+    "fungus",
+    "hybrid",
+    "mushroom"
+  ],
+  "scaredyhypno": [
+    "plant",
+    "shroom"
+  ],
+  "scaredynut": [
+    "defender",
+    "nut"
+  ],
+  "scaredypot": [
+    "carrier",
+    "planter"
+  ],
+  "scaredypotato": [
+    "plant",
+    "shroom"
+  ],
+  "scaredypumpkin": [
+    "aura",
+    "plant",
+    "pumpkin"
+  ],
+  "scaredyshroom": [
+    "shroom",
+    "spore"
+  ],
+  "scaredystar": [
+    "mushroom",
+    "star"
+  ],
+  "seablover": [
+    "controller",
+    "mushroom",
+    "plant"
+  ],
+  "seacactus": [
+    "aquatic",
+    "plant",
+    "projectile",
+    "shroom"
+  ],
+  "seafume": [
+    "aquatic",
+    "controller",
+    "mushroom",
+    "plant"
+  ],
+  "seahypno": [
+    "fungus",
+    "mushroom",
+    "summoner"
+  ],
+  "sealantern": [
+    "aquatic",
+    "mushroom",
+    "plant",
+    "shroom"
+  ],
+  "seamagnet": [
+    "aquatic",
+    "fungus",
+    "magnetic"
+  ],
+  "seamine_land": [
+    "mine",
+    "plant"
+  ],
+  "seamine_water": [
+    "aquatic",
+    "mine",
+    "tuber"
+  ],
+  "seanut": [
+    "hybrid",
+    "nut",
+    "ram"
+  ],
+  "seapumpkin": [
+    "cactus",
+    "mushroom",
+    "shooter"
+  ],
+  "seascaredyshroom": [
+    "aquatic",
+    "cowardly",
+    "fungal"
+  ],
+  "seashroom": [
+    "aquatic",
+    "fungal",
+    "launcher",
+    "range"
+  ],
+  "seasquash": [
+    "gourd",
+    "squash-crop"
+  ],
+  "seastarfruit": [
+    "aquatic-star-shooter",
+    "plant"
+  ],
+  "seasunshroom": [
+    "hybrid",
+    "mushroom"
+  ],
+  "shulkbamboo": [
+    "aquatic",
+    "mushroom",
+    "plant",
+    "shroom"
+  ],
+  "shulkflower": [
+    "defensive",
+    "mechanical",
+    "shredder"
+  ],
+  "shulkfurnace": [
+    "barricade",
+    "plant",
+    "regenerator"
+  ],
+  "shulklotus": [
+    "fusion-temporary",
+    "plant",
+    "sheltering",
+    "stove"
+  ],
+  "silvercabbage": [
+    "cabbage",
+    "pitcher"
+  ],
+  "silvercorn": [
+    "lobber",
+    "plant"
+  ],
+  "silverdoom": [
+    "explosive",
+    "metal",
+    "shroom"
+  ],
+  "silvergarlic": [
+    "allium",
+    "plant"
+  ],
+  "silvericeshroom": [
+    "fungus",
+    "plant",
+    "shroom"
+  ],
+  "silvermelon": [
+    "fungus",
+    "plant",
+    "shroom"
+  ],
+  "silvernut": [
+    "fungus",
+    "plant",
+    "shroom"
+  ],
+  "silverpot": [
+    "carrier",
+    "plant"
+  ],
+  "silversunflower": [
+    "economy",
+    "sunflower"
+  ],
+  "silverumbrella": [
+    "leaf",
+    "plant"
+  ],
+  "silverzombie": [
+    "curio",
+    "zombie"
+  ],
+  "smalliceshroom": [
+    "cryogenic",
+    "plant"
+  ],
+  "smallpuff": [
+    "shroom",
+    "spore"
+  ],
+  "smallumbrella": [
+    "fungus",
+    "mushroom"
+  ],
+  "sniperchomper": [
+    "devourer",
+    "hybrid",
+    "plant"
+  ],
+  "sniperpea": [
+    "lineage",
+    "plant"
+  ],
+  "sniperpot": [
+    "base",
+    "carrier"
+  ],
+  "sniperpuff": [
+    "fungus",
+    "plant",
+    "squad"
+  ],
+  "snorklezombie": [
+    "fungus",
+    "plant",
+    "squad"
+  ],
+  "snowbucketzombie": [
+    "armored",
+    "undead",
+    "zombie"
+  ],
+  "snowconezombie": [
+    "frost-touched",
+    "snowfield",
+    "undead",
+    "zombie"
+  ],
+  "snowdolphinrider": [
+    "knight",
+    "leaper"
+  ],
+  "snowdrownzombie": [
+    "ice",
+    "ranged",
+    "undead",
+    "zombie"
+  ],
+  "snowgatling": [
+    "fire",
+    "frost-element",
+    "plant",
+    "ranged"
+  ],
+  "snowgatlingpeazombie": [
+    "gunner",
+    "ranged",
+    "zombie"
+  ],
+  "snowgatlingpuff": [
+    "ice-element",
+    "plant",
+    "shooter"
+  ],
+  "snowgunzombie": [
+    "ranged",
+    "undead",
+    "zombie"
+  ],
+  "snowmonsterrider": [
+    "rider",
+    "snow",
+    "undead-knight",
+    "zombie"
+  ],
+  "snowmonsterzombie": [
+    "snow"
+  ],
+  "snownormalzombie": [
+    "humanoid",
+    "undead"
+  ],
+  "snowpeashooter": [
+    "plant",
+    "shooter"
+  ],
+  "snowpresent": [
+    "snow"
+  ],
+  "snowshieldzombie": [
+    "reflector",
+    "zombie"
+  ],
+  "snowsplit": [
+    "frost",
+    "ice",
+    "pod"
+  ],
+  "snowzombie": [
+    "construct",
+    "undead",
+    "zombie"
+  ],
+  "solarlily": [
+    "lily",
+    "plant",
+    "solar"
+  ],
+  "solarpot": [
+    "carrier-pot",
+    "plant"
+  ],
+  "solarsunflower": [
+    "artillery",
+    "sunflower"
+  ],
+  "spikerock": [
+    "counter",
+    "spike",
+    "vehicle-breaker"
+  ],
+  "splitpea": [
+    "flanking",
+    "pea"
+  ],
+  "splitpuff": [
+    "firing",
+    "fungus",
+    "ranged"
+  ],
+  "spreadfume": [
+    "colony",
+    "mushroom"
+  ],
+  "spreadscaredyshroom": [
+    "fungal",
+    "mushroom",
+    "plant"
+  ],
+  "spruceballista": [
+    "archer",
+    "plant",
+    "ranged"
+  ],
+  "sprucefurnace": [
+    "plant",
+    "stove"
+  ],
+  "spruceshooter": [
+    "archer",
+    "plant",
+    "ranged"
+  ],
+  "spruceshulk": [
+    "archer",
+    "leaf",
+    "plant"
+  ],
+  "squalour": [
+    "melon",
+    "plant"
+  ],
+  "squalourzombie": [
+    "pumpkin",
+    "summoner"
+  ],
+  "squash": [
+    "ambusher",
+    "crusher",
+    "kill"
+  ],
+  "squashblover": [
+    "aerial",
+    "clover",
+    "gourd"
+  ],
+  "squashcorn": [
+    "lobber",
+    "plant"
+  ],
+  "squashkelp": [
+    "gourd-entangler",
+    "vine"
+  ],
+  "squashmelon": [
+    "plant",
+    "projectile"
+  ],
+  "squashnut": [
+    "nut"
+  ],
+  "squashpumpkin": [
+    "carriers",
+    "plants",
+    "pumpkin-shell"
+  ],
+  "squashspike": [
+    "combat",
+    "plant",
+    "spike"
+  ],
+  "squashtorch": [
+    "fire-source",
+    "plant",
+    "squash-graft",
+    "stump"
+  ],
+  "squashzombie": [
+    "squash-head-brawler",
+    "zombie"
+  ],
+  "starblover": [
+    "plant",
+    "support"
+  ],
+  "starfruit": [
+    "plant",
+    "repeller",
+    "spike"
+  ],
+  "starfume": [
+    "fungal",
+    "lineage"
+  ],
+  "starhypno": [
+    "fungal",
+    "mushroom"
+  ],
+  "starnut": [
+    "plant",
+    "wall"
+  ],
+  "starpea": [
+    "plant",
+    "projectile",
+    "shooter"
+  ],
+  "starpuff": [
+    "hybrid",
+    "plant",
+    "ranged"
+  ],
+  "starpumpkin": [
+    "armored-fruit-husk",
+    "carrier",
+    "clover-host",
+    "support-tank"
+  ],
+  "starsniper": [
+    "plant",
+    "range",
+    "sniper"
+  ],
+  "starsquash": [
+    "fruit",
+    "melonfruit",
+    "plant"
+  ],
+  "startorch": [
+    "plant",
+    "support"
+  ],
+  "stonedancer": [
+    "construct"
+  ],
+  "submarine_a": [
+    "machine",
+    "undead",
+    "vehicle"
+  ],
+  "submarine_b": [
+    "artillery",
+    "mechanized"
+  ],
+  "submarine_b2": [
+    "mechanical-warship-ram",
+    "zombie"
+  ],
+  "submarine_c": [
+    "machine",
+    "undead-sailor-husk"
+  ],
+  "submarine_c2": [
+    "armoured",
+    "warship"
+  ],
+  "submarinezombie": [
+    "aquatic",
+    "mecha",
+    "vehicle"
+  ],
+  "summonedhorse": [
+    "phantom",
+    "zombie"
+  ],
+  "sunblover": [
+    "clover",
+    "sun-bullet-spiral"
+  ],
+  "sunbomb": [
+    "explosive-cherry-bomb",
+    "plant",
+    "sun"
+  ],
+  "suncabbage": [
+    "lobber",
+    "plant"
+  ],
+  "suncaltrop": [
+    "spike",
+    "sun-producing"
+  ],
+  "sunchomper": [
+    "plant"
+  ],
+  "sunflower": [
+    "plant"
+  ],
+  "sungatlingpuff": [
+    "fungal",
+    "plant"
+  ],
+  "sunhypno": [
+    "plant",
+    "support"
+  ],
+  "suniceshroom": [
+    "fungal",
+    "hybrid",
+    "solar"
+  ],
+  "sunjalapeno": [
+    "hybrid",
+    "pepper",
+    "plant",
+    "sunflower"
+  ],
+  "sunmagnet": [
+    "hybrid",
+    "plant"
+  ],
+  "sunmine": [
+    "hybrid",
+    "mine",
+    "sun"
+  ],
+  "sunnut": [
+    "plant",
+    "wall"
+  ],
+  "sunnutzombie": [
+    "zombie"
+  ],
+  "sunpot": [
+    "planter",
+    "sun"
+  ],
+  "sunpumpkin": [
+    "pumpkin",
+    "shell"
+  ],
+  "sunshroom": [
+    "fungal",
+    "solar"
+  ],
+  "sunsquash": [
+    "crusher",
+    "plant"
+  ],
+  "sunstar": [
+    "plant",
+    "thrower"
+  ],
+  "superblackfootball": [
+    "commander",
+    "zombie"
+  ],
+  "superblackhorse": [
+    "cavalry",
+    "gunner",
+    "officer",
+    "olive",
+    "zombie"
+  ],
+  "superbombthrower": [
+    "bomber",
+    "zombie"
+  ],
+  "supercaltrop": [
+    "kiter",
+    "plant",
+    "spike"
+  ],
+  "supercaltroppot": [
+    "pot",
+    "trap"
+  ],
+  "supercherrygatling": [
+    "explosive-ammunition-shooter",
+    "plant",
+    "ranged"
+  ],
+  "supercherryshooter": [
+    "cherry-bomb-specialist",
+    "hybrid",
+    "plant",
+    "ranged"
+  ],
+  "supercherryshooterzombie": [
+    "explosive-artillery",
+    "zombie"
+  ],
+  "superchomper": [
+    "brawler",
+    "plant",
+    "tank"
+  ],
+  "superdancepolzombie": [
+    "zombie"
+  ],
+  "superdriver": [
+    "machine",
+    "vehicle"
+  ],
+  "superfume": [
+    "artillery",
+    "plant"
+  ],
+  "superfurnace": [
+    "heater",
+    "plant",
+    "support-beacon"
+  ],
+  "supergargantuar": [
+    "armored",
+    "boss",
+    "giant",
+    "zombie"
+  ],
+  "supergatling": [
+    "peashooter-lineage",
+    "plant"
+  ],
+  "supergatlingpeamine": [
+    "artillery",
+    "plant"
+  ],
+  "supergatlingpumpkin": [
+    "hybrid",
+    "plant",
+    "shooter"
+  ],
+  "superhorse": [
+    "cavalry",
+    "elite",
+    "football",
+    "zombie"
+  ],
+  "superhurricaneblover": [
+    "plant",
+    "support"
+  ],
+  "superhypno": [
+    "charm",
+    "fungus",
+    "plant"
+  ],
+  "superhypnodoom": [
+    "mushroom",
+    "plant"
+  ],
+  "superhypnogatling": [
+    "plant",
+    "pshooter",
+    "shooter"
+  ],
+  "superjackboxzombie": [
+    "champion",
+    "zombie"
+  ],
+  "superjalanut": [
+    "plant",
+    "sun-conduit",
+    "sunfruit"
+  ],
+  "superkelp": [
+    "plant",
+    "ranged"
+  ],
+  "superkirov": [
+    "airship",
+    "carrier"
+  ],
+  "superladderzombie": [
+    "amplifier",
+    "bearer",
+    "construct"
+  ],
+  "superlevatation": [
+    "saucer",
+    "zombie"
+  ],
+  "supermachinenut": [
+    "mechanical",
+    "nut",
+    "support",
+    "wall"
+  ],
+  "supermachinenutzombie": [
+    "robotic",
+    "zombie"
+  ],
+  "supermachineshardplant": [
+    "construct",
+    "graft"
+  ],
+  "supermelon": [
+    "projectile",
+    "thrower",
+    "vegetable"
+  ],
+  "supernutshooter": [
+    "gatling",
+    "plant",
+    "thrower"
+  ],
+  "superpenguinzombie": [
+    "penguin",
+    "undead"
+  ],
+  "superpogozombie": [
+    "jumper",
+    "melon-prop",
+    "zombie"
+  ],
+  "superpolevaulter": [
+    "zombie"
+  ],
+  "superpumpkin": [
+    "drone-operator",
+    "plant",
+    "pumpkin"
+  ],
+  "supersnowgatling": [
+    "ice",
+    "shooter",
+    "super"
+  ],
+  "supersnowmonsterzombie": [
+    "snow"
+  ],
+  "superspruce": [
+    "archer",
+    "whorl"
+  ],
+  "superstar": [
+    "artillery",
+    "plant"
+  ],
+  "supersubmarine": [
+    "mech",
+    "vehicle",
+    "zombie"
+  ],
+  "supersunnut": [
+    "fruit",
+    "plant"
+  ],
+  "supersunnutzombie": [
+    "sun-energy-tank",
+    "zombie"
+  ],
+  "superthreegatling": [
+    "artillery",
+    "plant"
+  ],
+  "superthreepeater": [
+    "line",
+    "lineage",
+    "pea"
+  ],
+  "superthreepeater_sp": [
+    "fire-element",
+    "fusion-form",
+    "pvz",
+    "rebirth"
+  ],
+  "supertorch": [
+    "stump",
+    "torchwood",
+    "transformer"
+  ],
+  "superumbrella": [
+    "plant"
+  ],
+  "swordstar": [
+    "artillery",
+    "plant"
+  ],
+  "tallfirenut": [
+    "capsicum",
+    "nut",
+    "pepper",
+    "wall-nut-lineage"
+  ],
+  "tallfirenutzombie": [
+    "hybrid",
+    "zombie"
+  ],
+  "tallicenut": [
+    "nut",
+    "plant"
+  ],
+  "tallicenutzombie": [
+    "frost-bound",
+    "hybrid",
+    "zombie"
+  ],
+  "tallnut": [
+    "nut",
+    "plant"
+  ],
+  "tallnutfootball": [
+    "plant",
+    "wall"
+  ],
+  "tallnutfootballzombie": [
+    "hybrid",
+    "nut",
+    "zombie"
+  ],
+  "tanglekelp": [
+    "grass",
+    "trap"
+  ],
+  "thorns": [
+    "effector",
+    "hybrid",
+    "plant",
+    "projectile",
+    "support-caster"
+  ],
+  "thornsbamboo": [
+    "barricade",
+    "frost",
+    "plant",
+    "shoot"
+  ],
+  "thornslotus": [
+    "plant",
+    "support"
+  ],
+  "thornsshulk": [
+    "plant",
+    "projectile",
+    "snow",
+    "synergy"
+  ],
+  "thornsspruce": [
+    "conifer",
+    "plant",
+    "ranged"
+  ],
+  "threecabbage": [
+    "lobber",
+    "plant"
+  ],
+  "threecorn": [
+    "lobber",
+    "plant"
+  ],
+  "threekelp": [
+    "plant",
+    "vine"
+  ],
+  "threemelon": [
+    "artillery",
+    "lobber",
+    "plant"
+  ],
+  "threemine": [
+    "mine",
+    "plant"
+  ],
+  "threenut": [
+    "armour",
+    "nut"
+  ],
+  "threepeater": [
+    "lane",
+    "plant",
+    "shooter"
+  ],
+  "threeplantern": [
+    "hybrid",
+    "plant",
+    "support-beacon"
+  ],
+  "threepot": [
+    "base",
+    "plant"
+  ],
+  "threepumpkin": [
+    "amplifier",
+    "plant",
+    "support"
+  ],
+  "threespike": [
+    "artillery",
+    "plant",
+    "spike"
+  ],
+  "threesquash": [
+    "projectile",
+    "shooter"
+  ],
+  "threetorch": [
+    "plant",
+    "stump"
+  ],
+  "thronsaloes": [
+    "plant",
+    "support"
+  ],
+  "torchfirenut": [
+    "fire-element",
+    "nut",
+    "plant"
+  ],
+  "torchfirepumpkin": [
+    "defender",
+    "gourd",
+    "light-element"
+  ],
+  "torchfume": [
+    "absorber",
+    "artillery",
+    "conduit",
+    "fungus"
+  ],
+  "torchmine": [
+    "plant",
+    "trap"
+  ],
+  "torchpumpkin": [
+    "cinder",
+    "fire",
+    "gourd",
+    "plant",
+    "pumpkin"
+  ],
+  "torchseashroom": [
+    "aquatic-projectile-igniter",
+    "plant"
+  ],
+  "torchspike": [
+    "fire-element",
+    "spike"
+  ],
+  "torchsunflower": [
+    "planthybrid",
+    "projectile-converter",
+    "sunflower",
+    "torch"
+  ],
+  "torchwood": [
+    "plant",
+    "stump"
+  ],
+  "tower_bigsunshroom": [
+    "fungus",
+    "solar",
+    "sun-banker"
+  ],
+  "tower_cherrychomper": [
+    "chomper"
+  ],
+  "tower_cherryshooter": [
+    "plant",
+    "turret"
+  ],
+  "tower_doomfume": [
+    "artillery",
+    "fungal",
+    "turret"
+  ],
+  "tower_doomstar": [
+    "plant",
+    "starfruit",
+    "striker"
+  ],
+  "tower_electriconion": [
+    "plant",
+    "tower"
+  ],
+  "tower_gravebuster": [
+    "parasite",
+    "plant"
+  ],
+  "tower_iceblover": [
+    "clover",
+    "cold",
+    "effect",
+    "utility"
+  ],
+  "tower_icegloom": [
+    "aura",
+    "plant"
+  ],
+  "tower_lilypad": [
+    "lily",
+    "plant"
+  ],
+  "tower_peapuff": [
+    "defense",
+    "fungus"
+  ],
+  "tower_peasunflower": [
+    "economy",
+    "hybrid",
+    "plant"
+  ],
+  "tower_scaredyfume": [
+    "fungal-artillery",
+    "mushroom"
+  ],
+  "tower_squashnut": [
+    "nut",
+    "tank"
+  ],
+  "tower_starnut": [
+    "nut",
+    "projectile",
+    "thrower"
+  ],
+  "tower_sunmine": [
+    "mine",
+    "plant",
+    "sun"
+  ],
+  "tower_sunshroom": [
+    "economy",
+    "plant"
+  ],
+  "tower_threemine": [
+    "plant"
+  ],
+  "tower_watercan": [
+    "plant",
+    "turret"
+  ],
+  "trainingdummy": [
+    "construct",
+    "dummy",
+    "zombie"
+  ],
+  "treasuremine": [
+    "explosive",
+    "mine-trapper",
+    "plant"
+  ],
+  "twinflower": [
+    "plant",
+    "resource",
+    "sunflower"
+  ],
+  "twinmarigold": [
+    "economy",
+    "marigold",
+    "plant"
+  ],
+  "twinshulk": [
+    "grass",
+    "plant",
+    "thrower"
+  ],
+  "ulti_cherrygatling": [
+    "plant",
+    "unrevealed"
+  ],
+  "ultimatebamboo": [
+    "bamboo",
+    "barricade",
+    "plant"
+  ],
+  "ultimatebigchomper": [
+    "chomper",
+    "plant"
+  ],
+  "ultimatebiggatling": [
+    "line",
+    "plant",
+    "turret"
+  ],
+  "ultimatebigsniper": [
+    "defense",
+    "mechanical-turret"
+  ],
+  "ultimateblover": [
+    "attracting",
+    "hybrid",
+    "plant",
+    "storing"
+  ],
+  "ultimatecabbage": [
+    "cabbage",
+    "summoner"
+  ],
+  "ultimatecabbagecannon": [
+    "cannon",
+    "plant",
+    "thrower"
+  ],
+  "ultimatecactus": [
+    "cactus",
+    "hybrid",
+    "plant"
+  ],
+  "ultimatecannon": [
+    "cannon"
+  ],
+  "ultimatecattail": [
+    "cattail",
+    "plant"
+  ],
+  "ultimatechomper": [
+    "chomper",
+    "fruit-titan"
+  ],
+  "ultimatecorn": [
+    "caster",
+    "manipulator",
+    "projectile-absorber"
+  ],
+  "ultimatecornfume": [
+    "fire-command-controller",
+    "fire-element",
+    "mushroom",
+    "support"
+  ],
+  "ultimatedolphin": [
+    "mount",
+    "zombie-knight"
+  ],
+  "ultimatedoomgatling": [
+    "explosive-ammunition",
+    "plant",
+    "shooter"
+  ],
+  "ultimatedoomscaredy": [
+    "mushroom",
+    "plant"
+  ],
+  "ultimateendoflamezombie": [
+    "fire-lotus-elemental",
+    "fusion"
+  ],
+  "ultimateexplodecannon": [
+    "cannon",
+    "hybrid",
+    "plant"
+  ],
+  "ultimatefireseashroom": [
+    "hybrid",
+    "mushroom"
+  ],
+  "ultimatefly": [
+    "drone",
+    "machine-unit"
+  ],
+  "ultimatefootballdrown": [
+    "king",
+    "zombie-leader"
+  ],
+  "ultimatefootballzombie": [
+    "commander",
+    "line"
+  ],
+  "ultimatefume": [
+    "caster",
+    "plant",
+    "shroom"
+  ],
+  "ultimategargantuar": [
+    "giant",
+    "zombie-leader"
+  ],
+  "ultimategarlicsplit": [
+    "shooter"
+  ],
+  "ultimategatling": [
+    "cherry",
+    "fusion"
+  ],
+  "ultimategatlingblover": [
+    "hybrid",
+    "shadow"
+  ],
+  "ultimategloom": [
+    "caster",
+    "plant",
+    "shroom"
+  ],
+  "ultimategoldgargantuar": [
+    "elite-vanguard",
+    "giant",
+    "juggernaut"
+  ],
+  "ultimatehelmetgatling": [
+    "gatling",
+    "hybrid"
+  ],
+  "ultimatehorse": [
+    "caster",
+    "commander",
+    "undead-warlord"
+  ],
+  "ultimatehorse2": [
+    "leader",
+    "marshal",
+    "zombie"
+  ],
+  "ultimatehugenut": [
+    "nut",
+    "series"
+  ],
+  "ultimatehypno": [
+    "artillery",
+    "mushroom",
+    "plant",
+    "support"
+  ],
+  "ultimatehypnodoom": [
+    "commander",
+    "summoner"
+  ],
+  "ultimatehypnopumpkin": [
+    "hypno"
+  ],
+  "ultimateicedoom": [
+    "caster",
+    "plant",
+    "shroom"
+  ],
+  "ultimateiceshroom": [
+    "frost-elemental",
+    "plant",
+    "shroom"
+  ],
+  "ultimateiceshroom2": [
+    "amplifier",
+    "plant",
+    "shroom"
+  ],
+  "ultimateimpking": [
+    "boss",
+    "imp",
+    "zombie"
+  ],
+  "ultimatejackboxzombie": [
+    "leader",
+    "queen"
+  ],
+  "ultimatejacksondriver": [
+    "bus",
+    "rig",
+    "vehicle"
+  ],
+  "ultimatejalanut": [
+    "fruit",
+    "plant"
+  ],
+  "ultimatejalapeno": [
+    "bodied",
+    "fungal",
+    "scavenger",
+    "solanaceae"
+  ],
+  "ultimatejalapuff": [
+    "construct-companion",
+    "crystal",
+    "mine",
+    "mushroom"
+  ],
+  "ultimatekelp": [
+    "economist",
+    "plant",
+    "waterweed"
+  ],
+  "ultimatekirovzombie": [
+    "airship-command-unit",
+    "hybrid",
+    "mecha"
+  ],
+  "ultimatelanternsplit": [
+    "hybrid",
+    "light-relay-shooter"
+  ],
+  "ultimatelegionzombie": [
+    "military",
+    "squad",
+    "zombie"
+  ],
+  "ultimatelunarcabbage": [
+    "cabbage",
+    "summoner"
+  ],
+  "ultimatemachinenut": [
+    "guardian",
+    "mech",
+    "plant",
+    "support",
+    "wall"
+  ],
+  "ultimatemachinenutzombie": [
+    "sponge",
+    "zombie"
+  ],
+  "ultimatemagnet": [
+    "magnet",
+    "magnet-shroom-king",
+    "plant"
+  ],
+  "ultimatemelon": [
+    "sponge",
+    "zombie"
+  ],
+  "ultimatemeloncannon": [
+    "catapult",
+    "lobber"
+  ],
+  "ultimatemelonpuff": [
+    "catapult",
+    "lobber"
+  ],
+  "ultimateminigun": [
+    "cannon",
+    "cherry-bomb",
+    "shooter"
+  ],
+  "ultimatepaperzombie": [
+    "cherry-gatling-conversion-leader",
+    "z",
+    "zombie"
+  ],
+  "ultimateplantern": [
+    "flower",
+    "frost-lit-field-illuminator"
+  ],
+  "ultimatepoisonfume": [
+    "mushroom",
+    "shroom"
+  ],
+  "ultimateportalnut": [
+    "anchor",
+    "defensive-tower",
+    "manipulator",
+    "nut",
+    "subspecies"
+  ],
+  "ultimateportalsniper": [
+    "range",
+    "sniper"
+  ],
+  "ultimatepotatonut": [
+    "flower",
+    "frost-lit-field-illuminator"
+  ],
+  "ultimatepumpkin": [
+    "fabricator",
+    "plant",
+    "pumpkin"
+  ],
+  "ultimateredlunar": [
+    "cabbage",
+    "summoner"
+  ],
+  "ultimateseashroom": [
+    "shroom",
+    "sovereign"
+  ],
+  "ultimatesnipergatling": [
+    "chomper",
+    "plant"
+  ],
+  "ultimatesnowgatlingpuff": [
+    "cone",
+    "plant",
+    "shroom"
+  ],
+  "ultimatesnowzombie": [
+    "shroom"
+  ],
+  "ultimatespring": [
+    "shroom"
+  ],
+  "ultimatespruce": [
+    "conifer",
+    "healer",
+    "tree"
+  ],
+  "ultimatestar": [
+    "artillery",
+    "hybrid",
+    "starfruit"
+  ],
+  "ultimatestartorch": [
+    "nut",
+    "starfruit",
+    "stump"
+  ],
+  "ultimatesunflower": [
+    "solar",
+    "sunflower"
+  ],
+  "ultimatesungatlingpuff": [
+    "fungal",
+    "hybrid",
+    "piercing",
+    "solar-energy"
+  ],
+  "ultimatesunmagnet": [
+    "sun"
+  ],
+  "ultimatesunnut": [
+    "plant",
+    "projectile"
+  ],
+  "ultimateswordzombie": [
+    "relic-golem",
+    "undead-wight",
+    "vine-dragon"
+  ],
+  "ultimatetallnut": [
+    "nut"
+  ],
+  "ultimatetorch": [
+    "stump",
+    "transmuter"
+  ],
+  "ultimatewintermelon": [
+    "ice-element",
+    "melon",
+    "plant-artillery",
+    "space"
+  ],
+  "ultiwatergargantuar": [
+    "bearer",
+    "giant",
+    "zombie"
+  ],
+  "umbrellaleaf": [
+    "leaf",
+    "plant",
+    "shield"
+  ],
+  "umbrellapot": [
+    "carrier-platform",
+    "plant"
+  ],
+  "vectorplant": [
+    "control",
+    "signage",
+    "utility"
+  ],
+  "voodoodollzombie": [
+    "zombie"
+  ],
+  "wallnut": [
+    "plant",
+    "protector"
+  ],
+  "wallnutzombie": [
+    "defensive",
+    "nut"
+  ],
+  "wateraloes": [
+    "ice-element",
+    "pitcher",
+    "plant"
+  ],
+  "waterballista": [
+    "barricade",
+    "wall"
+  ],
+  "waterbamboo": [
+    "barricade",
+    "wall"
+  ],
+  "waterfurnace": [
+    "plant",
+    "stove"
+  ],
+  "waterjackboxjumpzombie": [
+    "barricade",
+    "wall"
+  ],
+  "watershulk": [
+    "chillgrass",
+    "grass"
+  ],
+  "waterspruce": [
+    "lobber",
+    "plant",
+    "ranged"
+  ],
+  "wheat": [
+    "barley",
+    "fusion-shifter",
+    "plant"
+  ],
+  "whitefootball": [
+    "football",
+    "zombie"
+  ],
+  "wintermelon": [
+    "fusion",
+    "melon"
+  ],
+  "xxspot": [
+    "carrier",
+    "pot"
+  ],
+  "yellowfootball": [
+    "zombie"
+  ],
+  "yellowgargantuar": [
+    "giant",
+    "zombie"
+  ],
+  "zombie9527": [
+    "acrobat",
+    "bruiser",
+    "zombie"
+  ],
+  "zombieboss": [
+    "boss",
+    "commander",
+    "undead"
+  ],
+  "zombieboss2": [
+    "boss",
+    "zombie"
+  ],
+  "zombieduck": [
+    "walker",
+    "zombie"
+  ],
+  "zombieendoflame": [
+    "bypasser",
+    "zombie"
+  ],
+  "zombieloonnut": [
+    "zombie"
+  ]
+}

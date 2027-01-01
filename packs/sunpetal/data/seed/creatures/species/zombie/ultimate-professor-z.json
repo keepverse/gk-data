@@ -1,0 +1,95 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:35Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "Focus",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "ultimate Professor Z",
+      "newspaper-reading scholar zombie",
+      "cherry-gatling conversion leader"
+    ],
+    "gameTypeId": 223,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "siege",
+    "reason": "A leader that is literally immune to all damage while reading, converts up to 30 nearby zombies into armed cherry gatling readers when provoked, and then turns extremely fast to bomb the lawn with exploding cherries is squarely the harbinger tier.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "UltimatePaperZombie",
+    "targetPreference": "indiscriminate",
+    "threatBand": "harbinger",
+    "traits": [
+      "Dr. Eggman's own mentor — a mild, affable scholar whose conversation gives nothing away if you question him politely, and quite the opposite if you take his newspaper",
+      "1000 bullet damage",
+      "6000 +15000 (class one) + 3000 (class two) toughness",
+      "medium-fast movement, becoming extremely fast once he loses his newspapers",
+      "leader and crush traits",
+      "immune to knockback and lane changes",
+      "while he holds his newspapers, both his body and his class-one armor are immune to all damage",
+      "on losing the newspapers he converts up to 30 nearby zombies into newspaper-less Cherry Gatling Reader Zombies (Cherry Gatling Master Zombies in evolution mode), then fires and throws exploding cherries at the plants",
+      "being flat-tired strips his newspapers immediately and then drops his movement speed to zero",
+      "he can convert hypnotised zombies, but never vehicles, giants, bosses, leaders, aquatic, flying zombies or Doom Gatling Reader Zombies"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "shiny",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

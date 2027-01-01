@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "dialog.question",
+      "category": "dialog",
+      "version": 1,
+      "priority": 10,
+      "weight": 7,
+      "when": {
+        "in": ["event.name", ["BlockingDialog", "TeleportDialog", "ExchangeDialog"]]
+      },
+      "action": "trigger_story",
+      "reason": "rule.dialog.question",
+      "cooldown": { "ruleMs": 15000, "key": "event.payload.questionID", "keyMs": 60000 },
+      "hints": {
+        "intent": "dialog_question",
+        "focusTypes": ["BlockingDialog", "TeleportDialog", "ExchangeDialog", "QuestionAnswer"],
+        "tags": ["dialog"]
+      }
+    },
+    {
+      "id": "dialog.info_window_digest",
+      "category": "dialog",
+      "version": 1,
+      "priority": 4,
+      "weight": 3,
+      "chance": 0.5,
+      "when": { "eq": ["event.name", "InfoWindow"] },
+      "action": "digest",
+      "reason": "rule.dialog.info_window_digest",
+      "cooldown": { "ruleMs": 30000 },
+      "hints": {
+        "intent": "info_digest",
+        "focusTypes": ["InfoWindow"],
+        "tags": ["dialog"]
+      }
+    }
+  ]
+}

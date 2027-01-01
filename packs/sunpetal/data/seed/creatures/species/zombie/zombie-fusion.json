@@ -1,0 +1,89 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:41Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "Vigor",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "zombie fusion",
+      "fire lotus elemental"
+    ],
+    "gameTypeId": 259,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "siege",
+    "reason": "A 48000-toughness leader that is immune to every control effect, absorbs bullets unharmed while budding, halts lawn fertilizer production entirely, sprays flame across six tiles and turns sealed plants into copies of itself is an existential, boss-tier threat.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "UltimateEndoflameZombie",
+    "targetPreference": "indiscriminate",
+    "threatBand": "calamity",
+    "traits": [
+      "究极/ultimate apex tier unit — 48000 toughness",
+      "bud state is fully damage-immune and absorbs hundreds of bullets before blooming",
+      "leader trait, and it suppresses all lawn fertilizer production while alive",
+      "flame spray hits every plant in the 6 tiles ahead, plus fire-seals plants",
+      "unsealing a fire-sealed plant converts it into another copy of itself",
+      "immune to cold, freeze, immobilize and knockback; extremely slow"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "corrupted"
+    ],
+    "verdict": "agree"
+  }
+]

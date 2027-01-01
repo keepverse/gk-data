@@ -1,0 +1,3758 @@
+{
+  "schemaVersion": 1,
+  "done": {
+    "set-species-creature.allpeater": {
+      "entryId": "set.allpeater-001",
+      "attempts": 2
+    },
+    "set-species-creature.ashthreepeater": {
+      "entryId": "set.ashthreepeater-001",
+      "attempts": 3
+    },
+    "set-species-creature.bucketzombie": {
+      "entryId": "set.bucketzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.cornpot": {
+      "entryId": "set.cornpot-001",
+      "attempts": 1
+    },
+    "set-species-creature.dollgold": {
+      "entryId": "set.dollgold-001",
+      "attempts": 1
+    },
+    "set-species-creature.dollsilver": {
+      "entryId": "set.dollsilver-001",
+      "attempts": 2
+    },
+    "set-species-creature.doorzombie": {
+      "entryId": "set.doorzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.driverzombie": {
+      "entryId": "set.driverzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.fumeshroom": {
+      "entryId": "set.fumeshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicthreepeater": {
+      "entryId": "set.garlicthreepeater-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironpeazombie": {
+      "entryId": "set.ironpeazombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.jalapeashooter": {
+      "entryId": "set.jalapeashooter-001",
+      "attempts": 2
+    },
+    "set-species-creature.jalastar": {
+      "entryId": "set.jalastar-001",
+      "attempts": 2
+    },
+    "set-species-creature.lanterncactus": {
+      "entryId": "set.lanterncactus-001",
+      "attempts": 2
+    },
+    "set-species-creature.lanternchomper": {
+      "entryId": "set.lanternchomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.lanternpea": {
+      "entryId": "set.lanternpea-001",
+      "attempts": 1
+    },
+    "set-species-creature.paperzombie": {
+      "entryId": "set.paperzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.peasunflower": {
+      "entryId": "set.peasunflower-001",
+      "attempts": 1
+    },
+    "set-species-creature.plantern": {
+      "entryId": "set.plantern-001",
+      "attempts": 1
+    },
+    "set-species-creature.snowgatling": {
+      "entryId": "set.snowgatling-001",
+      "attempts": 2
+    },
+    "set-species-creature.threeplantern": {
+      "entryId": "set.threeplantern-001",
+      "attempts": 1
+    },
+    "set-species-creature.twinflower": {
+      "entryId": "set.twinflower-001",
+      "attempts": 2
+    },
+    "set-species-creature.darkthreepeater": {
+      "entryId": "set.darkthreepeater-001",
+      "attempts": 2
+    },
+    "set-species-creature.gatlingpea": {
+      "entryId": "set.gatlingpea-001",
+      "attempts": 3
+    },
+    "set-species-creature.melonpult": {
+      "entryId": "set.melonpult-001",
+      "attempts": 3
+    },
+    "set-species-creature.threepeater": {
+      "entryId": "set.threepeater-001",
+      "attempts": 2
+    },
+    "set-species-creature.snowpeashooter": {
+      "entryId": "set.snowpeashooter-001",
+      "attempts": 1
+    },
+    "set-species-creature.bucketnutzombie": {
+      "entryId": "set.bucketnutzombie-001",
+      "attempts": 3
+    },
+    "set-species-creature.cabbagepult": {
+      "entryId": "set.cabbagepult-001",
+      "attempts": 1
+    },
+    "set-species-creature.caltrop": {
+      "entryId": "set.caltrop-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrythreepeater": {
+      "entryId": "set.cherrythreepeater-001",
+      "attempts": 1
+    },
+    "set-species-creature.chomper": {
+      "entryId": "set.chomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.conezombie": {
+      "entryId": "set.conezombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.dancepolzombie": {
+      "entryId": "set.dancepolzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.dolldiamond": {
+      "entryId": "set.dolldiamond-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomcactus": {
+      "entryId": "set.doomcactus-001",
+      "attempts": 2
+    },
+    "set-species-creature.flagzombie": {
+      "entryId": "set.flagzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.footballzombie": {
+      "entryId": "set.footballzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlic": {
+      "entryId": "set.garlic-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicpea": {
+      "entryId": "set.garlicpea-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnochomper": {
+      "entryId": "set.hypnochomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.jalapeno": {
+      "entryId": "set.jalapeno-001",
+      "attempts": 2
+    },
+    "set-species-creature.marigold": {
+      "entryId": "set.marigold-001",
+      "attempts": 1
+    },
+    "set-species-creature.normalzombie": {
+      "entryId": "set.normalzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.polevaulterzombie": {
+      "entryId": "set.polevaulterzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.pot": {
+      "entryId": "set.pot-001",
+      "attempts": 1
+    },
+    "set-species-creature.pumpkin": {
+      "entryId": "set.pumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.scaredyshroom": {
+      "entryId": "set.scaredyshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.squash": {
+      "entryId": "set.squash-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunchomper": {
+      "entryId": "set.sunchomper-001",
+      "attempts": 2
+    },
+    "set-species-creature.wallnut": {
+      "entryId": "set.wallnut-001",
+      "attempts": 1
+    },
+    "set-build-build.might-offense": {
+      "entryId": "set.might-offense-001",
+      "attempts": 2
+    },
+    "set-build-build.might-defense": {
+      "entryId": "set.might-defense-001",
+      "attempts": 1
+    },
+    "set-build-build.might-balance": {
+      "entryId": "set.might-balance-001",
+      "attempts": 1
+    },
+    "set-build-build.fortitude-offense": {
+      "entryId": "set.fortitude-offense-001",
+      "attempts": 1
+    },
+    "set-build-build.fortitude-defense": {
+      "entryId": "set.fortitude-defense-001",
+      "attempts": 1
+    },
+    "set-build-build.fortitude-balance": {
+      "entryId": "set.fortitude-balance-001",
+      "attempts": 1
+    },
+    "set-build-build.vigor-offense": {
+      "entryId": "set.vigor-offense-001",
+      "attempts": 2
+    },
+    "set-build-build.vigor-defense": {
+      "entryId": "set.vigor-defense-001",
+      "attempts": 1
+    },
+    "set-build-build.vigor-balance": {
+      "entryId": "set.vigor-balance-001",
+      "attempts": 1
+    },
+    "set-build-build.onslaught-offense": {
+      "entryId": "set.onslaught-offense-001",
+      "attempts": 1
+    },
+    "set-build-build.onslaught-defense": {
+      "entryId": "set.onslaught-defense-001",
+      "attempts": 1
+    },
+    "set-build-build.onslaught-balance": {
+      "entryId": "set.onslaught-balance-001",
+      "attempts": 1
+    },
+    "set-build-build.agility-offense": {
+      "entryId": "set.agility-offense-001",
+      "attempts": 1
+    },
+    "set-build-build.agility-defense": {
+      "entryId": "set.agility-defense-001",
+      "attempts": 1
+    },
+    "set-build-build.agility-balance": {
+      "entryId": "set.agility-balance-001",
+      "attempts": 1
+    },
+    "set-build-build.composure-offense": {
+      "entryId": "set.composure-offense-001",
+      "attempts": 1
+    },
+    "set-build-build.composure-defense": {
+      "entryId": "set.composure-defense-001",
+      "attempts": 1
+    },
+    "set-build-build.composure-balance": {
+      "entryId": "set.composure-balance-001",
+      "attempts": 1
+    },
+    "set-build-build.pierce-offense": {
+      "entryId": "set.pierce-offense-001",
+      "attempts": 1
+    },
+    "set-build-build.pierce-defense": {
+      "entryId": "set.pierce-defense-001",
+      "attempts": 1
+    },
+    "set-build-build.pierce-balance": {
+      "entryId": "set.pierce-balance-001",
+      "attempts": 1
+    },
+    "set-build-build.focus-offense": {
+      "entryId": "set.focus-offense-001",
+      "attempts": 1
+    },
+    "set-build-build.focus-defense": {
+      "entryId": "set.focus-defense-001",
+      "attempts": 1
+    },
+    "set-build-build.focus-balance": {
+      "entryId": "set.focus-balance-001",
+      "attempts": 1
+    },
+    "set-build-build.bulwark-offense": {
+      "entryId": "set.bulwark-offense-001",
+      "attempts": 1
+    },
+    "set-build-build.bulwark-defense": {
+      "entryId": "set.bulwark-defense-001",
+      "attempts": 1
+    },
+    "set-build-build.bulwark-balance": {
+      "entryId": "set.bulwark-balance-001",
+      "attempts": 1
+    },
+    "set-build-build.retribution-defense": {
+      "entryId": "set.retribution-defense-001",
+      "attempts": 2
+    },
+    "set-build-build.retribution-balance": {
+      "entryId": "set.retribution-balance-001",
+      "attempts": 1
+    },
+    "set-build-build.precision-offense": {
+      "entryId": "set.precision-offense-001",
+      "attempts": 1
+    },
+    "set-build-build.precision-defense": {
+      "entryId": "set.precision-defense-001",
+      "attempts": 1
+    },
+    "set-build-build.precision-balance": {
+      "entryId": "set.precision-balance-001",
+      "attempts": 1
+    },
+    "set-build-build.ferocity-offense": {
+      "entryId": "set.ferocity-offense-001",
+      "attempts": 2
+    },
+    "set-build-build.ferocity-defense": {
+      "entryId": "set.ferocity-defense-001",
+      "attempts": 1
+    },
+    "set-build-build.ferocity-balance": {
+      "entryId": "set.ferocity-balance-001",
+      "attempts": 1
+    },
+    "set-species-creature.abyssswordstar": {
+      "entryId": "set.abyssswordstar-001",
+      "attempts": 1
+    },
+    "set-species-creature.acientsunnut": {
+      "entryId": "set.acientsunnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.apple": {
+      "entryId": "set.apple-001",
+      "attempts": 1
+    },
+    "set-species-creature.armedgargantuar": {
+      "entryId": "set.armedgargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.armoredimpzombie": {
+      "entryId": "set.armoredimpzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.balloonzombie": {
+      "entryId": "set.balloonzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.bamboo": {
+      "entryId": "set.bamboo-001",
+      "attempts": 1
+    },
+    "set-species-creature.bamboodragon": {
+      "entryId": "set.bamboodragon-001",
+      "attempts": 2
+    },
+    "set-species-creature.bamboofurnace": {
+      "entryId": "set.bamboofurnace-001",
+      "attempts": 1
+    },
+    "set-species-creature.bamboospruce": {
+      "entryId": "set.bamboospruce-001",
+      "attempts": 1
+    },
+    "set-species-creature.bedrocksnowzombie": {
+      "entryId": "set.bedrocksnowzombie-001",
+      "attempts": 3
+    },
+    "set-species-creature.bedrocktallnut": {
+      "entryId": "set.bedrocktallnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.bigchomper": {
+      "entryId": "set.bigchomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.biggatling": {
+      "entryId": "set.biggatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.biggloom": {
+      "entryId": "set.biggloom-001",
+      "attempts": 1
+    },
+    "set-species-creature.bigpumpkin": {
+      "entryId": "set.bigpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.bigseashroom": {
+      "entryId": "set.bigseashroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.bigsunnut": {
+      "entryId": "set.bigsunnut-001",
+      "attempts": 2
+    },
+    "set-species-creature.bigsunshroom": {
+      "entryId": "set.bigsunshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.bigwallnut": {
+      "entryId": "set.bigwallnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.blackelephantzombie": {
+      "entryId": "set.blackelephantzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.blackflagfootball": {
+      "entryId": "set.blackflagfootball-001",
+      "attempts": 1
+    },
+    "set-species-creature.blackfootball": {
+      "entryId": "set.blackfootball-001",
+      "attempts": 1
+    },
+    "set-species-creature.blackfootball_a": {
+      "entryId": "set.blackfootball-a-001",
+      "attempts": 1
+    },
+    "set-species-creature.blackfootball_b": {
+      "entryId": "set.blackfootball-b-001",
+      "attempts": 1
+    },
+    "set-species-creature.blackfootball_c": {
+      "entryId": "set.blackfootball-c-001",
+      "attempts": 1
+    },
+    "set-species-creature.blackfootball_c2": {
+      "entryId": "set.blackfootball-c2-001",
+      "attempts": 2
+    },
+    "set-species-creature.blackhorse": {
+      "entryId": "set.blackhorse-001",
+      "attempts": 1
+    },
+    "set-species-creature.blackjackboxzombie": {
+      "entryId": "set.blackjackboxzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.blacktrainzombie": {
+      "entryId": "set.blacktrainzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.blover": {
+      "entryId": "set.blover-001",
+      "attempts": 1
+    },
+    "set-species-creature.blovermine": {
+      "entryId": "set.blovermine-001",
+      "attempts": 1
+    },
+    "set-species-creature.bloverpot": {
+      "entryId": "set.bloverpot-001",
+      "attempts": 1
+    },
+    "set-species-creature.bloverumbrella": {
+      "entryId": "set.bloverumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.blowerpumpkin": {
+      "entryId": "set.blowerpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.bluegargantuar": {
+      "entryId": "set.bluegargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.boatimp": {
+      "entryId": "set.boatimp-001",
+      "attempts": 1
+    },
+    "set-species-creature.bucketdoom": {
+      "entryId": "set.bucketdoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.bucketpaper": {
+      "entryId": "set.bucketpaper-001",
+      "attempts": 2
+    },
+    "set-species-creature.bucketplant": {
+      "entryId": "set.bucketplant-001",
+      "attempts": 1
+    },
+    "set-species-creature.bucketzombieduck": {
+      "entryId": "set.bucketzombieduck-001",
+      "attempts": 1
+    },
+    "set-species-creature.bungizombie": {
+      "entryId": "set.bungizombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.cabbageblover": {
+      "entryId": "set.cabbageblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.cabbagecaltrop": {
+      "entryId": "set.cabbagecaltrop-001",
+      "attempts": 2
+    },
+    "set-species-creature.cabbagecannon": {
+      "entryId": "set.cabbagecannon-001",
+      "attempts": 1
+    },
+    "set-species-creature.cabbagefume": {
+      "entryId": "set.cabbagefume-001",
+      "attempts": 2
+    },
+    "set-species-creature.cabbagemelon": {
+      "entryId": "set.cabbagemelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.cabbagenut": {
+      "entryId": "set.cabbagenut-001",
+      "attempts": 1
+    },
+    "set-species-creature.cabbagepot": {
+      "entryId": "set.cabbagepot-001",
+      "attempts": 1
+    },
+    "set-species-creature.cabbagepuff": {
+      "entryId": "set.cabbagepuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.cabbagesquash": {
+      "entryId": "set.cabbagesquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.cabbageumbrella": {
+      "entryId": "set.cabbageumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.cacstusstar": {
+      "entryId": "set.cacstusstar-001",
+      "attempts": 1
+    },
+    "set-species-creature.cactus": {
+      "entryId": "set.cactus-001",
+      "attempts": 1
+    },
+    "set-species-creature.cactusblover": {
+      "entryId": "set.cactusblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.cactuscaltrop": {
+      "entryId": "set.cactuscaltrop-001",
+      "attempts": 1
+    },
+    "set-species-creature.cactusfume": {
+      "entryId": "set.cactusfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.cactusnut": {
+      "entryId": "set.cactusnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.cactuspumpkin": {
+      "entryId": "set.cactuspumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.cactusumbrella": {
+      "entryId": "set.cactusumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.caltropfume": {
+      "entryId": "set.caltropfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.caltropkelp_land": {
+      "entryId": "set.caltropkelp-land-001",
+      "attempts": 1
+    },
+    "set-species-creature.caltropkelp_water": {
+      "entryId": "set.caltropkelp-water-001",
+      "attempts": 1
+    },
+    "set-species-creature.caltroppot": {
+      "entryId": "set.caltroppot-001",
+      "attempts": 1
+    },
+    "set-species-creature.catapultzombie": {
+      "entryId": "set.catapultzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.cattailgirl": {
+      "entryId": "set.cattailgirl-001",
+      "attempts": 1
+    },
+    "set-species-creature.cattaillour": {
+      "entryId": "set.cattaillour-001",
+      "attempts": 1
+    },
+    "set-species-creature.cattailplant": {
+      "entryId": "set.cattailplant-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherryblover": {
+      "entryId": "set.cherryblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrybomb": {
+      "entryId": "set.cherrybomb-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrycatapultzombie": {
+      "entryId": "set.cherrycatapultzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrychomper": {
+      "entryId": "set.cherrychomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherryfume": {
+      "entryId": "set.cherryfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrygatling": {
+      "entryId": "set.cherrygatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherryhypno": {
+      "entryId": "set.cherryhypno-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherryjalapeno": {
+      "entryId": "set.cherryjalapeno-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrymagnet": {
+      "entryId": "set.cherrymagnet-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrymine": {
+      "entryId": "set.cherrymine-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrynut": {
+      "entryId": "set.cherrynut-001",
+      "attempts": 2
+    },
+    "set-species-creature.cherrynutzombie": {
+      "entryId": "set.cherrynutzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrypaperz95": {
+      "entryId": "set.cherrypaperz95-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrypaperzombie": {
+      "entryId": "set.cherrypaperzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrypot": {
+      "entryId": "set.cherrypot-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrypuff": {
+      "entryId": "set.cherrypuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrypumpkin": {
+      "entryId": "set.cherrypumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherryscaredy": {
+      "entryId": "set.cherryscaredy-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherryshooter": {
+      "entryId": "set.cherryshooter-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherryshooterzombie": {
+      "entryId": "set.cherryshooterzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrysplit": {
+      "entryId": "set.cherrysplit-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrysquash": {
+      "entryId": "set.cherrysquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrysubmarine": {
+      "entryId": "set.cherrysubmarine-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherrytorch": {
+      "entryId": "set.cherrytorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherryultimatepumpkin": {
+      "entryId": "set.cherryultimatepumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.cherryumbrella": {
+      "entryId": "set.cherryumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.chickenimp": {
+      "entryId": "set.chickenimp-001",
+      "attempts": 1
+    },
+    "set-species-creature.chomperpumpkin": {
+      "entryId": "set.chomperpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.chompersquash": {
+      "entryId": "set.chompersquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.chrysantheautumn": {
+      "entryId": "set.chrysantheautumn-001",
+      "attempts": 1
+    },
+    "set-species-creature.coachpaper": {
+      "entryId": "set.coachpaper-001",
+      "attempts": 3
+    },
+    "set-species-creature.cobcannon": {
+      "entryId": "set.cobcannon-001",
+      "attempts": 1
+    },
+    "set-species-creature.conezombieduck": {
+      "entryId": "set.conezombieduck-001",
+      "attempts": 3
+    },
+    "set-species-creature.cornblover": {
+      "entryId": "set.cornblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.corncabbage": {
+      "entryId": "set.corncabbage-001",
+      "attempts": 1
+    },
+    "set-species-creature.corncaltrop": {
+      "entryId": "set.corncaltrop-001",
+      "attempts": 1
+    },
+    "set-species-creature.cornfume": {
+      "entryId": "set.cornfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.cornmelon": {
+      "entryId": "set.cornmelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.cornnut": {
+      "entryId": "set.cornnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.cornpuff": {
+      "entryId": "set.cornpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.cornpult": {
+      "entryId": "set.cornpult-001",
+      "attempts": 1
+    },
+    "set-species-creature.cornumbrella": {
+      "entryId": "set.cornumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.dancepolzombie2": {
+      "entryId": "set.dancepolzombie2-001",
+      "attempts": 1
+    },
+    "set-species-creature.deathchomper": {
+      "entryId": "set.deathchomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.deathmine": {
+      "entryId": "set.deathmine-001",
+      "attempts": 1
+    },
+    "set-species-creature.diamondimitater": {
+      "entryId": "set.diamondimitater-001",
+      "attempts": 1
+    },
+    "set-species-creature.diamondpotatonut": {
+      "entryId": "set.diamondpotatonut-001",
+      "attempts": 2
+    },
+    "set-species-creature.diamondrandomzombie": {
+      "entryId": "set.diamondrandomzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.dolphingatlingzombie": {
+      "entryId": "set.dolphingatlingzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.dolphinpaper": {
+      "entryId": "set.dolphinpaper-001",
+      "attempts": 2
+    },
+    "set-species-creature.dolphinpeazombie": {
+      "entryId": "set.dolphinpeazombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.dolphinrider": {
+      "entryId": "set.dolphinrider-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomblover": {
+      "entryId": "set.doomblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomcabbage": {
+      "entryId": "set.doomcabbage-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomcherry": {
+      "entryId": "set.doomcherry-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomchomper": {
+      "entryId": "set.doomchomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomcorn": {
+      "entryId": "set.doomcorn-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomfume": {
+      "entryId": "set.doomfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomgarlic": {
+      "entryId": "set.doomgarlic-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomgatling": {
+      "entryId": "set.doomgatling-001",
+      "attempts": 2
+    },
+    "set-species-creature.doomjalapeno": {
+      "entryId": "set.doomjalapeno-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomkelp": {
+      "entryId": "set.doomkelp-001",
+      "attempts": 1
+    },
+    "set-species-creature.doommelon": {
+      "entryId": "set.doommelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomnut": {
+      "entryId": "set.doomnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.doompaper": {
+      "entryId": "set.doompaper-001",
+      "attempts": 1
+    },
+    "set-species-creature.doompeashooter": {
+      "entryId": "set.doompeashooter-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomplantern": {
+      "entryId": "set.doomplantern-001",
+      "attempts": 1
+    },
+    "set-species-creature.doompumpkin": {
+      "entryId": "set.doompumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomseashroom": {
+      "entryId": "set.doomseashroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomseed": {
+      "entryId": "set.doomseed-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomshroom": {
+      "entryId": "set.doomshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomsniper": {
+      "entryId": "set.doomsniper-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomsquash": {
+      "entryId": "set.doomsquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomstar": {
+      "entryId": "set.doomstar-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomsunflower": {
+      "entryId": "set.doomsunflower-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomthreepeater": {
+      "entryId": "set.doomthreepeater-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomtorch": {
+      "entryId": "set.doomtorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.doomzombie": {
+      "entryId": "set.doomzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.doublecherry": {
+      "entryId": "set.doublecherry-001",
+      "attempts": 1
+    },
+    "set-species-creature.doublepuff": {
+      "entryId": "set.doublepuff-001",
+      "attempts": 2
+    },
+    "set-species-creature.doubleshooter": {
+      "entryId": "set.doubleshooter-001",
+      "attempts": 1
+    },
+    "set-species-creature.doublesnow": {
+      "entryId": "set.doublesnow-001",
+      "attempts": 2
+    },
+    "set-species-creature.driver_a": {
+      "entryId": "set.driver-a-001",
+      "attempts": 2
+    },
+    "set-species-creature.driver_b": {
+      "entryId": "set.driver-b-001",
+      "attempts": 1
+    },
+    "set-species-creature.driver_c": {
+      "entryId": "set.driver-c-001",
+      "attempts": 1
+    },
+    "set-species-creature.drown_a": {
+      "entryId": "set.drown-a-001",
+      "attempts": 1
+    },
+    "set-species-creature.drown_b": {
+      "entryId": "set.drown-b-001",
+      "attempts": 1
+    },
+    "set-species-creature.drown_c": {
+      "entryId": "set.drown-c-001",
+      "attempts": 1
+    },
+    "set-species-creature.drowngargantuar": {
+      "entryId": "set.drowngargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.drownpult_a": {
+      "entryId": "set.drownpult-a-001",
+      "attempts": 1
+    },
+    "set-species-creature.drownpult_b": {
+      "entryId": "set.drownpult-b-001",
+      "attempts": 1
+    },
+    "set-species-creature.drownpult_c": {
+      "entryId": "set.drownpult-c-001",
+      "attempts": 1
+    },
+    "set-species-creature.drownpultzombie": {
+      "entryId": "set.drownpultzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.drownzombie": {
+      "entryId": "set.drownzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.electriconion": {
+      "entryId": "set.electriconion-001",
+      "attempts": 1
+    },
+    "set-species-creature.elephantzombie": {
+      "entryId": "set.elephantzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.elephantzombie_a": {
+      "entryId": "set.elephantzombie-a-001",
+      "attempts": 1
+    },
+    "set-species-creature.elephantzombie_b": {
+      "entryId": "set.elephantzombie-b-001",
+      "attempts": 1
+    },
+    "set-species-creature.elephantzombie_c": {
+      "entryId": "set.elephantzombie-c-001",
+      "attempts": 1
+    },
+    "set-species-creature.elitepaperzombie": {
+      "entryId": "set.elitepaperzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.emeraldumbrella": {
+      "entryId": "set.emeraldumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.endoflame": {
+      "entryId": "set.endoflame-001",
+      "attempts": 1
+    },
+    "set-species-creature.endoflamegirl": {
+      "entryId": "set.endoflamegirl-001",
+      "attempts": 1
+    },
+    "set-species-creature.endoflamezombie": {
+      "entryId": "set.endoflamezombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.endpumpiner": {
+      "entryId": "set.endpumpiner-001",
+      "attempts": 1
+    },
+    "set-species-creature.enumvalue261": {
+      "entryId": "set.enumvalue261-001",
+      "attempts": 1
+    },
+    "set-species-creature.enumvalue262": {
+      "entryId": "set.enumvalue262-001",
+      "attempts": 3
+    },
+    "set-species-creature.enumvalue263": {
+      "entryId": "set.enumvalue263-001",
+      "attempts": 1
+    },
+    "set-species-creature.enumvalue264": {
+      "entryId": "set.enumvalue264-001",
+      "attempts": 1
+    },
+    "set-species-creature.enumvalue265": {
+      "entryId": "set.enumvalue265-001",
+      "attempts": 1
+    },
+    "set-species-creature.enumvalue266": {
+      "entryId": "set.enumvalue266-001",
+      "attempts": 1
+    },
+    "set-species-creature.enumvalue267": {
+      "entryId": "set.enumvalue267-001",
+      "attempts": 2
+    },
+    "set-species-creature.enumvalue268": {
+      "entryId": "set.enumvalue268-001",
+      "attempts": 1
+    },
+    "set-species-creature.eternalzombie_a": {
+      "entryId": "set.eternalzombie-a-001",
+      "attempts": 1
+    },
+    "set-species-creature.eternalzombie_b": {
+      "entryId": "set.eternalzombie-b-001",
+      "attempts": 1
+    },
+    "set-species-creature.eternalzombie_c": {
+      "entryId": "set.eternalzombie-c-001",
+      "attempts": 1
+    },
+    "set-species-creature.extract_single": {
+      "entryId": "set.extract-single-001",
+      "attempts": 1
+    },
+    "set-species-creature.extract_ten": {
+      "entryId": "set.extract-ten-001",
+      "attempts": 1
+    },
+    "set-species-creature.firecabbage": {
+      "entryId": "set.firecabbage-001",
+      "attempts": 1
+    },
+    "set-species-creature.firecaltrop": {
+      "entryId": "set.firecaltrop-001",
+      "attempts": 1
+    },
+    "set-species-creature.firecannon": {
+      "entryId": "set.firecannon-001",
+      "attempts": 1
+    },
+    "set-species-creature.firecattail": {
+      "entryId": "set.firecattail-001",
+      "attempts": 1
+    },
+    "set-species-creature.firecracker": {
+      "entryId": "set.firecracker-001",
+      "attempts": 1
+    },
+    "set-species-creature.firefume": {
+      "entryId": "set.firefume-001",
+      "attempts": 1
+    },
+    "set-species-creature.firegloom": {
+      "entryId": "set.firegloom-001",
+      "attempts": 1
+    },
+    "set-species-creature.firekelp": {
+      "entryId": "set.firekelp-001",
+      "attempts": 1
+    },
+    "set-species-creature.firemelon": {
+      "entryId": "set.firemelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.firemine": {
+      "entryId": "set.firemine-001",
+      "attempts": 1
+    },
+    "set-species-creature.firenut": {
+      "entryId": "set.firenut-001",
+      "attempts": 1
+    },
+    "set-species-creature.fireseashroom": {
+      "entryId": "set.fireseashroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.firesniper": {
+      "entryId": "set.firesniper-001",
+      "attempts": 2
+    },
+    "set-species-creature.firespikerock": {
+      "entryId": "set.firespikerock-001",
+      "attempts": 1
+    },
+    "set-species-creature.firesquash": {
+      "entryId": "set.firesquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.firesunshroom_a": {
+      "entryId": "set.firesunshroom-a-001",
+      "attempts": 1
+    },
+    "set-species-creature.firesunshroom_b": {
+      "entryId": "set.firesunshroom-b-001",
+      "attempts": 1
+    },
+    "set-species-creature.firesunshroom_c": {
+      "entryId": "set.firesunshroom-c-001",
+      "attempts": 1
+    },
+    "set-species-creature.flagfootball": {
+      "entryId": "set.flagfootball-001",
+      "attempts": 1
+    },
+    "set-species-creature.flyingthreepeater": {
+      "entryId": "set.flyingthreepeater-001",
+      "attempts": 1
+    },
+    "set-species-creature.flyingthreepeater_sp": {
+      "entryId": "set.flyingthreepeater-sp-001",
+      "attempts": 1
+    },
+    "set-species-creature.footballboss": {
+      "entryId": "set.footballboss-001",
+      "attempts": 1
+    },
+    "set-species-creature.footballdolphin": {
+      "entryId": "set.footballdolphin-001",
+      "attempts": 1
+    },
+    "set-species-creature.footballdrown": {
+      "entryId": "set.footballdrown-001",
+      "attempts": 1
+    },
+    "set-species-creature.frozenpear": {
+      "entryId": "set.frozenpear-001",
+      "attempts": 1
+    },
+    "set-species-creature.fumepumpkin": {
+      "entryId": "set.fumepumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.gargantuar": {
+      "entryId": "set.gargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicblover": {
+      "entryId": "set.garlicblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.garliccabbage": {
+      "entryId": "set.garliccabbage-001",
+      "attempts": 1
+    },
+    "set-species-creature.garliccorn": {
+      "entryId": "set.garliccorn-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicfume": {
+      "entryId": "set.garlicfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicgatling": {
+      "entryId": "set.garlicgatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicmelon": {
+      "entryId": "set.garlicmelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicnut": {
+      "entryId": "set.garlicnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicpot": {
+      "entryId": "set.garlicpot-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicpumpkin": {
+      "entryId": "set.garlicpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicrepeater": {
+      "entryId": "set.garlicrepeater-001",
+      "attempts": 2
+    },
+    "set-species-creature.garlicsniper": {
+      "entryId": "set.garlicsniper-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicsplit": {
+      "entryId": "set.garlicsplit-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlictorch": {
+      "entryId": "set.garlictorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicultimatechomper": {
+      "entryId": "set.garlicultimatechomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.garlicumbrella": {
+      "entryId": "set.garlicumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.gatlingblackfootball": {
+      "entryId": "set.gatlingblackfootball-001",
+      "attempts": 1
+    },
+    "set-species-creature.gatlingdoomscaredy": {
+      "entryId": "set.gatlingdoomscaredy-001",
+      "attempts": 1
+    },
+    "set-species-creature.gatlingfootballzombie": {
+      "entryId": "set.gatlingfootballzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.gatlingpaper_a": {
+      "entryId": "set.gatlingpaper-a-001",
+      "attempts": 1
+    },
+    "set-species-creature.gatlingpaper_b": {
+      "entryId": "set.gatlingpaper-b-001",
+      "attempts": 1
+    },
+    "set-species-creature.gatlingpaper_c": {
+      "entryId": "set.gatlingpaper-c-001",
+      "attempts": 2
+    },
+    "set-species-creature.gatlingpeazombie": {
+      "entryId": "set.gatlingpeazombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.gatlingpuff": {
+      "entryId": "set.gatlingpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.gloomshroom": {
+      "entryId": "set.gloomshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldbungizombie": {
+      "entryId": "set.goldbungizombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldcabbage": {
+      "entryId": "set.goldcabbage-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldcorn": {
+      "entryId": "set.goldcorn-001",
+      "attempts": 2
+    },
+    "set-species-creature.golddoom": {
+      "entryId": "set.golddoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldgarlic": {
+      "entryId": "set.goldgarlic-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldhypnodoom": {
+      "entryId": "set.goldhypnodoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldiceshroom": {
+      "entryId": "set.goldiceshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldmagnet": {
+      "entryId": "set.goldmagnet-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldmelon": {
+      "entryId": "set.goldmelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldnut": {
+      "entryId": "set.goldnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldpot": {
+      "entryId": "set.goldpot-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldscarypot": {
+      "entryId": "set.goldscarypot-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldsunflower": {
+      "entryId": "set.goldsunflower-001",
+      "attempts": 2
+    },
+    "set-species-creature.goldthreeplantern": {
+      "entryId": "set.goldthreeplantern-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldthreetorch": {
+      "entryId": "set.goldthreetorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldumbrella": {
+      "entryId": "set.goldumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.goldzombie": {
+      "entryId": "set.goldzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.gravebuster": {
+      "entryId": "set.gravebuster-001",
+      "attempts": 2
+    },
+    "set-species-creature.greengargantuar": {
+      "entryId": "set.greengargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.hamburger": {
+      "entryId": "set.hamburger-001",
+      "attempts": 1
+    },
+    "set-species-creature.helmetfume": {
+      "entryId": "set.helmetfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.helmetgatling": {
+      "entryId": "set.helmetgatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.helmetplant": {
+      "entryId": "set.helmetplant-001",
+      "attempts": 1
+    },
+    "set-species-creature.holographicplant": {
+      "entryId": "set.holographicplant-001",
+      "attempts": 1
+    },
+    "set-species-creature.horseboss": {
+      "entryId": "set.horseboss-001",
+      "attempts": 1
+    },
+    "set-species-creature.horsezombie": {
+      "entryId": "set.horsezombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.hugewallnut": {
+      "entryId": "set.hugewallnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.hurricaneblover": {
+      "entryId": "set.hurricaneblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnoblover": {
+      "entryId": "set.hypnoblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnocattailgirl": {
+      "entryId": "set.hypnocattailgirl-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnocattailgirl_land": {
+      "entryId": "set.hypnocattailgirl-land-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnodoom": {
+      "entryId": "set.hypnodoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnoemperor": {
+      "entryId": "set.hypnoemperor-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnofume": {
+      "entryId": "set.hypnofume-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnogarlic": {
+      "entryId": "set.hypnogarlic-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnogatling": {
+      "entryId": "set.hypnogatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnojalapeno": {
+      "entryId": "set.hypnojalapeno-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnojalapenopickaxezombie": {
+      "entryId": "set.hypnojalapenopickaxezombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnojalapenozombie": {
+      "entryId": "set.hypnojalapenozombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnomagnet": {
+      "entryId": "set.hypnomagnet-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnomelon": {
+      "entryId": "set.hypnomelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnomine": {
+      "entryId": "set.hypnomine-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnonut": {
+      "entryId": "set.hypnonut-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnopeashooter": {
+      "entryId": "set.hypnopeashooter-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnopot": {
+      "entryId": "set.hypnopot-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnopuff": {
+      "entryId": "set.hypnopuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnopumpkin": {
+      "entryId": "set.hypnopumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnoqueen": {
+      "entryId": "set.hypnoqueen-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnorepeater": {
+      "entryId": "set.hypnorepeater-001",
+      "attempts": 2
+    },
+    "set-species-creature.hypnoshroom": {
+      "entryId": "set.hypnoshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnosplit": {
+      "entryId": "set.hypnosplit-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnosquash": {
+      "entryId": "set.hypnosquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.hypnotorch": {
+      "entryId": "set.hypnotorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.icebean": {
+      "entryId": "set.icebean-001",
+      "attempts": 1
+    },
+    "set-species-creature.iceblover": {
+      "entryId": "set.iceblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.icecabbage": {
+      "entryId": "set.icecabbage-001",
+      "attempts": 1
+    },
+    "set-species-creature.icecactus": {
+      "entryId": "set.icecactus-001",
+      "attempts": 1
+    },
+    "set-species-creature.icecaltrop": {
+      "entryId": "set.icecaltrop-001",
+      "attempts": 1
+    },
+    "set-species-creature.icecannon": {
+      "entryId": "set.icecannon-001",
+      "attempts": 1
+    },
+    "set-species-creature.icecattail": {
+      "entryId": "set.icecattail-001",
+      "attempts": 1
+    },
+    "set-species-creature.icecherry": {
+      "entryId": "set.icecherry-001",
+      "attempts": 1
+    },
+    "set-species-creature.iceclawzombie": {
+      "entryId": "set.iceclawzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.icecorn": {
+      "entryId": "set.icecorn-001",
+      "attempts": 1
+    },
+    "set-species-creature.icedoom": {
+      "entryId": "set.icedoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.icefumeshroom": {
+      "entryId": "set.icefumeshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.icefurnace": {
+      "entryId": "set.icefurnace-001",
+      "attempts": 1
+    },
+    "set-species-creature.icegloom": {
+      "entryId": "set.icegloom-001",
+      "attempts": 1
+    },
+    "set-species-creature.icehypno": {
+      "entryId": "set.icehypno-001",
+      "attempts": 1
+    },
+    "set-species-creature.icelaserumbrella": {
+      "entryId": "set.icelaserumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.icelotus": {
+      "entryId": "set.icelotus-001",
+      "attempts": 1
+    },
+    "set-species-creature.icemine": {
+      "entryId": "set.icemine-001",
+      "attempts": 1
+    },
+    "set-species-creature.icenut": {
+      "entryId": "set.icenut-001",
+      "attempts": 1
+    },
+    "set-species-creature.icepeach": {
+      "entryId": "set.icepeach-001",
+      "attempts": 1
+    },
+    "set-species-creature.iceplantern": {
+      "entryId": "set.iceplantern-001",
+      "attempts": 1
+    },
+    "set-species-creature.icepot": {
+      "entryId": "set.icepot-001",
+      "attempts": 1
+    },
+    "set-species-creature.icepuff": {
+      "entryId": "set.icepuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.icepumpkin": {
+      "entryId": "set.icepumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.icescaredyshroom": {
+      "entryId": "set.icescaredyshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.iceseashroom": {
+      "entryId": "set.iceseashroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.iceshroom": {
+      "entryId": "set.iceshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.icespikerock": {
+      "entryId": "set.icespikerock-001",
+      "attempts": 1
+    },
+    "set-species-creature.icesquash": {
+      "entryId": "set.icesquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.icetorch": {
+      "entryId": "set.icetorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.ifvblover": {
+      "entryId": "set.ifvblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.ifvironpuff": {
+      "entryId": "set.ifvironpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.ifvpumpkin": {
+      "entryId": "set.ifvpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.ifvstar": {
+      "entryId": "set.ifvstar-001",
+      "attempts": 1
+    },
+    "set-species-creature.imitater": {
+      "entryId": "set.imitater-001",
+      "attempts": 1
+    },
+    "set-species-creature.imitatewheat": {
+      "entryId": "set.imitatewheat-001",
+      "attempts": 1
+    },
+    "set-species-creature.impking": {
+      "entryId": "set.impking-001",
+      "attempts": 1
+    },
+    "set-species-creature.impzombie": {
+      "entryId": "set.impzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironballoonzombie": {
+      "entryId": "set.ironballoonzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironballoonzombie2": {
+      "entryId": "set.ironballoonzombie2-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironconezombie": {
+      "entryId": "set.ironconezombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironcorn": {
+      "entryId": "set.ironcorn-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironfume": {
+      "entryId": "set.ironfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.irongargantuar": {
+      "entryId": "set.irongargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironmelon": {
+      "entryId": "set.ironmelon-001",
+      "attempts": 3
+    },
+    "set-species-creature.ironnut": {
+      "entryId": "set.ironnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironpea": {
+      "entryId": "set.ironpea-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironpeadoorzombie": {
+      "entryId": "set.ironpeadoorzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironpuff": {
+      "entryId": "set.ironpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironpumpkin": {
+      "entryId": "set.ironpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironredgargantuar": {
+      "entryId": "set.ironredgargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironsquash": {
+      "entryId": "set.ironsquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.ironstar": {
+      "entryId": "set.ironstar-001",
+      "attempts": 1
+    },
+    "set-species-creature.jackbox_a": {
+      "entryId": "set.jackbox-a-001",
+      "attempts": 1
+    },
+    "set-species-creature.jackbox_b": {
+      "entryId": "set.jackbox-b-001",
+      "attempts": 1
+    },
+    "set-species-creature.jackbox_c": {
+      "entryId": "set.jackbox-c-001",
+      "attempts": 1
+    },
+    "set-species-creature.jackboxdoom": {
+      "entryId": "set.jackboxdoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.jackboxjumpzombie": {
+      "entryId": "set.jackboxjumpzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.jackboxplant": {
+      "entryId": "set.jackboxplant-001",
+      "attempts": 1
+    },
+    "set-species-creature.jackboxpumpkin": {
+      "entryId": "set.jackboxpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.jackboxstar": {
+      "entryId": "set.jackboxstar-001",
+      "attempts": 1
+    },
+    "set-species-creature.jackboxzombie": {
+      "entryId": "set.jackboxzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.jackson_a": {
+      "entryId": "set.jackson-a-001",
+      "attempts": 1
+    },
+    "set-species-creature.jackson_b": {
+      "entryId": "set.jackson-b-001",
+      "attempts": 1
+    },
+    "set-species-creature.jackson_c": {
+      "entryId": "set.jackson-c-001",
+      "attempts": 1
+    },
+    "set-species-creature.jacksondriver": {
+      "entryId": "set.jacksondriver-001",
+      "attempts": 1
+    },
+    "set-species-creature.jacksondriverboss": {
+      "entryId": "set.jacksondriverboss-001",
+      "attempts": 1
+    },
+    "set-species-creature.jacksonzombie": {
+      "entryId": "set.jacksonzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.jalacaltrop": {
+      "entryId": "set.jalacaltrop-001",
+      "attempts": 2
+    },
+    "set-species-creature.jalacorn": {
+      "entryId": "set.jalacorn-001",
+      "attempts": 1
+    },
+    "set-species-creature.jaladoubleshooter": {
+      "entryId": "set.jaladoubleshooter-001",
+      "attempts": 2
+    },
+    "set-species-creature.jalagatling": {
+      "entryId": "set.jalagatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.jalakelp": {
+      "entryId": "set.jalakelp-001",
+      "attempts": 1
+    },
+    "set-species-creature.jalamine": {
+      "entryId": "set.jalamine-001",
+      "attempts": 1
+    },
+    "set-species-creature.jalapenozombie": {
+      "entryId": "set.jalapenozombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.jalapumpkin": {
+      "entryId": "set.jalapumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.jalasplit": {
+      "entryId": "set.jalasplit-001",
+      "attempts": 1
+    },
+    "set-species-creature.jalasquash": {
+      "entryId": "set.jalasquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.jalasquashzombie": {
+      "entryId": "set.jalasquashzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.jalatorch": {
+      "entryId": "set.jalatorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.kelpfume": {
+      "entryId": "set.kelpfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.kelpmine_land": {
+      "entryId": "set.kelpmine-land-001",
+      "attempts": 1
+    },
+    "set-species-creature.kelpmine_water": {
+      "entryId": "set.kelpmine-water-001",
+      "attempts": 1
+    },
+    "set-species-creature.kelpnut": {
+      "entryId": "set.kelpnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.kelppuff": {
+      "entryId": "set.kelppuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.kelptorch": {
+      "entryId": "set.kelptorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.kirov_a": {
+      "entryId": "set.kirov-a-001",
+      "attempts": 1
+    },
+    "set-species-creature.kirov_b": {
+      "entryId": "set.kirov-b-001",
+      "attempts": 1
+    },
+    "set-species-creature.kirov_c": {
+      "entryId": "set.kirov-c-001",
+      "attempts": 2
+    },
+    "set-species-creature.kirovzombie": {
+      "entryId": "set.kirovzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.ladderzombie": {
+      "entryId": "set.ladderzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.landsubmarine": {
+      "entryId": "set.landsubmarine-001",
+      "attempts": 1
+    },
+    "set-species-creature.lanternblover": {
+      "entryId": "set.lanternblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.lanternfume": {
+      "entryId": "set.lanternfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.lanterngatling": {
+      "entryId": "set.lanterngatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.lanternmagnet": {
+      "entryId": "set.lanternmagnet-001",
+      "attempts": 1
+    },
+    "set-species-creature.lanternnut": {
+      "entryId": "set.lanternnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.lanternpot": {
+      "entryId": "set.lanternpot-001",
+      "attempts": 1
+    },
+    "set-species-creature.lanternpumpkin": {
+      "entryId": "set.lanternpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.lanternrepeater": {
+      "entryId": "set.lanternrepeater-001",
+      "attempts": 1
+    },
+    "set-species-creature.lanternsplit": {
+      "entryId": "set.lanternsplit-001",
+      "attempts": 1
+    },
+    "set-species-creature.lanternstar": {
+      "entryId": "set.lanternstar-001",
+      "attempts": 1
+    },
+    "set-species-creature.lanternumbrella": {
+      "entryId": "set.lanternumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.laserumbrella": {
+      "entryId": "set.laserumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.legionsniperzombie": {
+      "entryId": "set.legionsniperzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.legionzombie": {
+      "entryId": "set.legionzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.levatationzombie": {
+      "entryId": "set.levatationzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.lilypad": {
+      "entryId": "set.lilypad-001",
+      "attempts": 1
+    },
+    "set-species-creature.lotusaloes": {
+      "entryId": "set.lotusaloes-001",
+      "attempts": 1
+    },
+    "set-species-creature.lotusbamboo": {
+      "entryId": "set.lotusbamboo-001",
+      "attempts": 1
+    },
+    "set-species-creature.lotusspruce": {
+      "entryId": "set.lotusspruce-001",
+      "attempts": 1
+    },
+    "set-species-creature.luckyblover": {
+      "entryId": "set.luckyblover-001",
+      "attempts": 2
+    },
+    "set-species-creature.machinelevatation": {
+      "entryId": "set.machinelevatation-001",
+      "attempts": 1
+    },
+    "set-species-creature.machinenut": {
+      "entryId": "set.machinenut-001",
+      "attempts": 1
+    },
+    "set-species-creature.machinenutzombie": {
+      "entryId": "set.machinenutzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.machineshardplant": {
+      "entryId": "set.machineshardplant-001",
+      "attempts": 1
+    },
+    "set-species-creature.magicsnowpea": {
+      "entryId": "set.magicsnowpea-001",
+      "attempts": 1
+    },
+    "set-species-creature.magicsnowpea2": {
+      "entryId": "set.magicsnowpea2-001",
+      "attempts": 1
+    },
+    "set-species-creature.magnetblover": {
+      "entryId": "set.magnetblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.magnetbox": {
+      "entryId": "set.magnetbox-001",
+      "attempts": 3
+    },
+    "set-species-creature.magnetcactus": {
+      "entryId": "set.magnetcactus-001",
+      "attempts": 1
+    },
+    "set-species-creature.magnetcorn": {
+      "entryId": "set.magnetcorn-001",
+      "attempts": 1
+    },
+    "set-species-creature.magnetdoom": {
+      "entryId": "set.magnetdoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.magnetfume": {
+      "entryId": "set.magnetfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.magnetinterface": {
+      "entryId": "set.magnetinterface-001",
+      "attempts": 3
+    },
+    "set-species-creature.magnetmelon": {
+      "entryId": "set.magnetmelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.magnetnut": {
+      "entryId": "set.magnetnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.magnetpumpkin": {
+      "entryId": "set.magnetpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.magnetshroom": {
+      "entryId": "set.magnetshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.magnetstar": {
+      "entryId": "set.magnetstar-001",
+      "attempts": 1
+    },
+    "set-species-creature.melonblover": {
+      "entryId": "set.melonblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.meloncaltrop": {
+      "entryId": "set.meloncaltrop-001",
+      "attempts": 1
+    },
+    "set-species-creature.meloncannon": {
+      "entryId": "set.meloncannon-001",
+      "attempts": 1
+    },
+    "set-species-creature.melonfume": {
+      "entryId": "set.melonfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.melonnut": {
+      "entryId": "set.melonnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.melonpot": {
+      "entryId": "set.melonpot-001",
+      "attempts": 1
+    },
+    "set-species-creature.melonpuff": {
+      "entryId": "set.melonpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.melonpumpkin": {
+      "entryId": "set.melonpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.melonumbrella": {
+      "entryId": "set.melonumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.minerzombie": {
+      "entryId": "set.minerzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.minisandmonster": {
+      "entryId": "set.minisandmonster-001",
+      "attempts": 3
+    },
+    "set-species-creature.mixanim": {
+      "entryId": "set.mixanim-001",
+      "attempts": 1
+    },
+    "set-species-creature.mixbomb": {
+      "entryId": "set.mixbomb-001",
+      "attempts": 1
+    },
+    "set-species-creature.newyearzombie": {
+      "entryId": "set.newyearzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.nucleardoomcherry": {
+      "entryId": "set.nucleardoomcherry-001",
+      "attempts": 1
+    },
+    "set-species-creature.nuclearsquash": {
+      "entryId": "set.nuclearsquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.nutblover": {
+      "entryId": "set.nutblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.nutchomper": {
+      "entryId": "set.nutchomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.nutfume": {
+      "entryId": "set.nutfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.nutpot": {
+      "entryId": "set.nutpot-001",
+      "attempts": 1
+    },
+    "set-species-creature.nutpumpkin": {
+      "entryId": "set.nutpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.nutumbrella": {
+      "entryId": "set.nutumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.obsidianclawzombie": {
+      "entryId": "set.obsidianclawzombie-001",
+      "attempts": 3
+    },
+    "set-species-creature.obsidianimpzombie": {
+      "entryId": "set.obsidianimpzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.obsidianjalapeno": {
+      "entryId": "set.obsidianjalapeno-001",
+      "attempts": 1
+    },
+    "set-species-creature.obsidianspike": {
+      "entryId": "set.obsidianspike-001",
+      "attempts": 1
+    },
+    "set-species-creature.obsidiantallnutzombie": {
+      "entryId": "set.obsidiantallnutzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.obsidianwallnut": {
+      "entryId": "set.obsidianwallnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.obsidianwheat": {
+      "entryId": "set.obsidianwheat-001",
+      "attempts": 1
+    },
+    "set-species-creature.passionfruit": {
+      "entryId": "set.passionfruit-001",
+      "attempts": 1
+    },
+    "set-species-creature.peablover": {
+      "entryId": "set.peablover-001",
+      "attempts": 1
+    },
+    "set-species-creature.peachomper": {
+      "entryId": "set.peachomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.peafume": {
+      "entryId": "set.peafume-001",
+      "attempts": 1
+    },
+    "set-species-creature.peamine": {
+      "entryId": "set.peamine-001",
+      "attempts": 1
+    },
+    "set-species-creature.peanut": {
+      "entryId": "set.peanut-001",
+      "attempts": 2
+    },
+    "set-species-creature.peapot": {
+      "entryId": "set.peapot-001",
+      "attempts": 1
+    },
+    "set-species-creature.peapuff": {
+      "entryId": "set.peapuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.peapumpkin": {
+      "entryId": "set.peapumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.peascaredy": {
+      "entryId": "set.peascaredy-001",
+      "attempts": 1
+    },
+    "set-species-creature.peashooter": {
+      "entryId": "set.peashooter-001",
+      "attempts": 2
+    },
+    "set-species-creature.peashooterzombie": {
+      "entryId": "set.peashooterzombie-001",
+      "attempts": 3
+    },
+    "set-species-creature.peasquash": {
+      "entryId": "set.peasquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.penguinzombie": {
+      "entryId": "set.penguinzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.pickaxe_a": {
+      "entryId": "set.pickaxe-a-001",
+      "attempts": 1
+    },
+    "set-species-creature.pickaxe_b": {
+      "entryId": "set.pickaxe-b-001",
+      "attempts": 2
+    },
+    "set-species-creature.pickaxe_c": {
+      "entryId": "set.pickaxe-c-001",
+      "attempts": 1
+    },
+    "set-species-creature.pickaxeplant": {
+      "entryId": "set.pickaxeplant-001",
+      "attempts": 1
+    },
+    "set-species-creature.pickaxepumpkin": {
+      "entryId": "set.pickaxepumpkin-001",
+      "attempts": 3
+    },
+    "set-species-creature.pickaxestar": {
+      "entryId": "set.pickaxestar-001",
+      "attempts": 1
+    },
+    "set-species-creature.pickaxezombie": {
+      "entryId": "set.pickaxezombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.pinefurnace": {
+      "entryId": "set.pinefurnace-001",
+      "attempts": 1
+    },
+    "set-species-creature.pinkonion": {
+      "entryId": "set.pinkonion-001",
+      "attempts": 1
+    },
+    "set-species-creature.pit": {
+      "entryId": "set.pit-001",
+      "attempts": 2
+    },
+    "set-species-creature.pogozombie": {
+      "entryId": "set.pogozombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.polfootballzombie": {
+      "entryId": "set.polfootballzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.portalballoonzombie": {
+      "entryId": "set.portalballoonzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.portalcorn": {
+      "entryId": "set.portalcorn-001",
+      "attempts": 1
+    },
+    "set-species-creature.portaldoom": {
+      "entryId": "set.portaldoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.portalmelon": {
+      "entryId": "set.portalmelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.portalnut": {
+      "entryId": "set.portalnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.portalpea": {
+      "entryId": "set.portalpea-001",
+      "attempts": 1
+    },
+    "set-species-creature.portalplant": {
+      "entryId": "set.portalplant-001",
+      "attempts": 1
+    },
+    "set-species-creature.portalpolevaulter": {
+      "entryId": "set.portalpolevaulter-001",
+      "attempts": 1
+    },
+    "set-species-creature.potatochomper": {
+      "entryId": "set.potatochomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.potatodoom": {
+      "entryId": "set.potatodoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.potatofume": {
+      "entryId": "set.potatofume-001",
+      "attempts": 1
+    },
+    "set-species-creature.potatomine": {
+      "entryId": "set.potatomine-001",
+      "attempts": 2
+    },
+    "set-species-creature.potatonut": {
+      "entryId": "set.potatonut-001",
+      "attempts": 1
+    },
+    "set-species-creature.potatopuff": {
+      "entryId": "set.potatopuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.potatopumpkin": {
+      "entryId": "set.potatopumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.potatosquash": {
+      "entryId": "set.potatosquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.potatosquashbody": {
+      "entryId": "set.potatosquashbody-001",
+      "attempts": 1
+    },
+    "set-species-creature.present": {
+      "entryId": "set.present-001",
+      "attempts": 1
+    },
+    "set-species-creature.presentzombie": {
+      "entryId": "set.presentzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.projectilezombie": {
+      "entryId": "set.projectilezombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.protalzombie": {
+      "entryId": "set.protalzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.pudding": {
+      "entryId": "set.pudding-001",
+      "attempts": 1
+    },
+    "set-species-creature.puffdoom": {
+      "entryId": "set.puffdoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.puffjalapeno": {
+      "entryId": "set.puffjalapeno-001",
+      "attempts": 1
+    },
+    "set-species-creature.puffnut": {
+      "entryId": "set.puffnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.puffpumpkin": {
+      "entryId": "set.puffpumpkin-001",
+      "attempts": 2
+    },
+    "set-species-creature.puffseashroom": {
+      "entryId": "set.puffseashroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.puffsquash": {
+      "entryId": "set.puffsquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.pumpiner": {
+      "entryId": "set.pumpiner-001",
+      "attempts": 1
+    },
+    "set-species-creature.qingzombie": {
+      "entryId": "set.qingzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.quickjacksonzombie": {
+      "entryId": "set.quickjacksonzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.randomgargantuar": {
+      "entryId": "set.randomgargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.randompluszombie": {
+      "entryId": "set.randompluszombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.randomzombie": {
+      "entryId": "set.randomzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.redemeraldumbrella": {
+      "entryId": "set.redemeraldumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.redgargantuar": {
+      "entryId": "set.redgargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.redzombieloonnut": {
+      "entryId": "set.redzombieloonnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.refrash": {
+      "entryId": "set.refrash-001",
+      "attempts": 1
+    },
+    "set-species-creature.sandjackson": {
+      "entryId": "set.sandjackson-001",
+      "attempts": 1
+    },
+    "set-species-creature.scaredfume": {
+      "entryId": "set.scaredfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.scaredsun": {
+      "entryId": "set.scaredsun-001",
+      "attempts": 1
+    },
+    "set-species-creature.scaredyblover": {
+      "entryId": "set.scaredyblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.scaredydoom": {
+      "entryId": "set.scaredydoom-001",
+      "attempts": 2
+    },
+    "set-species-creature.scaredyhypno": {
+      "entryId": "set.scaredyhypno-001",
+      "attempts": 1
+    },
+    "set-species-creature.scaredynut": {
+      "entryId": "set.scaredynut-001",
+      "attempts": 1
+    },
+    "set-species-creature.scaredypot": {
+      "entryId": "set.scaredypot-001",
+      "attempts": 1
+    },
+    "set-species-creature.scaredypotato": {
+      "entryId": "set.scaredypotato-001",
+      "attempts": 1
+    },
+    "set-species-creature.scaredypumpkin": {
+      "entryId": "set.scaredypumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.scaredystar": {
+      "entryId": "set.scaredystar-001",
+      "attempts": 1
+    },
+    "set-species-creature.seablover": {
+      "entryId": "set.seablover-001",
+      "attempts": 1
+    },
+    "set-species-creature.seacactus": {
+      "entryId": "set.seacactus-001",
+      "attempts": 1
+    },
+    "set-species-creature.seafume": {
+      "entryId": "set.seafume-001",
+      "attempts": 1
+    },
+    "set-species-creature.seahypno": {
+      "entryId": "set.seahypno-001",
+      "attempts": 1
+    },
+    "set-species-creature.sealantern": {
+      "entryId": "set.sealantern-001",
+      "attempts": 1
+    },
+    "set-species-creature.seamagnet": {
+      "entryId": "set.seamagnet-001",
+      "attempts": 1
+    },
+    "set-species-creature.seamine_land": {
+      "entryId": "set.seamine-land-001",
+      "attempts": 1
+    },
+    "set-species-creature.seamine_water": {
+      "entryId": "set.seamine-water-001",
+      "attempts": 1
+    },
+    "set-species-creature.seanut": {
+      "entryId": "set.seanut-001",
+      "attempts": 1
+    },
+    "set-species-creature.seapumpkin": {
+      "entryId": "set.seapumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.seascaredyshroom": {
+      "entryId": "set.seascaredyshroom-001",
+      "attempts": 2
+    },
+    "set-species-creature.seashroom": {
+      "entryId": "set.seashroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.seasquash": {
+      "entryId": "set.seasquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.seastarfruit": {
+      "entryId": "set.seastarfruit-001",
+      "attempts": 1
+    },
+    "set-species-creature.seasunshroom": {
+      "entryId": "set.seasunshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.shulkbamboo": {
+      "entryId": "set.shulkbamboo-001",
+      "attempts": 1
+    },
+    "set-species-creature.shulkflower": {
+      "entryId": "set.shulkflower-001",
+      "attempts": 1
+    },
+    "set-species-creature.shulkfurnace": {
+      "entryId": "set.shulkfurnace-001",
+      "attempts": 1
+    },
+    "set-species-creature.shulklotus": {
+      "entryId": "set.shulklotus-001",
+      "attempts": 1
+    },
+    "set-species-creature.silvercabbage": {
+      "entryId": "set.silvercabbage-001",
+      "attempts": 1
+    },
+    "set-species-creature.silvercorn": {
+      "entryId": "set.silvercorn-001",
+      "attempts": 1
+    },
+    "set-species-creature.silverdoom": {
+      "entryId": "set.silverdoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.silvergarlic": {
+      "entryId": "set.silvergarlic-001",
+      "attempts": 1
+    },
+    "set-species-creature.silvericeshroom": {
+      "entryId": "set.silvericeshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.silvermelon": {
+      "entryId": "set.silvermelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.silvernut": {
+      "entryId": "set.silvernut-001",
+      "attempts": 1
+    },
+    "set-species-creature.silverpot": {
+      "entryId": "set.silverpot-001",
+      "attempts": 1
+    },
+    "set-species-creature.silversunflower": {
+      "entryId": "set.silversunflower-001",
+      "attempts": 1
+    },
+    "set-species-creature.silverumbrella": {
+      "entryId": "set.silverumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.silverzombie": {
+      "entryId": "set.silverzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.smalliceshroom": {
+      "entryId": "set.smalliceshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.smallpuff": {
+      "entryId": "set.smallpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.smallumbrella": {
+      "entryId": "set.smallumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.sniperchomper": {
+      "entryId": "set.sniperchomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.sniperpea": {
+      "entryId": "set.sniperpea-001",
+      "attempts": 1
+    },
+    "set-species-creature.sniperpot": {
+      "entryId": "set.sniperpot-001",
+      "attempts": 1
+    },
+    "set-species-creature.sniperpuff": {
+      "entryId": "set.sniperpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.snorklezombie": {
+      "entryId": "set.snorklezombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.snowbucketzombie": {
+      "entryId": "set.snowbucketzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.snowconezombie": {
+      "entryId": "set.snowconezombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.snowdolphinrider": {
+      "entryId": "set.snowdolphinrider-001",
+      "attempts": 1
+    },
+    "set-species-creature.snowdrownzombie": {
+      "entryId": "set.snowdrownzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.snowgatlingpeazombie": {
+      "entryId": "set.snowgatlingpeazombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.snowgatlingpuff": {
+      "entryId": "set.snowgatlingpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.snowgunzombie": {
+      "entryId": "set.snowgunzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.snowmonsterrider": {
+      "entryId": "set.snowmonsterrider-001",
+      "attempts": 1
+    },
+    "set-species-creature.snowmonsterzombie": {
+      "entryId": "set.snowmonsterzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.snownormalzombie": {
+      "entryId": "set.snownormalzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.snowpresent": {
+      "entryId": "set.snowpresent-001",
+      "attempts": 1
+    },
+    "set-species-creature.snowshieldzombie": {
+      "entryId": "set.snowshieldzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.snowsplit": {
+      "entryId": "set.snowsplit-001",
+      "attempts": 1
+    },
+    "set-species-creature.snowzombie": {
+      "entryId": "set.snowzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.solarlily": {
+      "entryId": "set.solarlily-001",
+      "attempts": 1
+    },
+    "set-species-creature.solarpot": {
+      "entryId": "set.solarpot-001",
+      "attempts": 1
+    },
+    "set-species-creature.solarsunflower": {
+      "entryId": "set.solarsunflower-001",
+      "attempts": 1
+    },
+    "set-species-creature.spikerock": {
+      "entryId": "set.spikerock-001",
+      "attempts": 1
+    },
+    "set-species-creature.splitpea": {
+      "entryId": "set.splitpea-001",
+      "attempts": 1
+    },
+    "set-species-creature.splitpuff": {
+      "entryId": "set.splitpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.spreadfume": {
+      "entryId": "set.spreadfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.spreadscaredyshroom": {
+      "entryId": "set.spreadscaredyshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.spruceballista": {
+      "entryId": "set.spruceballista-001",
+      "attempts": 1
+    },
+    "set-species-creature.sprucefurnace": {
+      "entryId": "set.sprucefurnace-001",
+      "attempts": 1
+    },
+    "set-species-creature.spruceshooter": {
+      "entryId": "set.spruceshooter-001",
+      "attempts": 1
+    },
+    "set-species-creature.spruceshulk": {
+      "entryId": "set.spruceshulk-001",
+      "attempts": 1
+    },
+    "set-species-creature.squalour": {
+      "entryId": "set.squalour-001",
+      "attempts": 1
+    },
+    "set-species-creature.squalourzombie": {
+      "entryId": "set.squalourzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.squashblover": {
+      "entryId": "set.squashblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.squashcorn": {
+      "entryId": "set.squashcorn-001",
+      "attempts": 1
+    },
+    "set-species-creature.squashkelp": {
+      "entryId": "set.squashkelp-001",
+      "attempts": 1
+    },
+    "set-species-creature.squashmelon": {
+      "entryId": "set.squashmelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.squashnut": {
+      "entryId": "set.squashnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.squashpumpkin": {
+      "entryId": "set.squashpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.squashspike": {
+      "entryId": "set.squashspike-001",
+      "attempts": 1
+    },
+    "set-species-creature.squashtorch": {
+      "entryId": "set.squashtorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.squashzombie": {
+      "entryId": "set.squashzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.starblover": {
+      "entryId": "set.starblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.starfruit": {
+      "entryId": "set.starfruit-001",
+      "attempts": 1
+    },
+    "set-species-creature.starfume": {
+      "entryId": "set.starfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.starhypno": {
+      "entryId": "set.starhypno-001",
+      "attempts": 1
+    },
+    "set-species-creature.starnut": {
+      "entryId": "set.starnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.starpea": {
+      "entryId": "set.starpea-001",
+      "attempts": 1
+    },
+    "set-species-creature.starpuff": {
+      "entryId": "set.starpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.starpumpkin": {
+      "entryId": "set.starpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.starsniper": {
+      "entryId": "set.starsniper-001",
+      "attempts": 1
+    },
+    "set-species-creature.starsquash": {
+      "entryId": "set.starsquash-001",
+      "attempts": 2
+    },
+    "set-species-creature.startorch": {
+      "entryId": "set.startorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.stonedancer": {
+      "entryId": "set.stonedancer-001",
+      "attempts": 1
+    },
+    "set-species-creature.submarine_a": {
+      "entryId": "set.submarine-a-001",
+      "attempts": 1
+    },
+    "set-species-creature.submarine_b": {
+      "entryId": "set.submarine-b-001",
+      "attempts": 2
+    },
+    "set-species-creature.submarine_b2": {
+      "entryId": "set.submarine-b2-001",
+      "attempts": 1
+    },
+    "set-species-creature.submarine_c": {
+      "entryId": "set.submarine-c-001",
+      "attempts": 1
+    },
+    "set-species-creature.submarine_c2": {
+      "entryId": "set.submarine-c2-001",
+      "attempts": 1
+    },
+    "set-species-creature.submarinezombie": {
+      "entryId": "set.submarinezombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.summonedhorse": {
+      "entryId": "set.summonedhorse-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunblover": {
+      "entryId": "set.sunblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunbomb": {
+      "entryId": "set.sunbomb-001",
+      "attempts": 1
+    },
+    "set-species-creature.suncabbage": {
+      "entryId": "set.suncabbage-001",
+      "attempts": 1
+    },
+    "set-species-creature.suncaltrop": {
+      "entryId": "set.suncaltrop-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunflower": {
+      "entryId": "set.sunflower-001",
+      "attempts": 1
+    },
+    "set-species-creature.sungatlingpuff": {
+      "entryId": "set.sungatlingpuff-001",
+      "attempts": 2
+    },
+    "set-species-creature.sunhypno": {
+      "entryId": "set.sunhypno-001",
+      "attempts": 1
+    },
+    "set-species-creature.suniceshroom": {
+      "entryId": "set.suniceshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunjalapeno": {
+      "entryId": "set.sunjalapeno-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunmagnet": {
+      "entryId": "set.sunmagnet-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunmine": {
+      "entryId": "set.sunmine-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunnut": {
+      "entryId": "set.sunnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunnutzombie": {
+      "entryId": "set.sunnutzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunpot": {
+      "entryId": "set.sunpot-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunpumpkin": {
+      "entryId": "set.sunpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunshroom": {
+      "entryId": "set.sunshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunsquash": {
+      "entryId": "set.sunsquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.sunstar": {
+      "entryId": "set.sunstar-001",
+      "attempts": 1
+    },
+    "set-species-creature.superblackfootball": {
+      "entryId": "set.superblackfootball-001",
+      "attempts": 2
+    },
+    "set-species-creature.superblackhorse": {
+      "entryId": "set.superblackhorse-001",
+      "attempts": 1
+    },
+    "set-species-creature.superbombthrower": {
+      "entryId": "set.superbombthrower-001",
+      "attempts": 2
+    },
+    "set-species-creature.supercaltrop": {
+      "entryId": "set.supercaltrop-001",
+      "attempts": 1
+    },
+    "set-species-creature.supercaltroppot": {
+      "entryId": "set.supercaltroppot-001",
+      "attempts": 1
+    },
+    "set-species-creature.supercherrygatling": {
+      "entryId": "set.supercherrygatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.supercherryshooter": {
+      "entryId": "set.supercherryshooter-001",
+      "attempts": 1
+    },
+    "set-species-creature.supercherryshooterzombie": {
+      "entryId": "set.supercherryshooterzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.superchomper": {
+      "entryId": "set.superchomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.superdancepolzombie": {
+      "entryId": "set.superdancepolzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.superdriver": {
+      "entryId": "set.superdriver-001",
+      "attempts": 1
+    },
+    "set-species-creature.superfume": {
+      "entryId": "set.superfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.superfurnace": {
+      "entryId": "set.superfurnace-001",
+      "attempts": 1
+    },
+    "set-species-creature.supergargantuar": {
+      "entryId": "set.supergargantuar-001",
+      "attempts": 2
+    },
+    "set-species-creature.supergatling": {
+      "entryId": "set.supergatling-001",
+      "attempts": 2
+    },
+    "set-species-creature.supergatlingpeamine": {
+      "entryId": "set.supergatlingpeamine-001",
+      "attempts": 1
+    },
+    "set-species-creature.supergatlingpumpkin": {
+      "entryId": "set.supergatlingpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.superhorse": {
+      "entryId": "set.superhorse-001",
+      "attempts": 1
+    },
+    "set-species-creature.superhurricaneblover": {
+      "entryId": "set.superhurricaneblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.superhypno": {
+      "entryId": "set.superhypno-001",
+      "attempts": 1
+    },
+    "set-species-creature.superhypnodoom": {
+      "entryId": "set.superhypnodoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.superhypnogatling": {
+      "entryId": "set.superhypnogatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.superjackboxzombie": {
+      "entryId": "set.superjackboxzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.superjalanut": {
+      "entryId": "set.superjalanut-001",
+      "attempts": 1
+    },
+    "set-species-creature.superkelp": {
+      "entryId": "set.superkelp-001",
+      "attempts": 1
+    },
+    "set-species-creature.superkirov": {
+      "entryId": "set.superkirov-001",
+      "attempts": 1
+    },
+    "set-species-creature.superladderzombie": {
+      "entryId": "set.superladderzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.superlevatation": {
+      "entryId": "set.superlevatation-001",
+      "attempts": 1
+    },
+    "set-species-creature.supermachinenut": {
+      "entryId": "set.supermachinenut-001",
+      "attempts": 1
+    },
+    "set-species-creature.supermachinenutzombie": {
+      "entryId": "set.supermachinenutzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.supermachineshardplant": {
+      "entryId": "set.supermachineshardplant-001",
+      "attempts": 1
+    },
+    "set-species-creature.supermelon": {
+      "entryId": "set.supermelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.supernutshooter": {
+      "entryId": "set.supernutshooter-001",
+      "attempts": 1
+    },
+    "set-species-creature.superpenguinzombie": {
+      "entryId": "set.superpenguinzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.superpogozombie": {
+      "entryId": "set.superpogozombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.superpolevaulter": {
+      "entryId": "set.superpolevaulter-001",
+      "attempts": 1
+    },
+    "set-species-creature.superpumpkin": {
+      "entryId": "set.superpumpkin-001",
+      "attempts": 2
+    },
+    "set-species-creature.supersnowgatling": {
+      "entryId": "set.supersnowgatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.supersnowmonsterzombie": {
+      "entryId": "set.supersnowmonsterzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.superspruce": {
+      "entryId": "set.superspruce-001",
+      "attempts": 1
+    },
+    "set-species-creature.superstar": {
+      "entryId": "set.superstar-001",
+      "attempts": 1
+    },
+    "set-species-creature.supersubmarine": {
+      "entryId": "set.supersubmarine-001",
+      "attempts": 1
+    },
+    "set-species-creature.supersunnut": {
+      "entryId": "set.supersunnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.supersunnutzombie": {
+      "entryId": "set.supersunnutzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.superthreegatling": {
+      "entryId": "set.superthreegatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.superthreepeater": {
+      "entryId": "set.superthreepeater-001",
+      "attempts": 3
+    },
+    "set-species-creature.superthreepeater_sp": {
+      "entryId": "set.superthreepeater-sp-001",
+      "attempts": 1
+    },
+    "set-species-creature.superumbrella": {
+      "entryId": "set.superumbrella-001",
+      "attempts": 1
+    },
+    "set-species-creature.swordstar": {
+      "entryId": "set.swordstar-001",
+      "attempts": 1
+    },
+    "set-species-creature.tallfirenut": {
+      "entryId": "set.tallfirenut-001",
+      "attempts": 1
+    },
+    "set-species-creature.tallfirenutzombie": {
+      "entryId": "set.tallfirenutzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.tallicenut": {
+      "entryId": "set.tallicenut-001",
+      "attempts": 1
+    },
+    "set-species-creature.tallicenutzombie": {
+      "entryId": "set.tallicenutzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.tallnut": {
+      "entryId": "set.tallnut-001",
+      "attempts": 2
+    },
+    "set-species-creature.tallnutfootball": {
+      "entryId": "set.tallnutfootball-001",
+      "attempts": 1
+    },
+    "set-species-creature.tallnutfootballzombie": {
+      "entryId": "set.tallnutfootballzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.tanglekelp": {
+      "entryId": "set.tanglekelp-001",
+      "attempts": 1
+    },
+    "set-species-creature.thorns": {
+      "entryId": "set.thorns-001",
+      "attempts": 1
+    },
+    "set-species-creature.thornsbamboo": {
+      "entryId": "set.thornsbamboo-001",
+      "attempts": 1
+    },
+    "set-species-creature.thornslotus": {
+      "entryId": "set.thornslotus-001",
+      "attempts": 1
+    },
+    "set-species-creature.thornsshulk": {
+      "entryId": "set.thornsshulk-001",
+      "attempts": 1
+    },
+    "set-species-creature.thornsspruce": {
+      "entryId": "set.thornsspruce-001",
+      "attempts": 1
+    },
+    "set-species-creature.threecorn": {
+      "entryId": "set.threecorn-001",
+      "attempts": 1
+    },
+    "set-species-creature.threekelp": {
+      "entryId": "set.threekelp-001",
+      "attempts": 1
+    },
+    "set-species-creature.threemelon": {
+      "entryId": "set.threemelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.threemine": {
+      "entryId": "set.threemine-001",
+      "attempts": 1
+    },
+    "set-species-creature.threenut": {
+      "entryId": "set.threenut-001",
+      "attempts": 1
+    },
+    "set-species-creature.threepot": {
+      "entryId": "set.threepot-001",
+      "attempts": 1
+    },
+    "set-species-creature.threepumpkin": {
+      "entryId": "set.threepumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.threespike": {
+      "entryId": "set.threespike-001",
+      "attempts": 1
+    },
+    "set-species-creature.threesquash": {
+      "entryId": "set.threesquash-001",
+      "attempts": 1
+    },
+    "set-species-creature.threetorch": {
+      "entryId": "set.threetorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.thronsaloes": {
+      "entryId": "set.thronsaloes-001",
+      "attempts": 1
+    },
+    "set-species-creature.torchfirenut": {
+      "entryId": "set.torchfirenut-001",
+      "attempts": 1
+    },
+    "set-species-creature.torchfirepumpkin": {
+      "entryId": "set.torchfirepumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.torchfume": {
+      "entryId": "set.torchfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.torchmine": {
+      "entryId": "set.torchmine-001",
+      "attempts": 1
+    },
+    "set-species-creature.torchpumpkin": {
+      "entryId": "set.torchpumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.torchseashroom": {
+      "entryId": "set.torchseashroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.torchspike": {
+      "entryId": "set.torchspike-001",
+      "attempts": 2
+    },
+    "set-species-creature.torchsunflower": {
+      "entryId": "set.torchsunflower-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_bigsunshroom": {
+      "entryId": "set.tower-bigsunshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_cherrychomper": {
+      "entryId": "set.tower-cherrychomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_cherryshooter": {
+      "entryId": "set.tower-cherryshooter-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_doomfume": {
+      "entryId": "set.tower-doomfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_doomstar": {
+      "entryId": "set.tower-doomstar-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_electriconion": {
+      "entryId": "set.tower-electriconion-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_gravebuster": {
+      "entryId": "set.tower-gravebuster-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_iceblover": {
+      "entryId": "set.tower-iceblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_icegloom": {
+      "entryId": "set.tower-icegloom-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_lilypad": {
+      "entryId": "set.tower-lilypad-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_peapuff": {
+      "entryId": "set.tower-peapuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_peasunflower": {
+      "entryId": "set.tower-peasunflower-001",
+      "attempts": 2
+    },
+    "set-species-creature.tower_scaredyfume": {
+      "entryId": "set.tower-scaredyfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_squashnut": {
+      "entryId": "set.tower-squashnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_starnut": {
+      "entryId": "set.tower-starnut-001",
+      "attempts": 2
+    },
+    "set-species-creature.tower_sunmine": {
+      "entryId": "set.tower-sunmine-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_sunshroom": {
+      "entryId": "set.tower-sunshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_threemine": {
+      "entryId": "set.tower-threemine-001",
+      "attempts": 1
+    },
+    "set-species-creature.tower_watercan": {
+      "entryId": "set.tower-watercan-001",
+      "attempts": 1
+    },
+    "set-species-creature.trainingdummy": {
+      "entryId": "set.trainingdummy-001",
+      "attempts": 2
+    },
+    "set-species-creature.treasuremine": {
+      "entryId": "set.treasuremine-001",
+      "attempts": 1
+    },
+    "set-species-creature.twinmarigold": {
+      "entryId": "set.twinmarigold-001",
+      "attempts": 1
+    },
+    "set-species-creature.twinshulk": {
+      "entryId": "set.twinshulk-001",
+      "attempts": 1
+    },
+    "set-species-creature.ulti_cherrygatling": {
+      "entryId": "set.ulti-cherrygatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatebamboo": {
+      "entryId": "set.ultimatebamboo-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatebigchomper": {
+      "entryId": "set.ultimatebigchomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatebiggatling": {
+      "entryId": "set.ultimatebiggatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatebigsniper": {
+      "entryId": "set.ultimatebigsniper-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateblover": {
+      "entryId": "set.ultimateblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatecabbage": {
+      "entryId": "set.ultimatecabbage-001",
+      "attempts": 2
+    },
+    "set-species-creature.ultimatecabbagecannon": {
+      "entryId": "set.ultimatecabbagecannon-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatecactus": {
+      "entryId": "set.ultimatecactus-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatecannon": {
+      "entryId": "set.ultimatecannon-001",
+      "attempts": 2
+    },
+    "set-species-creature.ultimatecattail": {
+      "entryId": "set.ultimatecattail-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatechomper": {
+      "entryId": "set.ultimatechomper-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatecorn": {
+      "entryId": "set.ultimatecorn-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatecornfume": {
+      "entryId": "set.ultimatecornfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatedolphin": {
+      "entryId": "set.ultimatedolphin-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatedoomgatling": {
+      "entryId": "set.ultimatedoomgatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatedoomscaredy": {
+      "entryId": "set.ultimatedoomscaredy-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateendoflamezombie": {
+      "entryId": "set.ultimateendoflamezombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateexplodecannon": {
+      "entryId": "set.ultimateexplodecannon-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatefireseashroom": {
+      "entryId": "set.ultimatefireseashroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatefly": {
+      "entryId": "set.ultimatefly-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatefootballdrown": {
+      "entryId": "set.ultimatefootballdrown-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatefootballzombie": {
+      "entryId": "set.ultimatefootballzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatefume": {
+      "entryId": "set.ultimatefume-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimategargantuar": {
+      "entryId": "set.ultimategargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimategarlicsplit": {
+      "entryId": "set.ultimategarlicsplit-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimategatlingblover": {
+      "entryId": "set.ultimategatlingblover-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimategloom": {
+      "entryId": "set.ultimategloom-001",
+      "attempts": 2
+    },
+    "set-species-creature.ultimategoldgargantuar": {
+      "entryId": "set.ultimategoldgargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatehelmetgatling": {
+      "entryId": "set.ultimatehelmetgatling-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatehorse": {
+      "entryId": "set.ultimatehorse-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatehorse2": {
+      "entryId": "set.ultimatehorse2-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatehugenut": {
+      "entryId": "set.ultimatehugenut-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatehypno": {
+      "entryId": "set.ultimatehypno-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatehypnodoom": {
+      "entryId": "set.ultimatehypnodoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatehypnopumpkin": {
+      "entryId": "set.ultimatehypnopumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateicedoom": {
+      "entryId": "set.ultimateicedoom-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateiceshroom": {
+      "entryId": "set.ultimateiceshroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateiceshroom2": {
+      "entryId": "set.ultimateiceshroom2-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateimpking": {
+      "entryId": "set.ultimateimpking-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatejackboxzombie": {
+      "entryId": "set.ultimatejackboxzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatejacksondriver": {
+      "entryId": "set.ultimatejacksondriver-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatejalanut": {
+      "entryId": "set.ultimatejalanut-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatejalapeno": {
+      "entryId": "set.ultimatejalapeno-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatejalapuff": {
+      "entryId": "set.ultimatejalapuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatekelp": {
+      "entryId": "set.ultimatekelp-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatekirovzombie": {
+      "entryId": "set.ultimatekirovzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatelanternsplit": {
+      "entryId": "set.ultimatelanternsplit-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatelegionzombie": {
+      "entryId": "set.ultimatelegionzombie-001",
+      "attempts": 3
+    },
+    "set-species-creature.ultimatelunarcabbage": {
+      "entryId": "set.ultimatelunarcabbage-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatemachinenut": {
+      "entryId": "set.ultimatemachinenut-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatemachinenutzombie": {
+      "entryId": "set.ultimatemachinenutzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatemagnet": {
+      "entryId": "set.ultimatemagnet-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatemelon": {
+      "entryId": "set.ultimatemelon-001",
+      "attempts": 2
+    },
+    "set-species-creature.ultimatemeloncannon": {
+      "entryId": "set.ultimatemeloncannon-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatemelonpuff": {
+      "entryId": "set.ultimatemelonpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatepaperzombie": {
+      "entryId": "set.ultimatepaperzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateplantern": {
+      "entryId": "set.ultimateplantern-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatepoisonfume": {
+      "entryId": "set.ultimatepoisonfume-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateportalnut": {
+      "entryId": "set.ultimateportalnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateportalsniper": {
+      "entryId": "set.ultimateportalsniper-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatepotatonut": {
+      "entryId": "set.ultimatepotatonut-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateredlunar": {
+      "entryId": "set.ultimateredlunar-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateseashroom": {
+      "entryId": "set.ultimateseashroom-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatesnipergatling": {
+      "entryId": "set.ultimatesnipergatling-001",
+      "attempts": 2
+    },
+    "set-species-creature.ultimatesnowgatlingpuff": {
+      "entryId": "set.ultimatesnowgatlingpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatesnowzombie": {
+      "entryId": "set.ultimatesnowzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatespring": {
+      "entryId": "set.ultimatespring-001",
+      "attempts": 2
+    },
+    "set-species-creature.ultimatespruce": {
+      "entryId": "set.ultimatespruce-001",
+      "attempts": 2
+    },
+    "set-species-creature.ultimatestar": {
+      "entryId": "set.ultimatestar-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatestartorch": {
+      "entryId": "set.ultimatestartorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatesunflower": {
+      "entryId": "set.ultimatesunflower-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatesungatlingpuff": {
+      "entryId": "set.ultimatesungatlingpuff-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatesunmagnet": {
+      "entryId": "set.ultimatesunmagnet-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimatesunnut": {
+      "entryId": "set.ultimatesunnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateswordzombie": {
+      "entryId": "set.ultimateswordzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.ultimatetallnut": {
+      "entryId": "set.ultimatetallnut-001",
+      "attempts": 2
+    },
+    "set-species-creature.ultimatetorch": {
+      "entryId": "set.ultimatetorch-001",
+      "attempts": 2
+    },
+    "set-species-creature.ultimatewintermelon": {
+      "entryId": "set.ultimatewintermelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultiwatergargantuar": {
+      "entryId": "set.ultiwatergargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.umbrellaleaf": {
+      "entryId": "set.umbrellaleaf-001",
+      "attempts": 1
+    },
+    "set-species-creature.umbrellapot": {
+      "entryId": "set.umbrellapot-001",
+      "attempts": 1
+    },
+    "set-species-creature.vectorplant": {
+      "entryId": "set.vectorplant-001",
+      "attempts": 1
+    },
+    "set-species-creature.voodoodollzombie": {
+      "entryId": "set.voodoodollzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.wallnutzombie": {
+      "entryId": "set.wallnutzombie-001",
+      "attempts": 2
+    },
+    "set-species-creature.wateraloes": {
+      "entryId": "set.wateraloes-001",
+      "attempts": 1
+    },
+    "set-species-creature.waterballista": {
+      "entryId": "set.waterballista-001",
+      "attempts": 1
+    },
+    "set-species-creature.waterbamboo": {
+      "entryId": "set.waterbamboo-001",
+      "attempts": 1
+    },
+    "set-species-creature.waterfurnace": {
+      "entryId": "set.waterfurnace-001",
+      "attempts": 1
+    },
+    "set-species-creature.waterjackboxjumpzombie": {
+      "entryId": "set.waterjackboxjumpzombie-001",
+      "attempts": 1
+    },
+    "set-species-creature.watershulk": {
+      "entryId": "set.watershulk-001",
+      "attempts": 1
+    },
+    "set-species-creature.waterspruce": {
+      "entryId": "set.waterspruce-001",
+      "attempts": 1
+    },
+    "set-species-creature.wheat": {
+      "entryId": "set.wheat-001",
+      "attempts": 1
+    },
+    "set-species-creature.whitefootball": {
+      "entryId": "set.whitefootball-001",
+      "attempts": 1
+    },
+    "set-species-creature.wintermelon": {
+      "entryId": "set.wintermelon-001",
+      "attempts": 1
+    },
+    "set-species-creature.xxspot": {
+      "entryId": "set.xxspot-001",
+      "attempts": 1
+    },
+    "set-species-creature.yellowfootball": {
+      "entryId": "set.yellowfootball-001",
+      "attempts": 1
+    },
+    "set-species-creature.yellowgargantuar": {
+      "entryId": "set.yellowgargantuar-001",
+      "attempts": 1
+    },
+    "set-species-creature.zombie9527": {
+      "entryId": "set.zombie9527-001",
+      "attempts": 1
+    },
+    "set-species-creature.zombieboss": {
+      "entryId": "set.zombieboss-001",
+      "attempts": 1
+    },
+    "set-species-creature.zombieboss2": {
+      "entryId": "set.zombieboss2-001",
+      "attempts": 1
+    },
+    "set-species-creature.zombieduck": {
+      "entryId": "set.zombieduck-001",
+      "attempts": 1
+    },
+    "set-species-creature.zombieendoflame": {
+      "entryId": "set.zombieendoflame-001",
+      "attempts": 1
+    },
+    "set-species-creature.zombieloonnut": {
+      "entryId": "set.zombieloonnut-001",
+      "attempts": 1
+    },
+    "set-species-creature.minisnowmonster": {
+      "entryId": "set.minisnowmonster-001",
+      "attempts": 1
+    },
+    "set-species-creature.nuttorch": {
+      "entryId": "set.nuttorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.supertorch": {
+      "entryId": "set.supertorch-001",
+      "attempts": 1
+    },
+    "set-species-creature.torchwood": {
+      "entryId": "set.torchwood-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimateminigun": {
+      "entryId": "set.ultimateminigun-001",
+      "attempts": 2
+    },
+    "set-species-creature.ultimatepumpkin": {
+      "entryId": "set.ultimatepumpkin-001",
+      "attempts": 1
+    },
+    "set-species-creature.ultimategatling": {
+      "terminalSchemaVersion": 1,
+      "outcome": "escalated",
+      "entryId": "set.ultimategatling-001",
+      "attempts": 2,
+      "defects": [
+        "duplicate name 'Burst of Cherry' within existing corpus; kept 'existing corpus'"
+      ]
+    }
+  }
+}

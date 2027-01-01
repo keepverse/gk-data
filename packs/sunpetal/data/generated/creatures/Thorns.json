@@ -1,0 +1,42 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 900,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Ice",
+  "elementSecondary": "Earth",
+  "gameTypeId": 40,
+  "magnitudes": {
+    "combat.block.shred.omni": 736,
+    "combat.parry.shred.omni": 736,
+    "combat.power.omni": 490,
+    "resource.max.hp": 3678,
+    "resource.max.hunger": 3065,
+    "resource.max.qi": 3678,
+    "resource.max.spirit": 1839,
+    "resource.max.stamina": 8582,
+    "resource.regen.hp": 184,
+    "resource.regen.hunger": 184,
+    "resource.regen.qi": 245,
+    "resource.regen.spirit": 123,
+    "resource.regen.stamina": 307
+  },
+  "pTheta": 613,
+  "rangeCells": 3,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "plant",
+  "speciesId": "Thorns",
+  "theta": 18,
+  "traitPool": [
+    "area-of-effect-debuff",
+    "frost-immunity",
+    "snowball-projectile",
+    "thermal-manipulator"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

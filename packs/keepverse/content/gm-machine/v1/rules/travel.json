@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "pacing.travel_step_fold",
+      "category": "pacing",
+      "version": 1,
+      "priority": 1,
+      "weight": 100,
+      "when": { "in": ["event.name", ["TryMoveHero", "MoveHero"]] },
+      "action": "fold",
+      "reason": "rule.pacing.travel_step_fold"
+    },
+    {
+      "id": "visit.journey",
+      "category": "visit",
+      "version": 1,
+      "priority": 9,
+      "weight": 8,
+      "when": {
+        "all": [
+          { "eq": ["event.name", "HeroVisit"] },
+          { "eq": ["event.payload.starting", true] },
+          { "gte": ["quality.stepsSinceTurn", "context.preset.thresholds.visitSteps"] }
+        ]
+      },
+      "action": "trigger_story",
+      "reason": "rule.visit.journey",
+      "cooldown": { "ruleMs": 30000, "key": "event.payload.objId", "keyMs": 180000 },
+      "hints": {
+        "intent": "travel_journey",
+        "focusTypes": ["TryMoveHero", "HeroVisit"],
+        "tags": ["travel", "visit"]
+      }
+    },
+    {
+      "id": "visit.castle",
+      "category": "visit",
+      "version": 1,
+      "priority": 8,
+      "weight": 5,
+      "when": {
+        "all": [
+          { "eq": ["event.name", "HeroVisitCastle"] },
+          { "eq": ["event.payload.starting", true] }
+        ]
+      },
+      "action": "trigger_story",
+      "reason": "rule.visit.castle",
+      "cooldown": { "ruleMs": 30000, "key": "event.payload.townId", "keyMs": 120000 },
+      "hints": {
+        "intent": "castle_visit",
+        "focusTypes": ["HeroVisitCastle"],
+        "tags": ["visit", "castle"]
+      }
+    },
+    {
+      "id": "visit.object",
+      "category": "visit",
+      "version": 1,
+      "priority": 7,
+      "weight": 4,
+      "chance": 0.6,
+      "when": {
+        "all": [
+          { "eq": ["event.name", "HeroVisit"] },
+          { "eq": ["event.payload.starting", true] }
+        ]
+      },
+      "action": "trigger_story",
+      "reason": "rule.visit.object",
+      "cooldown": { "ruleMs": 30000, "key": "event.payload.objId", "keyMs": 180000 },
+      "hints": {
+        "intent": "object_visit",
+        "focusTypes": ["HeroVisit", "RemoveObject"],
+        "tags": ["visit"]
+      }
+    }
+  ]
+}

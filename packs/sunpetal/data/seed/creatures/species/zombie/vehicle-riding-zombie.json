@@ -1,0 +1,93 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "deterministic-fallback",
+        "attackTempo": "high",
+        "deployMode": "split",
+        "elementPrimary": "split",
+        "elementSecondary": "declared-null",
+        "rarity": "deterministic-fallback",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:29:17Z",
+      "minorityValues": {
+        "deployMode": "PlantAvatar",
+        "elementPrimary": "fire"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "CaptureOnly"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "none",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "vehicle-riding zombie",
+      "ranged-throwing zombie",
+      "sports-themed zombie"
+    ],
+    "gameTypeId": 112,
+    "posture": "Force",
+    "pure": true,
+    "rank": "chimeric",
+    "rarity": "chimeric",
+    "reach": "long",
+    "resourceProfile": [
+      "hp",
+      "stamina"
+    ],
+    "side": "zombie",
+    "signature": "爆炸樱桃 as a named, universally-recognised basketball-dunk zombie's signature closer",
+    "speciesId": "CherryCatapultZombie",
+    "targetPreference": "frontline",
+    "threatBand": "scourge",
+    "traits": [
+      "thrown-ammunition escalation",
+      "explosive cherry payload",
+      "plant-crushing charge",
+      "leaf-umbrella counterplay",
+      "advance-after-ammunition-depleted"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "corrupted",
+      "shiny"
+    ]
+  }
+]

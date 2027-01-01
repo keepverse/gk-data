@@ -1,0 +1,89 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:41Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Agility",
+    "aptitudeSecondary": "Fortitude",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "zombie athlete",
+      "black-olive warrior line"
+    ],
+    "gameTypeId": 256,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "grafted",
+    "rarity": "grafted",
+    "reach": "melee",
+    "reason": "A 3000+6000-toughness elite with 80% knockback resistance that rolls straight through plant lines, ignores blocking, stacks curse on every bite and doubles its attack after each roll is a genuinely dangerous breach-combatant that justifies the seventh rung.",
+    "resourceProfile": [
+      "hp",
+      "stamina",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "BlackFlagFootball",
+    "targetPreference": "frontline",
+    "threatBand": "tyrant",
+    "traits": [
+      "elite class-one zombie warrior",
+      "collects and wears battle flags as trophies",
+      "rolls through plant gaps ignoring blockers",
+      "80% knockback resistance with3000+6000 toughness",
+      "bites apply curse stacks",
+      "attack doubles after every roll"
+    ],
+    "variants": [
+      "normal",
+      "cursed"
+    ],
+    "verdict": "agree"
+  }
+]

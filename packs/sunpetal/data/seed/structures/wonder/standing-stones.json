@@ -1,0 +1,70 @@
+{
+  "_meta": {
+    "partition": "Extract"
+  },
+  "entries": [
+    {
+      "_provenance": {
+        "citation": "empire-wonder-surfaces `wonder-content` §Design 1 — Sector-scope Wonder anchor; Extract role on Rootbed per data/seed/structures/_plan.json legal pairs.",
+        "source": "AUTHORED"
+      },
+      "anchor": {
+        "acquisitionPaths": [
+          "built"
+        ],
+        "controlPoint": true,
+        "costProfile": "steep",
+        "coverTier": "none",
+        "elementPrimary": "none",
+        "elementSecondary": "none",
+        "family": "loam-structures",
+        "footprint": "one-cell",
+        "obstacleVerbs": [],
+        "rarity": "mythic",
+        "reach": "melee",
+        "reason": "",
+        "requiredSlotKind": "Rootbed",
+        "role": "Extract",
+        "roleSecondary": "none",
+        "strengthBand": "stone",
+        "structureId": "standing-stones",
+        "targetPreference": "none",
+        "tempo": "none",
+        "traits": [],
+        "variants": []
+      },
+      "id": "standing-stones",
+      "magnitudes": {
+        "blocksLineOfFire": false,
+        "blocksMovement": false,
+        "buildTurns": 4,
+        "capacityBonus": 0,
+        "constructIronworkCost": 0,
+        "constructRubbleCost": 0,
+        "containerId": null,
+        "cost": 0,
+        "coverPowerMilli": 0,
+        "coverRadius": 0,
+        "entryStaminaMultiplierMilli": 1000,
+        "flatYieldPerTurn": 0,
+        "materialTier": 0,
+        "obstacleKind": "None",
+        "structureKind": "LoamSource",
+        "visionRangeTiles": null,
+        "yieldMultiplierMilli": 1000,
+        "wonderScope": "Sector",
+        "wonderRarity": "Common",
+        "wonderEffects": [
+          {
+            "kind": "LoamGenerationRate",
+            "scope": "Sector",
+            "valueMilli": 0
+          }
+        ],
+        "relicCost": 1
+      },
+      "name": "Standing Stones"
+    }
+  ],
+  "kind": "structure-anchor"
+}

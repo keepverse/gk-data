@@ -1,0 +1,273 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:34Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "giant zombie",
+      "armed elite undead"
+    ],
+    "gameTypeId": 233,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "melee",
+    "reason": "32,000 toughness plus 200 armor, four stacking immunities (heat, cold/freeze/knockback, immobilize, garlic) with 10% per-hit lifesteal, and a ground-shaking hammer that summons an extra armed imp for every plant it hits give it an effectively unkillable, self-reinforcing ramp that sits at the top rung.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "ArmedGargantuar",
+    "targetPreference": "frontline",
+    "threatBand": "calamity",
+    "traits": [
+      "fully armored siege-giant",
+      "hammer smash with3600 damage",
+      "four eye-colour appearances each granting its own ability and resistances",
+      "integrates all four appearances at once",
+      "summons an armed imp zombie per plant hit",
+      "10% toughness lifesteal per hammer blow"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "agree"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "deterministic-fallback",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T19:14:44Z",
+      "minorityValues": {
+        "attackTempo": "steady"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Agility",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "giant zombie",
+      "charger/bruiser",
+      "graveyard warrior"
+    ],
+    "gameTypeId": 122,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "firstseed",
+    "rarity": "firstseed",
+    "reach": "melee",
+    "reason": "A giant zombie with doubled attack, movement, and imp-throwing speed that always leads the charge applies sustained, compounding pressure that justifies a high rung even though its 3,000 toughness alone is unremarkable.",
+    "resourceProfile": [
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "BlueGargantuar",
+    "targetPreference": "frontline",
+    "threatBand": "harbinger",
+    "traits": [
+      "superhuman speed",
+      "dash aggression",
+      "triple attack speed",
+      "triple movement speed",
+      "triple imp-throw speed",
+      "giant stature",
+      "blue-eyed",
+      "elite soldier",
+      "decorated veteran"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated",
+      "cursed",
+      "shiny"
+    ],
+    "verdict": "agree"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "unresolved",
+        "attackTempo": "split",
+        "deployMode": "split",
+        "elementPrimary": "high",
+        "rarity": "deterministic-fallback",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:50:15Z",
+      "minorityValues": {
+        "attackTempo": "ponderous",
+        "deployMode": "PlantAvatar"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "giant zombie",
+      "aquatic zombie"
+    ],
+    "gameTypeId": 76,
+    "posture": "Force",
+    "pure": true,
+    "rank": "firstseed",
+    "rarity": "firstseed",
+    "reach": "long",
+    "reason": "A 3000-toughness giant that trades its Gargantuars for a single four-trident volley dealing 20% of a plant's current health — strong single-target removal, but one projectile stream and no board-wide reach to justify a rung-8 harbinger.",
+    "side": "zombie",
+    "speciesId": "DrownGargantuar",
+    "targetPreference": "indiscriminate",
+    "threatBand": "harbinger",
+    "traits": [
+      "trident-throwing",
+      "ranged-spread-volley",
+      "quad-trident-burst-below-half-health",
+      "percent-current-health-damage",
+      "aquatic-ambusher",
+      "seabed-walking",
+      "claimed-divine-descent"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated",
+      "corrupted",
+      "blessed",
+      "cursed"
+    ],
+    "verdict": "too-high"
+  }
+]

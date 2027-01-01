@@ -1,0 +1,90 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:22:32Z",
+      "minorityValues": {
+        "attackTempo": "slow"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Focus",
+    "aptitudeSecondary": "Fortitude",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "light",
+    "elementSecondary": "light",
+    "family": [
+      "magnet-shroom queen",
+      "magnetic industry foreman"
+    ],
+    "gameTypeId": 974,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "short",
+    "resourceProfile": [
+      "hp",
+      "stamina"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateSunMagnet",
+    "targetPreference": "frontline",
+    "threatBand": "marauder",
+    "traits": [
+      "a subspecies of the Magnet-shroom King, converted between Cherry Bomb and Sunflower",
+      "harnesses light and magnetism to mass-produce iron wares",
+      "produces 25 sun every 25 seconds",
+      "forges an iron item every 30 seconds (10 seconds for the first)",
+      "any iron item given to it is converted into 25 sun",
+      "its production speed is multiplied by (1 + 0.15 x illumination level + 0.05 x magnetism level), up to 4x",
+      "it randomly produces one kind of iron item drop and heals 500 health; if the plant one tile to its right is a Cherry Magnet-shroom, Hypno Magnet-shroom or Ultimate Hypno-shroom, it hands the item straight to them",
+      "while producing, every other plant in its magnetic system gains a 10% attack bonus for 30 seconds; any of them below full health is healed 500, otherwise an iron item drop is spawned at their position, capped at (3 + magnetism count / Magnet-shroom-queen count / 4) items"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ]
+  }
+]

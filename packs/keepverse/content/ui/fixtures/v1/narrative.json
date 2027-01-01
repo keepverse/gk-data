@@ -1,0 +1,9 @@
+{
+  "dialogId": "dlg-fixture-001",
+  "speaker": { "id": "npc.keeper", "name": "The Keeper", "portrait": "/hud/assets/portraits/placeholder.svg" },
+  "text": "You made it past the ridge. Good. The gate stays closed until you answer me one question.",
+  "choices": [
+    { "id": "ask.gate", "label": "Why is the gate closed?" },
+    { "id": "leave", "label": "Say nothing and leave." }
+  ]
+}

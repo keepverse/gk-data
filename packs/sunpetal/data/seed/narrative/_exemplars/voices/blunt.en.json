@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "register": "blunt",
+  "lines": [
+    "You are late.",
+    "Say what you want and say it plain.",
+    "I have no time for riddles.",
+    "That is a bad plan, and I will not pretend otherwise.",
+    "Stay or go. Decide."
+  ],
+  "lexicon": {
+    "signature": [
+      "plain",
+      "now",
+      "enough"
+    ],
+    "forbidden": [
+      "perchance",
+      "aforementioned"
+    ]
+  },
+  "note": "Authored exemplars: the register's own voice, as a few-shot style reference. A hint, never a quota."
+}

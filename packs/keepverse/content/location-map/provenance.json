@@ -1,0 +1,85 @@
+{
+  "schema": "keepverse.location-map-assets.v1",
+  "pack": "keepverse",
+  "source": "dynamic-story-studio@studio-snapshot-20261231:location-map/{assets,web/public/packs,tools/import-pack.mjs}",
+  "license": "Art packs retain their own licenses in assets/licenses + assets/packs.json: Kenney CC0-1.0, Ninja Adventure CC0-1.0, LPC GPL-3.0-or-later OR CC-BY-SA-3.0 with attribution CREDITS",
+  "rebuild_command": "node packs/keepverse/content/location-map/tools/import-pack.mjs (from a workspace with adm-zip/sharp; regenerates generated/packs from assets/packs/*.zip)",
+  "files": {
+    "assets/licenses/kenney_roguelike-rpg-pack-License.txt": {
+      "bytes": 666,
+      "sha256": "e3158109ad8580ef266db5b00f97bbed853870a99c0721200ef23880bdfd416e"
+    },
+    "assets/licenses/kenney_tiny-farm-License.txt": {
+      "bytes": 566,
+      "sha256": "9c4b5fc75e585a3495f6aa55b62172504780a51b7b4394066e1dc1a45403c548"
+    },
+    "assets/licenses/kenney_tiny-town-License.txt": {
+      "bytes": 567,
+      "sha256": "c483c167cc3bdfe17c15f957ff847d409f64d81b410b28783636cf3b2b7814c5"
+    },
+    "assets/licenses/kenney_tinydungeon-License.txt": {
+      "bytes": 570,
+      "sha256": "9f574a2f1f636a3db8a0665ba90212f34e2b5e61ecb533d77c05237766374111"
+    },
+    "assets/licenses/lpc_base_assets-CREDITS.TXT": {
+      "bytes": 1999,
+      "sha256": "79431b2aadeff81d5c751fd3b208112a146160a7a0a4c711247b02be8a89139b"
+    },
+    "assets/licenses/ninja-adventure-NOTICE.txt": {
+      "bytes": 784,
+      "sha256": "791e3ab7325d64a044f052d1faf43e99108bbcf0ecb598277bd33326b29e1f7a"
+    },
+    "assets/packs/kenney_roguelike-rpg-pack.zip": {
+      "bytes": 715373,
+      "sha256": "8e7d2378f8f794245645f6d7dc7aeeb246791410a7e512293c594b46a5a9524b"
+    },
+    "assets/packs/kenney_tiny-farm.zip": {
+      "bytes": 191128,
+      "sha256": "a06f75f312c27eff15a2288475612e6f6699411be7259d408323cd15a790decc"
+    },
+    "assets/packs/kenney_tiny-town.zip": {
+      "bytes": 182243,
+      "sha256": "9768692dccff1d706408a5aedd6ca4f6cd1409506cbc84cb2f862919764be977"
+    },
+    "assets/packs/kenney_tinydungeon.zip": {
+      "bytes": 98530,
+      "sha256": "c109438ab06f65fd80f9b2686a4cf9c7c11dc64444b47333ec71d602f8bb5fc7"
+    },
+    "assets/packs/lpc_base_assets.zip": {
+      "bytes": 712926,
+      "sha256": "69efec8a26ef20b26cfd7a8de370e87d0e667136eba2d00392dde13d2ac52465"
+    },
+    "assets/packs/ninja-adventure-main.zip": {
+      "bytes": 5902834,
+      "sha256": "56f1c4f330c88af050e1ac06cf9d11f53d59e87885178adefc5c91eefbbae4b5"
+    },
+    "assets/packs.json": {
+      "bytes": 7391,
+      "sha256": "d3f1b2f56a0ed4b71e9502e3f5aa825cf437f6b4256a781fc7ac471f0d36a91a"
+    },
+    "assets/README.md": {
+      "bytes": 2884,
+      "sha256": "6772fe8b55c0b3b53b98bd8ba68af5c657f3c58c1b7bc2402badc20f0c8b18d7"
+    },
+    "generated/packs/kenney-tiny/atlas.png": {
+      "bytes": 3404,
+      "sha256": "cd020c0dc0e1c41d7ef2af2f104f16f07d8ad2bc051b1084ca59ddc6d4a07e62"
+    },
+    "generated/packs/kenney-tiny/profile.json": {
+      "bytes": 8952,
+      "sha256": "d44d5740de496f59eb46b769ce8662820f6b543328527c1fa26ce25428b93113"
+    },
+    "generated/packs/lpc-base/atlas.png": {
+      "bytes": 31023,
+      "sha256": "71472c982790a1a9fd20525ec353e4bb03e2a5523aebb11ae1de852d77dec3bb"
+    },
+    "generated/packs/lpc-base/profile.json": {
+      "bytes": 12707,
+      "sha256": "0e1a2067b38ffa96bd6ce69bea55479cab282ba2e73c3fa75f2d416250a2d606"
+    },
+    "tools/import-pack.mjs": {
+      "bytes": 11898,
+      "sha256": "6e1caf643b139a6b129ac2054fec2b986fa99da9ae6628c04d204ef69296ddc6"
+    }
+  }
+}

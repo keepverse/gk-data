@@ -1,0 +1,89 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "light",
+    "family": [
+      "ultimate sun-artillery",
+      "mystery-mode siege sunflower"
+    ],
+    "gameTypeId": 304,
+    "posture": "Force",
+    "pure": true,
+    "rank": "sunwoven",
+    "rarity": "sunwoven",
+    "reach": "long",
+    "reason": "With 1800-damage anti-air shells that scale off absorbed projectiles and an ultimate that drops one shell on every zombie at once, this belongs well above scourge tier.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "SolarSunflower",
+    "targetPreference": "indiscriminate",
+    "threatBand": "scourge",
+    "traits": [
+      "converts its own sunlight and nearby projectiles into 1800-damage blazing shells",
+      "produces 50 sun每3 秒 and shells drop 50 sun on impact",
+      "absorbs plant projectiles within 1.5 tiles for +2% damage each",
+      "shells rain from the sky, hit air and explode over 1.5 tiles",
+      "ultimate for 16000 gold puts one shell on every zombie on the field"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated",
+      "shiny"
+    ],
+    "verdict": "too-low"
+  }
+]

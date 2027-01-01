@@ -1,0 +1,86 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "elementSecondary": "declared-null",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:34:42Z",
+      "minorityValues": {
+        "aptitudePrimary": "Vigor",
+        "rarity": "cultivated"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Focus",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "yellow-eyed giant zombie",
+      "imp-juggling giant"
+    ],
+    "gameTypeId": 124,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "sprout",
+    "rarity": "sprout",
+    "reach": "short",
+    "resourceProfile": [
+      "hp"
+    ],
+    "side": "zombie",
+    "speciesId": "YellowGargantuar",
+    "targetPreference": "swarm",
+    "threatBand": "harbinger",
+    "traits": [
+      "3000 toughness; giant",
+      "once he drops below 50% health he hurls all five of the imp zombies hidden on his back at once",
+      "before he ever attacked a garden he was a high-bar act who scored perfect marks, boasting that all five of his juggling balls went cleanly through the hoop",
+      "by habit he still prefers to carry five imp zombies on his back, always ready to set a new record"
+    ],
+    "variants": [
+      "normal"
+    ]
+  }
+]

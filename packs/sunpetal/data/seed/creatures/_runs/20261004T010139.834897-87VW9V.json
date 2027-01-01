@@ -1,0 +1,41 @@
+{
+  "callsMade": 1,
+  "completed": [],
+  "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+  "failed": [
+    "CactusBlover"
+  ],
+  "failureReasons": {
+    "CactusBlover": "AUTHORING-NO-ENDPOINT: API mode is selected and no endpoint is configured. Set SEEDSMITH_LLM_ENDPOINT in .env, `endpoint` in [pipeline.llm_caller], or pass --endpoint. This never falls back to a delegated agent: that mode may edit the corpus."
+  },
+  "pid": 53748,
+  "preflight": {
+    "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+    "lockHash": "e8be857e76a6b1e10678048157daa4ad86771ca73cefda32e43ccad34101ef1b",
+    "modelId": "opencode/space-bunny-free",
+    "skipModel": false,
+    "writtenUtc": "2026-10-02T20:19:58Z"
+  },
+  "promptVersions": {
+    "aptitude-primary": 1,
+    "aptitude-secondary": 1,
+    "deployment": 1,
+    "element-primary": 1,
+    "element-secondary": 1,
+    "identity": 1,
+    "kit-shape": 1,
+    "threat-audit": 1
+  },
+  "runId": "20261004T010139.834897-87VW9V",
+  "selector": {
+    "kind": "species",
+    "pipeline": "kit-shape",
+    "species": [
+      "CactusBlover"
+    ]
+  },
+  "skipped": [],
+  "startedUtc": "2026-10-04T01:01:39Z",
+  "state": "completed",
+  "updatedUtc": ""
+}

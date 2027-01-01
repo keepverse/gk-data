@@ -1,0 +1,92 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:02Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable",
+      "EventOnly"
+    ],
+    "aptitudePrimary": "Pierce",
+    "aptitudeSecondary": "Focus",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "magnetic cactus",
+      "anti-armour spike plant"
+    ],
+    "gameTypeId": 1103,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "long",
+    "reason": "Its 40-per-1.5s base is small, but ×10 (minimum 500) against balloon armour and the ability to crash a Balloon Blimp or Zomboni for 1000 area damage make it the hard counter to the toughest armoured and aerial threats.",
+    "resourceProfile": [
+      "hp",
+      "spirit",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "MagnetCactus",
+    "targetPreference": "elite",
+    "threatBand": "pest",
+    "traits": [
+      "fires magnetic spikes every 1.5s for 40 damage",
+      "prioritises air targets",
+      "x2 damage against targets with siphonable armour",
+      "x10 damage (minimum 500) against iron-balloon and overtime air-balloon armour",
+      "accumulates hits that force blimps, mini-Kilovons and Kilovons down",
+      "a crashed airship dies instantly and deals 1000 area damage",
+      "cactus fused with magnet-shroom"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

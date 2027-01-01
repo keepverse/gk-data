@@ -1,0 +1,38 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 1121,
+  "magnitudes": {
+    "resource.max.hp": 1980,
+    "resource.max.hunger": 1650,
+    "resource.max.qi": 9900,
+    "resource.max.spirit": 4620,
+    "resource.max.stamina": 2640,
+    "resource.regen.hp": 7,
+    "resource.regen.hunger": 99,
+    "resource.regen.qi": 594,
+    "resource.regen.spirit": 231,
+    "resource.regen.stamina": 165
+  },
+  "pTheta": 330,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "CornMelon",
+  "theta": 9,
+  "traitPool": [
+    "splatter-damage",
+    "stasis-inducing",
+    "variable-yield"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

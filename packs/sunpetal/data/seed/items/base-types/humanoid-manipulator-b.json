@@ -1,0 +1,1145 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-humanoid-manipulator-b",
+    "partition": "base-types/manipulator/humanoid/b",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.3",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.humanoid-hands-b-001",
+          "item.humanoid-hands-b-002",
+          "item.humanoid-hands-b-003",
+          "item.humanoid-hands-b-004",
+          "item.humanoid-hands-b-005",
+          "item.humanoid-hands-b-006",
+          "item.humanoid-hands-b-008",
+          "item.humanoid-hands-b-009",
+          "item.humanoid-hands-b-011",
+          "item.humanoid-hands-b-012",
+          "item.humanoid-hands-b-013",
+          "item.humanoid-hands-b-014",
+          "item.humanoid-hands-b-015",
+          "item.humanoid-hands-b-017",
+          "item.humanoid-hands-b-018",
+          "item.humanoid-hands-b-019",
+          "item.humanoid-hands-b-020",
+          "item.humanoid-hands-b-021",
+          "item.humanoid-hands-b-023",
+          "item.humanoid-hands-b-024",
+          "item.humanoid-hands-b-025",
+          "item.humanoid-hands-b-026",
+          "item.humanoid-hands-b-027"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.humanoid-hands-b-001",
+          "item.humanoid-hands-b-002",
+          "item.humanoid-hands-b-003",
+          "item.humanoid-hands-b-004",
+          "item.humanoid-hands-b-005",
+          "item.humanoid-hands-b-007",
+          "item.humanoid-hands-b-009",
+          "item.humanoid-hands-b-010",
+          "item.humanoid-hands-b-011",
+          "item.humanoid-hands-b-017",
+          "item.humanoid-hands-b-021",
+          "item.humanoid-hands-b-022",
+          "item.humanoid-hands-b-023",
+          "item.humanoid-hands-b-024",
+          "item.humanoid-hands-b-025",
+          "item.humanoid-hands-b-026",
+          "item.humanoid-hands-b-027",
+          "item.humanoid-hands-b-028"
+        ]
+      },
+      {
+        "batch": "partition-declaration",
+        "note": "_meta.partition re-stamped from 'humanoid/manipulator/b' to 'base-types/manipulator/humanoid/b', the name registries.partitionKindMap/load_vocabularies allocates for this file's own (role, frame, band). Only the declaration moved; all 28 entries - their ids, nameKey, name, class, band, implicit, socketMax, enhanceTrack, successorOf, tags and flavor - are byte-identical. The old value was not an allocated partition name, and Corpus.model reads entry.partition from _meta.partition, so those 28 rows were invisible to Coverage/EmptyPartition and the partition read as empty. No live model call - a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-redeclare",
+        "model": "partition-declaration",
+        "authoredUtc": "2026-09-28T00:00:00Z",
+        "sourceRef": "tools/seedsmith/seedsmith/corpus/model.py#L190 (Corpus.partition <- _meta.partition)",
+        "entries": [
+          "item.humanoid-hands-b-001",
+          "item.humanoid-hands-b-002",
+          "item.humanoid-hands-b-003",
+          "item.humanoid-hands-b-004",
+          "item.humanoid-hands-b-005",
+          "item.humanoid-hands-b-006",
+          "item.humanoid-hands-b-007",
+          "item.humanoid-hands-b-008",
+          "item.humanoid-hands-b-009",
+          "item.humanoid-hands-b-010",
+          "item.humanoid-hands-b-011",
+          "item.humanoid-hands-b-012",
+          "item.humanoid-hands-b-013",
+          "item.humanoid-hands-b-014",
+          "item.humanoid-hands-b-015",
+          "item.humanoid-hands-b-016",
+          "item.humanoid-hands-b-017",
+          "item.humanoid-hands-b-018",
+          "item.humanoid-hands-b-019",
+          "item.humanoid-hands-b-020",
+          "item.humanoid-hands-b-021",
+          "item.humanoid-hands-b-022",
+          "item.humanoid-hands-b-023",
+          "item.humanoid-hands-b-024",
+          "item.humanoid-hands-b-025",
+          "item.humanoid-hands-b-026",
+          "item.humanoid-hands-b-027",
+          "item.humanoid-hands-b-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.humanoid-hands-b-001",
+      "nameKey": "base.woven-glove",
+      "name": "Woven Glove",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.woven-glove",
+      "flavorKey": "flavor.base.woven-glove",
+      "flavor": "Cloth and cord wound tight. Its grip is the only promise it makes.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-b-004"
+    },
+    {
+      "id": "item.humanoid-hands-b-002",
+      "nameKey": "base.studded-knuckle",
+      "name": "Studded Knuckle",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.studded-knuckle",
+      "flavorKey": "flavor.base.studded-knuckle",
+      "flavor": "Reinforced at the striking edge. It remembers what it broke.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-a-013"
+    },
+    {
+      "id": "item.humanoid-hands-b-003",
+      "nameKey": "base.bound-claw",
+      "name": "Bound Claw",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.bound-claw",
+      "flavorKey": "flavor.base.bound-claw",
+      "flavor": "Steel claws bound into worn leather. It changes the shape of a fist.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-b-010"
+    },
+    {
+      "id": "item.humanoid-hands-b-004",
+      "nameKey": "base.reinforced-palm",
+      "name": "Reinforced Palm",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.reinforced-palm",
+      "flavorKey": "flavor.base.reinforced-palm",
+      "flavor": "Plated scales over the striking face. It remembers force and teaches it.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-a-014"
+    },
+    {
+      "id": "item.humanoid-hands-b-005",
+      "nameKey": "base.layered-wrap",
+      "name": "Layered Wrap",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "cloth",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "trivial"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.layered-wrap",
+      "flavorKey": "flavor.base.layered-wrap",
+      "flavor": "Cloth on cloth on cloth. The padding deadens impact and keeps the hand whole.",
+      "tags": [
+        "medium",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-a-010"
+    },
+    {
+      "id": "item.humanoid-hands-b-006",
+      "nameKey": "base.hardened-grip",
+      "name": "Hardened Grip",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.hardened-grip",
+      "flavorKey": "flavor.base.hardened-grip",
+      "flavor": "Plate fitted to the hand. It does not bend, and neither will your strike.",
+      "tags": [
+        "heavy",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-hands-b-007",
+      "nameKey": "base.taped-pincer",
+      "name": "Taped Pincer",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "trivial"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.taped-pincer",
+      "flavorKey": "flavor.base.taped-pincer",
+      "flavor": "Claw and strap. One tears; one holds. Together they keep what they take.",
+      "tags": [
+        "medium-light",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-b-002"
+    },
+    {
+      "id": "item.humanoid-hands-b-008",
+      "nameKey": "base.riveted-fist",
+      "name": "Riveted Fist",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.riveted-fist",
+      "flavorKey": "flavor.base.riveted-fist",
+      "flavor": "Steel gauntlet, riveted and rigid. Your hand becomes a hammer.",
+      "tags": [
+        "heavy",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-hands-b-009",
+      "nameKey": "base.flexible-mitt",
+      "name": "Flexible Mitt",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "cloth",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "trivial"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.flexible-mitt",
+      "flavorKey": "flavor.base.flexible-mitt",
+      "flavor": "Cloth mitt, loose but strong. It bends to the hand it serves.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-a-012"
+    },
+    {
+      "id": "item.humanoid-hands-b-010",
+      "nameKey": "base.segmented-hand",
+      "name": "Segmented Hand",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.segmented-hand",
+      "flavorKey": "flavor.base.segmented-hand",
+      "flavor": "Scales overlapped like fingers. The hand learns to bend where it must.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-a-015"
+    },
+    {
+      "id": "item.humanoid-hands-b-011",
+      "nameKey": "base.corded-wrist",
+      "name": "Corded Wrist",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "cloth",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.corded-wrist",
+      "flavorKey": "flavor.base.corded-wrist",
+      "flavor": "Cord wrapped in patterns. It ties the arm to the strike.",
+      "tags": [
+        "medium",
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-a-016"
+    },
+    {
+      "id": "item.humanoid-hands-b-012",
+      "nameKey": "base.plated-grasp",
+      "name": "Plated Grasp",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.plated-grasp",
+      "flavorKey": "flavor.base.plated-grasp",
+      "flavor": "Plating on every face. The hand becomes an iron vice.",
+      "tags": [
+        "heavy",
+        "metal",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-hands-b-013",
+      "nameKey": "base.carved-gauntlet",
+      "name": "Carved Gauntlet",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.carved-gauntlet",
+      "flavorKey": "flavor.base.etched-gauntlet",
+      "flavor": "A heavy, articulated sleeve designed to channel precise, lethal movements through the fingertips.",
+      "tags": [
+        "metal",
+        "offensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-hands-b-014",
+      "nameKey": "base.etched-manacles",
+      "name": "Etched Manacles",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.etched-manacles",
+      "flavorKey": "flavor.base.etched-manacles",
+      "flavor": "Heavy iron restraints designed to bind a target's movements while the user exerts precise, agonizing pressure.",
+      "tags": [
+        "metal",
+        "heavy",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-hands-b-015",
+      "nameKey": "base.etched-manacle",
+      "name": "Etched Manacle",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.etched-manacle",
+      "flavorKey": "flavor.base.etched-manacle",
+      "flavor": "A heavy, articulated cuff designed to restrict movement while channeling kinetic force through the wrist.",
+      "tags": [
+        "metal",
+        "offensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-hands-b-016",
+      "nameKey": "base.chiseled-vambraces",
+      "name": "Chiseled Vambraces",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.chiseled-vambraces",
+      "flavorKey": "flavor.base.etched-gauntlet",
+      "flavor": "A heavy, articulated sleeve designed to channel precise, lethal movements through the fingertips.",
+      "tags": [
+        "metal",
+        "offensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-hands-b-017",
+      "nameKey": "base.razor-edge-bracers",
+      "name": "Razor-Edge Bracers",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.razor-edge-bracers",
+      "flavorKey": "flavor.base.serrated-gauntlet",
+      "flavor": "A heavy, jagged sleeve designed to catch and tear through resistance with every striking motion.",
+      "tags": [
+        "offensive",
+        "medium-heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-b-004"
+    },
+    {
+      "id": "item.humanoid-hands-b-018",
+      "nameKey": "base.inscribed-gauntlet",
+      "name": "Inscribed Gauntlet",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.inscribed-gauntlet",
+      "flavorKey": "flavor.base.etched-gauntlet",
+      "flavor": "A heavy, articulated sleeve designed to channel precise, lethal movements through the fingertips.",
+      "tags": [
+        "metal",
+        "offensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-hands-b-019",
+      "nameKey": "base.engraved-shackles",
+      "name": "Engraved Shackles",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.engraved-shackles",
+      "flavorKey": "flavor.base.etched-manacles",
+      "flavor": "Heavy iron restraints designed to bind a target's movements while the wearer exerts total control.",
+      "tags": [
+        "metal",
+        "heavy",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-hands-b-020",
+      "nameKey": "base.inscribed-fetters",
+      "name": "Inscribed Fetters",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.inscribed-fetters",
+      "flavorKey": "flavor.base.etched-manacles",
+      "flavor": "Heavy iron restraints designed to channel and direct the kinetic energy of a forceful strike.",
+      "tags": [
+        "metal",
+        "heavy",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-hands-b-021",
+      "nameKey": "base.serrated-vambrace",
+      "name": "Serrated Vambrace",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.serrated-vambrace",
+      "flavorKey": "flavor.base.serrated-vambrace",
+      "flavor": "A forearm guard lined with jagged, inward-facing teeth designed to catch and tear as it passes.",
+      "tags": [
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-b-010"
+    },
+    {
+      "id": "item.humanoid-hands-b-022",
+      "nameKey": "base.notched-bracer",
+      "name": "Notched Bracer",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.notched-bracer",
+      "flavorKey": "flavor.base.serrated-vambrace",
+      "flavor": "A forearm guard lined with jagged, inward-facing teeth designed to catch and tear at anything within reach.",
+      "tags": [
+        "medium",
+        "offensive",
+        "metal"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-b-002"
+    },
+    {
+      "id": "item.humanoid-hands-b-023",
+      "nameKey": "base.serrated-cestus",
+      "name": "Serrated Cestus",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.serrated-cestus",
+      "flavorKey": "flavor.base.serrated-cestus",
+      "flavor": "A heavy, reinforced wrap designed to turn a simple strike into a jagged, tearing motion.",
+      "tags": [
+        "offensive",
+        "medium-heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-b-004"
+    },
+    {
+      "id": "item.humanoid-hands-b-024",
+      "nameKey": "base.jagged-cestus",
+      "name": "Jagged Cestus",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.jagged-cestus",
+      "flavorKey": "flavor.base.serrated-cestus",
+      "flavor": "A heavy, reinforced wrap designed to turn a simple strike into a jagged, tearing motion.",
+      "tags": [
+        "offensive",
+        "medium-heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-b-010"
+    },
+    {
+      "id": "item.humanoid-hands-b-025",
+      "nameKey": "base.jagged-bone-gauntlet",
+      "name": "Jagged Bone",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.jagged-bone-gauntlet",
+      "flavorKey": "flavor.base.serrated-vambrace",
+      "flavor": "A forearm guard lined with jagged, inward-facing teeth designed to catch and tear at anything within reach.",
+      "tags": [
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-b-002"
+    },
+    {
+      "id": "item.humanoid-hands-b-026",
+      "nameKey": "base.serrated-bone-bracer",
+      "name": "Serrated Bone",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.serrated-bone-bracer",
+      "flavorKey": "flavor.base.serrated-vambrace",
+      "flavor": "A forearm guard lined with jagged, inward-facing teeth designed to catch and tear as it is pulled across a target.",
+      "tags": [
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-b-004"
+    },
+    {
+      "id": "item.humanoid-hands-b-027",
+      "nameKey": "base.spiked-cestus",
+      "name": "Spiked Cestus",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.bloodletting",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.spiked-cestus",
+      "flavorKey": "flavor.base.serrated-cestus",
+      "flavor": "A heavy, reinforced wrap designed to turn a simple strike into a jagged, tearing motion.",
+      "tags": [
+        "offensive",
+        "medium-heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-b-010"
+    },
+    {
+      "id": "item.humanoid-hands-b-028",
+      "nameKey": "base.taut-wire-wrap",
+      "name": "Taut Wire-Wrap",
+      "frame": "humanoid",
+      "role": "manipulator",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cruelty",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.taut-wire-wrap",
+      "flavorKey": "flavor.base.taut-wire-wrap",
+      "flavor": "Thin, high-tension filaments are wound tightly around the fingers to ensure a lethal, snapping grip upon contact.",
+      "tags": [
+        "light",
+        "offensive",
+        "crafted-only"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-quicken"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-keen"
+        }
+      ],
+      "successorOf": "item.humanoid-hands-b-002"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "climate": "none",
+  "dispositionBase": "none",
+  "encounterRef": "none",
+  "eventPool": [
+    "event.shrine-creature.allpeater-001",
+    "event.shrine-creature.allpeater-002",
+    "event.shrine-creature.ashthreepeater-001",
+    "event.shrine-creature.ashthreepeater-002",
+    "event.shrine-creature.bucketnutzombie-001",
+    "event.shrine-creature.bucketzombie-001",
+    "event.shrine-creature.cabbagepult-001",
+    "event.shrine-creature.cactus-001",
+    "event.shrine-creature.cherrypaperzombie-001",
+    "event.shrine-creature.dolldiamond-001"
+  ],
+  "flavor": "A single, unlit candle sits atop a pedestal of polished obsidian. The air here does not circulate, and the silence is so absolute it feels like a physical weight against the eardrums.",
+  "hazardBand": "light",
+  "kind": "shrine",
+  "name": "The Reliquary of the Still Moment",
+  "reason": "The room serves as a focal point for a ritual of stasis, requiring players to interact with the shrine to bypass a temporal lock.",
+  "roomId": "room.shrine-none-002",
+  "secretEligible": "yes",
+  "sightBand": "dim",
+  "tags": []
+}

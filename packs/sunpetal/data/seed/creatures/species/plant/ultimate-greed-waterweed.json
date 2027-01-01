@@ -1,0 +1,92 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Focus",
+    "aptitudeSecondary": "Onslaught",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "ultimate greed waterweed",
+      "score-farming execution plant",
+      "gold-drowning aqua economist"
+    ],
+    "gameTypeId": 941,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "long",
+    "reason": "Three 40-damage rounds every 1.5 seconds plus one unconditional instant execution per second is steady but limited lethality, and the real weight of this plant is economic — score farming, a capped attack ramp and shop discounts — which sits at the marauder tier rather than above it.",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateKelp",
+    "targetPreference": "indiscriminate",
+    "threatBand": "marauder",
+    "traits": [
+      "the greedy tyrant of the water lane, squeezing the last drop of value out of zombies",
+      "bought as a travel-mode recipe and fused from a Super Waterweed base plus a Twin Marigold",
+      "40x3 damage every 1.5 seconds",
+      "it keeps the Super Waterweed's kit but can execute instantly an unlimited number of times, capped at one per second",
+      "zombies struck by its bullets are dyed gold, and award triple score when they die, up to 2000 bonus points per level",
+      "厚积薄发: every 1000 points held raises this plant's attack by 5%, up to +300%",
+      "打折券: cuts shop entry prices by 30%"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "shiny",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

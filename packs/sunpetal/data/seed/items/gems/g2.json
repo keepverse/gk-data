@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "kind": "gem",
+  "_meta": {
+    "batch": "gems-g2",
+    "partition": "gems/2",
+    "contractVersion": 1,
+    "registryVersions": {
+      "bands": 1,
+      "core": 2,
+      "naming": 6,
+      "tags": 4,
+      "classes": 3,
+      "themes": 1,
+      "words": 5
+    },
+    "exemplarVersion": 1,
+    "promptVersion": "gem-gen/1",
+    "model": "google/gemma-4-26b-a4b-qat",
+    "authoredUtc": "2026-09-07T00:00:00Z",
+    "sourceRef": "entry-shapes.md#1"
+  },
+  "entries": [
+    {
+      "family": "atom.affliction",
+      "iconKey": "icon.gem.afflicted-barb",
+      "id": "gem.g2-001",
+      "name": "Afflicted Barb",
+      "nameKey": "gem.afflicted-barb",
+      "powerBand": "medium",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.arm-hardening",
+      "iconKey": "icon.gem.hardened-rivet",
+      "id": "gem.g2-002",
+      "name": "Hardened Rivet",
+      "nameKey": "gem.hardened-rivet",
+      "powerBand": "high",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.arm-riveting",
+      "iconKey": "icon.gem.riveted-plate",
+      "id": "gem.g2-003",
+      "name": "Riveted Plate",
+      "nameKey": "gem.riveted-plate",
+      "powerBand": "low",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.arm-welding",
+      "iconKey": "icon.gem.welded-brace",
+      "id": "gem.g2-004",
+      "name": "Welded Brace",
+      "nameKey": "gem.welded-brace",
+      "powerBand": "medium",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.blighting",
+      "iconKey": "icon.gem.blight-vial",
+      "id": "gem.g2-005",
+      "name": "Blight Vial",
+      "nameKey": "gem.blight-vial",
+      "powerBand": "high",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.bloodletting",
+      "iconKey": "icon.gem.bloodletting-fang",
+      "id": "gem.g2-006",
+      "name": "Bloodletting Fang",
+      "nameKey": "gem.bloodletting-fang",
+      "powerBand": "low",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.bonding",
+      "iconKey": "icon.gem.meldbond-coil",
+      "id": "gem.g2-007",
+      "name": "Meldbond Coil",
+      "nameKey": "gem.meldbond-coil",
+      "powerBand": "medium",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.buttering",
+      "iconKey": "icon.gem.butterseal-chip",
+      "id": "gem.g2-008",
+      "name": "Butterseal Chip",
+      "nameKey": "gem.butterseal-chip",
+      "powerBand": "high",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.cherry-bloom",
+      "iconKey": "icon.gem.cherry-cinder",
+      "id": "gem.g2-009",
+      "name": "Cherry Cinder",
+      "nameKey": "gem.cherry-cinder",
+      "powerBand": "low",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.chill-punisher",
+      "iconKey": "icon.gem.rime-brand",
+      "id": "gem.g2-010",
+      "name": "Rime Brand",
+      "nameKey": "gem.rime-brand",
+      "powerBand": "medium",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.chilling",
+      "iconKey": "icon.gem.numbing-coil",
+      "id": "gem.g2-011",
+      "name": "Numbing Coil",
+      "nameKey": "gem.numbing-coil",
+      "powerBand": "high",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.death-glean",
+      "iconKey": "icon.gem.gleaming-hook",
+      "id": "gem.g2-012",
+      "name": "Gleaming Hook",
+      "nameKey": "gem.gleaming-hook",
+      "powerBand": "low",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.death-harvest",
+      "iconKey": "icon.gem.harvest-ledger",
+      "id": "gem.g2-013",
+      "name": "Harvest Ledger",
+      "nameKey": "gem.harvest-ledger",
+      "powerBand": "medium",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.death-salvo",
+      "iconKey": "icon.gem.parting-fang",
+      "id": "gem.g2-014",
+      "name": "Parting Fang",
+      "nameKey": "gem.parting-fang",
+      "powerBand": "high",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.dooming",
+      "iconKey": "icon.gem.doom-sigil",
+      "id": "gem.g2-015",
+      "name": "Doom Sigil",
+      "nameKey": "gem.doom-sigil",
+      "powerBand": "low",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.econ-bounty",
+      "iconKey": "icon.gem.bounty-scrip",
+      "id": "gem.g2-016",
+      "name": "Bounty Scrip",
+      "nameKey": "gem.bounty-scrip",
+      "powerBand": "medium",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.econ-endure",
+      "iconKey": "icon.gem.endurance-chit",
+      "id": "gem.g2-017",
+      "name": "Endurance Chit",
+      "nameKey": "gem.endurance-chit",
+      "powerBand": "high",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.econ-graze",
+      "iconKey": "icon.gem.grazing-coin",
+      "id": "gem.g2-018",
+      "name": "Grazing Coin",
+      "nameKey": "gem.grazing-coin",
+      "powerBand": "low",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.econ-muster",
+      "iconKey": "icon.gem.muster-ledger",
+      "id": "gem.g2-019",
+      "name": "Muster Ledger",
+      "nameKey": "gem.muster-ledger",
+      "powerBand": "medium",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.econ-toll",
+      "iconKey": "icon.gem.toll-marker",
+      "id": "gem.g2-020",
+      "name": "Toll Marker",
+      "nameKey": "gem.toll-marker",
+      "powerBand": "high",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.tempo-wildgrowth",
+      "iconKey": "icon.gem.overgrowth",
+      "id": "gem.g2-021",
+      "name": "Overgrowth",
+      "nameKey": "gem.overgrowth",
+      "powerBand": "medium",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.tempo-yield",
+      "iconKey": "icon.gem.abundant-harvest",
+      "id": "gem.g2-022",
+      "name": "Abundant Harvest",
+      "nameKey": "gem.abundant-harvest",
+      "powerBand": "high",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.terraforming",
+      "iconKey": "icon.gem.terraforming-core",
+      "id": "gem.g2-023",
+      "name": "Terraforming Core",
+      "nameKey": "gem.terraforming-core",
+      "powerBand": "low",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.venomous",
+      "iconKey": "icon.gem.venomous-graft",
+      "id": "gem.g2-024",
+      "name": "Venomous Graft",
+      "nameKey": "gem.venomous-graft",
+      "powerBand": "medium",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.ward-flux",
+      "iconKey": "icon.gem.flux-core",
+      "id": "gem.g2-025",
+      "name": "Flux Core",
+      "nameKey": "gem.flux-core",
+      "powerBand": "high",
+      "tags": [
+        "arcane",
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.withering",
+      "iconKey": "icon.gem.withered-essence",
+      "id": "gem.g2-026",
+      "name": "Withered Essence",
+      "nameKey": "gem.withered-essence",
+      "powerBand": "low",
+      "tags": [
+        "offensive"
+      ]
+    }
+  ]
+}

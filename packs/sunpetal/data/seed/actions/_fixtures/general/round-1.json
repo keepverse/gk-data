@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "kind": "action-candidates",
+  "_meta": {
+    "partition": "general",
+    "round": 1,
+    "source": "data/seed/actions/_candidates/general/round-1.json",
+    "note": "Tracked minimal fixture: the ONE pinned accepted candidate the general-propose worked example illustrates, copied from the real accepted draft. Its `name`, `flavor`, `atomFamilies` and `rationale` are byte-identical to `candidate.general.003` in `data/seed/actions/_candidates/general/round-1.json` (re-verified 2026-09-23); the draft's plumbing keys (`_provenance`, `briefId`, `candidateId`, `scope`) are deliberately dropped, because `prompts._WORKED_EXAMPLE_ANSWER_KEYS` shows the model only the schema-required fields, and `blocked: \"\"` is ADDED because the action schema requires that key while the real accepted draft leaves it absent (which the code reads as falsy). The source file is the actions pipeline's gitignored pre-acceptance scratch (.gitignore '/data/seed/actions/_candidates/'), so a fresh checkout has no round corpus at all; this fixture is the tracked stand-in that makes the worked example and the usage-stats report reproducible without it. Not generated content: never rewrite it from a pipeline run, only re-copy the pinned candidate if the pinned answer changes."
+  },
+  "entries": [
+    {
+      "candidateId": "candidate.general.003",
+      "briefId": "brief.general.general.004",
+      "scope": "general",
+      "outcome": "accepted",
+      "confidence": "split",
+      "draft": {
+        "name": "Scent of Decay",
+        "flavor": "The air grows heavy with the musk of inevitable dissolution.",
+        "atomFamilies": [
+          "atom.blighting",
+          "atom.venomous"
+        ],
+        "rationale": "To enable rot-punisher, the target must first be afflicted. This movement-based action uses the blighting family to ensure the target is susceptible to the bonus damage of rot-punisher.",
+        "blocked": ""
+      }
+    }
+  ]
+}

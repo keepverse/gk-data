@@ -1,0 +1,42 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Dark",
+  "elementSecondary": null,
+  "gameTypeId": 235,
+  "magnitudes": {
+    "combat.defense.omni": 4320,
+    "progression.bonus.defense": 14400,
+    "progression.bonus.maxHp": 11520,
+    "resource.max.hp": 14400,
+    "resource.max.hunger": 14400,
+    "resource.max.qi": 8640,
+    "resource.max.spirit": 4320,
+    "resource.max.stamina": 11520,
+    "resource.regen.hp": 30,
+    "resource.regen.hunger": 432,
+    "resource.regen.qi": 576,
+    "resource.regen.spirit": 288,
+    "resource.regen.stamina": 720
+  },
+  "pTheta": 1440,
+  "rangeCells": 1,
+  "rank": "Heirloom",
+  "rarity": "Heirloom",
+  "side": "zombie",
+  "speciesId": "ImpKing",
+  "theta": 40,
+  "traitPool": [
+    "damage reduction",
+    "displacement immunity",
+    "leadership",
+    "reincarnation"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "normal"
+  ]
+}

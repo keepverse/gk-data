@@ -1,0 +1,91 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "deterministic-fallback",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:58:20Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "blocked_note": "",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "earth",
+    "family": [
+      "pvz-shooter",
+      "fire-element",
+      "phoenix-rebirth",
+      "fusion-form"
+    ],
+    "gameTypeId": 999,
+    "posture": "Force",
+    "pure": true,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "short",
+    "reason": "A 2470-effective-HP armoured shell with class-one plating, a hundred-damage bite, immunity to heat marks and fire peppers, and speed that ramps to double is a serious wall, not a pest.",
+    "side": "plant",
+    "speciesId": "SuperThreePeater_sp",
+    "targetPreference": "indiscriminate",
+    "threatBand": "raider",
+    "traits": [
+      "two-species-fusion",
+      "phoenix-rebirth-on-death",
+      "entry-and-death-explosive-nova",
+      "field-wide-row-casting",
+      "multi-pierce",
+      "heat-status-application",
+      "ultimate-advanced-form"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated",
+      "blessed",
+      "corrupted"
+    ],
+    "verdict": "too-low"
+  }
+]

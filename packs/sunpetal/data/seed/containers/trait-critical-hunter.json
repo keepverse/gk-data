@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "kind": "container",
+  "entries": [
+    {
+      "id": "trait.critical-hunter",
+      "kind": "trait",
+      "prefixRolls": 0,
+      "suffixRolls": 0,
+      "atoms": [
+        {
+          "atom": "atom.critical-hunter.t1"
+        }
+      ],
+      "tags": {
+        "migratedFrom": "TraitBattleCatalog"
+      }
+    }
+  ]
+}

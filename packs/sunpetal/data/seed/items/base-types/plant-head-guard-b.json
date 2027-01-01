@@ -1,0 +1,1141 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-plant-crown-b",
+    "partition": "base-types/head-guard/plant/b",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "classes": 2,
+      "tags": 2,
+      "themes": 1,
+      "naming": 3,
+      "words": 3
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.2",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.plant-crown-b-002",
+          "item.plant-crown-b-003",
+          "item.plant-crown-b-005",
+          "item.plant-crown-b-006",
+          "item.plant-crown-b-007",
+          "item.plant-crown-b-009",
+          "item.plant-crown-b-010",
+          "item.plant-crown-b-012",
+          "item.plant-crown-b-013",
+          "item.plant-crown-b-014",
+          "item.plant-crown-b-015",
+          "item.plant-crown-b-016",
+          "item.plant-crown-b-017",
+          "item.plant-crown-b-018",
+          "item.plant-crown-b-019",
+          "item.plant-crown-b-020",
+          "item.plant-crown-b-021",
+          "item.plant-crown-b-022",
+          "item.plant-crown-b-023",
+          "item.plant-crown-b-024",
+          "item.plant-crown-b-025",
+          "item.plant-crown-b-026",
+          "item.plant-crown-b-027",
+          "item.plant-crown-b-028"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.plant-crown-b-001",
+          "item.plant-crown-b-002",
+          "item.plant-crown-b-003",
+          "item.plant-crown-b-004",
+          "item.plant-crown-b-005",
+          "item.plant-crown-b-006",
+          "item.plant-crown-b-013",
+          "item.plant-crown-b-014",
+          "item.plant-crown-b-015",
+          "item.plant-crown-b-016",
+          "item.plant-crown-b-017",
+          "item.plant-crown-b-018",
+          "item.plant-crown-b-019",
+          "item.plant-crown-b-020",
+          "item.plant-crown-b-021",
+          "item.plant-crown-b-022",
+          "item.plant-crown-b-023",
+          "item.plant-crown-b-024",
+          "item.plant-crown-b-025",
+          "item.plant-crown-b-026",
+          "item.plant-crown-b-027",
+          "item.plant-crown-b-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.plant-crown-b-001",
+      "nameKey": "base.grooved-crown",
+      "name": "Grooved Crown",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "bark",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.grooved-crown",
+      "flavorKey": "flavor.base.grooved-crown",
+      "flavor": "Its ridges catch the light. Running a finger along them tells the season's story.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-007"
+    },
+    {
+      "id": "item.plant-crown-b-002",
+      "nameKey": "base.lichened-corona",
+      "name": "Lichened Corona",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "bark",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.lichened-corona",
+      "flavorKey": "flavor.base.lichened-corona",
+      "flavor": "The growth is symbiotic: neither the bark nor the lichen would be itself without the other.",
+      "tags": [
+        "medium",
+        "organic",
+        "rooted",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-008"
+    },
+    {
+      "id": "item.plant-crown-b-003",
+      "nameKey": "base.mossy-capitulum",
+      "name": "Mossy Capitulum",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "bark",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stoicism",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.mossy-capitulum",
+      "flavorKey": "flavor.base.mossy-capitulum",
+      "flavor": "Soft to touch, deadly to underestimate. The moss is a living seal against harm.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-009"
+    },
+    {
+      "id": "item.plant-crown-b-004",
+      "nameKey": "base.gnarled-cupule",
+      "name": "Gnarled Cupule",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "bark",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "trivial"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.gnarled-cupule",
+      "flavorKey": "flavor.base.gnarled-cupule",
+      "flavor": "Twisted by decades of wind and ice. It wears its deformation like armor.",
+      "tags": [
+        "medium",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "notes": "Lower implicit power band paired with standard socket count to provide variety in band-b weight — the gnarl itself carries the protection.",
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-010"
+    },
+    {
+      "id": "item.plant-crown-b-005",
+      "nameKey": "base.cracked-inflorescence",
+      "name": "Cracked Inflorescence",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "bark",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stoicism",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.cracked-inflorescence",
+      "flavorKey": "flavor.base.cracked-inflorescence",
+      "flavor": "Fractured by heat and hardship. The cracks let nothing pass — neither time nor harm.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "fragile",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-011"
+    },
+    {
+      "id": "item.plant-crown-b-006",
+      "nameKey": "base.hoary-cone",
+      "name": "Hoary Cone",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "bark",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.hoary-cone",
+      "flavorKey": "flavor.base.hoary-cone",
+      "flavor": "Winter's first frost gives it its white coat. What was brown grows pale and unforgiving.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-012"
+    },
+    {
+      "id": "item.plant-crown-b-007",
+      "nameKey": "base.dense-thyrse",
+      "name": "Dense Thyrse",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.dense-thyrse",
+      "flavorKey": "flavor.base.dense-thyrse",
+      "flavor": "Compressed grain makes it heavier than water. Nothing passes through something this thick.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-crown-b-008",
+      "nameKey": "base.petrified-rosette",
+      "name": "Petrified Rosette",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stoicism",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.petrified-rosette",
+      "flavorKey": "flavor.base.petrified-rosette",
+      "flavor": "Its layers have turned to stone over centuries. No bloom remains—only the memory of one.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-crown-b-009",
+      "nameKey": "base.ancient-cyme",
+      "name": "Ancient Cyme",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.ancient-cyme",
+      "flavorKey": "flavor.base.ancient-cyme",
+      "flavor": "Its form predates every creature that might wear it. It has seen epochs. It is past caring.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-crown-b-010",
+      "nameKey": "base.unsplit-coronet",
+      "name": "Unsplit Coronet",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.unsplit-coronet",
+      "flavorKey": "flavor.base.unsplit-coronet",
+      "flavor": "Grain runs clean and unbroken. To break it would take more force than most things possess.",
+      "tags": [
+        "medium",
+        "organic",
+        "rooted",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-crown-b-011",
+      "nameKey": "base.marrowed-calyx",
+      "name": "Marrowed Calyx",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stoicism",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.marrowed-calyx",
+      "flavorKey": "flavor.base.marrowed-calyx",
+      "flavor": "Hollowed from within, yet somehow stronger. What is missing makes it work.",
+      "tags": [
+        "medium",
+        "organic",
+        "rooted",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-crown-b-012",
+      "nameKey": "base.inert-bloom",
+      "name": "Inert Bloom",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "heartwood",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stoicism",
+        "powerBand": "trivial"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.inert-bloom",
+      "flavorKey": "flavor.base.inert-bloom",
+      "flavor": "Once it bloomed and drew the sun. Now it is wood through and through, past growth and past feeling.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "fragile",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-crown-b-013",
+      "nameKey": "base.fibrous-bract",
+      "name": "Fibrous Bract",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "husk",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.fibrous-bract",
+      "flavorKey": "flavor.base.thickened-bract",
+      "flavor": "A dense, overlapping arrangement of toughened leaves designed to shield the sensitive crown from overhead strikes.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-006"
+    },
+    {
+      "id": "item.plant-crown-b-014",
+      "nameKey": "base.woven-briar",
+      "name": "Woven Briar",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "husk",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stoicism",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.woven-briar",
+      "flavorKey": "flavor.base.braided-thicket",
+      "flavor": "A dense weave of living vines and supple willow branches, shaped to brace the neck against heavy impact.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-001"
+    },
+    {
+      "id": "item.plant-crown-b-015",
+      "nameKey": "base.dense-calyx",
+      "name": "Dense Calyx",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "husk",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.dense-calyx",
+      "flavorKey": "flavor.base.thickened-bract",
+      "flavor": "A dense, overlapping arrangement of toughened leaves designed to shield the sensitive crown from overhead strikes.",
+      "tags": [
+        "organic",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-002"
+    },
+    {
+      "id": "item.plant-crown-b-016",
+      "nameKey": "base.tangled-bramble-wreath",
+      "name": "Tangled Bramble-Wreath",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stoicism",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.tangled-bramble-wreath",
+      "flavorKey": "flavor.base.braided-thicket",
+      "flavor": "A dense weave of living vines and supple stems designed to cushion the skull against heavy impact.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-a-010"
+    },
+    {
+      "id": "item.plant-crown-b-017",
+      "nameKey": "base.twisted-thicket-coil",
+      "name": "Twisted Thicket-Coil",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.twisted-thicket-coil",
+      "flavorKey": "flavor.base.braided-thicket",
+      "flavor": "A dense weave of living vines and supple willow branches, designed to absorb the impact of heavy blows.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-a-011"
+    },
+    {
+      "id": "item.plant-crown-b-018",
+      "nameKey": "base.braided-thicket-helm",
+      "name": "Braided Thicket-Helm",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stoicism",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.braided-thicket-helm",
+      "flavorKey": "flavor.base.braided-thicket-helm",
+      "flavor": "A dense weave of living vines and supple willow branches, shaped to shield the wearer's brow.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-a-013"
+    },
+    {
+      "id": "item.plant-crown-b-019",
+      "nameKey": "base.coarse-bract",
+      "name": "Coarse Bract",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "husk",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.coarse-bract",
+      "flavorKey": "flavor.base.thickened-bract",
+      "flavor": "A dense, overlapping arrangement of toughened leaves designed to shield the sensitive crown from overhead strikes.",
+      "tags": [
+        "organic",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-003"
+    },
+    {
+      "id": "item.plant-crown-b-020",
+      "nameKey": "base.robust-bract",
+      "name": "Robust Bract",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "husk",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.robust-bract",
+      "flavorKey": "flavor.base.thickened-bract",
+      "flavor": "A dense, overlapping arrangement of toughened leaves designed to shield the sensitive crown from overhead strikes.",
+      "tags": [
+        "organic",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-004"
+    },
+    {
+      "id": "item.plant-crown-b-021",
+      "nameKey": "base.verdant-diadem",
+      "name": "Verdant Diadem",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "husk",
+      "band": "b",
+      "implicit": {
+        "family": "atom.vitality",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.verdant-diadem",
+      "flavorKey": "flavor.base.verdant-diadem",
+      "flavor": "A circlet of living vines that pulses with a slow, rhythmic sap. It tightens its grip upon the wearer's brow to ward off sudden shocks.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-005"
+    },
+    {
+      "id": "item.plant-crown-b-022",
+      "nameKey": "base.coiled-tendril-coif",
+      "name": "Coiled Tendril-Coif",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "fibre",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stoicism",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.coiled-tendril-coif",
+      "flavorKey": "flavor.base.coiled-tendril-coif",
+      "flavor": "A dense weave of living vines that tightens around the wearer's temples to steady the mind.",
+      "tags": [
+        "organic",
+        "defensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-a-014"
+    },
+    {
+      "id": "item.plant-crown-b-023",
+      "nameKey": "base.emerald-circlet",
+      "name": "Emerald Circlet",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "husk",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.emerald-circlet",
+      "flavorKey": "flavor.base.verdant-diadem",
+      "flavor": "A circlet of woven, living vines that pulse with a slow, rhythmic sap. It feels strangely heavy, as if the plant itself is anchoring the wearer to the earth.",
+      "tags": [
+        "organic",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-006"
+    },
+    {
+      "id": "item.plant-crown-b-024",
+      "nameKey": "base.jade-coronet",
+      "name": "Jade Coronet",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "husk",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.jade-coronet",
+      "flavorKey": "flavor.base.verdant-diadem",
+      "flavor": "A circlet of tightly woven living vines that pulse with a slow, rhythmic sap.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-001"
+    },
+    {
+      "id": "item.plant-crown-b-025",
+      "nameKey": "base.thicketed-circlet",
+      "name": "Thicketed Circlet",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "husk",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.thicketed-circlet",
+      "flavorKey": "flavor.base.verdant-diadem",
+      "flavor": "A circlet of living vines that pulse in rhythm with the wearer's heartbeat. It tightens slightly when the wearer's resolve wavers.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-002"
+    },
+    {
+      "id": "item.plant-crown-b-026",
+      "nameKey": "base.emerald-thicket-circlet",
+      "name": "Emerald Thicket",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "husk",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.emerald-thicket-circlet",
+      "flavorKey": "flavor.base.verdant-diadem",
+      "flavor": "A circlet of tightly woven living vines that pulse with a slow, rhythmic sap.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-003"
+    },
+    {
+      "id": "item.plant-crown-b-027",
+      "nameKey": "base.bramble-woven-tiara",
+      "name": "Bramble-Woven Tiara",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "husk",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.bramble-woven-tiara",
+      "flavorKey": "flavor.base.verdant-diadem",
+      "flavor": "A woven circlet of living vines that pulses with a slow, rhythmic sap. It serves as a living anchor for the wearer's focus.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-004"
+    },
+    {
+      "id": "item.plant-crown-b-028",
+      "nameKey": "base.twisted-vine-circlet",
+      "name": "Vine Circlet",
+      "frame": "plant",
+      "role": "head-guard",
+      "class": "husk",
+      "band": "b",
+      "implicit": {
+        "family": "atom.stalwart",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.twisted-vine-circlet",
+      "flavorKey": "flavor.base.coiled-tendril-coif",
+      "flavor": "A dense weave of living vines that tightens against the brow to steady the wearer's focus.",
+      "tags": [
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.plant-crown-b-005"
+    }
+  ]
+}

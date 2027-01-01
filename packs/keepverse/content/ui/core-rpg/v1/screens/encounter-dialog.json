@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "encounter.dialog",
+  "title": "Encounter",
+  "layer": "modal",
+  "pause": true,
+  "frame": { "size": "center", "width": "min(560px, 92vw)" },
+  "data": [],
+  "root": {
+    "type": "dialog",
+    "props": {
+      "title": { "bind": "params.encounter.question.title" },
+      "body": { "bind": "params.encounter.question.body" },
+      "options": { "bind": "params.encounter.question.options" },
+      "onChoose": { "name": "encounter.answer" },
+      "dismissible": true
+    }
+  }
+}

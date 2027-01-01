@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "appendOnly": true,
+  "_meta": {
+    "kind": "power-class-registry",
+    "purpose": "The closed power-class vocabulary of `affix-power-class` (effect-pipeline module 11, EPL1.1): how strong an affix is AS AN IDEA, independent of its tier or its numbers. This file is the one home for the roster; `src/FusionRpg.Core/Effects/Atoms/AffixPowerClass.cs` is its C# mirror, and `AffixPowerClassRegistry.Parse` refuses a document that disagrees with that mirror, so the two cannot drift.",
+    "identityOnlyRule": "STRUCTURE AND IDENTITY, NOTHING ELSE. No weight, no rate, no probability, no magnitude, no target share, no threshold, no probability table -- anywhere in this file. `ordinal` is structural metadata: it is the order `powerClassOf(affixId) := MAX over the affix's refs of familyPowerClass(ref)` compares by, so it is metadata about the roster's ORDER, not a value. This is seedsmith P1 unchanged -- the LLM writes identity, deterministic code writes magnitude (spec-affix-power-class.md, Objective).",
+    "targetSharesHome": "The spec's rough-share column (~40/30/20/8/2) is a balance TARGET, not a constraint, so it does NOT live here: it belongs to `data/tuning/affix-power-class.v1.json`, published by the classification run (EPL1.3). Until that file exists there is no share in the repo and nothing may invent one.",
+    "immutability": "APPEND-ONLY, and the ordinals are CONSECUTIVE (0..4) rather than spaced. Never renumber, never insert, never reuse an id for a different meaning: an ordinal is what `MAX` orders by, so renumbering silently re-ranks every classified family. A sixth class is an owner-reviewed change -- spec-affix-power-class.md 'Boundaries' lists it as Ask first, exactly as the 12 atom kinds and 8 triggers are.",
+    "spacingCorrectionApplied": "The spec's own 2026-09-03 correction: an earlier draft justified 'spaced by 10' as the house convention (`ElementRow`, `Aptitude`, `rarity`). No roster does this -- `ElementRow` is 0-5, `Aptitude` 0-11, `CreatureRarity` 0-9, and the `rarity` table has no rows. The precedent was invented; consecutive ordinals are what the closed rosters here actually do.",
+    "idGrammarNote": "Power-class ids are bare lowercase words -- `^[a-z]+$`, no punctuation, no dots, no digits. They are content values in a seed field (`power_class: \"potent\"`), never part of an id grammar. Parsing is ORDINAL, never case-folding: a mis-cased authored value is a reportable content error, not a class that resolves.",
+    "raritySeparationRule": "A power-class id and a rarity-rung id are DIFFERENT AXES and must never be confusable, so no power-class id equals any rung id (`chaff sprout grafted cultivated fused chimeric heirloom firstseed sunwoven almanac`). 'One word, four meanings' is a named defect in item/enrichment-contract.md §1, and ssot-rarity.md §4.3 already had to correct a case where `unique` and `set` were mistaken for rungs. Enforced by test on both sides of the mirror, not by review.",
+    "classificationUnitNote": "The unit of classification is the ATOM FAMILY, never the affix row: tiers already carry strength (ssot-rarity.md §3.3 gives each rung a tier window), so one class describes all of a family's tiers. The 1:1 rule-generation of affixes from the atom catalog is what makes the family the cheap, coherent unit. No family/affix count belongs in this file: the classification run (EPL1.3) owns that, under its own owner charter, and its coverage is a READING that moves when content ships.",
+    "closedParsingNote": "Parsing and serialization are CLOSED on both sides. An unknown id fails explicitly -- there is no default-to-`filler` path, and no `TryParse` that answers `Filler` for a value it does not recognise. A silent default would drop the strongest unclassified effect into the cheapest pool, which the spec calls the worst possible outcome; an unclassified family is a `blocked` answer in the classifier (EPL1.2), reported and flagged, never guessed.",
+    "oneMirrorRule": "This file plus `AffixPowerClass` are the ONLY vocabulary homes in this slice. No second enum, no classifier, no channel vocabulary, no allowlist, no duplicated id list anywhere else -- each of those would be a second vocabulary that can drift from this one.",
+    "sourceRefs": [
+      "docs/architecture/effect-pipeline/spec-affix-power-class.md (module 11: Objective, 'The enum', Honesty, Boundaries)",
+      "docs/architecture/effect-pipeline-map.md (modules 11-12, L0)",
+      "docs/architecture/item/ssot-rarity.md (rarity rungs and tier windows -- the axis this one must not merge with)",
+      "docs/architecture/validation-ssot.md (closed vocabulary vs derived population; §6 pins a closed roster)",
+      "docs/architecture/effect-atom/spec-container-schema.md (container/bundle vocabulary; the affix is the roll unit)",
+      "tasks/effect-pipeline-todo.md (EPL1.1 this file; EPL1.3 the run that populates real classifications)"
+    ],
+    "authoredUtc": "2026-09-25T00:00:00Z"
+  },
+  "classes": [
+    {
+      "id": "filler",
+      "ordinal": 0,
+      "meaning": "pads a pool. Nobody builds around it."
+    },
+    {
+      "id": "notable",
+      "ordinal": 1,
+      "meaning": "a build takes it if offered."
+    },
+    {
+      "id": "potent",
+      "ordinal": 2,
+      "meaning": "shapes a build's direction."
+    },
+    {
+      "id": "defining",
+      "ordinal": 3,
+      "meaning": "a build is about this effect."
+    },
+    {
+      "id": "pinnacle",
+      "ordinal": 4,
+      "meaning": "top-shelf. The thing channels exist to gate."
+    }
+  ]
+}

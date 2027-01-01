@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "register": "playful",
+  "lines": [
+    "Look what the wind dragged in, and it brought boots.",
+    "You walk like someone who has never been chased.",
+    "I would offer you a seat, but the seat bites.",
+    "Come back with something interesting, or do not come back at all.",
+    "Careful, that smile of yours has started three fights already."
+  ],
+  "lexicon": {
+    "signature": [
+      "chase",
+      "spark",
+      "grin"
+    ],
+    "forbidden": [
+      "hereby",
+      "pursuant"
+    ]
+  },
+  "note": "Authored exemplars: the register's own voice, as a few-shot style reference. A hint, never a quota."
+}

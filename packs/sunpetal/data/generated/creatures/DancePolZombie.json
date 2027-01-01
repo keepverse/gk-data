@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 900,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 6,
+  "magnitudes": {
+    "combat.block.shred.omni": 270,
+    "combat.parry.shred.omni": 270,
+    "combat.power.omni": 180,
+    "resource.max.hp": 4494,
+    "resource.max.hunger": 3746,
+    "resource.max.qi": 4494,
+    "resource.max.spirit": 4868,
+    "resource.max.stamina": 11535,
+    "resource.regen.hp": 78,
+    "resource.regen.hunger": 224,
+    "resource.regen.qi": 300,
+    "resource.regen.spirit": 150,
+    "resource.regen.stamina": 631
+  },
+  "pTheta": 749,
+  "rangeCells": 5,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "zombie",
+  "speciesId": "DancePolZombie",
+  "theta": 22,
+  "traitPool": [
+    "momentum-based-entry",
+    "summoner",
+    "vaulting"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "normal",
+    "shiny"
+  ]
+}

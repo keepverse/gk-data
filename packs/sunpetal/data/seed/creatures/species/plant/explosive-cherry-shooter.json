@@ -1,0 +1,88 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:02:27Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Pierce",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "explosive cherry shooter",
+      "ultimate fusion"
+    ],
+    "gameTypeId": 901,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "long",
+    "reason": "Four explosive cherries every 1.5 seconds with +100% attack speed, tripled explosion damage, undiminished one-tile splash, and extra sine-trajectory volleys into both flanking rows (or a fire-pepper hit on every row when red-hot) is an ultimate-tier damage dealer, not a mid-tier warden.",
+    "resourceProfile": [
+      "hp",
+      "qi",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateGatling",
+    "targetPreference": "indiscriminate",
+    "threatBand": "warden",
+    "traits": [
+      "究极 tier fusion of cherry gatling shooter and super cherry shooter",
+      "four explosive cherries per volley with undiminished one-tile splash",
+      "immune to its own cherry blast damage; plant-side cherry explosions hit three times harder",
+      "+100% attack speed",
+      "each volley also sends sine-trajectory bursts into the rows above and below, or a fire-pepper effect on every row once red-hot"
+    ],
+    "variants": [
+      "normal",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

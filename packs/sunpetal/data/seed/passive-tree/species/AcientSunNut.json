@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "AcientSunNut",
+  "mechanicalFavour": {
+    "aptitude": "Onslaught",
+    "element": "air",
+    "status": "cold"
+  },
+  "codexSummary": "You will transform every blow you take into a freezing gale that shatters your enemies with relentless, biting force.",
+  "codexAttempts": 1,
+  "speciesUniqueNodeIds": []
+}

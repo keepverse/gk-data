@@ -1,0 +1,42 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Light",
+  "elementSecondary": "Earth",
+  "gameTypeId": 941,
+  "magnitudes": {
+    "combat.block.shred.omni": 67,
+    "combat.parry.shred.omni": 67,
+    "combat.power.omni": 45,
+    "resource.max.hp": 1122,
+    "resource.max.hunger": 936,
+    "resource.max.qi": 4264,
+    "resource.max.spirit": 2001,
+    "resource.max.stamina": 1832,
+    "resource.regen.hp": 20,
+    "resource.regen.hunger": 56,
+    "resource.regen.qi": 258,
+    "resource.regen.spirit": 103,
+    "resource.regen.stamina": 93
+  },
+  "pTheta": 187,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "UltimateKelp",
+  "theta": 4,
+  "traitPool": [
+    "economic influence",
+    "resource extraction",
+    "scaling attack power",
+    "score multiplier"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "blessed",
+    "shiny"
+  ]
+}

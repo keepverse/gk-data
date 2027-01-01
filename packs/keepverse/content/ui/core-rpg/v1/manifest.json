@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "packId": "core-rpg",
+  "version": "1",
+  "theme": "theme.json",
+  "screens": [
+    { "id": "hud.main", "file": "screens/hud-main.json" },
+    { "id": "encounter.dialog", "file": "screens/encounter-dialog.json" },
+    { "id": "character.sheet", "file": "screens/character-sheet.json" },
+    { "id": "inventory.panel", "file": "screens/inventory-panel.json" },
+    { "id": "skills.panel", "file": "screens/skills-panel.json" },
+    { "id": "vn.dialog", "file": "screens/vn-dialog.json" },
+    { "id": "onboarding.starter-pack", "file": "screens/onboarding-starter-pack.json" },
+    { "id": "rpg.shell", "file": "screens/rpg-shell.json" },
+    { "id": "story.panel", "file": "screens/story-panel.json" },
+    { "id": "cultivation.panel", "file": "screens/cultivation-panel.json" }
+  ]
+}

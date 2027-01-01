@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "qualities": [
+    {
+      "id": "pressure",
+      "initial": 0,
+      "min": 0,
+      "max": 100,
+      "decayPerMinute": 4,
+      "description": "Áp lực/kịch tính tích luỹ; decay theo thời gian event.",
+      "updates": [
+        { "on": "BattleStart", "add": 18 },
+        { "on": "BattleAttack", "add": 3 },
+        { "on": "BattleEnded", "add": 10 },
+        { "on": "HeroLevelUp", "add": 8 },
+        { "on": "HeroVisit", "when": { "eq": ["event.payload.starting", true] }, "add": 2 }
+      ]
+    },
+    {
+      "id": "stepsSinceTurn",
+      "initial": 0,
+      "min": 0,
+      "max": 1000,
+      "decayPerMinute": 0,
+      "description": "Số bước di chuyển hợp lệ kể từ đầu lượt (reset ở PlayerStartsTurn/NewTurn).",
+      "updates": [
+        { "on": "TryMoveHero", "add": 1 },
+        { "on": ["PlayerStartsTurn", "NewTurn"], "set": 0 }
+      ]
+    },
+    {
+      "id": "battleCount",
+      "initial": 0,
+      "min": 0,
+      "max": 100000,
+      "decayPerMinute": 0,
+      "description": "Số trận bắt đầu trong session; quan sát/debug.",
+      "updates": [{ "on": "BattleStart", "add": 1 }]
+    }
+  ]
+}

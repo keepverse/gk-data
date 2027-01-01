@@ -1,0 +1,47 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": "Air",
+  "gameTypeId": 906,
+  "magnitudes": {
+    "combat.block.strength.omni": 1339,
+    "combat.defense.omni": 1951,
+    "combat.parry.strength.omni": 1339,
+    "combat.shield.capacity.omni": 8033,
+    "combat.shield.toughness.omni": 536,
+    "progression.bonus.arm1": 7140,
+    "progression.bonus.defense": 9180,
+    "progression.bonus.maxHp": 3060,
+    "resource.max.hp": 32385,
+    "resource.max.hunger": 19890,
+    "resource.max.qi": 7650,
+    "resource.max.spirit": 3826,
+    "resource.max.stamina": 15555,
+    "resource.regen.hp": 27,
+    "resource.regen.hunger": 829,
+    "resource.regen.qi": 510,
+    "resource.regen.spirit": 256,
+    "resource.regen.stamina": 994
+  },
+  "pTheta": 1275,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "ObsidianSpike",
+  "theta": 36,
+  "traitPool": [
+    "damage-mitigation",
+    "high-durability",
+    "regenerative",
+    "thermal-equilibrium"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

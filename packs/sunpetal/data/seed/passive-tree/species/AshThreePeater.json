@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "AshThreePeater",
+  "mechanicalFavour": {
+    "aptitude": "Composure",
+    "element": "earth",
+    "status": "charm_pulse"
+  },
+  "codexSummary": "By embracing this stillness, you will find yourself unshakable in the face of chaos and capable of lulling your enemies into a trance.",
+  "codexAttempts": 2,
+  "speciesUniqueNodeIds": [
+    "skill.ashthreepeater-def-t10-n1",
+    "skill.ashthreepeater-def-t7-n0",
+    "skill.ashthreepeater-def-t8-n0",
+    "skill.ashthreepeater-def-t8-n1",
+    "skill.ashthreepeater-def-t9-n0",
+    "skill.ashthreepeater-off-t10-n0",
+    "skill.ashthreepeater-off-t6-n0",
+    "skill.ashthreepeater-off-t7-n0"
+  ]
+}

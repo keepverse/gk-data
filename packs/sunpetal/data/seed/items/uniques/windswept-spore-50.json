@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "kind": "unique",
+  "_meta": {
+    "partition": "uniques/windswept-spore/50",
+    "contractVersion": 1,
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "batch": "uniques-1c",
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "docs/architecture/item/ssot-uniques.md#3.7",
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    }
+  },
+  "entries": [
+    {
+      "id": "unique.windswept-spore-50-001",
+      "nameKey": "unique.windborne-bellows",
+      "name": "Windborne Bellows",
+      "frame": "plant",
+      "baseType": "item.plant-muzzle-a-009",
+      "rarity": "fused",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.mending",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A muzzle built to keep its bearer breathing rather than to kill. It carries no attack rider at all, which is exactly what makes it a worse weapon than an ordinary fused-rung armament and a better anchor than one."
+      },
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.windswept-spore-50-002",
+      "nameKey": "unique.cortex-of-the-updraft",
+      "name": "Cortex of the Updraft",
+      "frame": "plant",
+      "baseType": "item.plant-stem-a-005",
+      "rarity": "chimeric",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.freezing",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.regeneration",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The stem itself barely thickens \u2014 one modest life line and nothing else raw. What it spends its budget on is holding a target still, not holding a hit-point pool."
+      },
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.windswept-spore-50-003",
+      "nameKey": "unique.driftpod",
+      "name": "Driftpod",
+      "frame": "plant",
+      "baseType": "item.plant-sheath-a-005",
+      "rarity": "fused",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.summoner",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.warded",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.mending",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The shield it offers is the low end of what a sheath usually carries \u2014 this pod spends most of what it has on releasing something else onto the board, not on guarding the wearer."
+      },
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.windswept-spore-50-004",
+      "nameKey": "unique.scudding-floret",
+      "name": "Scudding Floret",
+      "frame": "plant",
+      "baseType": "item.plant-pollen-a-006",
+      "rarity": "chimeric",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.midas",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A bloom that never fully opens where the wearer stands \u2014 it pays out in currency instead of in raw survivability, and carries only the one modest life line to show for it."
+      },
+      "tags": [
+        "medium",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.windswept-spore-50-005",
+      "nameKey": "unique.glume-of-the-gust",
+      "name": "Glume of the Gust",
+      "frame": "plant",
+      "baseType": "item.plant-bract-a-002",
+      "rarity": "fused",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.searing-strike",
+          "powerBand": "medium",
+          "params": {
+            "element": "air"
+          }
+        },
+        {
+          "family": "atom.might",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.ferocity",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "Only one raw-stat line sits under the gust it rides on \u2014 a face-slot item this aggressive should not also be a stat stick, and it isn't."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "offensive",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.windswept-spore-50-006",
+      "nameKey": "unique.buoyant-rootlet",
+      "name": "Buoyant Rootlet",
+      "frame": "plant",
+      "baseType": "item.plant-roots-a-004",
+      "rarity": "chimeric",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.regeneration",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "It never fully commits to the ground it stands on, so it never fully commits to the biggest hit-point numbers a footing piece could carry either \u2014 a lighter, steadier trickle instead of a wall."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.windswept-spore-50-007",
+      "nameKey": "unique.loftgland",
+      "name": "Loftgland",
+      "frame": "plant",
+      "baseType": "item.plant-glands-a-003",
+      "rarity": "fused",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.chilling",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.venomous",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A gland this light on raw vitality is not trying to be a survivability pick \u2014 it exists to slow a target down, and everything else about it is an afterthought."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.windswept-spore-50-008",
+      "nameKey": "unique.runner-of-the-diaspora",
+      "name": "Runner of the Diaspora",
+      "frame": "plant",
+      "baseType": "item.plant-runner-a-002",
+      "rarity": "chimeric",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.gardener",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.regeneration",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "It scatters instead of standing its ground \u2014 one thin life line and a hand pushed toward the board, not toward the wearer's own health pool."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 900,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 61,
+  "magnitudes": {
+    "combat.defense.omni": 552,
+    "progression.bonus.defense": 1839,
+    "progression.bonus.maxHp": 1471,
+    "resource.max.hp": 4414,
+    "resource.max.hunger": 3985,
+    "resource.max.qi": 3678,
+    "resource.max.spirit": 3985,
+    "resource.max.stamina": 8337,
+    "resource.regen.hp": 13,
+    "resource.regen.hunger": 184,
+    "resource.regen.qi": 246,
+    "resource.regen.spirit": 123,
+    "resource.regen.stamina": 517
+  },
+  "pTheta": 613,
+  "rangeCells": 3,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "zombie",
+  "speciesId": "FootballDolphin",
+  "theta": 18,
+  "traitPool": [
+    "directional-reversal",
+    "health-replenishment",
+    "helmet-shielding"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "normal"
+  ]
+}

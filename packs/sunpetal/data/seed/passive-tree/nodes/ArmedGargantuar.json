@@ -1,0 +1,1064 @@
+{
+  "_provenance": {
+    "confidence": {},
+    "minorityValues": {},
+    "model": "google/gemma-4-26b-a4b-qat",
+    "planHash": "0cac718c7ffc00063fdd021f74a1bdd94d5bcedeb7b723b773d66e231d8fd3ad",
+    "promptVersion": "mixed",
+    "promptVersionByNode": {
+      "skill.armedgargantuar-def-t1-n0": "",
+      "skill.armedgargantuar-def-t1-n1": "",
+      "skill.armedgargantuar-def-t1-n2": "",
+      "skill.armedgargantuar-def-t10-n0": "",
+      "skill.armedgargantuar-def-t2-n0": "",
+      "skill.armedgargantuar-def-t2-n1": "",
+      "skill.armedgargantuar-def-t2-n2": "tree-language/3",
+      "skill.armedgargantuar-def-t3-n0": "",
+      "skill.armedgargantuar-def-t3-n1": "",
+      "skill.armedgargantuar-def-t3-n2": "",
+      "skill.armedgargantuar-def-t4-n0": "",
+      "skill.armedgargantuar-def-t4-n1": "",
+      "skill.armedgargantuar-def-t5-n0": "",
+      "skill.armedgargantuar-def-t5-n1": "",
+      "skill.armedgargantuar-def-t6-n0": "",
+      "skill.armedgargantuar-def-t6-n1": "",
+      "skill.armedgargantuar-def-t7-n0": "",
+      "skill.armedgargantuar-def-t7-n1": "",
+      "skill.armedgargantuar-def-t8-n0": "",
+      "skill.armedgargantuar-def-t9-n0": "",
+      "skill.armedgargantuar-off-t1-n0": "",
+      "skill.armedgargantuar-off-t1-n1": "",
+      "skill.armedgargantuar-off-t10-n0": "",
+      "skill.armedgargantuar-off-t2-n0": "",
+      "skill.armedgargantuar-off-t2-n1": "",
+      "skill.armedgargantuar-off-t2-n2": "",
+      "skill.armedgargantuar-off-t3-n0": "",
+      "skill.armedgargantuar-off-t3-n1": "",
+      "skill.armedgargantuar-off-t3-n2": "tree-language/3",
+      "skill.armedgargantuar-off-t4-n0": "",
+      "skill.armedgargantuar-off-t4-n1": "",
+      "skill.armedgargantuar-off-t5-n0": "tree-language/3",
+      "skill.armedgargantuar-off-t5-n1": "",
+      "skill.armedgargantuar-off-t6-n0": "",
+      "skill.armedgargantuar-off-t7-n0": "",
+      "skill.armedgargantuar-off-t7-n1": "tree-language/3",
+      "skill.armedgargantuar-off-t8-n0": "tree-language/3",
+      "skill.armedgargantuar-off-t9-n0": ""
+    }
+  },
+  "nodes": [
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.fortitude"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while nodeClass is active — nodeClass wins.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "Thick plates and reinforced seams turn the body into a walking fortress.",
+      "id": "skill.armedgargantuar-def-t1-n0",
+      "name": "Layered Defenses",
+      "nameKey": "tree.node.layered-defenses-2",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 1
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.fortitude"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while branch is active — branch wins.",
+        "propertyKeys": [
+          "branch"
+        ]
+      },
+      "flavor": "A thick layer of calcified mineral reinforces the outer plating, making every impact feel like striking a mountain.",
+      "id": "skill.armedgargantuar-def-t1-n1",
+      "name": "Ironclad Shell",
+      "nameKey": "tree.node.ironclad-shell-2",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 1
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.fortitude"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while nodeClass is active — nodeClass wins.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "Layers of hardened sap and mineral deposits form a natural, impenetrable rind.",
+      "id": "skill.armedgargantuar-def-t1-n2",
+      "name": "Ironbark Shell",
+      "nameKey": "tree.node.ironbark-shell",
+      "nodeClass": "magnitude",
+      "nodeKey": "n2",
+      "rationale": "",
+      "tier": 1
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "Every impact fuels the next surge of protection.",
+      "id": "skill.armedgargantuar-def-t10-n0",
+      "name": "Kinetic Siphon",
+      "nameKey": "tree.node.kinetic-siphon-8",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 10
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.fortitude",
+        "atom.plating"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while nodeClass is active — nodeClass wins.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "Layers of hardened skin and dense wood weave together to absorb the heaviest blows.",
+      "id": "skill.armedgargantuar-def-t2-n0",
+      "name": "Thickened Bark",
+      "nameKey": "tree.node.thickened-bark-11",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 2
+    },
+    {
+      "affinity": [
+        "core",
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.fortitude",
+        "atom.resilience",
+        "atom.vitality"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The very marrow of the beast thickens, turning bone into an impenetrable foundation.",
+      "id": "skill.armedgargantuar-def-t2-n1",
+      "name": "Gargantuan Constitution",
+      "nameKey": "tree.node.gargantuan-constitution",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 2
+    },
+    {
+      "affinity": [
+        "core",
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.fortitude",
+        "atom.plating",
+        "atom.vitality"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "Thickening layers of scrap and sinew create a natural barrier against impact.",
+      "id": "skill.armedgargantuar-def-t2-n2",
+      "name": "Dermal Reinforcement",
+      "nameKey": "tree.node.dermal-reinforcement",
+      "nodeClass": "magnitude",
+      "nodeKey": "n2",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.reflect.resist.rate",
+        "element": "ice",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "ember",
+        "trigger": "OnDeath"
+      },
+      "rationale": "",
+      "tier": 2
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.shld-cycle",
+        "atom.ward-brace"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "Layered iron and living wood fuse into a reactive barrier.",
+      "id": "skill.armedgargantuar-def-t3-n0",
+      "name": "Graftplate Bastion",
+      "nameKey": "tree.node.graftplate-bastion-3",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.vitality"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while branch is active — branch wins.",
+        "propertyKeys": [
+          "branch"
+        ]
+      },
+      "flavor": "The very essence of the behemoth swells, hardening the spirit and the flesh alike.",
+      "id": "skill.armedgargantuar-def-t3-n1",
+      "name": "Gargantuan Vitality",
+      "nameKey": "tree.node.gargantuan-vitality",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.fortitude",
+        "atom.resilience"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The weight of the mountain settles into the marrow.",
+      "id": "skill.armedgargantuar-def-t3-n2",
+      "name": "Bulwark of the Earth",
+      "nameKey": "tree.node.bulwark-of-the-earth",
+      "nodeClass": "magnitude",
+      "nodeKey": "n2",
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomAttachPoint holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomAttachPoint"
+        ]
+      },
+      "flavor": "The impact of a blow is not lost, but redirected into the structural integrity of the shell.",
+      "id": "skill.armedgargantuar-def-t4-n0",
+      "name": "Kinetic Recoil",
+      "nameKey": "tree.node.kinetic-recoil-12",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 4
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.arm-hardening"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "Layers of scrap and skin fused into an impenetrable shell.",
+      "id": "skill.armedgargantuar-def-t4-n1",
+      "name": "Ironclad Grafting",
+      "nameKey": "tree.node.ironclad-grafting",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 4
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomKind is active — atomKind wins.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The impact of a blow is not lost, but converted into a rhythmic pulse of protective energy.",
+      "id": "skill.armedgargantuar-def-t5-n0",
+      "name": "Kinetic Capacitor",
+      "nameKey": "tree.node.kinetic-capacitor-3",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 5
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.shield-capacity"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The weight of the plating becomes a secondary skin, thickening the barrier between life and the void.",
+      "id": "skill.armedgargantuar-def-t5-n1",
+      "name": "Ironclad Reservoir",
+      "nameKey": "tree.node.ironclad-reservoir",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 5
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while atomTrigger is active — atomTrigger wins.",
+        "propertyKeys": [
+          "atomTrigger"
+        ]
+      },
+      "flavor": "The impact of a blow is not lost, but redirected into the internal mechanisms of the plating.",
+      "id": "skill.armedgargantuar-def-t6-n0",
+      "name": "Kinetic Recirculation",
+      "nameKey": "tree.node.kinetic-recirculation-9",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 6
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.shield-capacity"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The sheer mass of the beast acts as a living battery, holding more energy and replenishing it with every heavy step.",
+      "id": "skill.armedgargantuar-def-t6-n1",
+      "name": "Gargantuan Reservoir",
+      "nameKey": "tree.node.gargantuan-reservoir",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 6
+    },
+    {
+      "affinity": [
+        "core",
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.shield-regen",
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomAttachPoint holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomAttachPoint"
+        ]
+      },
+      "flavor": "The rhythmic thrum of the gargantuan heart forces vitality through the protective shell.",
+      "id": "skill.armedgargantuar-def-t7-n0",
+      "name": "Pulse of the Living Bastion",
+      "nameKey": "tree.node.pulse-of-the-living-bastion",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 7
+    },
+    {
+      "affinity": [
+        "occasional",
+        "core",
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.arm-hardening",
+        "atom.arm-riveting",
+        "atom.arm-welding",
+        "atom.plating"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While nodeClass holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "nodeClass"
+        ]
+      },
+      "flavor": "Thick, overlapping plates of hardened tissue and metal provide a layered defense against impact.",
+      "id": "skill.armedgargantuar-def-t7-n1",
+      "name": "Layered Carapace",
+      "nameKey": "tree.node.layered-carapace-4",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 7
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The weight of the earth settles into the marrow, turning every impact into a foundation.",
+      "id": "skill.armedgargantuar-def-t8-n0",
+      "name": "Rooted Bastion",
+      "nameKey": "tree.node.rooted-bastion-3",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 8
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ],
+      "branch": "defensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The barrier drinks from the very wounds it prevents, turning impact into a surging tide of protection.",
+      "id": "skill.armedgargantuar-def-t9-n0",
+      "name": "Osmotic Aegis",
+      "nameKey": "tree.node.osmotic-aegis",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 9
+    },
+    {
+      "affinity": [
+        "likely",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While aptitude holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "aptitude"
+        ]
+      },
+      "flavor": "The sheer weight of the blow leaves nothing but a tremor in its wake.",
+      "id": "skill.armedgargantuar-off-t1-n0",
+      "name": "Primal Surge",
+      "nameKey": "tree.node.primal-surge-9",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 1
+    },
+    {
+      "affinity": [
+        "core",
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while branch is active — branch wins.",
+        "propertyKeys": [
+          "branch"
+        ]
+      },
+      "flavor": "The very air trembles with the weight of impending impact.",
+      "id": "skill.armedgargantuar-off-t1-n1",
+      "name": "Primal Onslaught",
+      "nameKey": "tree.node.primal-onslaught",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 1
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.elpw-override"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The very essence of the elements begins to vibrate in sympathy with the warrior's heartbeat.",
+      "id": "skill.armedgargantuar-off-t10-n0",
+      "name": "Primal Resonance",
+      "nameKey": "tree.node.primal-resonance-2",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 10
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The very air trembles with the weight of a thousand strikes.",
+      "id": "skill.armedgargantuar-off-t2-n0",
+      "name": "Primal Fervor",
+      "nameKey": "tree.node.primal-fervor",
+      "nodeClass": "magnitude",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 2
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "nullification",
+        "printedText": "Inert while branch is active — branch wins.",
+        "propertyKeys": [
+          "branch"
+        ]
+      },
+      "flavor": "The raw strength of the gargantua is amplified by sheer ferocity.",
+      "id": "skill.armedgargantuar-off-t2-n1",
+      "name": "Primal Might",
+      "nameKey": "tree.node.primal-might",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 2
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The sheer weight of the blow leaves nothing but ruin in its wake.",
+      "id": "skill.armedgargantuar-off-t2-n2",
+      "name": "Gargantuan Might",
+      "nameKey": "tree.node.gargantuan-might",
+      "nodeClass": "magnitude",
+      "nodeKey": "n2",
+      "rationale": "",
+      "tier": 2
+    },
+    {
+      "affinity": [
+        "core",
+        "likely"
+      ],
+      "affixIds": [
+        "atom.tempo-surge",
+        "atom.tempo-yield"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The sheer pressure of elemental excess forces the very essence of the world to reshape itself.",
+      "id": "skill.armedgargantuar-off-t3-n0",
+      "name": "Overgrowth Surge",
+      "nameKey": "tree.node.overgrowth-surge-5",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "core",
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The sheer momentum of the strike leaves nothing but broken earth in its wake.",
+      "id": "skill.armedgargantuar-off-t3-n1",
+      "name": "Savage Onslaught",
+      "nameKey": "tree.node.savage-onslaught-2",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "core",
+        "occasional"
+      ],
+      "affixIds": [
+        "atom.might",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The weight of the blow is felt long after the impact.",
+      "id": "skill.armedgargantuar-off-t3-n2",
+      "name": "Sunder-Grip",
+      "nameKey": "tree.node.sunder-grip",
+      "nodeClass": "magnitude",
+      "nodeKey": "n2",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.crit.damage",
+        "element": "ice",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "ember",
+        "trigger": "OnSunCollect"
+      },
+      "rationale": "",
+      "tier": 3
+    },
+    {
+      "affinity": [
+        "likely"
+      ],
+      "affixIds": [
+        "atom.tempo-surge"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "The soil drinks deep from the fallen, turning death into sudden, violent growth.",
+      "id": "skill.armedgargantuar-off-t4-n0",
+      "name": "Carrion Harvest",
+      "nameKey": "tree.node.carrion-harvest-6",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 4
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While aptitude holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "aptitude"
+        ]
+      },
+      "flavor": "The scent of blood only fuels the hunger of the great ones.",
+      "id": "skill.armedgargantuar-off-t4-n1",
+      "name": "Apex Predator",
+      "nameKey": "tree.node.apex-predator-12",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 4
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.tempo-surge"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The rhythmic thud of heavy machinery driving the assault forward.",
+      "id": "skill.armedgargantuar-off-t5-n0",
+      "name": "Piston Drive",
+      "nameKey": "tree.node.piston-drive",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.crit.resist.damage",
+        "element": "ice",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "ember",
+        "trigger": "OnActivate"
+      },
+      "rationale": "",
+      "tier": 5
+    },
+    {
+      "affinity": [
+        "core",
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.ferocity",
+        "atom.might",
+        "atom.savagery"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While aptitude holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "aptitude"
+        ]
+      },
+      "flavor": "The scent of battle fuels a cycle of unending violence.",
+      "id": "skill.armedgargantuar-off-t5-n1",
+      "name": "Primal Bloodlust",
+      "nameKey": "tree.node.primal-bloodlust",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "rationale": "",
+      "tier": 5
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.elpw-attune"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomAttachPoint holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomAttachPoint"
+        ]
+      },
+      "flavor": "The weight of the giant renders the concept of hesitation obsolete.",
+      "id": "skill.armedgargantuar-off-t6-n0",
+      "name": "Unstoppable Momentum",
+      "nameKey": "tree.node.unstoppable-momentum-2",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 6
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.elpw-attune"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While atomKind holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "atomKind"
+        ]
+      },
+      "flavor": "Every fallen foe leaves a debt that the gargantuan soul collects in kind.",
+      "id": "skill.armedgargantuar-off-t7-n0",
+      "name": "Grave-Tally Scavenger",
+      "nameKey": "tree.node.grave-tally-scavenger",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 7
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.might"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The weight of the blow is matched only by the fury behind it.",
+      "id": "skill.armedgargantuar-off-t7-n1",
+      "name": "Colossal Impact",
+      "nameKey": "tree.node.colossal-impact",
+      "nodeClass": "magnitude",
+      "nodeKey": "n1",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.parry.rate",
+        "element": "ice",
+        "exclusionForm": "none",
+        "nodeClass": "magnitude",
+        "status": "ember",
+        "trigger": "OnMatchEnd"
+      },
+      "rationale": "",
+      "tier": 7
+    },
+    {
+      "affinity": [
+        "core"
+      ],
+      "affixIds": [
+        "atom.tempo-surge"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "none",
+        "printedText": "",
+        "propertyKeys": []
+      },
+      "flavor": "The weight of the blow is matched only by the speed of the follow-through.",
+      "id": "skill.armedgargantuar-off-t8-n0",
+      "name": "Primal Momentum",
+      "nameKey": "tree.node.primal-momentum",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "promptVersion": "tree-language/3",
+      "quotaCell": {
+        "channelFamily": "combat.parry.shred",
+        "element": "ice",
+        "exclusionForm": "none",
+        "nodeClass": "mechanism",
+        "status": "ember",
+        "trigger": "OnMatchStart"
+      },
+      "rationale": "",
+      "tier": 8
+    },
+    {
+      "affinity": [
+        "core",
+        "core"
+      ],
+      "affixIds": [
+        "atom.elpw-overflow",
+        "atom.elpw-surfeit"
+      ],
+      "branch": "offensive",
+      "exclusion": {
+        "form": "reroute",
+        "printedText": "While element holds, this effect reroutes instead of applying normally.",
+        "propertyKeys": [
+          "element"
+        ]
+      },
+      "flavor": "The sheer density of raw energy forces the essence to spill beyond its natural containment.",
+      "id": "skill.armedgargantuar-off-t9-n0",
+      "name": "Elemental Overload",
+      "nameKey": "tree.node.elemental-overload-3",
+      "nodeClass": "mechanism",
+      "nodeKey": "n0",
+      "rationale": "",
+      "tier": 9
+    }
+  ],
+  "schemaVersion": 1,
+  "treeId": "ArmedGargantuar"
+}

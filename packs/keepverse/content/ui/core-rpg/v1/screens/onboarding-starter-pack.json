@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "onboarding.starter-pack",
+  "title": "Starter Pack",
+  "layer": "panel",
+  "pause": false,
+  "frame": { "side": "full", "width": "100vw" },
+  "escapeAction": { "name": "onboarding.starter_pack.close" },
+  "data": [],
+  "root": {
+    "type": "panel",
+    "props": { "gap": "lg", "padding": "xl" },
+    "children": [
+      { "type": "text", "props": { "variant": "label", "text": "Starter Pack" } },
+      { "type": "text", "props": { "variant": "h1", "text": { "bind": "params.onboarding.title" } } },
+      { "type": "text", "props": { "variant": "body", "text": { "bind": "params.onboarding.story" } } },
+      { "type": "text", "props": { "variant": "caption", "tone": "muted", "text": { "bind": "params.onboarding.worldLabel" } } },
+      { "type": "text", "props": { "variant": "caption", "tone": "muted", "text": "In-game controls: Ctrl+Shift+O/C/I/R/M/N for RPG panels · Ctrl+Shift+S for Story · Ctrl+Shift+G for Map" } },
+      {
+        "type": "card",
+        "visibleWhen": { "exists": { "bind": "params.onboarding.error" } },
+        "props": {
+          "tone": "danger",
+          "title": "Cannot open VCMI yet",
+          "body": { "bind": "params.onboarding.error" }
+        }
+      },
+      { "type": "spacer", "props": { "size": "lg" } },
+      {
+        "type": "row",
+        "props": { "justify": "end" },
+        "children": [
+          {
+            "type": "button",
+            "visibleWhen": { "exists": { "bind": "params.onboarding.error" } },
+            "props": {
+              "label": "Dismiss",
+              "variant": "secondary",
+              "action": { "name": "onboarding.starter_pack.dismiss" }
+            }
+          },
+          {
+            "type": "button",
+            "visibleWhen": { "exists": { "bind": "params.onboarding.error" } },
+            "props": {
+              "label": "Retry",
+              "variant": "primary",
+              "action": { "name": "onboarding.starter_pack.retry" }
+            }
+          },
+          {
+            "type": "button",
+            "visibleWhen": { "not": { "exists": { "bind": "params.onboarding.error" } } },
+            "props": {
+              "label": "Close",
+              "variant": "primary",
+              "action": { "name": "onboarding.starter_pack.close" }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+Ninja Adventure — CC0 evidence
+
+Creator: Pixel-Boy and AAA
+Source page: https://pixel-boy.itch.io/ninja-adventure-asset-pack
+Author repository: https://github.com/pixel-boy/NinjaAdventure
+Snapshot commit: 6ac78232d5aedcc85ce5f27d060ea92366f7c24a (2026-12-28)
+Retrieved: 2026-12-28
+
+License statement on the author's Itch page:
+  "The Godot 4.0 project is available on Github
+   <https://github.com/pixel-boy/NinjaAdventure>
+   They are released under the Creative Commons Zero (CC0) license."
+
+The Itch page also lists "Asset license: Creative Commons Zero v1.0 Universal".
+The downloaded GitHub archive does not contain a standalone LICENSE file; this
+notice records the upstream license statement for the snapshot. Full license:
+https://creativecommons.org/publicdomain/zero/1.0/

@@ -1,0 +1,42 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Air",
+  "elementSecondary": "Earth",
+  "gameTypeId": 1026,
+  "magnitudes": {
+    "combat.block.shred.omni": 277,
+    "combat.parry.shred.omni": 277,
+    "combat.power.omni": 185,
+    "resource.max.hp": 2574,
+    "resource.max.hunger": 3729,
+    "resource.max.qi": 1980,
+    "resource.max.spirit": 990,
+    "resource.max.stamina": 4026,
+    "resource.regen.hp": 148,
+    "resource.regen.hunger": 218,
+    "resource.regen.qi": 132,
+    "resource.regen.spirit": 66,
+    "resource.regen.stamina": 166
+  },
+  "pTheta": 330,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "SuperHypno",
+  "theta": 9,
+  "traitPool": [
+    "charm-infliction",
+    "explosive-spore-release",
+    "reactive-transformation"
+  ],
+  "variantCount": 3,
+  "variants": [
+    "cursed",
+    "mutated",
+    "normal"
+  ]
+}

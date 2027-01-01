@@ -1,0 +1,48 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 1423,
+  "magnitudes": {
+    "combat.block.shred.omni": 1071,
+    "combat.block.strength.omni": 574,
+    "combat.defense.omni": 344,
+    "combat.parry.shred.omni": 1071,
+    "combat.parry.strength.omni": 574,
+    "combat.power.omni": 714,
+    "combat.shield.capacity.omni": 3443,
+    "combat.shield.toughness.omni": 230,
+    "progression.bonus.arm1": 3060,
+    "progression.bonus.defense": 2295,
+    "resource.max.hp": 17595,
+    "resource.max.hunger": 11348,
+    "resource.max.qi": 7650,
+    "resource.max.spirit": 3826,
+    "resource.max.stamina": 17850,
+    "resource.regen.hp": 276,
+    "resource.regen.hunger": 574,
+    "resource.regen.qi": 510,
+    "resource.regen.spirit": 256,
+    "resource.regen.stamina": 790
+  },
+  "pTheta": 1275,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "SuperNutShooter",
+  "theta": 36,
+  "traitPool": [
+    "nut-projectile-launcher",
+    "reactive-shielding",
+    "stochastic-regeneration"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

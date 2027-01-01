@@ -1,0 +1,93 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:03:21Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "solar fruit plant",
+      "sun-capital economy plant",
+      "kinetic projectile attacker"
+    ],
+    "gameTypeId": 963,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "sunwoven",
+    "rarity": "sunwoven",
+    "reach": "long",
+    "reason": "Each click buys a rolling giant sun fruit hitting for 600 every 0.02 seconds with knockback plus two bouncing nut balls that deal the creator's health in damage, and every new target or bounce drops more sunlight to fund the next volley — a self-sustaining compounding engine that sits at the tyrant tier.",
+    "side": "plant",
+    "speciesId": "UltimateSunNut",
+    "targetPreference": "indiscriminate",
+    "threatBand": "tyrant",
+    "traits": [
+      "ultimate/emperor-tier apex form of the Sun Emperor Fruit line (究极/帝 naming)",
+      "explicit two-nature fusion recipe (Sun Emperor Fruit + Nut) unlocked only after collecting both base-form entries",
+      "spawns giant rolling bowling balls that knock back and damage over time",
+      "click spends 500 sun to heal 1x toughness, grant 10 energy and spawn projectiles",
+      "repeat clicks instead amplify the existing giant ball's size, damage and knockback",
+      "spawns sun-nut bowling balls that ricochet at ±45° for creator-HP damage and pay out 5 sun per hit",
+      "interest-style sun compounding: every sun gain yields energy",
+      "at 100+ energy auto-consumes it to summon a 5-times-amplified giant sun nut",
+      "on taking damage nullifies it, takes a flat 50 and drops 15 sun",
+      "huge toughness 4000 frontline bruiser profile"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated",
+      "blessed",
+      "cursed",
+      "shiny"
+    ],
+    "verdict": "agree"
+  }
+]

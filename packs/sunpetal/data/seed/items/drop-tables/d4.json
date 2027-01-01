@@ -1,0 +1,1498 @@
+{
+  "schemaVersion": 1,
+  "kind": "drop-table",
+  "_meta": {
+    "partition": "drop-tables/4",
+    "contractVersion": 1,
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "batch": "drop-tables-1c",
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "docs/architecture/item/entry-shapes.md#9",
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    }
+  },
+  "entries": [
+    {
+      "id": "droptable.d4-001",
+      "nameKey": "droptable.reclaimed-mulch",
+      "name": "Reclaimed Mulch",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "d4-001-yield",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "substrate.plant.crude",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "r2-unique",
+          "entries": [
+            {
+              "entryKind": "unique",
+              "ref": "unique.charnel-bloom-90-001",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.charnel-bloom-90-002",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.charnel-bloom-90-003",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.charnel-bloom-90-004",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.charnel-bloom-90-005",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.charnel-bloom-90-006",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.charnel-bloom-90-007",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.charnel-bloom-90-008",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.hollow-orchard-90-001",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.hollow-orchard-90-002",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.hollow-orchard-90-003",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.hollow-orchard-90-004",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.hollow-orchard-90-005",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.hollow-orchard-90-006",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.hollow-orchard-90-007",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.hollow-orchard-90-008",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.sunwoven-almanac-90-001",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.sunwoven-almanac-90-002",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.sunwoven-almanac-90-003",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.sunwoven-almanac-90-004",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.sunwoven-almanac-90-005",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.sunwoven-almanac-90-006",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.sunwoven-almanac-90-007",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.sunwoven-almanac-90-008",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.umbral-swarm-90-001",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.umbral-swarm-90-002",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.umbral-swarm-90-003",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.umbral-swarm-90-004",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.umbral-swarm-90-005",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.umbral-swarm-90-006",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.umbral-swarm-90-007",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.umbral-swarm-90-008",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.verdant-graft-90-001",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.verdant-graft-90-002",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.verdant-graft-90-003",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.verdant-graft-90-004",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.verdant-graft-90-005",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.verdant-graft-90-006",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.verdant-graft-90-007",
+              "dropBand": "exceptional"
+            },
+            {
+              "entryKind": "unique",
+              "ref": "unique.verdant-graft-90-008",
+              "dropBand": "exceptional"
+            }
+          ]
+        },
+        {
+          "groupKey": "reclaimed-mulch-relic",
+          "entries": [
+            {
+              "entryKind": "relic",
+              "ref": "relic.ember-001",
+              "dropBand": "occasional"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-002",
+      "nameKey": "droptable.salvaged-scrap",
+      "name": "Salvaged Scrap",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "d4-002-yield",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "substrate.humanoid.crude",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-003",
+      "nameKey": "droptable.seasoned-bark",
+      "name": "Seasoned Bark",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "d4-003-yield",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "substrate.plant.sound",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-004",
+      "nameKey": "droptable.riveted-ingot",
+      "name": "Riveted Ingot",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "d4-004-yield",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "substrate.humanoid.sound",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-005",
+      "nameKey": "droptable.kindled-cask",
+      "name": "Kindled Cask",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "d4-005-yield",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "essence.fire",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-006",
+      "nameKey": "droptable.shadow-extract",
+      "name": "Shadow Extract",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "d4-006-yield",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "essence.dark",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-007",
+      "nameKey": "droptable.squall-vessel",
+      "name": "Squall Vessel",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "d4-007-yield",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "essence.air",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-008",
+      "nameKey": "droptable.molten-anvil",
+      "name": "Molten Anvil",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "d4-008-yield",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "catalyst.forge",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-009",
+      "nameKey": "droptable.budding-geode",
+      "name": "Budding Geode",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "d4-009-yield",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.rare",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-010",
+      "nameKey": "droptable.layered-cutting",
+      "name": "Layered Cutting",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "d4-010-yield",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-001",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-011",
+      "nameKey": "droptable.thicket-bound-crate",
+      "name": "Thicket-Bound Crate",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "overgrowth-cache-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "retinue",
+              "frame": "plant",
+              "dropBand": "occasional",
+              "rarityFloor": "grafted"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "sense",
+              "frame": "humanoid",
+              "dropBand": "seldom"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "overgrowth-cache-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.rare",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "shard.sprout",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "overgrowth-cache-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k1-011",
+              "dropBand": "frequent"
+            }
+          ]
+        },
+        {
+          "groupKey": "overgrowth-cache-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-011",
+              "dropBand": "occasional"
+            }
+          ]
+        },
+        {
+          "groupKey": "overgrowth-cache-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-012",
+      "nameKey": "droptable.submerged-relic-cache",
+      "name": "Submerged Relic",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "sunken-reliquary-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "sense",
+              "frame": "plant",
+              "dropBand": "seldom",
+              "rarityFloor": "grafted"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "standard",
+              "frame": "humanoid",
+              "dropBand": "occasional"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "sunken-reliquary-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.sunwoven",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.humanoid.crude",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "sunken-reliquary-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k1-012",
+              "dropBand": "frequent"
+            }
+          ]
+        },
+        {
+          "groupKey": "sunken-reliquary-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-012",
+              "dropBand": "occasional"
+            }
+          ]
+        },
+        {
+          "groupKey": "sunken-reliquary-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-013",
+      "nameKey": "droptable.jadeous-carapace",
+      "name": "Jadeous Carapace",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "verdant-husk-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "standard",
+              "frame": "plant",
+              "dropBand": "staple",
+              "rarityFloor": "grafted"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "ward-array",
+              "frame": "humanoid",
+              "dropBand": "occasional"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-husk-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "substrate.humanoid.fine",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.humanoid.prime",
+              "dropBand": "seldom",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-husk-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k1-013",
+              "dropBand": "frequent"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-husk-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-013",
+              "dropBand": "occasional"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-husk-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-014",
+      "nameKey": "droptable.jade-reverberation-cache",
+      "name": "Jade Reverberation",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "verdant-echo-cache-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "ward-array",
+              "frame": "plant",
+              "dropBand": "seldom",
+              "rarityFloor": "grafted"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "armament-primary",
+              "frame": "humanoid",
+              "dropBand": "occasional"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-echo-cache-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "substrate.humanoid.sound",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.plant.crude",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-echo-cache-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k1-014",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-echo-cache-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-014",
+              "dropBand": "seldom"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-echo-cache-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-015",
+      "nameKey": "droptable.lush-undergrowth",
+      "name": "Lush Undergrowth",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "verdant-overgrowth-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "armament-primary",
+              "frame": "plant",
+              "dropBand": "occasional",
+              "rarityFloor": "grafted"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "armament-secondary",
+              "frame": "humanoid",
+              "dropBand": "seldom"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-overgrowth-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "substrate.plant.fine",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "substrate.plant.prime",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-overgrowth-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k1-015",
+              "dropBand": "frequent"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-overgrowth-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-015",
+              "dropBand": "exceptional"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-overgrowth-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-016",
+      "nameKey": "droptable.thicket-s-bounty",
+      "name": "Thicket Bounty",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "overgrowth-cache-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "armament-secondary",
+              "frame": "plant",
+              "dropBand": "seldom",
+              "rarityFloor": "grafted"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "core-guard",
+              "frame": "humanoid",
+              "dropBand": "occasional"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "overgrowth-cache-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "substrate.plant.sound",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "catalyst.flux",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "overgrowth-cache-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k1-016",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "overgrowth-cache-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-016",
+              "dropBand": "seldom"
+            }
+          ]
+        },
+        {
+          "groupKey": "overgrowth-cache-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-018",
+      "nameKey": "droptable.astral-shell",
+      "name": "Astral Shell",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "aetheric-husk-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "girdle",
+              "frame": "plant",
+              "dropBand": "seldom",
+              "rarityFloor": "grafted"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "head-guard",
+              "frame": "humanoid",
+              "dropBand": "occasional"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "aetheric-husk-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "essence.air",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "essence.dark",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "aetheric-husk-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k1-018",
+              "dropBand": "frequent"
+            }
+          ]
+        },
+        {
+          "groupKey": "aetheric-husk-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-018",
+              "dropBand": "occasional"
+            }
+          ]
+        },
+        {
+          "groupKey": "aetheric-husk-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-019",
+      "nameKey": "droptable.emerald-cache",
+      "name": "Emerald Cache",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "verdant-reliquary-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "head-guard",
+              "frame": "plant",
+              "dropBand": "seldom",
+              "rarityFloor": "grafted"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "jewel-major",
+              "frame": "humanoid",
+              "dropBand": "occasional"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-reliquary-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "essence.earth",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "essence.fire",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-reliquary-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k1-019",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-reliquary-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-019",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-reliquary-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-021",
+      "nameKey": "droptable.thicket-bound-coffer",
+      "name": "Thicket-Bound Coffer",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "overgrowth-cache-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "jewel-minor-a",
+              "frame": "plant",
+              "dropBand": "occasional",
+              "rarityFloor": "sprout"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "jewel-minor-b",
+              "frame": "humanoid",
+              "dropBand": "seldom"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "overgrowth-cache-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.almanac",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "shard.chaff",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "overgrowth-cache-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k1-021",
+              "dropBand": "frequent"
+            }
+          ]
+        },
+        {
+          "groupKey": "overgrowth-cache-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-021",
+              "dropBand": "seldom"
+            }
+          ]
+        },
+        {
+          "groupKey": "overgrowth-cache-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-022",
+      "nameKey": "droptable.jade-repository",
+      "name": "Jade Repository",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "verdant-reliquary-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "jewel-minor-b",
+              "frame": "plant",
+              "dropBand": "seldom",
+              "rarityFloor": "grafted"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "manipulator",
+              "frame": "humanoid",
+              "dropBand": "occasional"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-reliquary-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.chimeric",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "shard.common",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-reliquary-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k2-001",
+              "dropBand": "frequent"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-reliquary-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-022",
+              "dropBand": "seldom"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-reliquary-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-023",
+      "nameKey": "droptable.emerald-overgrowth",
+      "name": "Emerald Overgrowth",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "verdant-overgrowth-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "manipulator",
+              "frame": "plant",
+              "dropBand": "occasional",
+              "rarityFloor": "grafted"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "mantle",
+              "frame": "humanoid",
+              "dropBand": "seldom"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-overgrowth-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.cultivated",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "shard.epic",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-overgrowth-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k2-002",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-overgrowth-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-023",
+              "dropBand": "occasional"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-overgrowth-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-024",
+      "nameKey": "droptable.verdant-cache",
+      "name": "Verdant Cache",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "verdant-cache-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "mantle",
+              "frame": "plant",
+              "dropBand": "occasional"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "retinue",
+              "frame": "plant",
+              "dropBand": "seldom"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-cache-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.firstseed",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "shard.fused",
+              "dropBand": "staple",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-cache-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k2-003",
+              "dropBand": "frequent"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-cache-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-024",
+              "dropBand": "occasional"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-cache-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "droptable.d4-025",
+      "nameKey": "droptable.jade-reliquary",
+      "name": "Jade Reliquary",
+      "sourceAllow": [
+        "web"
+      ],
+      "groups": [
+        {
+          "groupKey": "verdant-reliquary-gear",
+          "entries": [
+            {
+              "entryKind": "equipment",
+              "role": "sense",
+              "frame": "humanoid",
+              "dropBand": "seldom",
+              "rarityFloor": "cultivated"
+            },
+            {
+              "entryKind": "equipment",
+              "role": "sense",
+              "frame": "plant",
+              "dropBand": "occasional"
+            },
+            {
+              "entryKind": "nothing",
+              "dropBand": "staple"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-reliquary-mat",
+          "entries": [
+            {
+              "entryKind": "material",
+              "ref": "shard.grafted",
+              "dropBand": "frequent",
+              "qtyCurve": "curve.019"
+            },
+            {
+              "entryKind": "material",
+              "ref": "shard.heirloom",
+              "dropBand": "seldom",
+              "qtyCurve": "curve.019"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-reliquary-con",
+          "entries": [
+            {
+              "entryKind": "consumable",
+              "ref": "consumable.k2-004",
+              "dropBand": "frequent"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-reliquary-ins",
+          "entries": [
+            {
+              "entryKind": "insert",
+              "ref": "gem.g1-025",
+              "dropBand": "occasional"
+            }
+          ]
+        },
+        {
+          "groupKey": "verdant-reliquary-cur",
+          "entries": [
+            {
+              "entryKind": "currency",
+              "ref": "souls",
+              "dropBand": "staple"
+            }
+          ]
+        }
+      ],
+      "tags": []
+    }
+  ]
+}

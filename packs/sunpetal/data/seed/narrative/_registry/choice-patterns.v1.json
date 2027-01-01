@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "choicePatterns": [
+    {
+      "id": "pattern.interact-leave",
+      "slots": [
+        {
+          "choiceKind": "interact",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        }
+      ],
+      "fitsKinds": [
+        "curio",
+        "shrine",
+        "trap",
+        "story"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    },
+    {
+      "id": "pattern.fight-leave",
+      "slots": [
+        {
+          "choiceKind": "fight",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        }
+      ],
+      "fitsKinds": [
+        "encounter-event",
+        "trap",
+        "story"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    },
+    {
+      "id": "pattern.persuade-leave",
+      "slots": [
+        {
+          "choiceKind": "persuade",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        }
+      ],
+      "fitsKinds": [
+        "story",
+        "bargain"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    },
+    {
+      "id": "pattern.threaten-leave",
+      "slots": [
+        {
+          "choiceKind": "threaten",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        }
+      ],
+      "fitsKinds": [
+        "story",
+        "bargain"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    },
+    {
+      "id": "pattern.interact-leave-use",
+      "slots": [
+        {
+          "choiceKind": "interact",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        },
+        {
+          "choiceKind": "use",
+          "outcomes": 1,
+          "position": 2
+        }
+      ],
+      "fitsKinds": [
+        "curio",
+        "shrine",
+        "trap"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    },
+    {
+      "id": "pattern.interact-leave-offer",
+      "slots": [
+        {
+          "choiceKind": "interact",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        },
+        {
+          "choiceKind": "offer",
+          "outcomes": 1,
+          "position": 2
+        }
+      ],
+      "fitsKinds": [
+        "shrine",
+        "bargain"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    },
+    {
+      "id": "pattern.interact-leave-bring",
+      "slots": [
+        {
+          "choiceKind": "interact",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        },
+        {
+          "choiceKind": "bring",
+          "outcomes": 1,
+          "position": 2
+        }
+      ],
+      "fitsKinds": [
+        "curio",
+        "shrine"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    },
+    {
+      "id": "pattern.fight-leave-use",
+      "slots": [
+        {
+          "choiceKind": "fight",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        },
+        {
+          "choiceKind": "use",
+          "outcomes": 1,
+          "position": 2
+        }
+      ],
+      "fitsKinds": [
+        "encounter-event",
+        "trap"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    },
+    {
+      "id": "pattern.fight-leave-bring",
+      "slots": [
+        {
+          "choiceKind": "fight",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        },
+        {
+          "choiceKind": "bring",
+          "outcomes": 1,
+          "position": 2
+        }
+      ],
+      "fitsKinds": [
+        "encounter-event"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    },
+    {
+      "id": "pattern.persuade-leave-offer",
+      "slots": [
+        {
+          "choiceKind": "persuade",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        },
+        {
+          "choiceKind": "offer",
+          "outcomes": 1,
+          "position": 2
+        }
+      ],
+      "fitsKinds": [
+        "bargain",
+        "story"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    },
+    {
+      "id": "pattern.persuade-leave-bring",
+      "slots": [
+        {
+          "choiceKind": "persuade",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        },
+        {
+          "choiceKind": "bring",
+          "outcomes": 1,
+          "position": 2
+        }
+      ],
+      "fitsKinds": [
+        "story"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    },
+    {
+      "id": "pattern.threaten-leave-bring",
+      "slots": [
+        {
+          "choiceKind": "threaten",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        },
+        {
+          "choiceKind": "bring",
+          "outcomes": 1,
+          "position": 2
+        }
+      ],
+      "fitsKinds": [
+        "story",
+        "encounter-event"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    },
+    {
+      "id": "pattern.interact-leave-use-bring",
+      "slots": [
+        {
+          "choiceKind": "interact",
+          "outcomes": 2,
+          "position": 0
+        },
+        {
+          "choiceKind": "leave",
+          "outcomes": 1,
+          "position": 1
+        },
+        {
+          "choiceKind": "use",
+          "outcomes": 1,
+          "position": 2
+        },
+        {
+          "choiceKind": "bring",
+          "outcomes": 1,
+          "position": 3
+        }
+      ],
+      "fitsKinds": [
+        "curio"
+      ],
+      "description": "Two unconditioned slots (one of them `leave`) plus zero to two conditioned ones, in vote order.",
+      "negative": "NOT a display order: `position` is the vote position. NOT a balance number: the outcome count per slot is the shape, never a payout."
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 1,
+  "kind": "set",
+  "_meta": {
+    "batch": "sets-1c",
+    "partition": "sets/thorned-chassis",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-sets.md#3.2",
+    "amendments": [
+      {
+        "batch": "repair-set-roles",
+        "note": "member roles re-placed off D30's dropped hybrid roles (ward-array/head-guard/sense) onto the hosts core.v1.json's own hybridDropReason names; member baseTypes re-bound through seedfile.bind_member_base_types. No live model call — a mechanical repair, no prompt. Ids, nameKeys, names, thresholds, tags, notes and flavours preserved.",
+        "promptVersion": "n/a-mechanical-repair-set-roles",
+        "model": "repair-set-roles",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/item/ssot-sets.md#3.7",
+        "entries": [
+          {
+            "entryId": "set.thorned-chassis-002",
+            "relocations": [
+              {
+                "from": "head-guard",
+                "to": "footing"
+              }
+            ]
+          },
+          {
+            "entryId": "set.thorned-chassis-003",
+            "relocations": [
+              {
+                "from": "sense",
+                "to": "manipulator"
+              }
+            ]
+          },
+          {
+            "entryId": "set.thorned-chassis-005",
+            "relocations": [
+              {
+                "from": "sense",
+                "to": "jewel-major"
+              }
+            ]
+          },
+          {
+            "entryId": "set.thorned-chassis-006",
+            "relocations": [
+              {
+                "from": "head-guard",
+                "to": "infusion"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "set.thorned-chassis-001",
+      "nameKey": "set.improvised-yoke",
+      "name": "Improvised Yoke",
+      "themeKey": "theme.thorned-chassis",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "armament-primary",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-main-hand-b-009"
+        },
+        {
+          "role": "armament-primary",
+          "frame": "plant",
+          "baseType": "item.plant-muzzle-a-006"
+        },
+        {
+          "role": "core-guard",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-torso-a-005"
+        },
+        {
+          "role": "core-guard",
+          "frame": "plant",
+          "baseType": "item.plant-stem-a-006"
+        },
+        {
+          "role": "manipulator",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-hands-a-007"
+        },
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-a-007"
+        },
+        {
+          "role": "footing",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-feet-a-005"
+        },
+        {
+          "role": "footing",
+          "frame": "plant",
+          "baseType": "item.plant-roots-a-011"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.retribution",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.might",
+              "powerBand": "medium"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.ferocity",
+              "powerBand": "low"
+            },
+            {
+              "family": "atom.vitality",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "notes": "Compound name: adjective 'Improvised' from themeAdjectivePools['thorned-chassis'], Base noun 'Yoke' invented (a harness bolted on in a hurry, not from a pool). Capability atom.retribution (resource.delta, OnDamageTaken) reads as the makeshift rig shoving a hit straight back rather than absorbing it cleanly. Claims armament-primary only, no armament-secondary in this entry. All four member roles (armament-primary, core-guard, manipulator, footing) are in the hybrid role core. Higher tiers use only Flat/Increased stat.modify families (might, ferocity, vitality) - neither of the More-op families (bulwark, savagery) and no defense-channel family (warding, resilience), so SetTierForbiddenAtom does not apply."
+    },
+    {
+      "id": "set.thorned-chassis-002",
+      "nameKey": "set.husk-of-the-chassis",
+      "name": "Husk of the Chassis",
+      "themeKey": "theme.thorned-chassis",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "core-guard",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-torso-a-006"
+        },
+        {
+          "role": "core-guard",
+          "frame": "plant",
+          "baseType": "item.plant-stem-a-007"
+        },
+        {
+          "role": "footing",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-feet-b-012"
+        },
+        {
+          "role": "footing",
+          "frame": "plant",
+          "baseType": "item.plant-roots-b-004"
+        },
+        {
+          "role": "mantle",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-back-a-008"
+        },
+        {
+          "role": "mantle",
+          "frame": "plant",
+          "baseType": "item.plant-canopy-a-008"
+        },
+        {
+          "role": "girdle",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-waist-a-008"
+        },
+        {
+          "role": "girdle",
+          "frame": "plant",
+          "baseType": "item.plant-soil-a-008"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.cleansing",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.vitality",
+              "powerBand": "medium"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.fortitude",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.mending",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "notes": "Of-construct name: Base 'Husk' (ordinary noun - a hollowed zombie or plant remnant) plus Concept 'chassis' from conceptPools['thorned-chassis']. Capability atom.cleansing (status.clear, OnDamageTaken) reads as the scrap shell scraping loose whatever is clinging to the body underneath. Claims no armament role. All four member roles (core-guard, head-guard, mantle, girdle) are in the hybrid role core. Higher tiers (vitality, fortitude, mending) are Flat/Increased stat.modify only, no More-op or defense-channel family."
+    },
+    {
+      "id": "set.thorned-chassis-003",
+      "nameKey": "set.junkbramble",
+      "name": "Junkbramble",
+      "themeKey": "theme.thorned-chassis",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "armament-secondary",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-off-hand-a-009"
+        },
+        {
+          "role": "armament-secondary",
+          "frame": "plant",
+          "baseType": "item.plant-thorn-a-009"
+        },
+        {
+          "role": "jewel-major",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-neck-a-009"
+        },
+        {
+          "role": "jewel-major",
+          "frame": "plant",
+          "baseType": "item.plant-pollen-b-002"
+        },
+        {
+          "role": "manipulator",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-hands-a-002"
+        },
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-b-017"
+        },
+        {
+          "role": "retinue",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-horn-a-012"
+        },
+        {
+          "role": "retinue",
+          "frame": "plant",
+          "baseType": "item.plant-runner-b-009"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.venomous",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.ferocity",
+              "powerBand": "low"
+            },
+            {
+              "family": "atom.life-graft",
+              "powerBand": "trivial"
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "notes": "Whole-token fusion name 'Junkbramble' from uniqueSetSeedPools['thorned-chassis'] (canonicalId 'junkbramble'), used atomically per naming.v1.json's whole-token-resolution rule (2a) - never decomposed into 'junk' + 'bramble'. Capability atom.venomous (status.apply, poison) reads as scrap-wrapped thorn wire leaching toxin into whatever it snags. Claims armament-secondary only, never armament-primary in the same entry. Two-tier set (2/4, both legal per ssot-sets.md 3.4 - every set needs a threshold at 2, not at every integer up to its member count). All four member roles (armament-secondary, jewel-major, sense, retinue) are in the hybrid role core. The single higher tier (ferocity, life-graft) is Flat/Increased-equivalent stat.modify only - life-graft is an Increased-op family on the hp channel, not a More-op family - so SetTierForbiddenAtom does not apply."
+    },
+    {
+      "id": "set.thorned-chassis-004",
+      "nameKey": "set.retrofitted-cordon",
+      "name": "Retrofitted Cordon",
+      "themeKey": "theme.thorned-chassis",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "girdle",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-waist-a-010"
+        },
+        {
+          "role": "girdle",
+          "frame": "plant",
+          "baseType": "item.plant-soil-a-010"
+        },
+        {
+          "role": "jewel-minor-a",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-ring-1-a-010"
+        },
+        {
+          "role": "jewel-minor-a",
+          "frame": "plant",
+          "baseType": "item.plant-graft-1-a-010"
+        },
+        {
+          "role": "infusion",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-bandolier-a-004"
+        },
+        {
+          "role": "infusion",
+          "frame": "plant",
+          "baseType": "item.plant-glands-b-010"
+        },
+        {
+          "role": "retinue",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-horn-b-001"
+        },
+        {
+          "role": "retinue",
+          "frame": "plant",
+          "baseType": "item.plant-runner-b-010"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.econ-bounty",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.fortitude",
+              "powerBand": "medium"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.vitality",
+              "powerBand": "low"
+            },
+            {
+              "family": "atom.mending",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "notes": "Compound name: adjective 'Retrofitted' from themeAdjectivePools['thorned-chassis'], Base noun 'Cordon' invented (a perimeter line strung between salvage posts). Capability atom.econ-bounty (resource.economy, OnDeath, points) reads as a retrofitted collection line paying out on every kill it is strung across. Claims no armament role. jewel-minor-a is included, jewel-minor-b is not, per ssot-sets.md 3.7's SetRoleNotUniversal split (jewel-minor-b is not in the hybrid role core). Higher tiers (fortitude, vitality, mending) are Flat/Increased stat.modify only."
+    },
+    {
+      "id": "set.thorned-chassis-005",
+      "nameKey": "set.warren-of-the-overhaul",
+      "name": "Warren of the Overhaul",
+      "themeKey": "theme.thorned-chassis",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "footing",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-feet-a-010"
+        },
+        {
+          "role": "footing",
+          "frame": "plant",
+          "baseType": "item.plant-roots-b-005"
+        },
+        {
+          "role": "manipulator",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-hands-a-011"
+        },
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-a-011"
+        },
+        {
+          "role": "jewel-major",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-neck-a-022"
+        },
+        {
+          "role": "jewel-major",
+          "frame": "plant",
+          "baseType": "item.plant-pollen-b-003"
+        },
+        {
+          "role": "jewel-minor-a",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-ring-1-a-011"
+        },
+        {
+          "role": "jewel-minor-a",
+          "frame": "plant",
+          "baseType": "item.plant-graft-1-a-011"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.regeneration",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.might",
+              "powerBand": "low"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.ferocity",
+              "powerBand": "low"
+            },
+            {
+              "family": "atom.vitality",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "notes": "Of-construct name: Base 'Warren' (ordinary noun - a rooted, tunnelling network) plus Concept 'overhaul' from conceptPools['thorned-chassis'] (a maintenance pass run over the roots underneath the scrap). Capability atom.regeneration (resource.delta, OnTimer) reads as the warren quietly mending itself between hits. Claims no armament role. jewel-minor-a is included, jewel-minor-b is not, per the same SetRoleNotUniversal split as set.thorned-chassis-004. Higher tiers (might, ferocity, vitality) are Flat/Increased stat.modify only."
+    },
+    {
+      "id": "set.thorned-chassis-006",
+      "nameKey": "set.ironstem",
+      "name": "Ironstem",
+      "themeKey": "theme.thorned-chassis",
+      "setClass": "family",
+      "members": [
+        {
+          "role": "armament-secondary",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-off-hand-a-012"
+        },
+        {
+          "role": "armament-secondary",
+          "frame": "plant",
+          "baseType": "item.plant-thorn-a-012"
+        },
+        {
+          "role": "core-guard",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-torso-a-011"
+        },
+        {
+          "role": "core-guard",
+          "frame": "plant",
+          "baseType": "item.plant-stem-b-001"
+        },
+        {
+          "role": "infusion",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-bandolier-a-007"
+        },
+        {
+          "role": "infusion",
+          "frame": "plant",
+          "baseType": "item.plant-glands-b-009"
+        },
+        {
+          "role": "mantle",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-back-a-012"
+        },
+        {
+          "role": "mantle",
+          "frame": "plant",
+          "baseType": "item.plant-canopy-a-012"
+        },
+        {
+          "role": "girdle",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-waist-a-012"
+        },
+        {
+          "role": "girdle",
+          "frame": "plant",
+          "baseType": "item.plant-soil-a-012"
+        },
+        {
+          "role": "footing",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-feet-a-011"
+        },
+        {
+          "role": "footing",
+          "frame": "plant",
+          "baseType": "item.plant-roots-b-006"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.gardener",
+            "powerBand": "medium"
+          }
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.vitality",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.fortitude",
+              "powerBand": "low"
+            }
+          ]
+        },
+        {
+          "pieces": 6,
+          "atoms": [
+            {
+              "family": "atom.might",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.ferocity",
+              "powerBand": "medium"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "signature"
+      ],
+      "notes": "Whole-token fusion name 'Ironstem' from uniqueSetSeedPools['thorned-chassis'], used atomically. This partition's one grand (6-piece) set, per ssot-sets.md 3.4's 'exception, not the pattern' - it carries the mandatory thresholds at 2 and 4 plus a top threshold at 6, equal to its member count, so SetThresholdUnreachable does not apply. Capability atom.gardener (spawn.entity, OnDeath, plant) is powerBand medium rather than low, matching the grand-set convention already used on this fleet's frostbitten-vanguard sibling's own 6-piece entry - the six-slot commitment earns a stronger splash than a typical 4-piece set. Claims armament-secondary only, never armament-primary in the same entry. Six distinct member roles (armament-secondary, core-guard, head-guard, mantle, girdle, footing), all in the hybrid role core, none repeated within this entry. Tagged 'signature' (notability axis, tags.v1.json) as the partition's flagship - a curation flag, not a power claim. Higher tiers (vitality, fortitude, might, ferocity) are Flat/Increased stat.modify only, no More-op family."
+    }
+  ]
+}

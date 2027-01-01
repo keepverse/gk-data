@@ -1,0 +1,45 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 322,
+  "magnitudes": {
+    "combat.block.strength.omni": 2160,
+    "combat.defense.omni": 1296,
+    "combat.parry.strength.omni": 2160,
+    "combat.shield.capacity.omni": 12960,
+    "combat.shield.toughness.omni": 864,
+    "progression.bonus.arm1": 11520,
+    "progression.bonus.defense": 8640,
+    "resource.max.hp": 46080,
+    "resource.max.hunger": 25920,
+    "resource.max.qi": 8640,
+    "resource.max.spirit": 4320,
+    "resource.max.stamina": 20160,
+    "resource.regen.hp": 30,
+    "resource.regen.hunger": 1152,
+    "resource.regen.qi": 576,
+    "resource.regen.spirit": 288,
+    "resource.regen.stamina": 1296
+  },
+  "pTheta": 1440,
+  "rangeCells": 3,
+  "rank": "Grafted",
+  "rarity": "Grafted",
+  "side": "zombie",
+  "speciesId": "Driver_b",
+  "theta": 40,
+  "traitPool": [
+    "crushing-momentum",
+    "layered-armor",
+    "recursive-reincarnation"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "normal"
+  ]
+}

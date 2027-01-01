@@ -1,0 +1,88 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:41Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Vigor",
+    "aptitudeSecondary": "Ferocity",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "dark",
+    "elementSecondary": "none",
+    "family": [
+      "zombie commander",
+      "black olive curse line"
+    ],
+    "gameTypeId": 220,
+    "posture": "Force",
+    "pure": false,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "melee",
+    "reason": "A 48000-toughness knockback-immune leader that suppresses plant healing, converts plants into more zombies, triples its speed and doubles its attack every three seconds up to a million damage — with half the time cost per growth step — is an existential threat.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "UltimateFootballZombie",
+    "targetPreference": "indiscriminate",
+    "threatBand": "calamity",
+    "traits": [
+      "究极 (ultimate) general of the zombie host — war god who broke through a hopeless siege",
+      "carries a banner that records the names of the slain and imprisons their souls",
+      "biting converts plants into black-olive high-nut zombies",
+      "reduces incoming plant healing to 0.1x (capped at 1% toughness) so plants cannot recover",
+      "knockback-immune; every 3 actions attack doubles (up to 1,000,000) with armor regen 6000 and +0.3x speed (up to 3x)",
+      "growth steps take half the action time"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ],
+    "verdict": "agree"
+  }
+]

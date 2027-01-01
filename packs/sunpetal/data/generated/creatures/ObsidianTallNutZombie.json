@@ -1,0 +1,47 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Earth",
+  "elementSecondary": "Fire",
+  "gameTypeId": 127,
+  "magnitudes": {
+    "combat.block.strength.omni": 418,
+    "combat.defense.omni": 2200,
+    "combat.parry.strength.omni": 418,
+    "combat.shield.capacity.omni": 2506,
+    "combat.shield.toughness.omni": 167,
+    "progression.bonus.arm1": 2227,
+    "progression.bonus.defense": 8166,
+    "progression.bonus.maxHp": 5197,
+    "resource.max.hp": 15405,
+    "resource.max.hunger": 11507,
+    "resource.max.qi": 5568,
+    "resource.max.spirit": 2784,
+    "resource.max.stamina": 9095,
+    "resource.regen.hp": 20,
+    "resource.regen.hunger": 418,
+    "resource.regen.qi": 371,
+    "resource.regen.spirit": 186,
+    "resource.regen.stamina": 576
+  },
+  "pTheta": 928,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "zombie",
+  "speciesId": "ObsidianTallNutZombie",
+  "theta": 27,
+  "traitPool": [
+    "armor-bearing",
+    "elemental-hybrid",
+    "obsidian-plated",
+    "thermal-resistant"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

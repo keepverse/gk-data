@@ -1,0 +1,1030 @@
+{
+  "treeId": "blight",
+  "category": "status",
+  "gateQuantity": "status_applied.blight",
+  "shapeArchetype": "broad-and-flat",
+  "tiers": 10,
+  "branches": 2,
+  "nodesPerTier": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "catalogVersion": 1,
+  "enabled": true,
+  "name": "Verdant Decay",
+  "description": "Transform your body into an impenetrable thicket of hardened bark and living rot to withstand any blow.",
+  "nodes": [
+    {
+      "id": "skill.blight-off-t1-n0",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 1,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.blighting"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Feral Spore",
+      "flavor": "The very air thickens with a predatory intent, turning every breath into a strike."
+    },
+    {
+      "id": "skill.blight-off-t1-n1",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 1,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.blighting"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Blighted Decay",
+      "flavor": "The very air thickens with the scent of slow dissolution."
+    },
+    {
+      "id": "skill.blight-off-t2-n0",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 2,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.rotting"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Creeping Decay",
+      "flavor": "The rot does not merely sit; it spreads with a hunger that outpaces the host."
+    },
+    {
+      "id": "skill.blight-off-t2-n1",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 2,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.blighting",
+        "atom.rotting"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Creeping Spore",
+      "flavor": "The rot spreads before the strike even lands."
+    },
+    {
+      "id": "skill.blight-off-t3-n0",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 3,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.rotting"
+      ],
+      "budgetShareMilli": 27,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Vile Spore",
+      "flavor": "The very air thickens with the scent of decay."
+    },
+    {
+      "id": "skill.blight-off-t3-n1",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 3,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.rotting"
+      ],
+      "budgetShareMilli": 28,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Malignant Overgrowth",
+      "flavor": "The very soil hungers for the rot it has cultivated."
+    },
+    {
+      "id": "skill.blight-off-t4-n0",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 4,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.blighting"
+      ],
+      "budgetShareMilli": 36,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Fungal Tithe",
+      "flavor": "Every burst of spores leaves behind a residue of wealth."
+    },
+    {
+      "id": "skill.blight-off-t4-n1",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 4,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.blighting",
+        "atom.rotting"
+      ],
+      "budgetShareMilli": 37,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Spore Rot",
+      "flavor": "The very air thickens with the scent of decay, turning every breath into a slow dissolution."
+    },
+    {
+      "id": "skill.blight-off-t5-n0",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 5,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.blighting",
+        "atom.withering"
+      ],
+      "budgetShareMilli": 45,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Fungal Spore-Siphon",
+      "flavor": "The air thickens with spores that feed upon the very essence of the rot."
+    },
+    {
+      "id": "skill.blight-off-t5-n1",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 5,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.withering"
+      ],
+      "budgetShareMilli": 46,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Virulent Overgrowth",
+      "flavor": "The very soil hungers for the rot it provides."
+    },
+    {
+      "id": "skill.blight-off-t6-n0",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 6,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.blighting"
+      ],
+      "budgetShareMilli": 54,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Spore Surge",
+      "flavor": "The rapid expansion of fungal colonies accelerates the spread of decay."
+    },
+    {
+      "id": "skill.blight-off-t6-n1",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 6,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.blighting"
+      ],
+      "budgetShareMilli": 55,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Putrid Bloom",
+      "flavor": "The very air thickens with the scent of inevitable decay."
+    },
+    {
+      "id": "skill.blight-off-t7-n0",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 7,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.blighting",
+        "atom.sporing"
+      ],
+      "budgetShareMilli": 63,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "spore",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Spore-Cloud Catalyst",
+      "flavor": "The air thickens with a fine, toxic mist that turns every impact into a blooming catastrophe."
+    },
+    {
+      "id": "skill.blight-off-t7-n1",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 7,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.ferocity",
+        "atom.savagery"
+      ],
+      "budgetShareMilli": 64,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4320,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4320,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Feral Spore-Burst",
+      "flavor": "The very air thickens with a violent, predatory intent."
+    },
+    {
+      "id": "skill.blight-off-t8-n1",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 8,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.blighting"
+      ],
+      "budgetShareMilli": 73,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Grafting Tally",
+      "flavor": "The harvest is measured by the weight of the remains."
+    },
+    {
+      "id": "skill.blight-off-t9-n0",
+      "treeId": "blight",
+      "branch": "Off",
+      "tier": 9,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.blighting",
+        "atom.rotting"
+      ],
+      "budgetShareMilli": 82,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "atomTrigger"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Spore-Cloud Volley",
+      "flavor": "The air thickens with a fine, caustic mist that detonates upon contact."
+    },
+    {
+      "id": "skill.blight-def-t1-n0",
+      "treeId": "blight",
+      "branch": "Def",
+      "tier": 1,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.fortitude",
+        "atom.vitality"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [],
+      "excludeProps": [
+        "tier"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Verdant Bulwark",
+      "flavor": "The very essence of the blight thickens, turning life into an impenetrable wall of growth."
+    },
+    {
+      "id": "skill.blight-def-t2-n1",
+      "treeId": "blight",
+      "branch": "Def",
+      "tier": 2,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.plating"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Layered Callus",
+      "flavor": "The skin thickens where the rot meets the bone."
+    },
+    {
+      "id": "skill.blight-def-t7-n1",
+      "treeId": "blight",
+      "branch": "Def",
+      "tier": 7,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.vitality"
+      ],
+      "budgetShareMilli": 64,
+      "atoms": [],
+      "excludeProps": [],
+      "exclusionForm": "None",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Verdant Pulse",
+      "flavor": "The rhythm of the forest beats within the marrow, mending flesh as quickly as it grows."
+    }
+  ],
+  "verdict": "Fail",
+  "totalUnspentBudgetShareMilli": 1245,
+  "bound": [
+    {
+      "nodeId": "skill.blight-off-t1-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t1-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t2-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t2-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t3-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t3-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t4-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t4-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t5-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t5-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t6-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t6-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t7-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "spore",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t7-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4320,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        },
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "atk",
+          "op": "More",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 4320,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t8-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-off-t9-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.blight-def-t1-n0",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.blight-def-t2-n1",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.blight-def-t7-n1",
+      "atoms": []
+    }
+  ],
+  "refused": [
+    {
+      "nodeId": "skill.blight-off-t8-n0",
+      "unspentBudgetShareMilli": 72,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-off-t9-n1",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-off-t10-n0",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.rot-punisher\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-off-t10-n1",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.rot-punisher\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-def-t1-n1",
+      "unspentBudgetShareMilli": 9,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-callus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-def-t2-n0",
+      "unspentBudgetShareMilli": 18,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.evd-harden\u0027 atom \u0027atom.evd-harden.t1\u0027 channel is a pool reference (\u0027pool.element-crit-resist\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.blight-def-t3-n0",
+      "unspentBudgetShareMilli": 27,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-callus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-def-t3-n1",
+      "unspentBudgetShareMilli": 28,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-callus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-def-t4-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-flux\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-def-t4-n1",
+      "unspentBudgetShareMilli": 37,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-grit\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-def-t5-n0",
+      "unspentBudgetShareMilli": 45,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-harden\u0027 atom \u0027atom.ward-harden.t1\u0027 channel is a pool reference (\u0027pool.element-defense\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.blight-def-t5-n1",
+      "unspentBudgetShareMilli": 46,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-grit\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-def-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-harden\u0027 atom \u0027atom.ward-harden.t1\u0027 channel is a pool reference (\u0027pool.element-defense\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.blight-def-t6-n1",
+      "unspentBudgetShareMilli": 55,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.evd-scar\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-def-t7-n0",
+      "unspentBudgetShareMilli": 63,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-brace\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-def-t8-n0",
+      "unspentBudgetShareMilli": 72,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.blight-def-t8-n1",
+      "unspentBudgetShareMilli": 73,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.blight-def-t9-n0",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-link\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.blight-def-t9-n1",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.blight-def-t10-n0",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.blight-def-t10-n1",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    }
+  ]
+}

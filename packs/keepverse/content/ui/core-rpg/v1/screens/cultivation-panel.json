@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "cultivation.panel",
+  "title": "Tu Vi",
+  "layer": "panel",
+  "pause": true,
+  "frame": { "side": "right", "width": "min(480px, 94vw)" },
+  "escapeAction": { "name": "ui.close" },
+  "data": ["cultivation", "character"],
+  "root": {
+    "type": "panel",
+    "props": { "gap": "md" },
+    "children": [
+      {
+        "type": "cultivation-panel",
+        "props": {
+          "characterId": { "bind": "character.id" },
+          "cultivation": { "bind": "cultivation" }
+        }
+      },
+      {
+        "type": "row",
+        "props": { "justify": "end" },
+        "children": [
+          { "type": "button", "props": { "label": "Đóng", "variant": "secondary", "action": { "name": "ui.close" } } }
+        ]
+      }
+    ]
+  }
+}

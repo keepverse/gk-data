@@ -1,0 +1,268 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 3,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 2,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "split",
+        "elementPrimary": "split",
+        "elementSecondary": "declared-null",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:28:58Z",
+      "minorityValues": {
+        "aptitudePrimary": "Precision",
+        "elementPrimary": "earth"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "cactus",
+      "anti-air plant",
+      "ranged thorn shooter",
+      "defensive plant",
+      "basic plant"
+    ],
+    "gameTypeId": 21,
+    "posture": "Bastion",
+    "pure": true,
+    "rank": "sprout",
+    "rarity": "sprout",
+    "reach": "long",
+    "reason": "It is a basic plant dealing 20 damage every 1.5 seconds — steady chip damage that adds up over a lane, more than a nuisance-level threat.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "Cactus",
+    "targetPreference": "frontline",
+    "threatBand": "nuisance",
+    "traits": [
+      "anti-air targeting priority",
+      "air-only thorn ammunition",
+      "elongates body to strike",
+      "spike/thorn projectiles",
+      "hits ground and air",
+      "20 damage per 1.5s"
+    ],
+    "variants": [
+      "normal"
+    ],
+    "verdict": "too-low"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:48:20Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "Pierce",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "cactus",
+      "fungal hybrid",
+      "spike artillery"
+    ],
+    "gameTypeId": 1191,
+    "posture": "Force",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "short",
+    "reason": "Its base thorn does only 40 damage, but the ultimate's guaranteed-by-accumulation 90-thorn fan barrage hits air and ground at once, making it a steady zone-control nuisance rather than anything higher.",
+    "side": "plant",
+    "speciesId": "DoomCactus",
+    "targetPreference": "indiscriminate",
+    "threatBand": "pest",
+    "traits": [
+      "fusion-spawned",
+      "pity-charge ultimate",
+      "ramping proc chance",
+      "90-round cone barrage",
+      "hits air and ground",
+      "rapid-fire spikes"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "agree"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "deterministic-fallback",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:01:41Z",
+      "minorityValues": {
+        "aptitudePrimary": "Bulwark",
+        "elementPrimary": "earth"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Composure",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "cactus",
+      "ice plant",
+      "fume-shroom hybrid"
+    ],
+    "gameTypeId": 933,
+    "posture": "Force",
+    "pure": false,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "short",
+    "reason": "Three hundred-damage spikes every one-and-a-half seconds that pierce a whole lane, stack twenty freeze a hit for quadruple damage on frozen targets, charm zombies into blasts, and open with a ninety-spike salvo across a ninety-degree fan are well past raider tier.",
+    "side": "plant",
+    "speciesId": "UltimateCactus",
+    "targetPreference": "elite",
+    "threatBand": "raider",
+    "traits": [
+      "charm conversion on hit",
+      "freeze-value application with x4 damage vs frozen",
+      "unlimited projectile piercing",
+      "air-priority fire that also hits ground",
+      "90-shot 45-degree cone barrage on appearance",
+      "instant burst AoE on spawn",
+      "converted from fume-shroom via recipe"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated",
+      "corrupted",
+      "cursed"
+    ],
+    "verdict": "too-low"
+  }
+]

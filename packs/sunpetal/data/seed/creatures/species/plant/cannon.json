@@ -1,0 +1,91 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:02:12Z",
+      "minorityValues": {
+        "rarity": "chimeric"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Composure",
+    "aptitudeSecondary": "Onslaught",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "cannon",
+      "artillery-plant",
+      "cherry-pepper-hybrid"
+    ],
+    "gameTypeId": 953,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "siege",
+    "reason": "A thirty-six-hundred-point ash shell every thirty-five seconds that detonates into a rain of half-power popcorn blasts and can set off an eighteen-fold nuclear overload — or a field-wide meteor at eighty times shell damage — is siege-grade, tyrant-tier danger.",
+    "side": "plant",
+    "speciesId": "UltimateExplodeCannon",
+    "targetPreference": "indiscriminate",
+    "threatBand": "tyrant",
+    "traits": [
+      "explicit fusion recipe (fire-cannon base + cherry pepper)",
+      "projectile grants allied plants cherry/pepper power",
+      "spawns one popcorn per hit zombie (min 6) that detonates on landing for 50% cannon splash",
+      "applies red-heat status on hit",
+      "field infusion: fuses Cherry Bomb or Jalapeno Popper into nearby main-slot plants",
+      "overload word-entry: nuclear-scale escalation on hits (x18 projectile damage, 10 repeats)",
+      "combo entry: charges giant fire meteor at 8 airborne imperial-fruit shots (80x projectile damage)",
+      "giant size class",
+      "very long reload (35s) plus 1s ram-in"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "cursed"
+    ],
+    "verdict": "agree"
+  }
+]

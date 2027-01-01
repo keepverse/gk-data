@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "inventory.panel",
+  "title": "Inventory",
+  "layer": "panel",
+  "pause": true,
+  "frame": { "side": "right", "width": "min(540px, 94vw)" },
+  "data": ["inventory"],
+  "root": {
+    "type": "panel",
+    "props": { "gap": "md" },
+    "children": [
+      {
+        "type": "row",
+        "props": { "justify": "between", "align": "center" },
+        "children": [
+          { "type": "text", "props": { "variant": "h2", "text": "Inventory" } },
+          {
+            "type": "text",
+            "props": {
+              "variant": "caption",
+              "text": {
+                "format": "template",
+                "args": ["{0} / {1} slots", { "format": "length", "args": [{ "bind": "inventory.items" }] }, { "bind": "inventory.capacity" }]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "type": "inventory-grid",
+        "props": {
+          "items": { "bind": "inventory.items" },
+          "capacity": { "bind": "inventory.capacity" },
+          "columns": 6,
+          "rows": 4,
+          "onSelect": { "name": "ui.emit", "args": { "event": "inventory.select" } },
+          "onActivate": { "name": "ui.emit", "args": { "event": "inventory.use", "id": { "bind": "$event.id" } } },
+          "activateLabel": "Use"
+        }
+      },
+      {
+        "type": "row",
+        "props": { "justify": "end" },
+        "children": [
+          { "type": "button", "props": { "label": "Close", "variant": "secondary", "action": { "name": "ui.close" } } }
+        ]
+      }
+    ]
+  }
+}

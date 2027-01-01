@@ -1,0 +1,12 @@
+{
+  "schema": "keepverse.event-generator.v1",
+  "pack": "keepverse",
+  "source": "dynamic-story-studio@studio-snapshot-20261231:srcs/story-teller/data/event-generator/v1/pack.json",
+  "license": "AGPL-3.0-only (Studio/Story Teller authored data content; redistributed in private gk-data)",
+  "files": {
+    "pack.json": {
+      "bytes": 2359,
+      "sha256": "b70f9eae16e4c76dbfa82f28633da8601f69ddf3574ad0b92c944b6dfee3da92"
+    }
+  }
+}

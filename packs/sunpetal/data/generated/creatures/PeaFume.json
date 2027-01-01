@@ -1,0 +1,42 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Air",
+  "elementSecondary": "Fire",
+  "gameTypeId": 1298,
+  "magnitudes": {
+    "combat.block.shred.omni": 67,
+    "combat.parry.shred.omni": 67,
+    "combat.power.omni": 45,
+    "resource.max.hp": 480,
+    "resource.max.hunger": 400,
+    "resource.max.qi": 624,
+    "resource.max.spirit": 336,
+    "resource.max.stamina": 976,
+    "resource.regen.hp": 18,
+    "resource.regen.hunger": 24,
+    "resource.regen.qi": 44,
+    "resource.regen.spirit": 16,
+    "resource.regen.stamina": 40
+  },
+  "pTheta": 80,
+  "rangeCells": 5,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "PeaFume",
+  "theta": 0,
+  "traitPool": [
+    "damage-over-time acceleration",
+    "kinetic bullet enhancement",
+    "long-range smoke projection"
+  ],
+  "variantCount": 3,
+  "variants": [
+    "blessed",
+    "mutated",
+    "normal"
+  ]
+}

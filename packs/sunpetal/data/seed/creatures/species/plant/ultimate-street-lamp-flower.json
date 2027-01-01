@@ -1,0 +1,183 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 2,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "aptitudeSecondary": "declared-null",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "elementSecondary": "declared-null",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:27:41Z",
+      "minorityValues": {
+        "elementPrimary": "ice"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Focus",
+    "aptitudeSecondary": "none",
+    "attackTempo": "steady",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "dark",
+    "elementSecondary": "none",
+    "family": [
+      "ultimate street lamp flower",
+      "frost-lit field illuminator"
+    ],
+    "gameTypeId": 949,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "short",
+    "reason": "Its base 600-per-3-second frost attack is only moderate, but each illumination level doubles its damage and the Supernova Burst trait lets a fed-upcharged 路灯花 collapse into a singularity that swallows every non-leader zombie and then lands 100 instant-kill hits across the entire field — a field-clearing calamity well above rung 5.",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "UltimatePlantern",
+    "targetPreference": "indiscriminate",
+    "threatBand": "warden",
+    "traits": [
+      "a subspecies of the Ultimate Doomshroom, converted from the Doomshroom into a street lamp flower",
+      "sealed ice-radiance inside its body; releases frost-bloom attacks that add a chilling effect and a blast to allied lasers",
+      "600 damage every 3 seconds across a 3x5 area, hits air, and its damage doubles for every level of illumination it grants",
+      "provides illumination in a 3x3 area at level 1; each level doubles its own damage",
+      "on death it releases the Ice-shroom effect and lights the entire field to level 10 for 10 seconds (not triggered while converted back into the Ultimate Doomshroom)",
+      "when an Ultimate Laser Turret targets it, it splits that laser's fire into three ice-burst beams at 0, +10 and -10 degrees, each hit exploding for radius 1 at 5% of the laser's damage",
+      "stores up to 1000 light energy fed to it by Ultimate Gleaming Shooters; their lasers within 3x3 gain a cold status, freeze value equal to the energy spent, and a radius 0.74 blast worth 50% of the laser",
+      "linked trait 'Supernova Burst': light energy can be fed to it from other rows, raising its cap to 100,000; above 10,000 it supercharges (attacking every 0.02s, brightening and gaining energy), and at full charge collapses into a singularity that swallows non-leader zombies before detonating in a blinding flash for 100 instant-kill ash hits across the whole field"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ],
+    "verdict": "too-low"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {
+        "attackTempo": "slow",
+        "elementPrimary": "earth"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Vigor",
+    "aptitudeSecondary": "Fortitude",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "ice",
+    "elementSecondary": "none",
+    "family": [
+      "ultimate street lamp flower",
+      "frost-lit field illuminator"
+    ],
+    "gameTypeId": 925,
+    "posture": "Force",
+    "pure": true,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "long",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "UltimatePotatoNut",
+    "targetPreference": "indiscriminate",
+    "threatBand": "calamity",
+    "traits": [
+      "a subspecies of the Ultimate Doomshroom, converted from the Doomshroom into a street lamp flower",
+      "sealed ice-radiance inside its body; releases frost-bloom attacks that add a chilling effect and a blast to allied lasers",
+      "600 damage every 3 seconds across a 3x5 area, hits air, and its damage doubles for every level of illumination it grants",
+      "provides illumination in a 3x3 area at level 1; each level doubles its own damage",
+      "on death it releases the Ice-shroom effect and lights the entire field to level 10 for 10 seconds (not triggered while converted back into the Ultimate Doomshroom)",
+      "when an Ultimate Laser Turret targets it, it splits that laser's fire into three ice-burst beams at 0, +10 and -10 degrees, each hit exploding for radius 1 at 5% of the laser's damage",
+      "stores up to 1000 light energy fed to it by Ultimate Gleaming Shooters; their lasers within 3x3 gain a cold status, freeze value equal to the energy spent, and a radius 0.74 blast worth 50% of the laser",
+      "linked trait 'Supernova Burst': light energy can be fed to it from other rows, raising its cap to 100,000; above 10,000 it supercharges (attacking every 0.02s, brightening and gaining energy), and at full charge collapses into a singularity that swallows non-leader zombies before detonating in a blinding flash for 100 instant-kill ash hits across the whole field"
+    ],
+    "variants": [
+      "normal",
+      "ancient"
+    ]
+  }
+]

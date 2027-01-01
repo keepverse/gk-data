@@ -1,0 +1,85 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "split",
+        "deployMode": "split",
+        "elementPrimary": "high",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:02Z",
+      "minorityValues": {
+        "deployMode": "HypnoAlly"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Focus",
+    "aptitudeSecondary": "Fortitude",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "light",
+    "elementSecondary": "none",
+    "family": [
+      "light-relay shooter",
+      "ultimate hybrid"
+    ],
+    "gameTypeId": 984,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "long",
+    "reason": "Though its base shot is only 40, it fires every 0.2 seconds with damage multiplied by the light energy it spends (stores capped at 1000, or 10000 fully charged), teleports targets away, and its supernova synergy drives a lamp post to a 100,000 cap that collapses into a singularity for 100 field-wide instant-kill ash hits — nowhere near a third-rung marauder.",
+    "side": "plant",
+    "speciesId": "UltimateLanternSplit",
+    "targetPreference": "indiscriminate",
+    "threatBand": "marauder",
+    "traits": [
+      "究极 tier fusion of the light-relay shooter and the portal pea shooter",
+      "harvests light energy every half second and stores it (1000 cap, 2000 with the trait, 10000 fully upgraded)",
+      "spends stored energy every 0.1 seconds to relay light to chosen shooters and lamp posts, and every 0.2 seconds to fire a laser whose damage is multiplied by the energy spent, applying the portal-pea teleport",
+      "base damage only 40, but the stored-light multiplier, plus its supernova relay that drives a lamp post to a 100,000 cap that collapses into a singularity for100 field-wide instant-kill ash hits",
+      "receives, relays and circulates light energy, erasing targets from space and time"
+    ],
+    "variants": [
+      "normal",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

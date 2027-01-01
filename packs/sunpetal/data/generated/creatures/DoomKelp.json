@@ -1,0 +1,38 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Dark",
+  "elementSecondary": "Light",
+  "gameTypeId": 1414,
+  "magnitudes": {
+    "resource.max.hp": 15300,
+    "resource.max.hunger": 33150,
+    "resource.max.qi": 7650,
+    "resource.max.spirit": 3825,
+    "resource.max.stamina": 10200,
+    "resource.regen.hp": 1020,
+    "resource.regen.hunger": 1913,
+    "resource.regen.qi": 510,
+    "resource.regen.spirit": 255,
+    "resource.regen.stamina": 638
+  },
+  "pTheta": 1275,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "DoomKelp",
+  "theta": 36,
+  "traitPool": [
+    "lethal drowning",
+    "spore-based deathburst",
+    "symbiotic destruction"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "mutated"
+  ]
+}

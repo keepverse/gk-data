@@ -1,0 +1,38 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 900,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Fire",
+  "elementSecondary": null,
+  "gameTypeId": 222,
+  "magnitudes": {
+    "resource.max.hp": 1980,
+    "resource.max.hunger": 1650,
+    "resource.max.qi": 3960,
+    "resource.max.spirit": 2310,
+    "resource.max.stamina": 2640,
+    "resource.regen.hp": 7,
+    "resource.regen.hunger": 99,
+    "resource.regen.qi": 297,
+    "resource.regen.spirit": 66,
+    "resource.regen.stamina": 165
+  },
+  "pTheta": 330,
+  "rangeCells": 3,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "plant",
+  "speciesId": "Firecracker",
+  "theta": 9,
+  "traitPool": [
+    "anti-creature-efficacy",
+    "cherry-burst",
+    "explosive-propulsion"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "blessed",
+    "normal"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 1315,
+  "magnitudes": {
+    "combat.power.omni": 2042,
+    "resource.max.hp": 12992,
+    "resource.max.hunger": 8352,
+    "resource.max.qi": 5568,
+    "resource.max.spirit": 2784,
+    "resource.max.stamina": 16704,
+    "resource.regen.hp": 278,
+    "resource.regen.hunger": 278,
+    "resource.regen.qi": 371,
+    "resource.regen.spirit": 186,
+    "resource.regen.stamina": 835
+  },
+  "pTheta": 928,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "IronMelon",
+  "theta": 27,
+  "traitPool": [
+    "armor-piercing",
+    "heavy-projectile",
+    "iron-clad"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

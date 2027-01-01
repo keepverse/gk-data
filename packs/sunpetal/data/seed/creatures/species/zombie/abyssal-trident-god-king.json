@@ -1,0 +1,86 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:02:16Z",
+      "minorityValues": {
+        "attackTempo": "quick"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Pierce",
+    "aptitudeSecondary": "Pierce",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "dark",
+    "elementSecondary": "none",
+    "family": [
+      "abyssal trident god-king",
+      "zombie leader"
+    ],
+    "gameTypeId": 218,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "firstseed",
+    "rarity": "firstseed",
+    "reach": "siege",
+    "reason": "An undying leader that keeps a whole column of super trident zombies refilled every 1.5 seconds, quintuples all trident damage, never runs out of weapons, and hurls million-damage giant tridents through every plant in their path is the top rung by any reading.",
+    "side": "zombie",
+    "speciesId": "UltimateFootballDrown",
+    "targetPreference": "indiscriminate",
+    "threatBand": "calamity",
+    "traits": [
+      "启于神话世代 — from the mythological age, eternal and unkillable, forever following the tide",
+      "48000 toughness, fast, leader",
+      "its presence multiplies every trident's damage x5 and lets trident zombies spawn without weapons",
+      "keeps a full column of super trident zombies as minions, refilled every 1.5 actions",
+      "hurls giant tridents that deal 1,000,000 damage to every plant they pass through, then self-destruct 30 seconds after landing into a physical-damage doll-box blast"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "cursed"
+    ],
+    "verdict": "agree"
+  }
+]

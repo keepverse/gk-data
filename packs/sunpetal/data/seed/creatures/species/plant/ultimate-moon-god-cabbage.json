@@ -1,0 +1,95 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Focus",
+    "aptitudeSecondary": "Precision",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "light",
+    "elementSecondary": "none",
+    "family": [
+      "ultimate moon-god cabbage",
+      "field-healing moon summoner",
+      "light-scaling support cabbage"
+    ],
+    "gameTypeId": 955,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "long",
+    "reason": "Besides light-scaled fire up to 1875 damage per round, it summons a moon every 30 seconds that heals every wounded plant on the field each second — tripled on the weakest plant and doubled under a sun — and at full synergy its partners lock the toughest zombie with a 0.02-second-tick beam, which is a far higher tier than raider.",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateLunarCabbage",
+    "targetPreference": "elite",
+    "threatBand": "raider",
+    "traits": [
+      "a subspecies of the Ultimate Sun-God Cabbage, bought as a travel-mode recipe and convertible between Sunflower and Street Lamp Flower",
+      "300x5 damage every 2 seconds",
+      "each of the first 5 light levels adds 100 bullet damage",
+      "every 30 seconds it summons a moon that heals the whole field",
+      "the moon lasts 15 seconds, and summoning another while one is up refreshes its duration instead",
+      "every second it heals every wounded plant on the field for 50 health times the number of Moon Gods present",
+      "the plant with the lowest health ratio heals three times as much, and healing doubles while a sun is on the field",
+      "its ultimate spends 1000 gold to summon a moon on demand",
+      "星月护符 synergy: with at least 10 Ultimate Starfruit Emperors and 10 Ultimate Moon-God Cabbages on the lawn, the moon lasts indefinitely and every synergy partner draws a beam of moonlight that locks onto the highest-toughness zombie, dealing 100 damage times the number of partners every 0.02 seconds, ramping up to 5x on that same target",
+      "may moonlight guide you"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "shiny",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

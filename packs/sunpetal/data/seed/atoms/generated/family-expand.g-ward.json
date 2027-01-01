@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "kind": "atom",
+  "entries": [
+    {
+      "family": "atom.elemental-defense",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Elemental Ward T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-defense",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 1,
+          "max": 1,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.elemental-defense",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Elemental Ward T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-defense",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 1,
+          "max": 3,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.elemental-defense",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Elemental Ward T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-defense",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 3,
+          "max": 5,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.elemental-defense",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Elemental Ward T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-defense",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 5,
+          "max": 9,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.elemental-defense",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Elemental Ward T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-defense",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 8,
+          "max": 16,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.padding",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Padding T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-resist-damage",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.padding",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Padding T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-resist-damage",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.padding",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Padding T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-resist-damage",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.padding",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Padding T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-resist-damage",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.padding",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Padding T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-resist-damage",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 219,
+          "max": 435,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.stoicism",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Stoicism T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-resist",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 11,
+          "max": 21,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.stoicism",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Stoicism T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-resist",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 19,
+          "max": 37,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.stoicism",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Stoicism T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-resist",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 33,
+          "max": 65,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.stoicism",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Stoicism T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-resist",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 58,
+          "max": 114,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.stoicism",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Stoicism T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-resist",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 101,
+          "max": 201,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.ward-harden",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Calcified Hide T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-defense",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 13,
+          "max": 27,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.ward-harden",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Calcified Hide T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-defense",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.ward-harden",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Calcified Hide T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-defense",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.ward-harden",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Calcified Hide T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-defense",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.ward-harden",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Calcified Hide T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-defense",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-ward.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 3000,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Fire",
+  "elementSecondary": null,
+  "gameTypeId": 325,
+  "magnitudes": {
+    "combat.block.shred.omni": 1071,
+    "combat.parry.shred.omni": 1071,
+    "combat.power.omni": 714,
+    "resource.max.hp": 7650,
+    "resource.max.hunger": 6376,
+    "resource.max.qi": 7650,
+    "resource.max.spirit": 5738,
+    "resource.max.stamina": 18615,
+    "resource.regen.hp": 276,
+    "resource.regen.hunger": 383,
+    "resource.regen.qi": 510,
+    "resource.regen.spirit": 256,
+    "resource.regen.stamina": 825
+  },
+  "pTheta": 1275,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "zombie",
+  "speciesId": "Jackbox_b",
+  "theta": 36,
+  "traitPool": [
+    "Catapult-inspired mechanics",
+    "Delayed explosive leap",
+    "Spring-loaded propulsion"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "hud.main",
+  "title": "HUD",
+  "layer": "hud",
+  "pause": false,
+  "data": ["character", "session", "cultivation", "mapLayers"],
+  "root": {
+    "type": "stack",
+    "props": { "gap": "sm" },
+    "children": [
+      {
+        "type": "hud-bar",
+        "props": { "anchor": "top-left" },
+        "children": [
+          {
+            "type": "badge",
+            "visibleWhen": { "exists": { "bind": "character.name" } },
+            "props": {
+              "icon": "user",
+              "text": { "bind": "character.name" }
+            }
+          },
+          {
+            "type": "stat-bar",
+            "props": {
+              "label": "HP",
+              "compact": true,
+              "tone": "hp",
+              "value": { "bind": "character.hp.current" },
+              "max": { "bind": "character.hp.max" }
+            }
+          },
+          {
+            "type": "text",
+            "props": {
+              "variant": "caption",
+              "text": { "format": "template", "args": ["Lv {0}", { "bind": "character.level" }] }
+            }
+          },
+          {
+            "type": "text",
+            "props": {
+              "variant": "caption",
+              "tone": "muted",
+              "text": "RPG: Ctrl+Shift+O/C/I/R/M/N · Tu Vi: Ctrl+Shift+T · Story: Ctrl+Shift+S · Map: Ctrl+Shift+G"
+            }
+          }
+        ]
+      },
+      {
+        "type": "adventure-map",
+        "props": {
+          "layers": { "bind": "mapLayers" }
+        }
+      },
+      { "type": "toast-area", "props": { "anchor": "bottom-right" } }
+    ]
+  }
+}

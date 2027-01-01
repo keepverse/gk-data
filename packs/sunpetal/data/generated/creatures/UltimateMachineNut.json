@@ -1,0 +1,49 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 3000,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": "Ice",
+  "gameTypeId": 310,
+  "magnitudes": {
+    "combat.block.strength.omni": 1512,
+    "combat.defense.omni": 907,
+    "combat.parry.strength.omni": 1512,
+    "combat.shield.capacity.omni": 32832,
+    "combat.shield.regen.omni": 389,
+    "combat.shield.toughness.omni": 1469,
+    "progression.bonus.arm1": 8064,
+    "progression.bonus.arm2": 3456,
+    "progression.bonus.defense": 6048,
+    "progression.bonus.maxHp": 5184,
+    "resource.max.hp": 37440,
+    "resource.max.hunger": 23328,
+    "resource.max.qi": 8640,
+    "resource.max.spirit": 4320,
+    "resource.max.stamina": 25344,
+    "resource.regen.hp": 57,
+    "resource.regen.hunger": 936,
+    "resource.regen.qi": 576,
+    "resource.regen.spirit": 288,
+    "resource.regen.stamina": 1366
+  },
+  "pTheta": 1440,
+  "rangeCells": 3,
+  "rank": "Heirloom",
+  "rarity": "Heirloom",
+  "side": "plant",
+  "speciesId": "UltimateMachineNut",
+  "theta": 40,
+  "traitPool": [
+    "Colossal-Stature",
+    "Damage-Redirection",
+    "Knockback-Immunity",
+    "Symbiotic-Regeneration"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "ancient",
+    "blessed"
+  ]
+}

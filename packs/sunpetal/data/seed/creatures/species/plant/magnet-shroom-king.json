@@ -1,0 +1,93 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:02Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Focus",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "fire",
+    "family": [
+      "magnet shroom king",
+      "ordnance-recycling magnet plant",
+      "cherry-bomb magnet shooter"
+    ],
+    "gameTypeId": 944,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "siege",
+    "reason": "It converts captured enemy ordnance into modest300-damage explosive cherry shots on a three-second cycle — dangerous mainly because it can strip bomb pole-vaulters, mini-Kirovs and curse ladders off the field, which is a specialist mid-tier threat rather than a higher one.",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateMagnet",
+    "targetPreference": "elite",
+    "threatBand": "raider",
+    "traits": [
+      "extremely magnetic, swiftly pulling iron objects in and converting them into exploding cherries",
+      "obtained in travel mode and fused from a Flowing-Light Magnet Shroom plus a Cherry Magnet Shroom",
+      "300 damage",
+      "it can treat bomb pole-vaulters and even entire mini-Kirovs as doll-boxes and snatch them away",
+      "it pulls iron objects within range every 0.5 seconds, with a pull radius of 1.5, 3.7, 4.5 or 5.2 tiles at light levels 0, 1, 2 and 3",
+      "at light level 2 or above it deals small-area damage at the pull site",
+      "if there is no iron to pull it instead damages every olive-trident and black-olive zombie in range",
+      "captured iron is never digested — after 3 seconds it is fired back out with field-wide target acquisition that can hit air, behaving exactly like an exploding cherry",
+      "电磁涡轮, unlocked once the magnet-counter subspecies is available: doubles its pull radius and halves the Magnet Counter's iron production time",
+      "万磁王: it can snatch already-placed curse ladders, pull3 iron objects at once, triples its bonus damage against olive tridents and black olives, triples Magnet Counter healing, and raises extra iron production to 3 plus magnet count divided by magnet-counter count divided by 3"
+    ],
+    "variants": [
+      "normal",
+      "shiny"
+    ],
+    "verdict": "agree"
+  }
+]

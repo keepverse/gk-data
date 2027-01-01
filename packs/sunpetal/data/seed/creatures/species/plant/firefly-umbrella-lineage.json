@@ -1,0 +1,92 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:45:59Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "Precision",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "ice",
+    "elementSecondary": "light",
+    "family": [
+      "firefly-umbrella-lineage",
+      "ice-lineage",
+      "homing-shooter",
+      "mode-switcher"
+    ],
+    "gameTypeId": 975,
+    "posture": "Force",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "long",
+    "reason": "Homing spikes every 0.5 seconds across six targets, up to 20 extra damage per bullet for each light level, and a focus mode that multiplies a single target by six puts its sustained and burst output well past mid-ladder warden tier despite its thin 1000 toughness.",
+    "resourceProfile": [
+      "hp",
+      "stamina"
+    ],
+    "side": "plant",
+    "speciesId": "IceLaserUmbrella",
+    "targetPreference": "indiscriminate",
+    "threatBand": "warden",
+    "traits": [
+      "80 damage homing ice spikes every 0.5 seconds",
+      "double damage against chilled and quadruple against frozen targets",
+      "shines a beam that applies 5 seconds of chill",
+      "can hit air units and targets its row plus both neighbours",
+      "each light level adds 20 bullet damage, up to ten levels",
+      "alternates scatter mode on six targets with focus mode on one at six-times damage",
+      "converts between streetlight flower and ice-shroom, travel-mode perk draw"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

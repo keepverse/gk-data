@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "kind": "unique",
+  "_meta": {
+    "batch": "uniques-1c",
+    "partition": "uniques/ember-harvest/30",
+    "contractVersion": 1,
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "naming.v1.json idNamespaces.uniques (bandAssignment rungBandLowOrdinal 30) / ssot-uniques.md \u00a73.7",
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    }
+  },
+  "entries": [
+    {
+      "id": "unique.ember-harvest-30-001",
+      "nameKey": "unique.hoarded-bushel",
+      "name": "Hoarded Bushel",
+      "frame": "plant",
+      "baseType": "item.plant-muzzle-a-008",
+      "rarity": "grafted",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.hit-mend",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "drawback",
+        "severityBand": "moderate",
+        "family": "atom.might",
+        "note": "the muzzle keeps its harvest rather than throwing it - it barely fires harder than the husk it grew from."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.ember-harvest-30-002",
+      "nameKey": "unique.bine-of-stubble",
+      "name": "Bine of Stubble",
+      "frame": "plant",
+      "baseType": "item.plant-stem-a-010",
+      "rarity": "cultivated",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.entangling",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.bonding",
+          "powerBand": "trivial"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "wide"
+      },
+      "counterPressure": {
+        "kind": "conditional",
+        "condition": "below-half-health",
+        "note": "a dried-out stalk only grips this hard once it has nothing left to lose."
+      },
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.ember-harvest-30-003",
+      "nameKey": "unique.cinderhold",
+      "name": "Cinderhold",
+      "frame": "plant",
+      "baseType": "item.plant-sheath-a-010",
+      "rarity": "grafted",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.gardener",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.sust-husk",
+          "powerBand": "trivial"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.warded",
+        "variance": "wide"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "the shell banks warmth for whatever it is sheltering, not for the wearer's own fight."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility",
+        "fragile",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.ember-harvest-30-004",
+      "nameKey": "unique.nectar-of-famine",
+      "name": "Nectar of Famine",
+      "frame": "plant",
+      "baseType": "item.plant-pollen-a-005",
+      "rarity": "cultivated",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.midas",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.econ-bounty",
+          "powerBand": "trivial"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.sunbloom",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "drawback",
+        "severityBand": "slight",
+        "family": "atom.might",
+        "note": "worth is measured in the harvest it stores, not in any wound it can deal - a lean season's whole insurance policy."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.ember-harvest-30-005",
+      "nameKey": "unique.scorched-bract",
+      "name": "Scorched Bract",
+      "frame": "plant",
+      "baseType": "item.plant-bract-a-012",
+      "rarity": "grafted",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.searing-strike",
+          "powerBand": "medium",
+          "params": {
+            "element": "fire"
+          }
+        },
+        {
+          "family": "atom.hit-followthrough",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.ferocity",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "conditional",
+        "condition": "front-row",
+        "note": "the last coal only catches on whatever stands close enough to feel it - held back a row and it is just ash."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "offensive",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.ember-harvest-30-006",
+      "nameKey": "unique.lastwarmth",
+      "name": "Lastwarmth",
+      "frame": "plant",
+      "baseType": "item.plant-roots-a-007",
+      "rarity": "cultivated",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.fortitude",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.regeneration",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.sust-grit",
+        "variance": "wide"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "dormant, not dead - it only outlasts the frost, it does not grow through it."
+      },
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "defensive",
+        "sturdy",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.ember-harvest-30-007",
+      "nameKey": "unique.resin-of-dusk",
+      "name": "Resin of Dusk",
+      "frame": "plant",
+      "baseType": "item.plant-glands-a-007",
+      "rarity": "grafted",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.marking",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.withering",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.affliction",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "drawback",
+        "severityBand": "moderate",
+        "family": "atom.fortitude",
+        "note": "every mark it draws is drawn from the vine's own dwindling sap, not renewed."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.ember-harvest-30-008",
+      "nameKey": "unique.gleaned-runner",
+      "name": "Gleaned Runner",
+      "frame": "plant",
+      "baseType": "item.plant-runner-a-009",
+      "rarity": "cultivated",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.summoner",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.death-glean",
+          "powerBand": "trivial"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.gardener",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "conditional",
+        "condition": "actor-is-killer",
+        "note": "the runner only takes a new cutting from whatever its bearer actually finished off - it reaps, it does not scavenge."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    }
+  ]
+}

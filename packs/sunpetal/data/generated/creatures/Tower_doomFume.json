@@ -1,0 +1,43 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Air",
+  "elementSecondary": "Earth",
+  "gameTypeId": 360,
+  "magnitudes": {
+    "combat.block.shred.omni": 515,
+    "combat.parry.shred.omni": 515,
+    "combat.power.omni": 637,
+    "combat.shield.pen.omni": 368,
+    "resource.max.hp": 3678,
+    "resource.max.hunger": 3066,
+    "resource.max.qi": 5150,
+    "resource.max.spirit": 1839,
+    "resource.max.stamina": 7478,
+    "resource.regen.hp": 184,
+    "resource.regen.hunger": 184,
+    "resource.regen.qi": 319,
+    "resource.regen.spirit": 123,
+    "resource.regen.stamina": 307
+  },
+  "pTheta": 613,
+  "rangeCells": 3,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "plant",
+  "speciesId": "Tower_doomFume",
+  "theta": 18,
+  "traitPool": [
+    "directional-smoke-spores",
+    "manual-trigger",
+    "piercing-projectile",
+    "upgradable-morphology"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "kind": "unique",
+  "_meta": {
+    "batch": "uniques-1c",
+    "partition": "uniques/rot-bloom/30",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-uniques.md#3.7"
+  },
+  "entries": [
+    {
+      "id": "unique.rot-bloom-30-001",
+      "nameKey": "unique.teeming-spitter",
+      "name": "Teeming Spitter",
+      "frame": "plant",
+      "baseType": "item.plant-muzzle-a-003",
+      "rarity": "grafted",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.searing-strike",
+          "powerBand": "medium",
+          "params": {
+            "element": "earth"
+          }
+        },
+        {
+          "family": "atom.deathblast",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.ferocity",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "conditional",
+        "condition": "target-afflicted",
+        "note": "The earth-burn on hit only rewards a target already carrying a status \u2014 the spitter finishes rot it did not start, so it does nothing extra against a clean target."
+      },
+      "iconKey": "icon.unique.teeming-spitter",
+      "flavorKey": "flavor.unique.teeming-spitter",
+      "flavor": "What it spits was rot an hour ago. Give it a season and it will be soil, then bloom, then rot again.",
+      "tags": [
+        "medium",
+        "organic",
+        "rooted",
+        "offensive",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.rot-bloom-30-002",
+      "nameKey": "unique.sodden-raincoat",
+      "name": "Sodden Raincoat",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-torso-b-002",
+      "rarity": "cultivated",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.fortitude",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.mending",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.vitality",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A cultivated rung draws two to three affixes; this coat offers one raw-stat line (fortitude) plus a low mending trickle, landing well under the 60% raw-stat ceiling against that baseline."
+      },
+      "iconKey": "icon.unique.sodden-raincoat",
+      "flavorKey": "flavor.unique.sodden-raincoat",
+      "flavor": "It never dries. Nothing under it does either, and that is exactly the point.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "sturdy",
+        "defensive",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.rot-bloom-30-003",
+      "nameKey": "unique.shroud-of-decay",
+      "name": "Shroud of Decay",
+      "frame": "plant",
+      "baseType": "item.plant-sheath-a-002",
+      "rarity": "grafted",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.warded",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.mending",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "conditional",
+        "condition": "below-half-health",
+        "note": "The ward layer only forms once the wearer is already dying \u2014 a shroud that will not close over anything still standing."
+      },
+      "iconKey": "icon.unique.shroud-of-decay",
+      "flavorKey": "flavor.unique.shroud-of-decay",
+      "flavor": "Wrap the wound before the rot decides what grows there instead.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.rot-bloom-30-004",
+      "nameKey": "unique.putrid-choker",
+      "name": "Putrid Choker",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-neck-a-004",
+      "rarity": "cultivated",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.midas",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.lifesteal",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "drawback",
+        "severityBand": "slight",
+        "family": "atom.vitality",
+        "note": "Everything it pulls in it takes a small cut of first \u2014 the wearer's own baseline vitality is what feeds the exchange."
+      },
+      "iconKey": "icon.unique.putrid-choker",
+      "flavorKey": "flavor.unique.putrid-choker",
+      "flavor": "Worn tight enough to smell everything it has already started to become.",
+      "tags": [
+        "light",
+        "necrotic",
+        "fragile",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.rot-bloom-30-005",
+      "nameKey": "unique.sepal-of-silage",
+      "name": "Sepal of Silage",
+      "frame": "plant",
+      "baseType": "item.plant-bract-b-003",
+      "rarity": "grafted",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.midas",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.ferocity",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.might",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "Its raw-stat contribution is a single low ferocity line; the economy payoff is a capability, not a stat, so the item stays well under the raw-stat ceiling for its rung."
+      },
+      "notes": "atom.midas is not in sense's own implicit slate (classes.v1.json lists that slate as a stopgap of atom.might/atom.ferocity only, because sense's named families \u2014 accuracy, crit rate \u2014 are stat.derived and quarantined). A unique's fixed core sits outside the drawn pool, where the role's affix-pool-tag filter never runs, so the break costs the schema nothing: the sense role stays exactly as unrollable for midas as before, and this one item is a deliberate exception, not a hole.",
+      "iconKey": "icon.unique.sepal-of-silage",
+      "flavorKey": "flavor.unique.sepal-of-silage",
+      "flavor": "It does not flower for bees. It flowers for what the compost pays back.",
+      "tags": [
+        "medium",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.rot-bloom-30-006",
+      "nameKey": "unique.burgeoning-gumboot",
+      "name": "Burgeoning Gumboot",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-feet-b-003",
+      "rarity": "cultivated",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.might",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.regeneration",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.vitality",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "conditional",
+        "condition": "front-row",
+        "note": "The kick only lands from the front row \u2014 a boot with nothing to plant itself against does not swing any harder."
+      },
+      "notes": "atom.might is not in footing's own implicit slate (classes.v1.json's stopgap there is atom.regeneration/atom.vitality only, since the role's named humanoid identity \u2014 evasion, movement, initiative \u2014 has no bindable family today). Fixed on a unique's core rather than drawn from the role's pool, so footing's rolled pool stays exactly as offense-free as it was.",
+      "iconKey": "icon.unique.burgeoning-gumboot",
+      "flavorKey": "flavor.unique.burgeoning-gumboot",
+      "flavor": "Something took root in the sole. It has not slowed the kicking any.",
+      "tags": [
+        "medium",
+        "organic",
+        "sturdy",
+        "offensive",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.rot-bloom-30-007",
+      "nameKey": "unique.mouldreign",
+      "name": "Mouldreign",
+      "frame": "plant",
+      "baseType": "item.plant-glands-a-003",
+      "rarity": "grafted",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.mending",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.rotting",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.withering",
+        "variance": "wide"
+      },
+      "counterPressure": {
+        "kind": "drawback",
+        "severityBand": "moderate",
+        "family": "atom.vitality",
+        "note": "The wound knits shut the same way rot spreads \u2014 the mending is real, but it costs the gland's own baseline vitality to run."
+      },
+      "notes": "atom.mending is a survivability family, not one of infusion's own legal families (classes.v1.json's infusion slate is the status.apply cluster \u2014 buttering, freezing, rotting, and the rest). Placed in the unique's fixed core rather than the drawn pool, so infusion's rolled affixes stay exactly the status-only set they were; atom.rotting is drawn from infusion's real slate and doubles as the theme's own name.",
+      "iconKey": "icon.unique.mouldreign",
+      "flavorKey": "flavor.unique.mouldreign",
+      "flavor": "The wound closes the way a fallen log closes over \u2014 slowly, and with something living in the seam.",
+      "tags": [
+        "medium-light",
+        "necrotic",
+        "rooted",
+        "defensive",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    },
+    {
+      "id": "unique.rot-bloom-30-008",
+      "nameKey": "unique.rattle-of-the-windrow",
+      "name": "Rattle of the Windrow",
+      "frame": "humanoid",
+      "baseType": "item.humanoid-horn-a-003",
+      "rarity": "cultivated",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.gravemaking",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.gardener",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.gravedigging",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "Its only raw-stat presence is the low gardener spawn line; the grave-cell control it grants is a board capability, not a stat, so it lands comfortably under the rung's raw-stat ceiling."
+      },
+      "iconKey": "icon.unique.rattle-of-the-windrow",
+      "flavorKey": "flavor.unique.rattle-of-the-windrow",
+      "flavor": "Shake it once at the turned earth. Whatever answers was already listening.",
+      "tags": [
+        "medium-light",
+        "metal",
+        "undead",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "drop",
+      "enabled": false
+    }
+  ]
+}

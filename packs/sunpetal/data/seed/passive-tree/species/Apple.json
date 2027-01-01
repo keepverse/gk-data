@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "Apple",
+  "mechanicalFavour": {
+    "aptitude": "Bulwark",
+    "element": "earth",
+    "status": "hypno"
+  },
+  "codexSummary": "Investing in this lineage allows you to weave a protective shell around your companions, turning your vitality into a sturdy wall.",
+  "codexAttempts": 2,
+  "speciesUniqueNodeIds": []
+}

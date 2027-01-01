@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 1146,
+  "magnitudes": {
+    "combat.defense.omni": 2247,
+    "progression.bonus.defense": 7490,
+    "progression.bonus.maxHp": 5992,
+    "resource.max.hp": 7490,
+    "resource.max.hunger": 7490,
+    "resource.max.qi": 4494,
+    "resource.max.spirit": 2247,
+    "resource.max.stamina": 5992,
+    "resource.regen.hp": 16,
+    "resource.regen.hunger": 225,
+    "resource.regen.qi": 300,
+    "resource.regen.spirit": 150,
+    "resource.regen.stamina": 375
+  },
+  "pTheta": 749,
+  "rangeCells": 1,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "plant",
+  "speciesId": "GoldGarlic",
+  "theta": 22,
+  "traitPool": [
+    "Economic Synergy",
+    "High Durability",
+    "Tactical Displacement"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "normal",
+    "shiny"
+  ]
+}

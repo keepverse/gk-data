@@ -1,0 +1,175 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:51:51Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "none",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "jiangshi",
+      "horror-undead",
+      "frost-cultivator"
+    ],
+    "gameTypeId": 330,
+    "posture": "Force",
+    "pure": true,
+    "rank": "heirloom",
+    "rarity": "heirloom",
+    "reach": "melee",
+    "reason": "No name and no description were captured, so there is literally nothing to weigh — the value above is a placeholder at the bottom rung rather than a real judgment.",
+    "side": "zombie",
+    "speciesId": "EternalZombie_a",
+    "targetPreference": "frontline",
+    "threatBand": "nuisance",
+    "traits": [
+      "century-old",
+      "qi-congealed",
+      "qi-burst-on-death",
+      "burst-vegetation",
+      "retaliatory",
+      "non-biting",
+      "noble-official-origin"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "cursed",
+      "mutated"
+    ],
+    "verdict": "agree"
+  },
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:35Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "EventOnly"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Fortitude",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "dark",
+    "elementSecondary": "none",
+    "family": [
+      "jiangshi",
+      "corpse king",
+      "elite zombie"
+    ],
+    "gameTypeId": 208,
+    "posture": "Force",
+    "pure": true,
+    "rank": "firstseed",
+    "rarity": "firstseed",
+    "reach": "short",
+    "reason": "Three thousand resilience, 500-damage attacks, a plant-piercing two-tile charge every 8 to 14 seconds and a 500-damage death blast make it a durable line-breaker, squarely in the high tier.",
+    "resourceProfile": [
+      "hp",
+      "stamina"
+    ],
+    "side": "zombie",
+    "speciesId": "QingZombie",
+    "targetPreference": "indiscriminate",
+    "threatBand": "tyrant",
+    "traits": [
+      "a thousand-year corpse of a great figure",
+      "3000 resilience with 500 non-bite damage",
+      "two-tile charge that ignores plants every 8 to 14 seconds",
+      "500 damage death explosion",
+      "will not harm plants inside a pumpkin",
+      "survived a thunderbolt, bears a bear's strength"
+    ],
+    "variants": [
+      "ancient",
+      "normal",
+      "cursed"
+    ],
+    "verdict": "agree"
+  }
+]

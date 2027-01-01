@@ -1,0 +1,98 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 2,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "elementSecondary": "declared-null",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:34:54Z",
+      "minorityValues": {
+        "elementPrimary": "ice",
+        "rarity": "almanac"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Ferocity",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "ice-element",
+      "time-space",
+      "melon",
+      "plant-artillery"
+    ],
+    "gameTypeId": 957,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "chimeric",
+    "rarity": "chimeric",
+    "reach": "short",
+    "resourceProfile": [
+      "hp",
+      "poise",
+      "stamina"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateWinterMelon",
+    "targetPreference": "elite",
+    "threatBand": "warden",
+    "traits": [
+      "ultimate-tier (究极) apex fusion of two prior lines",
+      "rapid-fire ring-aura projectiles (0.35s cadence)",
+      "energy-charge system gating a manual summon",
+      "chill/freeze-value application before damage",
+      "telekinetic teleport-state infector on hit targets",
+      "summons a drifting 10s nebula that rains melon shells",
+      "black-hole-distortion generation and collapse detonation",
+      "x6-damage ultimate synergy with sibling究级 lines",
+      "percent-max-HP counter that pierces boss/leader teleport immunity",
+      "shatter damage: x4 on frozen units with undiminished splash"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "corrupted"
+    ]
+  }
+]

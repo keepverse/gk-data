@@ -1,0 +1,94 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "split",
+        "elementPrimary": "high",
+        "rarity": "deterministic-fallback",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T19:14:44Z",
+      "minorityValues": {
+        "aptitudePrimary": "Agility",
+        "deployMode": "HypnoAlly"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Agility",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "fusion-enabler",
+      "utility-support",
+      "engineered-device"
+    ],
+    "gameTypeId": 212,
+    "posture": "Force",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "melee",
+    "reason": "Over 5000 toughness with a guaranteed death detonation and a trait that converts other zombies into more of itself is far above a rung-4 raider.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "JackboxPlant",
+    "targetPreference": "indiscriminate",
+    "threatBand": "warden",
+    "traits": [
+      "grants explosion output to fused partners",
+      "partner-restricted to magnet-attributed plants only",
+      "extreme durability (toughness 1000)",
+      "low-profile, plantable on the ground like an ordinary plant",
+      "dual-role: both deals and absorbs doll-box blasts"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "corrupted",
+      "cursed",
+      "shiny"
+    ],
+    "verdict": "too-low"
+  }
+]

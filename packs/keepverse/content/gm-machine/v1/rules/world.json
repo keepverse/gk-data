@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "world.structure_built",
+      "category": "world",
+      "version": 1,
+      "priority": 10,
+      "weight": 8,
+      "when": { "eq": ["event.name", "NewStructures"] },
+      "action": "trigger_story",
+      "reason": "rule.world.structure_built",
+      "cooldown": { "ruleMs": 30000, "key": "event.payload.townId", "keyMs": 60000 },
+      "hints": {
+        "intent": "building_done",
+        "focusTypes": ["NewStructures", "BuildStructure"],
+        "tags": ["world", "building"]
+      }
+    },
+    {
+      "id": "world.structure_razed",
+      "category": "world",
+      "version": 1,
+      "priority": 10,
+      "weight": 6,
+      "when": { "eq": ["event.name", "RazeStructures"] },
+      "action": "trigger_story",
+      "reason": "rule.world.structure_razed",
+      "cooldown": { "ruleMs": 30000, "key": "event.payload.townId", "keyMs": 60000 },
+      "hints": {
+        "intent": "building_razed",
+        "focusTypes": ["RazeStructures"],
+        "tags": ["world", "building"]
+      }
+    },
+    {
+      "id": "world.recruit_creatures_digest",
+      "category": "world",
+      "version": 1,
+      "priority": 4,
+      "weight": 3,
+      "when": { "eq": ["event.name", "RecruitCreatures"] },
+      "action": "digest",
+      "reason": "rule.world.recruit_creatures_digest",
+      "cooldown": { "ruleMs": 30000, "key": "event.payload.townId", "keyMs": 60000 },
+      "hints": {
+        "intent": "recruit_digest",
+        "focusTypes": ["RecruitCreatures"],
+        "tags": ["world", "recruit"]
+      }
+    }
+  ]
+}

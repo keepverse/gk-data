@@ -1,0 +1,94 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:02:21Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Pierce",
+    "aptitudeSecondary": "Focus",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "dark",
+    "elementSecondary": "none",
+    "family": [
+      "ultimate fume-shroom",
+      "row-wide freezing smoke caster",
+      "charm-conversion frost plant"
+    ],
+    "gameTypeId": 904,
+    "posture": "Finesse",
+    "pure": true,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "siege",
+    "reason": "A whole-row freezing spray on a0.5-second cadence (tripled to a third of that), stacking 20 freeze value per pass, converting weakened zombies into allied snow-claw bombers and executing thawed zombies for 30% of their max health is an ultimate-tier control engine, not a marauder.",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateFume",
+    "targetPreference": "swarm",
+    "threatBand": "marauder",
+    "traits": [
+      "the ultimate form of the Fume-shroom, bought as a travel-mode recipe",
+      "fused from a Super Fume-shroom plus an Ice Charm-shroom",
+      "100 damage every 0.5 seconds in a continuous, rapid whole-row spray",
+      "its attacks penetrate infinitely, covering the entire row",
+      "applies the cold status and 20 freeze value on every pass",
+      "has a chance to charm zombies below 40% health, converting them into Snow Claw zombies while nearby zombies take 3x explosion damage",
+      "凛风刺骨 triples its hit frequency, and also triples the damage of the Ultimate Cactus and Snow Claw zombies",
+      "三尺之寒 makes any zombie that breaks out of freeze lose health equal to 30% of its maximum",
+      "its element-reaction synergy converts zombies into obsidian Snow Claws, has the Ultimate Fire God Bouncing Spudshroom's main round split off an obsidian melon whose area damage doubles for every ice- or fire-type plant on the lawn, and detonates a zombie caught between heat and cold for 300 armor-ignoring damage"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "shiny",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Pierce",
+    "aptitudeSecondary": "Might",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "ice",
+    "elementSecondary": "none",
+    "family": [
+      "ultimate ice small fume-shroom",
+      "piercing ice-cone shooter",
+      "freeze-thaw detonation plant"
+    ],
+    "gameTypeId": 987,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "long",
+    "reason": "An ultimate-tier plant whose every fourth round is an infinite-penetration ice cone that freezes for four seconds and then detonates for 48 times its attack against anything already frozen — and which stacks densely across the lawn — is nowhere near the nuisance rung.",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateSnowGatlingPuff",
+    "targetPreference": "indiscriminate",
+    "threatBand": "nuisance",
+    "traits": [
+      "the advanced form of the Ice Gatling Small Fume-shroom, firing ice cones that run zombies through — the heavier the cold congealed on a zombie, the more it hurts",
+      "unlocked once both base-form entries are collected",
+      "fused from an Ice Gatling Small Fume-shroom base plus a Peashooter",
+      "40x4 damage every 1.5 seconds",
+      "low profile and able to be planted densely",
+      "its attacks pierce two targets, apply the cold status and grant 5 freeze value, and deal quadruple damage to frozen zombies or those immune to tier-0 cold",
+      "every fourth round becomes an infinite-penetration Swift Ice Cone: it freezes a chilled zombie for 4 seconds and deals 12x attack damage, and if that zombie was already frozen it shatters the freeze instead and deals 48x attack damage",
+      "小小作战 synergy: when an Ultimate Ice Small Fume-shroom and an Ultimate Small Pitcher are densely planted in the same tile, the fume-shroom's rounds gain garlic values and its Swift Ice Cone gains the Mini Garlic Butter trait, while the pitcher's rounds split an extra time, apply the cold status and grant 5 freeze value, and its Mini Garlic Butter gains the Swift Ice Cone trait"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "shiny",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

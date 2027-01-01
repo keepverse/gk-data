@@ -1,0 +1,93 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:47:23Z",
+      "minorityValues": {
+        "aptitudePrimary": "Might",
+        "attackTempo": "flurry",
+        "elementPrimary": "dark"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Bulwark",
+    "aptitudeSecondary": "none",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "light",
+    "elementSecondary": "dark",
+    "family": [
+      "fused-hybrid plant",
+      "chomper-lineage",
+      "plant-destroyer",
+      "voodoo-summoner",
+      "travel-mode fusion"
+    ],
+    "gameTypeId": 956,
+    "posture": "Bastion",
+    "pure": true,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "melee",
+    "reason": "Forty damage times three lanes every 1.5 seconds, plus a fireball that clears three lanes on arrival, is well above rung-3 pressure.",
+    "side": "plant",
+    "speciesId": "DeathChomper",
+    "targetPreference": "indiscriminate",
+    "threatBand": "scourge",
+    "traits": [
+      "manual-click ability (never auto-targets zombies)",
+      "destroys the plant in the targeted tile instead of eating a zombie",
+      "summons a voodoo phantom matching the highest-HP zombie species on that tile",
+      "phantom redirects all final damage onto that zombie species to share the hit",
+      "conditional plant-card drop, guaranteed when the plant was cursed",
+      "unlocks the subspecies Death-God Potato Mine",
+      "higher phantom damage-transfer ratio than base"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "corrupted"
+    ],
+    "verdict": "too-low"
+  }
+]

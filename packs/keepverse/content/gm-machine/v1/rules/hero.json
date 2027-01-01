@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "hero.level_up",
+      "category": "hero",
+      "version": 1,
+      "priority": 12,
+      "weight": 12,
+      "when": { "eq": ["event.name", "HeroLevelUp"] },
+      "action": "trigger_story",
+      "reason": "rule.hero.level_up",
+      "cooldown": { "ruleMs": 30000, "key": "event.payload.heroId", "keyMs": 60000 },
+      "hints": {
+        "intent": "hero_progress",
+        "focusTypes": ["HeroLevelUp", "HeroVisit", "SetPrimarySkill"],
+        "tags": ["hero", "milestone"]
+      }
+    },
+    {
+      "id": "hero.recruited",
+      "category": "hero",
+      "version": 1,
+      "priority": 11,
+      "weight": 8,
+      "when": { "in": ["event.name", ["HeroRecruited", "HireHero"]] },
+      "action": "trigger_story",
+      "reason": "rule.hero.recruited",
+      "cooldown": { "ruleMs": 60000, "key": "event.payload.heroType", "keyMs": 120000 },
+      "hints": {
+        "intent": "hero_joined",
+        "focusTypes": ["HeroRecruited", "HireHero", "HeroVisit"],
+        "tags": ["hero", "recruit"]
+      }
+    }
+  ]
+}

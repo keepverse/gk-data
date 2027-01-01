@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "roleKinds": [
+    {
+      "id": "required",
+      "description": "A `required` role: cannot cast, so the storylet leaves the pool.",
+      "negative": "NOT a score: scoring over the save's facts is the runtime's casting."
+    },
+    {
+      "id": "optional",
+      "description": "A `optional` role: cast when possible, no requirement on the pool.",
+      "negative": "NOT a score: scoring over the save's facts is the runtime's casting."
+    },
+    {
+      "id": "forbidden",
+      "description": "A `forbidden` role: a character matching its tags must NOT be present.",
+      "negative": "NOT a score: scoring over the save's facts is the runtime's casting."
+    },
+    {
+      "id": "none",
+      "description": "A `none` role: no role kind fits: the structure draft is refused and re-asked.",
+      "negative": "NOT a score: scoring over the save's facts is the runtime's casting."
+    }
+  ],
+  "requireFamilies": {
+    "source": {
+      "values": [
+        "party",
+        "named",
+        "wild",
+        "any"
+      ],
+      "description": "Where the filler comes from.",
+      "negative": "NOT a side: a `source` says party, named, wild or any."
+    },
+    "side": {
+      "values": [
+        "plant",
+        "zombie"
+      ],
+      "description": "Which side the filler belongs to.",
+      "negative": "NOT a role: side is plant or zombie only."
+    },
+    "element": {
+      "values": [
+        "fire",
+        "ice",
+        "air",
+        "earth",
+        "light",
+        "dark"
+      ],
+      "description": "The filler's element.",
+      "negative": "NOT a climate: an element is one of the six."
+    },
+    "characterRole": {
+      "valuesFrom": "roles.v1.json",
+      "description": "The filler's character role.",
+      "negative": "NOT a free string: the values come from character-vocab's roles registry."
+    }
+  },
+  "requirementShape": "<family>:<value>"
+}

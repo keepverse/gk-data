@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "kind": "affix",
+  "generator": "FamilyExpandGen",
+  "generatorVersion": 1,
+  "refusalPolicy": "reconcile-on-check",
+  "inputHash": "2a749fb7183a084191f231a3645dac30cd923233a45e55977727454a00254615",
+  "outputHash": "6a0349c98619716edaf47a160011e22e4127a2bdd2d790afbc0886abccb9bd86",
+  "inputs": [
+    {
+      "path": "../../../gk-core/data/tuning/power-scale.v2.json",
+      "present": true,
+      "version": 2,
+      "sha256": "9b821a57ba85109dadd97e3ca2dbffc1f03fccecf99573a67f486dcd122785e9",
+      "note": "base power-scale tuning"
+    },
+    {
+      "path": "../../../gk-core/data/tuning/power-scale.v3.json",
+      "present": true,
+      "version": 3,
+      "sha256": "e77fa55849b252d17ca3ee1507f2e09bb5e30084af819300ea07c515d115c364",
+      "note": "additive power-scale channel pins"
+    },
+    {
+      "path": "data/seed/channel-policy/defaults.json",
+      "present": true,
+      "sha256": "2543d8dd883a726fcb8a54fc15a2b5c68230950f5601d664583fba270a5a8c8a",
+      "note": "interval channel reference policy"
+    },
+    {
+      "path": "data/seed/channel-pools/pools.v1.json",
+      "present": true,
+      "version": 1,
+      "sha256": "b33236478fc350645ee2847b59365afe3888fcac6afdd1f666b28bb62122d611",
+      "note": "E30 channel-pool catalog"
+    },
+    {
+      "path": "data/seed/items/_registry/status-anchor.v1.json",
+      "present": true,
+      "version": 1,
+      "sha256": "0095808c6aaba60a688abab5866d28f4f9747473b8b43929298c41a3188935b5",
+      "note": "latest status-anchor registry"
+    },
+    {
+      "path": "data/seed/items/_tuning/tier-bands.v6.json",
+      "present": true,
+      "version": 6,
+      "sha256": "eba8836441e34eb65202e2e588998aa9d67ba5987e59250ad978662e6c6f26c0",
+      "note": "latest tier-bands tuning"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-affliction.json",
+      "present": true,
+      "sha256": "19a34b1cddfda8e39c4dfb256f7327b0f8ca3853a8baf29c2769311215a1abf1",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-armour.json",
+      "present": true,
+      "sha256": "b1c9615ba88e553c5be37e8a02f4a4af49641f1efdb0e38620f5fd5e1f2ba8be",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-attack.json",
+      "present": true,
+      "sha256": "1fe66c3fb2e86905bf0c0516be3445bbed1ffc84b8cfd183fdec1f2a12ccc014",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-board.json",
+      "present": true,
+      "sha256": "78a19d9d39929e2a4fd58dbc5e2d924d9eddac2d6b874acbd9555138962eb682",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-economy.json",
+      "present": true,
+      "sha256": "13cbc03ef6b9e50694239d97e45d479a2692ba1c70c9d6be86154824bc090762",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-elem-power.json",
+      "present": true,
+      "sha256": "caf7a8a949f513bed151a5db2465b3f6d3a990b023c5d189e4d40bd99058c269",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-evade.json",
+      "present": true,
+      "sha256": "0b5b9268dec360143b7ffeacfa30b1f8a4fbe97e7b3f80ab25fd546f13fa8275",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-life.json",
+      "present": true,
+      "sha256": "1a9aa85cde683c960a3feef2e6afa64b59bfe0b22fc2ff3ed952d61f693225ab",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-on-death.json",
+      "present": true,
+      "sha256": "95d13b15e4bed0052f7a76e2dac14bcf9b30134bd810041501f51ef8f6adc4ea",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-on-hit.json",
+      "present": true,
+      "sha256": "c62c22fcc78f8a94378390ef57c31f8a9d534783726b447184fe44c98e40ac48",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-precision.json",
+      "present": true,
+      "sha256": "ef1801633cb6cf3b4166f3b5077e6e940fa9ed84ca53d5c9a58d780e49762b09",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-punisher.json",
+      "present": true,
+      "sha256": "c423c67f42694e73ca9cad2d5a7b79aba882a2c7e8c9bfe34be00d1eb32544f4",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-shield-stat.json",
+      "present": true,
+      "sha256": "59c8fd849bc7aebc57b0fcb4d1b6586b0ce4a656edc0b4e1a50a5a4f0003a9cf",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-sustain.json",
+      "present": true,
+      "sha256": "94f057c56f72e98e35b93d20cded88f53080a19ce1221aee6b3b35329ea56301",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-tempo.json",
+      "present": true,
+      "sha256": "af0c72cb8df7afdd1aabe3c6c1c9492135bb94805580b8247fcdfeb9fc92567d",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/affix-families/g-ward.json",
+      "present": true,
+      "sha256": "326f356a8915c14d4f3d7c1f05d3feac1670ddc23b5cd325806133667033c228",
+      "note": "authored affix family"
+    },
+    {
+      "path": "data/seed/items/enhancement-milestones/milestones.json",
+      "present": true,
+      "sha256": "75d0f7bf1cb5ebeb4f946161aeff354de03b5eae3aaddd22aa29c406c2b05234",
+      "note": "enhancement milestone families"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/seed/atoms/generated/family-expand.g-affliction.json",
+      "sha256": "fe29433683ad450544df988243465b476fffbabca37afa0a28772075f3970e03",
+      "rowCount": 70
+    },
+    {
+      "path": "data/seed/atoms/generated/family-expand.g-armour.json",
+      "sha256": "d1e39a3569532fca97fea102e4a7d1415ed2c0e6fddde47e316d5e501f56d69f",
+      "rowCount": 45
+    },
+    {
+      "path": "data/seed/atoms/generated/family-expand.g-attack.json",
+      "sha256": "cc28657fd2223f4a5f048ef2bf9e82a78044d57055df84f622cc634a26c41e04",
+      "rowCount": 15
+    },
+    {
+      "path": "data/seed/atoms/generated/family-expand.g-elem-power.json",
+      "sha256": "117477036cc4c2f106fa57cdb38c3cbdf0396eaf302bf13ec803bc57326f279e",
+      "rowCount": 5
+    },
+    {
+      "path": "data/seed/atoms/generated/family-expand.g-evade.json",
+      "sha256": "9ee39508ef4e70bf7dbcbc8adfb72cee243deeb1edc9a82501380a35979e9fb4",
+      "rowCount": 25
+    },
+    {
+      "path": "data/seed/atoms/generated/family-expand.g-life.json",
+      "sha256": "ac4f2abbda84eb2bcc032db9cf6ca7cfaa8d8ed9ddba055bbe9305fba9344f9e",
+      "rowCount": 30
+    },
+    {
+      "path": "data/seed/atoms/generated/family-expand.g-precision.json",
+      "sha256": "1e7aed747b854e7b00b8a3fcc535e161e9b5dbdbaed8af53c3e02fa447730568",
+      "rowCount": 20
+    },
+    {
+      "path": "data/seed/atoms/generated/family-expand.g-shield-stat.json",
+      "sha256": "bfba181f2cbdaea9aa948ba6d20f8878d9e809fcaef38213f677fb0093c743f0",
+      "rowCount": 35
+    },
+    {
+      "path": "data/seed/atoms/generated/family-expand.g-tempo.json",
+      "sha256": "1ff1a38a3b5af32dbee6d4b6a0764a836460c5658ea8a05d471aedc7a281b4c9",
+      "rowCount": 40
+    },
+    {
+      "path": "data/seed/atoms/generated/family-expand.g-ward.json",
+      "sha256": "c8ceac6f1850d18ad4d80335480839939bc339c4a7c3a1d6b9506c2ac2a978b5",
+      "rowCount": 20
+    },
+    {
+      "path": "data/seed/atoms/generated/family-expand.milestones.json",
+      "sha256": "202683bb5a80c03bf763607fff95d4db317984f3a2c482269c7ab71337c978e7",
+      "rowCount": 65
+    }
+  ],
+  "refusals": [
+    {
+      "familyId": "atom.affliction",
+      "reason": "channel \u0027status.power\u0027 is a bare status family template (expand: status-category) \u2014 the concrete segment must be authored (\u0060status.\u003Cfamily\u003E.\u003Ccategory\u003E\u0060)"
+    },
+    {
+      "familyId": "atom.cherry-bloom",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027board.action\u0027 carries verb op \u0027cherry\u0027, not a modifier \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.chill-punisher",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.delta\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.cleansing",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027status.clear\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.death-glean",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027spawn.entity\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.death-harvest",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.delta\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.death-salvo",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027spawn.entity\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.deathblast",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.delta\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.dooming",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027board.action\u0027 carries verb op \u0027doom\u0027, not a modifier \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.econ-bounty",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.economy\u0027 carries verb op \u0027add\u0027, not a modifier \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.econ-endure",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.economy\u0027 carries verb op \u0027add\u0027, not a modifier \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.econ-graze",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.economy\u0027 carries verb op \u0027add\u0027, not a modifier \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.econ-muster",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.economy\u0027 carries verb op \u0027add\u0027, not a modifier \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.econ-toll",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.economy\u0027 carries verb op \u0027add\u0027, not a modifier \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.elpw-attune",
+      "reason": "op \u0027Flag\u0027 is excluded by principle on family \u0027atom.elpw-attune\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.elpw-focus",
+      "reason": "no matching E30 channel pool for \u0027combat.power.pierce.{variant}\u0027 \u2014 none of the 12 shipped pools (data/seed/channel-pools/pools.v1.json) has a member set for this channel family"
+    },
+    {
+      "familyId": "atom.elpw-overflow",
+      "reason": "no matching E30 channel pool for \u0027combat.power.overflow.{variant}\u0027 \u2014 none of the 12 shipped pools (data/seed/channel-pools/pools.v1.json) has a member set for this channel family"
+    },
+    {
+      "familyId": "atom.elpw-override",
+      "reason": "op \u0027Replace\u0027 is excluded by principle on family \u0027atom.elpw-override\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.elpw-pierce",
+      "reason": "no matching E30 channel pool for \u0027combat.power.pierce.{variant}\u0027 \u2014 none of the 12 shipped pools (data/seed/channel-pools/pools.v1.json) has a member set for this channel family"
+    },
+    {
+      "familyId": "atom.elpw-surfeit",
+      "reason": "no matching E30 channel pool for \u0027combat.power.overflow.{variant}\u0027 \u2014 none of the 12 shipped pools (data/seed/channel-pools/pools.v1.json) has a member set for this channel family"
+    },
+    {
+      "familyId": "atom.elpw-surge",
+      "reason": "op \u0027Replace\u0027 is excluded by principle on family \u0027atom.elpw-surge\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.enhance-aegis",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027shield.grant\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.enhance-bloom",
+      "reason": "no referenceBaseGameUnits for channel \u0027plantShield\u0027 (op Flat) \u2014 no BattleRuleset curve is shipped for this channel yet"
+    },
+    {
+      "familyId": "atom.enhance-evasion",
+      "reason": "channel \u0027dodge\u0027 is not one of stat.modify\u0027s 23 legal channels (Stats.StatChannels.All) \u2014 widening that vocabulary is the atom program\u0027s call"
+    },
+    {
+      "familyId": "atom.enhance-hardy",
+      "reason": "channel \u0027armor\u0027 is not one of stat.modify\u0027s 23 legal channels (Stats.StatChannels.All) \u2014 widening that vocabulary is the atom program\u0027s call"
+    },
+    {
+      "familyId": "atom.enhance-keen",
+      "reason": "channel \u0027crit-rate\u0027 is not one of stat.modify\u0027s 23 legal channels (Stats.StatChannels.All) \u2014 widening that vocabulary is the atom program\u0027s call"
+    },
+    {
+      "familyId": "atom.enhance-quicken",
+      "reason": "channel \u0027actionSpeed\u0027 is not one of stat.modify\u0027s 23 legal channels (Stats.StatChannels.All) \u2014 widening that vocabulary is the atom program\u0027s call"
+    },
+    {
+      "familyId": "atom.evd-brace",
+      "reason": "op \u0027Replace\u0027 is excluded by principle on family \u0027atom.evd-brace\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.evd-evd",
+      "reason": "op \u0027Flag\u0027 is excluded by principle on family \u0027atom.evd-evd\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.evd-husk",
+      "reason": "op \u0027Replace\u0027 is excluded by principle on family \u0027atom.evd-husk\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.evd-scar",
+      "reason": "op \u0027Replace\u0027 is excluded by principle on family \u0027atom.evd-scar\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.firelining",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027board.action\u0027 carries verb op \u0027fireline\u0027, not a modifier \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.flash-freeze",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027board.action\u0027 carries verb op \u0027freeze\u0027, not a modifier \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.gardener",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027spawn.entity\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.gravedigging",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027grid.clear\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.gravemaking",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027grid.spawn\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.hit-followthrough",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.delta\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.hit-mend",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.delta\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.hit-retort",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027spawn.entity\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.immunity",
+      "reason": "op \u0027Flag\u0027 is excluded by principle on family \u0027atom.immunity\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.lifesteal",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.delta\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.martyrdom",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.delta\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.midas",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.economy\u0027 carries verb op \u0027add\u0027, not a modifier \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.prec-fixation",
+      "reason": "op \u0027Replace\u0027 is excluded by principle on family \u0027atom.prec-fixation\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.prec-reckoning",
+      "reason": "op \u0027Replace\u0027 is excluded by principle on family \u0027atom.prec-reckoning\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.prec-sync",
+      "reason": "op \u0027Flag\u0027 is excluded by principle on family \u0027atom.prec-sync\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.prec-truesight",
+      "reason": "op \u0027Flag\u0027 is excluded by principle on family \u0027atom.prec-truesight\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.prec-verdict",
+      "reason": "op \u0027Replace\u0027 is excluded by principle on family \u0027atom.prec-verdict\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.regeneration",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.delta\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.retribution",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.delta\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.rot-punisher",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.delta\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.searing-strike",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.delta\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.shld-absolute",
+      "reason": "op \u0027Replace\u0027 is excluded by principle on family \u0027atom.shld-absolute\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.shld-toughness",
+      "reason": "op \u0027Flag\u0027 is excluded by principle on family \u0027atom.shld-toughness\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.shld-toughness-mod",
+      "reason": "op \u0027Replace\u0027 is excluded by principle on family \u0027atom.shld-toughness-mod\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.stalwart",
+      "reason": "channel \u0027status.resist\u0027 is a bare status family template (expand: status-category) \u2014 the concrete segment must be authored (\u0060status.\u003Cfamily\u003E.\u003Ccategory\u003E\u0060)"
+    },
+    {
+      "familyId": "atom.summoner",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027spawn.entity\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.sunbloom",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027resource.economy\u0027 carries verb op \u0027add\u0027, not a modifier \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.sust-callus",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027shield.grant\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.sust-freshgraft",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027status.clear\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.sust-grit",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027status.clear\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.sust-husk",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027shield.grant\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.swiftness",
+      "reason": "no referenceBaseGameUnits for channel \u0027zombieSpeed\u0027 (op Flat) \u2014 no BattleRuleset curve is shipped for this channel yet"
+    },
+    {
+      "familyId": "atom.terraforming",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027box.set\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.volley",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027spawn.entity\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    },
+    {
+      "familyId": "atom.ward-brace",
+      "reason": "op \u0027Flag\u0027 is excluded by principle on family \u0027atom.ward-brace\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.ward-flux",
+      "reason": "op \u0027Replace\u0027 is excluded by principle on family \u0027atom.ward-flux\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.ward-link",
+      "reason": "op \u0027Replace\u0027 is excluded by principle on family \u0027atom.ward-link\u0027 \u2014 Replace/Flag substitute a constant where the power ladder requires f(Theta) (ssot-power-scale.md sections 2/5.1, PS-3); re-author as Flat to price it"
+    },
+    {
+      "familyId": "atom.ward-ward",
+      "reason": "channel \u0027status.resist\u0027 is a bare status family template (expand: status-category) \u2014 the concrete segment must be authored (\u0060status.\u003Cfamily\u003E.\u003Ccategory\u003E\u0060)"
+    },
+    {
+      "familyId": "atom.warded",
+      "reason": "no referenceBaseGameUnits for channel \u0027\u0027 (kind \u0027shield.grant\u0027 carries no op \u2014 resolved by the Flat game-units analogy, bands.v1.json familiesOutOfFourWaySplit)"
+    }
+  ],
+  "entries": []
+}

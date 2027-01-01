@@ -1,0 +1,1092 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-humanoid-head-guard-a",
+    "partition": "base-types/head-guard/humanoid/a",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "classes": 2,
+      "tags": 4,
+      "themes": 1,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.2",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.humanoid-head-a-002",
+          "item.humanoid-head-a-003",
+          "item.humanoid-head-a-005",
+          "item.humanoid-head-a-006",
+          "item.humanoid-head-a-007",
+          "item.humanoid-head-a-009",
+          "item.humanoid-head-a-010",
+          "item.humanoid-head-a-012"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.humanoid-head-a-001",
+          "item.humanoid-head-a-002",
+          "item.humanoid-head-a-003",
+          "item.humanoid-head-a-004",
+          "item.humanoid-head-a-005",
+          "item.humanoid-head-a-006",
+          "item.humanoid-head-a-007",
+          "item.humanoid-head-a-008",
+          "item.humanoid-head-a-009",
+          "item.humanoid-head-a-010",
+          "item.humanoid-head-a-011",
+          "item.humanoid-head-a-012",
+          "item.humanoid-head-a-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.humanoid-head-a-001",
+      "nameKey": "base.spun-cap",
+      "name": "Spun Cap",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.spun-cap",
+      "flavorKey": "flavor.base.spun-cap",
+      "flavor": "Cotton spun and bound. No armor, just a shield against the sun.",
+      "tags": [
+        "light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-a-005"
+    },
+    {
+      "id": "item.humanoid-head-a-002",
+      "nameKey": "base.quilted-hood",
+      "name": "Quilted Hood",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.quilted-hood",
+      "flavorKey": "flavor.base.quilted-hood",
+      "flavor": "Layered cloth sewn together with care. Someone wore it every day before you.",
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-a-006"
+    },
+    {
+      "id": "item.humanoid-head-a-003",
+      "nameKey": "base.woven-brim",
+      "name": "Woven Brim",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "trivial"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.woven-brim",
+      "flavorKey": "flavor.base.woven-brim",
+      "flavor": "A simple interlocked weave. Protective by virtue of how it sits, nothing more.",
+      "tags": [
+        "light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-a-007"
+    },
+    {
+      "id": "item.humanoid-head-a-004",
+      "nameKey": "base.secondhand-beanie",
+      "name": "Secondhand Beanie",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.secondhand-beanie",
+      "flavorKey": "flavor.base.secondhand-beanie",
+      "flavor": "Cast off by someone else. The stitches are loose but the yarn holds.",
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-a-008"
+    },
+    {
+      "id": "item.humanoid-head-a-005",
+      "nameKey": "base.boiled-bandana",
+      "name": "Boiled Bandana",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.boiled-bandana",
+      "flavorKey": "flavor.base.boiled-bandana",
+      "flavor": "Boiled leather, hardened but still flexible. Wraps around where cloth would slip.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-b-001"
+    },
+    {
+      "id": "item.humanoid-head-a-006",
+      "nameKey": "base.cured-sunhat",
+      "name": "Cured Sunhat",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.cured-sunhat",
+      "flavorKey": "flavor.base.cured-sunhat",
+      "flavor": "The brim catches the wind. The hide beneath is stiff but not unbearable.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-b-003"
+    },
+    {
+      "id": "item.humanoid-head-a-007",
+      "nameKey": "base.studded-crest",
+      "name": "Studded Crest",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.studded-crest",
+      "flavorKey": "flavor.base.studded-crest",
+      "flavor": "Studs worked into the leather. It stands up without being heavy.",
+      "tags": [
+        "medium-light",
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-b-005"
+    },
+    {
+      "id": "item.humanoid-head-a-008",
+      "nameKey": "base.oiled-hardhat",
+      "name": "Oiled Hardhat",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.oiled-hardhat",
+      "flavorKey": "flavor.base.oiled-hardhat",
+      "flavor": "Coated with oil to shed water and wear. It smells faintly of preservation.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-b-007"
+    },
+    {
+      "id": "item.humanoid-head-a-009",
+      "nameKey": "base.insulated-bucket",
+      "name": "Insulated Bucket",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.insulated-bucket",
+      "flavorKey": "flavor.base.insulated-bucket",
+      "flavor": "A discarded bucket lined with cloth, padded against impacts. Absurd protection.",
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-a-011"
+    },
+    {
+      "id": "item.humanoid-head-a-010",
+      "nameKey": "base.threadbare-pot",
+      "name": "Threadbare Pot",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "cloth",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.threadbare-pot",
+      "flavorKey": "flavor.base.threadbare-pot",
+      "flavor": "Worn through in places, patched in others. Still covers.",
+      "tags": [
+        "light",
+        "organic",
+        "defensive",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-a-012"
+    },
+    {
+      "id": "item.humanoid-head-a-011",
+      "nameKey": "base.supple-helmet",
+      "name": "Supple Helmet",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.supple-helmet",
+      "flavorKey": "flavor.base.supple-helmet",
+      "flavor": "Leather tanned until it moves like skin. Protection without restraint.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-b-010"
+    },
+    {
+      "id": "item.humanoid-head-a-012",
+      "nameKey": "base.creased-colander",
+      "name": "Creased Colander",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.creased-colander",
+      "flavorKey": "flavor.base.creased-colander",
+      "flavor": "Folded and worked until the creases hold their shape. Flexible armor.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-b-001"
+    },
+    {
+      "id": "item.humanoid-head-a-013",
+      "nameKey": "base.reinforced-visor",
+      "name": "Reinforced Visor",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.reinforced-visor",
+      "flavorKey": "flavor.base.reinforced-visor",
+      "flavor": "A rigid metal strip designed to protect the eyes and brow from downward strikes. It is bolted directly to the head-guard's existing headwear.",
+      "tags": [
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-014",
+      "nameKey": "base.reinforced-sallet",
+      "name": "Reinforced Sallet",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.reinforced-sallet",
+      "flavorKey": "flavor.base.reinforced-sallet",
+      "flavor": "A polished steel helm designed to protect the cranium from heavy downward strikes. Its narrow visor offers a focused view of the battlefield.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-015",
+      "nameKey": "base.steel-greathelm",
+      "name": "Steel Greathelm",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.steel-greathelm",
+      "flavorKey": "flavor.base.reinforced-sallet",
+      "flavor": "A polished steel helm designed to protect the cranium from downward strikes. Its narrow visor offers a focused field of vision for the vigilant.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-016",
+      "nameKey": "base.iron-visor",
+      "name": "Iron Visor",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "medium"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.iron-visor",
+      "flavorKey": "flavor.base.reinforced-sallet",
+      "flavor": "A polished steel helm designed to protect the cranium from downward strikes. Its narrow visor offers a clear line of sight for the vigilant.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-017",
+      "nameKey": "base.plated-visor-helm",
+      "name": "Steel Visor",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.plated-visor-helm",
+      "flavorKey": "flavor.base.reinforced-sallet",
+      "flavor": "A polished steel helm designed to protect the skull and neck from downward strikes. Its smooth surface is built to deflect glancing blows away from the eyes.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-018",
+      "nameKey": "base.plated-visor",
+      "name": "Plated Visor",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.plated-visor",
+      "flavorKey": "flavor.base.reinforced-sallet",
+      "flavor": "A polished steel helm designed to protect the cranium from heavy downward strikes. Its narrow visor offers a focused field of vision for the vigilant.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-019",
+      "nameKey": "base.steel-ribbed-coif",
+      "name": "Steel-Ribbed Coif",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.steel-ribbed-coif",
+      "flavorKey": "flavor.base.reinforced-sallet",
+      "flavor": "A polished steel helm designed to protect the cranium from downward strikes. Its smooth surface is meant to deflect blows away from the neck.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-020",
+      "nameKey": "base.steel-lined-coif",
+      "name": "Steel-Lined Coif",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "medium"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.steel-lined-coif",
+      "flavorKey": "flavor.base.reinforced-sallet",
+      "flavor": "A polished steel basin designed to protect the cranium from downward strikes. Its smooth surface is meant to deflect blows away from the neck.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-021",
+      "nameKey": "base.plated-gorget",
+      "name": "Plated Gorget",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "trivial"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.plated-gorget",
+      "flavorKey": "flavor.base.plated-gorget",
+      "flavor": "A rigid collar of interlocking metal plates designed to protect the neck and throat from downward strikes.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-022",
+      "nameKey": "base.polished-greathelm",
+      "name": "Polished Greathelm",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.polished-greathelm",
+      "flavorKey": "flavor.base.polished-greathelm",
+      "flavor": "A heavy, full-face helm designed to shield the wearer from both blade and blunt impact. Its wide brim provides a clear field of vision while protecting the neck.",
+      "tags": [
+        "heavy",
+        "metal",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-023",
+      "nameKey": "base.steel-gorget",
+      "name": "Steel Gorget",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.steel-gorget",
+      "flavorKey": "flavor.base.plated-gorget",
+      "flavor": "A rigid collar of interlocking steel designed to protect the throat and jawline from downward strikes.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-024",
+      "nameKey": "base.reinforced-neckguard",
+      "name": "Reinforced Neckguard",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.reinforced-neckguard",
+      "flavorKey": "flavor.base.plated-gorget",
+      "flavor": "A rigid collar of interlocking metal designed to protect the throat and jawline from downward strikes.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-025",
+      "nameKey": "base.reinforced-neck-guard",
+      "name": "Reinforced Guard",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.reinforced-neck-guard",
+      "flavorKey": "flavor.base.plated-gorget",
+      "flavor": "A rigid collar of interlocking metal designed to protect the throat and jawline from downward strikes.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-026",
+      "nameKey": "base.steel-neck-guard",
+      "name": "Steel Guard",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.steel-neck-guard",
+      "flavorKey": "flavor.base.plated-gorget",
+      "flavor": "A rigid collar of interlocking metal designed to protect the neck and jawline from downward strikes.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-027",
+      "nameKey": "base.steel-collar-plate",
+      "name": "Steel Collar",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "a",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.steel-collar-plate",
+      "flavorKey": "flavor.base.plated-gorget",
+      "flavor": "A rigid collar of interlocking steel designed to protect the throat and jawline from downward strikes.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-a-028",
+      "nameKey": "base.laminated-coif",
+      "name": "Laminated Coif",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "leather",
+      "band": "a",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "medium"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.laminated-coif",
+      "flavorKey": "flavor.base.laminated-coif",
+      "flavor": "Layers of toughened hide stitched together to protect the neck and jaw without sacrificing visibility.",
+      "tags": [
+        "medium",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-b-003"
+    }
+  ]
+}

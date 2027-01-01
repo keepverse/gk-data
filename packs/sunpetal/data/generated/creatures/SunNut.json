@@ -1,0 +1,43 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Light",
+  "elementSecondary": "Ice",
+  "gameTypeId": 1006,
+  "magnitudes": {
+    "combat.shield.capacity.omni": 59290,
+    "combat.shield.regen.omni": 970,
+    "combat.shield.toughness.omni": 2156,
+    "progression.bonus.arm2": 8624,
+    "progression.bonus.maxHp": 12936,
+    "resource.max.hp": 12936,
+    "resource.max.hunger": 12936,
+    "resource.max.qi": 6468,
+    "resource.max.spirit": 3234,
+    "resource.max.stamina": 28028,
+    "resource.regen.hp": 89,
+    "resource.regen.hunger": 323,
+    "resource.regen.qi": 431,
+    "resource.regen.spirit": 216,
+    "resource.regen.stamina": 1146
+  },
+  "pTheta": 1078,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "SunNut",
+  "theta": 31,
+  "traitPool": [
+    "damage-triggered resource release",
+    "high-durability",
+    "sun-generating"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "blessed",
+    "normal"
+  ]
+}

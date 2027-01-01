@@ -1,0 +1,688 @@
+{
+  "schemaVersion": 1,
+  "kind": "gem",
+  "_meta": {
+    "batch": "gems-g1",
+    "partition": "gems/1",
+    "contractVersion": 1,
+    "registryVersions": {
+      "bands": 1,
+      "core": 2,
+      "naming": 6,
+      "tags": 4,
+      "classes": 3,
+      "themes": 1,
+      "words": 5
+    },
+    "exemplarVersion": 1,
+    "promptVersion": "gem-gen/1",
+    "model": "google/gemma-4-26b-a4b-qat",
+    "authoredUtc": "2026-09-07T00:00:00Z",
+    "sourceRef": "entry-shapes.md#1"
+  },
+  "entries": [
+    {
+      "id": "gem.g1-001",
+      "nameKey": "gem.ember-shard",
+      "name": "Ember Shard",
+      "family": "atom.elemental-power",
+      "element": "fire",
+      "powerBand": "medium",
+      "affinityElement": "fire",
+      "iconKey": "icon.gem.ember-shard",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-002",
+      "nameKey": "gem.frost-shard",
+      "name": "Frost Shard",
+      "family": "atom.elemental-power",
+      "element": "ice",
+      "powerBand": "medium",
+      "affinityElement": "ice",
+      "iconKey": "icon.gem.frost-shard",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-003",
+      "nameKey": "gem.stone-shard",
+      "name": "Stone Shard",
+      "family": "atom.elemental-power",
+      "element": "earth",
+      "powerBand": "medium",
+      "affinityElement": "earth",
+      "iconKey": "icon.gem.stone-shard",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-004",
+      "nameKey": "gem.gale-shard",
+      "name": "Gale Shard",
+      "family": "atom.elemental-power",
+      "element": "air",
+      "powerBand": "medium",
+      "affinityElement": "air",
+      "iconKey": "icon.gem.gale-shard",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-005",
+      "nameKey": "gem.radiant-shard",
+      "name": "Radiant Shard",
+      "family": "atom.elemental-power",
+      "element": "light",
+      "powerBand": "medium",
+      "affinityElement": "light",
+      "iconKey": "icon.gem.radiant-shard",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-006",
+      "nameKey": "gem.umbral-shard",
+      "name": "Umbral Shard",
+      "family": "atom.elemental-power",
+      "element": "dark",
+      "powerBand": "medium",
+      "affinityElement": "dark",
+      "iconKey": "icon.gem.umbral-shard",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-007",
+      "nameKey": "gem.primal-shard",
+      "name": "Primal Shard",
+      "family": "atom.elemental-power",
+      "element": "omni",
+      "powerBand": "low",
+      "iconKey": "icon.gem.primal-shard",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-008",
+      "nameKey": "gem.vigor-fragment",
+      "name": "Vigor Fragment",
+      "family": "atom.vitality",
+      "powerBand": "medium",
+      "iconKey": "icon.gem.vigor-fragment",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "id": "gem.g1-009",
+      "nameKey": "gem.renewal-fragment",
+      "name": "Renewal Fragment",
+      "family": "atom.mending",
+      "powerBand": "high",
+      "iconKey": "icon.gem.renewal-fragment",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "id": "gem.g1-010",
+      "nameKey": "gem.aegis-gem",
+      "name": "Aegis Gem",
+      "family": "atom.warding",
+      "powerBand": "medium",
+      "iconKey": "icon.gem.aegis-gem",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "id": "gem.g1-011",
+      "nameKey": "gem.lifesteal-gem",
+      "name": "Lifesteal Gem",
+      "family": "atom.lifesteal",
+      "powerBand": "medium",
+      "iconKey": "icon.gem.lifesteal-gem",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "id": "gem.g1-012",
+      "nameKey": "gem.retribution-shard",
+      "name": "Retribution Shard",
+      "family": "atom.retribution",
+      "powerBand": "high",
+      "iconKey": "icon.gem.retribution-shard",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-013",
+      "nameKey": "gem.volley-fragment",
+      "name": "Volley Fragment",
+      "family": "atom.volley",
+      "powerBand": "medium",
+      "iconKey": "icon.gem.volley-fragment",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-014",
+      "nameKey": "gem.searing-fragment",
+      "name": "Searing Fragment",
+      "family": "atom.searing-strike",
+      "element": "fire",
+      "powerBand": "high",
+      "affinityElement": "fire",
+      "iconKey": "icon.gem.searing-fragment",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-015",
+      "nameKey": "gem.salving-pulse",
+      "name": "Salving Pulse",
+      "family": "atom.hit-mend",
+      "powerBand": "low",
+      "iconKey": "icon.gem.salving-pulse",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "id": "gem.g1-016",
+      "nameKey": "gem.retort-gem",
+      "name": "Retort Gem",
+      "family": "atom.hit-retort",
+      "powerBand": "medium",
+      "iconKey": "icon.gem.retort-gem",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-017",
+      "nameKey": "gem.followthrough-shard",
+      "name": "Follow-Through Shard",
+      "family": "atom.hit-followthrough",
+      "powerBand": "medium",
+      "iconKey": "icon.gem.followthrough-shard",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-018",
+      "nameKey": "gem.might-gem",
+      "name": "Might Gem",
+      "family": "atom.might",
+      "powerBand": "high",
+      "iconKey": "icon.gem.might-gem",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "id": "gem.g1-019",
+      "nameKey": "gem.fortitude-gem",
+      "name": "Fortitude Gem",
+      "family": "atom.fortitude",
+      "powerBand": "medium",
+      "iconKey": "icon.gem.fortitude-gem",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "id": "gem.g1-020",
+      "nameKey": "gem.resilience-gem",
+      "name": "Resilience Gem",
+      "family": "atom.resilience",
+      "powerBand": "high",
+      "iconKey": "icon.gem.resilience-gem",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.entangling",
+      "iconKey": "icon.gem.entangling-spore",
+      "id": "gem.g1-021",
+      "name": "Entangling Spore",
+      "nameKey": "gem.entangling-spore",
+      "powerBand": "medium",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.arm-op",
+      "iconKey": "icon.gem.hardened-shell",
+      "id": "gem.g1-022",
+      "name": "Hardened Shell",
+      "nameKey": "gem.hardened-shell",
+      "powerBand": "medium",
+      "tags": [
+        "sturdy",
+        "metal"
+      ]
+    },
+    {
+      "family": "atom.arm-plate",
+      "iconKey": "icon.gem.sturdy-layering",
+      "id": "gem.g1-023",
+      "name": "Sturdy Layering",
+      "nameKey": "gem.sturdy-layering",
+      "powerBand": "medium",
+      "tags": [
+        "metal",
+        "sturdy"
+      ]
+    },
+    {
+      "family": "atom.firelining",
+      "iconKey": "icon.gem.embercore",
+      "id": "gem.g1-024",
+      "name": "Ember Core",
+      "nameKey": "gem.embercore",
+      "powerBand": "medium",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.elpw-surge",
+      "iconKey": "icon.gem.volt-pulse",
+      "id": "gem.g1-025",
+      "name": "Volt Pulse",
+      "nameKey": "gem.volt-pulse",
+      "powerBand": "medium",
+      "tags": [
+        "arcane",
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.evd-evd",
+      "iconKey": "icon.gem.reflex",
+      "id": "gem.g1-026",
+      "name": "Swiftness of the Reflex",
+      "nameKey": "gem.reflex",
+      "powerBand": "high",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.flash-freeze",
+      "iconKey": "icon.gem.glacial-burst",
+      "id": "gem.g1-027",
+      "name": "Glacial Burst",
+      "nameKey": "gem.glacial-burst",
+      "powerBand": "low",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.freezing",
+      "iconKey": "icon.gem.frostbite",
+      "id": "gem.g1-028",
+      "name": "Frostbite",
+      "nameKey": "gem.frostbite",
+      "powerBand": "medium",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.gravedigging",
+      "iconKey": "icon.gem.relic-of-the-grave",
+      "id": "gem.g1-029",
+      "name": "Relic of the Grave",
+      "nameKey": "gem.relic-of-the-grave",
+      "powerBand": "high",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.gravemaking",
+      "iconKey": "icon.gem.gravemaker",
+      "id": "gem.g1-030",
+      "name": "Bone Grave",
+      "nameKey": "gem.gravemaker",
+      "powerBand": "low",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.immunity",
+      "iconKey": "icon.gem.aegis",
+      "id": "gem.g1-031",
+      "name": "Aegis Shell",
+      "nameKey": "gem.aegis",
+      "powerBand": "medium",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.life-graft",
+      "iconKey": "icon.gem.vitality-graft",
+      "id": "gem.g1-032",
+      "name": "Vitality Graft",
+      "nameKey": "gem.vitality-graft",
+      "powerBand": "high",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.life-surge",
+      "iconKey": "icon.gem.vitality-surge",
+      "id": "gem.g1-033",
+      "name": "Vitality Surge",
+      "nameKey": "gem.vitality-surge",
+      "powerBand": "low",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.marking",
+      "iconKey": "icon.gem.soul-sigil",
+      "id": "gem.g1-034",
+      "name": "Soul Sigil",
+      "nameKey": "gem.soul-sigil",
+      "powerBand": "medium",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.martyrdom",
+      "iconKey": "icon.gem.martyrs-soul",
+      "id": "gem.g1-035",
+      "name": "Soul of Martyr",
+      "nameKey": "gem.martyrs-soul",
+      "powerBand": "high",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.mesmerizing",
+      "iconKey": "icon.gem.hypnotic-dust",
+      "id": "gem.g1-036",
+      "name": "Hypnotic Dust",
+      "nameKey": "gem.hypnotic-dust",
+      "powerBand": "low",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.midas",
+      "iconKey": "icon.gem.midas-touch",
+      "id": "gem.g1-037",
+      "name": "Midas Touch",
+      "nameKey": "gem.midas-touch",
+      "powerBand": "medium",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.prec-focus",
+      "iconKey": "icon.gem.focusing-lens",
+      "id": "gem.g1-038",
+      "name": "Focusing Lens",
+      "nameKey": "gem.focusing-lens",
+      "powerBand": "high",
+      "tags": [
+        "mechanical",
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.regeneration",
+      "iconKey": "icon.gem.rejuvenation",
+      "id": "gem.g1-039",
+      "name": "Vitality Seed",
+      "nameKey": "gem.rejuvenation",
+      "powerBand": "low",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.rot-punisher",
+      "iconKey": "icon.gem.corrupted-verdict",
+      "id": "gem.g1-040",
+      "name": "Corrupted Verdict",
+      "nameKey": "gem.corrupted-verdict",
+      "powerBand": "medium",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.rotting",
+      "iconKey": "icon.gem.festering-core",
+      "id": "gem.g1-041",
+      "name": "Festering Core",
+      "nameKey": "gem.festering-core",
+      "powerBand": "high",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.shld-toughness",
+      "iconKey": "icon.gem.bulwark-essence",
+      "id": "gem.g1-042",
+      "name": "Bulwark Essence",
+      "nameKey": "gem.bulwark-essence",
+      "powerBand": "low",
+      "tags": [
+        "defensive",
+        "sturdy"
+      ]
+    },
+    {
+      "family": "atom.sparking",
+      "iconKey": "icon.gem.flicker",
+      "id": "gem.g1-043",
+      "name": "Glimmer Core",
+      "nameKey": "gem.flicker",
+      "powerBand": "medium",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.sporing",
+      "iconKey": "icon.gem.spore-infusion",
+      "id": "gem.g1-044",
+      "name": "Spore Infusion",
+      "nameKey": "gem.spore-infusion",
+      "powerBand": "high",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.sunbloom",
+      "iconKey": "icon.gem.solaris-core",
+      "id": "gem.g1-045",
+      "name": "Solaris Core",
+      "nameKey": "gem.solaris-core",
+      "powerBand": "low",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.sust-callus",
+      "iconKey": "icon.gem.callus",
+      "id": "gem.g1-046",
+      "name": "Callus",
+      "nameKey": "gem.callus",
+      "powerBand": "medium",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.sust-freshgraft",
+      "iconKey": "icon.gem.verdant-splinter",
+      "id": "gem.g1-047",
+      "name": "Verdant Splinter",
+      "nameKey": "gem.verdant-splinter",
+      "powerBand": "high",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.sust-grit",
+      "iconKey": "icon.gem.debris",
+      "id": "gem.g1-048",
+      "name": "Fragment of Dust",
+      "nameKey": "gem.debris",
+      "powerBand": "low",
+      "tags": [
+        "utility"
+      ]
+    },
+    {
+      "family": "atom.sust-husk",
+      "iconKey": "icon.gem.resurgent-shell",
+      "id": "gem.g1-049",
+      "name": "Resurgent Shell",
+      "nameKey": "gem.resurgent-shell",
+      "powerBand": "medium",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.tempo-haste",
+      "iconKey": "icon.gem.accelerated-reflexes",
+      "id": "gem.g1-050",
+      "name": "Accelerated Reflexes",
+      "nameKey": "gem.accelerated-reflexes",
+      "powerBand": "high",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.tempo-pulse",
+      "iconKey": "icon.gem.tempo-pulse",
+      "id": "gem.g1-051",
+      "name": "Tempo Pulse",
+      "nameKey": "gem.tempo-pulse",
+      "powerBand": "low",
+      "tags": [
+        "arcane",
+        "mechanical"
+      ]
+    },
+    {
+      "family": "atom.tempo-stampede",
+      "iconKey": "icon.gem.onslaught",
+      "id": "gem.g1-052",
+      "name": "Onslaught Fang",
+      "nameKey": "gem.onslaught",
+      "powerBand": "medium",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.tempo-surge",
+      "iconKey": "icon.gem.surging-momentum",
+      "id": "gem.g1-053",
+      "name": "Surging Momentum",
+      "nameKey": "gem.surging-momentum",
+      "powerBand": "high",
+      "tags": [
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.evd-shift",
+      "iconKey": "icon.gem.dodger",
+      "id": "gem.g1-054",
+      "name": "Fang of the Dodger",
+      "nameKey": "gem.dodger",
+      "powerBand": "medium",
+      "tags": [
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.prec-sync",
+      "iconKey": "icon.gem.finesse",
+      "id": "gem.g1-055",
+      "name": "Grace of the Blade",
+      "nameKey": "gem.finesse",
+      "powerBand": "high",
+      "tags": [
+        "mechanical",
+        "offensive"
+      ]
+    },
+    {
+      "family": "atom.shld-toughness-mod",
+      "iconKey": "icon.gem.shield-reinforcement",
+      "id": "gem.g1-056",
+      "name": "Shield Reinforcement",
+      "nameKey": "gem.shield-reinforcement",
+      "powerBand": "low",
+      "tags": [
+        "sturdy",
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.ward-link",
+      "iconKey": "icon.gem.soul-tether",
+      "id": "gem.g1-057",
+      "name": "Soul Tether",
+      "nameKey": "gem.soul-tether",
+      "powerBand": "medium",
+      "tags": [
+        "arcane",
+        "defensive"
+      ]
+    },
+    {
+      "family": "atom.ward-ward",
+      "iconKey": "icon.gem.unyielding-essence",
+      "id": "gem.g1-058",
+      "name": "Unyielding Essence",
+      "nameKey": "gem.unyielding-essence",
+      "powerBand": "high",
+      "tags": [
+        "sturdy",
+        "defensive"
+      ]
+    }
+  ]
+}

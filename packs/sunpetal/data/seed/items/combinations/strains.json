@@ -1,0 +1,892 @@
+{
+  "schemaVersion": 1,
+  "kind": "combination",
+  "_meta": {
+    "batch": "combination-gen-strain",
+    "partition": "combinations/strain",
+    "contractVersion": 1,
+    "registryVersions": {
+      "bands": 1,
+      "core": 2,
+      "naming": 10,
+      "tags": 4,
+      "classes": 3,
+      "themes": 1,
+      "words": 5
+    },
+    "exemplarVersion": 1,
+    "promptVersion": "strain-splice-gen/3",
+    "model": "combogen-reemit/1",
+    "authoredUtc": "1970-01-01T00:00:00Z",
+    "sourceRef": "docs/architecture/item-seedgen/spec-combination-write-unblock.md",
+    "amendments": [
+      {
+        "batch": "combogen-reemit/strain-1",
+        "note": "Re-emitted from the run ledger by seedsmith.adapters.items.combogen.authored.reemit (strain-splice-host SSH7.4/SSH7.6): the model's recorded answers are unchanged and only the emitted SHAPE moves — ingredient rows drop their tier, `grantedTier` is gone (SSH7.3), and identical families fold. No model call.",
+        "promptVersion": "n/a-deterministic-reemit",
+        "model": "combogen-reemit/strain-1",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-tier-ladder.md",
+        "entries": [
+          "combo.strain-agility-balance",
+          "combo.strain-composure-defense",
+          "combo.strain-composure-offense",
+          "combo.strain-ferocity-offense",
+          "combo.strain-focus-balance",
+          "combo.strain-focus-defense",
+          "combo.strain-focus-offense",
+          "combo.strain-fortitude-balance",
+          "combo.strain-might-offense",
+          "combo.strain-pierce-balance",
+          "combo.strain-pierce-defense",
+          "combo.strain-pierce-offense",
+          "combo.strain-precision-balance",
+          "combo.strain-precision-offense"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "combo.strain-agility-balance",
+      "nameKey": "combination.strain-agility-balance",
+      "name": "Weightless Pivot",
+      "flavor": "A momentary lapse in physics where the user is simply no longer where the blow landed.",
+      "shape": "strain",
+      "aptitudes": [
+        "Agility"
+      ],
+      "archetype": "balance",
+      "hostRole": "armament-primary",
+      "hostFrame": "humanoid",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.evasion",
+          "quantity": 1
+        },
+        {
+          "family": "atom.precision",
+          "quantity": 1
+        },
+        {
+          "family": "atom.quickening",
+          "quantity": 1
+        },
+        {
+          "family": "atom.swiftness",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.evasion"
+      ]
+    },
+    {
+      "id": "combo.strain-bulwark-balance",
+      "nameKey": "combination.strain-bulwark-balance",
+      "name": "Bastion of the Bulwark",
+      "flavor": "A rhythmic cadence of parries that converts momentum into a steady, unyielding presence.",
+      "shape": "strain",
+      "aptitudes": [
+        "Bulwark"
+      ],
+      "archetype": "balance",
+      "hostRole": "core-guard",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.bonding",
+          "quantity": 1
+        },
+        {
+          "family": "atom.bulwark",
+          "quantity": 1
+        },
+        {
+          "family": "atom.econ-endure",
+          "quantity": 1
+        },
+        {
+          "family": "atom.fortitude",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.shield-regen",
+        "atom.stoicism"
+      ]
+    },
+    {
+      "id": "combo.strain-bulwark-defense",
+      "nameKey": "combination.strain-bulwark-defense",
+      "name": "Bulwark Aegis",
+      "flavor": "A heavy, unyielding barrier that absorbs the brunt of the assault.",
+      "shape": "strain",
+      "aptitudes": [
+        "Bulwark"
+      ],
+      "archetype": "defense",
+      "hostRole": "core-guard",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.arm-plate",
+          "quantity": 1
+        },
+        {
+          "family": "atom.arm-riveting",
+          "quantity": 1
+        },
+        {
+          "family": "atom.bulwark",
+          "quantity": 2
+        }
+      ],
+      "grants": [
+        "atom.shld-surge",
+        "atom.evd-harden"
+      ]
+    },
+    {
+      "id": "combo.strain-bulwark-offense",
+      "nameKey": "combination.strain-bulwark-offense",
+      "name": "Bastion of Impact",
+      "flavor": "A sudden, crushing weight that halts momentum in its tracks.",
+      "shape": "strain",
+      "aptitudes": [
+        "Bulwark"
+      ],
+      "archetype": "offense",
+      "hostRole": "armament-primary",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.arm-op",
+          "quantity": 2
+        },
+        {
+          "family": "atom.bulwark",
+          "quantity": 1
+        },
+        {
+          "family": "atom.ferocity",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.shld-breach",
+        "atom.might"
+      ]
+    },
+    {
+      "id": "combo.strain-composure-defense",
+      "nameKey": "combination.strain-composure-defense",
+      "name": "Stilled Pulse",
+      "flavor": "A rhythmic, unshakeable stillness that denies the chaos of the strike.",
+      "shape": "strain",
+      "aptitudes": [
+        "Composure"
+      ],
+      "archetype": "defense",
+      "hostRole": "core-guard",
+      "hostFrame": "humanoid",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.evasion",
+          "quantity": 2
+        },
+        {
+          "family": "atom.fortitude",
+          "quantity": 2
+        }
+      ],
+      "grants": [
+        "atom.stoicism",
+        "atom.warding"
+      ]
+    },
+    {
+      "id": "combo.strain-composure-offense",
+      "nameKey": "combination.strain-composure-offense",
+      "name": "Unfaltering Edge",
+      "flavor": "A rhythm of strikes so precise they leave no room for the chaos of luck.",
+      "shape": "strain",
+      "aptitudes": [
+        "Composure"
+      ],
+      "archetype": "offense",
+      "hostRole": "armament-primary",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.evd-shift",
+          "quantity": 3
+        },
+        {
+          "family": "atom.ferocity",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.precision",
+        "atom.evd-seal"
+      ]
+    },
+    {
+      "id": "combo.strain-ferocity-offense",
+      "nameKey": "combination.strain-ferocity-offense",
+      "name": "Unstoppable Momentum",
+      "flavor": "The bastion does not wait for the breach; it becomes the breach.",
+      "shape": "strain",
+      "aptitudes": [
+        "Ferocity"
+      ],
+      "archetype": "offense",
+      "hostRole": "armament-primary",
+      "hostFrame": "humanoid",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.cruelty",
+          "quantity": 1
+        },
+        {
+          "family": "atom.ferocity",
+          "quantity": 2
+        },
+        {
+          "family": "atom.hit-followthrough",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.precision",
+        "atom.savagery"
+      ]
+    },
+    {
+      "id": "combo.strain-focus-balance",
+      "nameKey": "combination.strain-focus-balance",
+      "name": "Steady Pulse",
+      "flavor": "A rhythmic cadence of effort and recovery, where every exertion is met with a measured return.",
+      "shape": "strain",
+      "aptitudes": [
+        "Focus"
+      ],
+      "archetype": "balance",
+      "hostRole": "core-guard",
+      "hostFrame": "humanoid",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.econ-muster",
+          "quantity": 1
+        },
+        {
+          "family": "atom.hit-followthrough",
+          "quantity": 1
+        },
+        {
+          "family": "atom.hit-mend",
+          "quantity": 1
+        },
+        {
+          "family": "atom.quickening",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.shield-regen",
+        "atom.quickening"
+      ]
+    },
+    {
+      "id": "combo.strain-focus-defense",
+      "nameKey": "combination.strain-focus-defense",
+      "name": "Iron Rhythm",
+      "flavor": "A rhythmic, efficient circulation of qi that stabilizes the spirit before the storm.",
+      "shape": "strain",
+      "aptitudes": [
+        "Focus"
+      ],
+      "archetype": "defense",
+      "hostRole": "core-guard",
+      "hostFrame": "humanoid",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.cleansing",
+          "quantity": 1
+        },
+        {
+          "family": "atom.econ-endure",
+          "quantity": 2
+        },
+        {
+          "family": "atom.mending",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.shield-regen",
+        "atom.quickening"
+      ]
+    },
+    {
+      "id": "combo.strain-focus-offense",
+      "nameKey": "combination.strain-focus-offense",
+      "name": "Flowing Spirit",
+      "flavor": "The rhythm of the strike dictates the rhythm of the soul; strike once, and the next is already halfway there.",
+      "shape": "strain",
+      "aptitudes": [
+        "Focus"
+      ],
+      "archetype": "offense",
+      "hostRole": "armament-primary",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.hit-followthrough",
+          "quantity": 1
+        },
+        {
+          "family": "atom.precision",
+          "quantity": 2
+        },
+        {
+          "family": "atom.quickening",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.quickening"
+      ]
+    },
+    {
+      "id": "combo.strain-fortitude-balance",
+      "nameKey": "combination.strain-fortitude-balance",
+      "name": "Equilibrium of the Unyielding",
+      "flavor": "A steady rhythm of impact and absorption, where every blow received is transmuted into a foundation for the next.",
+      "shape": "strain",
+      "aptitudes": [
+        "Fortitude"
+      ],
+      "archetype": "balance",
+      "hostRole": "core-guard",
+      "hostFrame": "humanoid",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.arm-plate",
+          "quantity": 1
+        },
+        {
+          "family": "atom.fortitude",
+          "quantity": 2
+        },
+        {
+          "family": "atom.mending",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.shield-regen",
+        "atom.resilience"
+      ]
+    },
+    {
+      "id": "combo.strain-fortitude-defense",
+      "nameKey": "combination.strain-fortitude-defense",
+      "name": "Bulwark of the Carapace",
+      "flavor": "A layered shell that absorbs the impact of a thousand blows, turning momentum into stillness.",
+      "shape": "strain",
+      "aptitudes": [
+        "Fortitude"
+      ],
+      "archetype": "defense",
+      "hostRole": "core-guard",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.arm-plate",
+          "quantity": 1
+        },
+        {
+          "family": "atom.arm-welding",
+          "quantity": 1
+        },
+        {
+          "family": "atom.bulwark",
+          "quantity": 1
+        },
+        {
+          "family": "atom.carapace",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.shield-toughness",
+        "atom.ward-harden"
+      ]
+    },
+    {
+      "id": "combo.strain-fortitude-offense",
+      "nameKey": "combination.strain-fortitude-offense",
+      "name": "Impact of the Iron",
+      "flavor": "Every blow struck carries the weight of an avalanche, crushing the resolve of the enemy through pure kinetic momentum.",
+      "shape": "strain",
+      "aptitudes": [
+        "Fortitude"
+      ],
+      "archetype": "offense",
+      "hostRole": "armament-primary",
+      "hostFrame": "humanoid",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.ferocity",
+          "quantity": 3
+        },
+        {
+          "family": "atom.fortitude",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.might",
+        "atom.shld-breach"
+      ]
+    },
+    {
+      "id": "combo.strain-might-offense",
+      "nameKey": "combination.strain-might-offense",
+      "name": "Savage Verdict",
+      "flavor": "Every blow lands like a verdict -- the wearer doesn't ask permission to hit harder.",
+      "shape": "strain",
+      "aptitudes": [
+        "Might"
+      ],
+      "archetype": "offense",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.ferocity",
+          "quantity": 1
+        },
+        {
+          "family": "atom.keen-edge",
+          "quantity": 1
+        },
+        {
+          "family": "atom.might",
+          "quantity": 1
+        },
+        {
+          "family": "atom.savagery",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.savagery"
+      ]
+    },
+    {
+      "id": "combo.strain-onslaught-balance",
+      "nameKey": "combination.strain-onslaught-balance",
+      "name": "Impact Plate",
+      "flavor": "A heavy, reinforced slab designed to absorb the kinetic energy of a charge and return it as a rhythmic pulse.",
+      "shape": "strain",
+      "aptitudes": [
+        "Onslaught"
+      ],
+      "archetype": "balance",
+      "hostRole": "core-guard",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.arm-plate",
+          "quantity": 2
+        },
+        {
+          "family": "atom.arm-welding",
+          "quantity": 1
+        },
+        {
+          "family": "atom.tempo-surge",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.shld-cycle",
+        "atom.shld-surge"
+      ]
+    },
+    {
+      "id": "combo.strain-onslaught-defense",
+      "nameKey": "combination.strain-onslaught-defense",
+      "name": "Impact Bulwark",
+      "flavor": "A relentless wall of force that refuses to yield.",
+      "shape": "strain",
+      "aptitudes": [
+        "Onslaught"
+      ],
+      "archetype": "defense",
+      "hostRole": "core-guard",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.arm-plate",
+          "quantity": 1
+        },
+        {
+          "family": "atom.arm-riveting",
+          "quantity": 1
+        },
+        {
+          "family": "atom.bulwark",
+          "quantity": 1
+        },
+        {
+          "family": "atom.tempo-surge",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.shld-cycle",
+        "atom.resilience"
+      ]
+    },
+    {
+      "id": "combo.strain-onslaught-offense",
+      "nameKey": "combination.strain-onslaught-offense",
+      "name": "Breach of Onslaught",
+      "flavor": "The momentum of the strike ignores the strength of the wall.",
+      "shape": "strain",
+      "aptitudes": [
+        "Onslaught"
+      ],
+      "archetype": "offense",
+      "hostRole": "armament-primary",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.cruelty",
+          "quantity": 1
+        },
+        {
+          "family": "atom.death-salvo",
+          "quantity": 1
+        },
+        {
+          "family": "atom.ferocity",
+          "quantity": 2
+        }
+      ],
+      "grants": [
+        "atom.shld-breach",
+        "atom.savagery"
+      ]
+    },
+    {
+      "id": "combo.strain-pierce-balance",
+      "nameKey": "combination.strain-pierce-balance",
+      "name": "Needle-Point Equilibrium",
+      "flavor": "A precise alignment of weight and edge that finds the structural flaw in any defense.",
+      "shape": "strain",
+      "aptitudes": [
+        "Pierce"
+      ],
+      "archetype": "balance",
+      "hostRole": "core-guard",
+      "hostFrame": "humanoid",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.arm-riveting",
+          "quantity": 1
+        },
+        {
+          "family": "atom.arm-welding",
+          "quantity": 1
+        },
+        {
+          "family": "atom.evd-evd",
+          "quantity": 1
+        },
+        {
+          "family": "atom.evd-shift",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.shld-breach",
+        "atom.enhance-resilience"
+      ]
+    },
+    {
+      "id": "combo.strain-pierce-defense",
+      "nameKey": "combination.strain-pierce-defense",
+      "name": "Needle-Point Bastion",
+      "flavor": "A defensive posture so precise it finds the microscopic gaps in any fortification.",
+      "shape": "strain",
+      "aptitudes": [
+        "Pierce"
+      ],
+      "archetype": "defense",
+      "hostRole": "core-guard",
+      "hostFrame": "humanoid",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.arm-riveting",
+          "quantity": 4
+        }
+      ],
+      "grants": [
+        "atom.prec-focus",
+        "atom.enhance-fortify"
+      ]
+    },
+    {
+      "id": "combo.strain-pierce-offense",
+      "nameKey": "combination.strain-pierce-offense",
+      "name": "Piercing Needle",
+      "flavor": "A strike so precise it ignores the thickness of the steel it meets.",
+      "shape": "strain",
+      "aptitudes": [
+        "Pierce"
+      ],
+      "archetype": "offense",
+      "hostRole": "armament-primary",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.ferocity",
+          "quantity": 1
+        },
+        {
+          "family": "atom.keen-edge",
+          "quantity": 2
+        },
+        {
+          "family": "atom.precision",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.precision"
+      ]
+    },
+    {
+      "id": "combo.strain-precision-balance",
+      "nameKey": "combination.strain-precision-balance",
+      "name": "Steady Sight",
+      "flavor": "A focused stillness that turns the incoming storm into a predictable rhythm.",
+      "shape": "strain",
+      "aptitudes": [
+        "Precision"
+      ],
+      "archetype": "balance",
+      "hostRole": "core-guard",
+      "hostFrame": "humanoid",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.arm-plate",
+          "quantity": 1
+        },
+        {
+          "family": "atom.arm-riveting",
+          "quantity": 1
+        },
+        {
+          "family": "atom.arm-welding",
+          "quantity": 1
+        },
+        {
+          "family": "atom.evd-evd",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.evd-seal",
+        "atom.prec-focus"
+      ]
+    },
+    {
+      "id": "combo.strain-precision-offense",
+      "nameKey": "combination.strain-precision-offense",
+      "name": "Unavoidable Trajectory",
+      "flavor": "A calculated path that renders evasion a mathematical impossibility.",
+      "shape": "strain",
+      "aptitudes": [
+        "Precision"
+      ],
+      "archetype": "offense",
+      "hostRole": "armament-primary",
+      "hostFrame": "humanoid",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.ferocity",
+          "quantity": 2
+        },
+        {
+          "family": "atom.keen-edge",
+          "quantity": 2
+        }
+      ],
+      "grants": [
+        "atom.precision"
+      ]
+    },
+    {
+      "id": "combo.strain-retribution-offense",
+      "nameKey": "combination.strain-retribution-offense",
+      "name": "Echo of Retribution",
+      "flavor": "Every blow struck against the bastion is returned with interest.",
+      "shape": "strain",
+      "aptitudes": [
+        "Retribution"
+      ],
+      "archetype": "offense",
+      "hostRole": "armament-primary",
+      "hostFrame": "humanoid",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.cruelty",
+          "quantity": 1
+        },
+        {
+          "family": "atom.death-harvest",
+          "quantity": 1
+        },
+        {
+          "family": "atom.death-salvo",
+          "quantity": 1
+        },
+        {
+          "family": "atom.ferocity",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.might",
+        "atom.tempo-surge"
+      ]
+    },
+    {
+      "id": "combo.strain-vigor-balance",
+      "nameKey": "combination.strain-vigor-balance",
+      "name": "Vigor Bastion",
+      "flavor": "A steady pulse that refuses to falter under pressure.",
+      "shape": "strain",
+      "aptitudes": [
+        "Vigor"
+      ],
+      "archetype": "balance",
+      "hostRole": "core-guard",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.bonding",
+          "quantity": 1
+        },
+        {
+          "family": "atom.bulwark",
+          "quantity": 1
+        },
+        {
+          "family": "atom.econ-endure",
+          "quantity": 1
+        },
+        {
+          "family": "atom.fortitude",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.shield-regen",
+        "atom.tempo-pulse"
+      ]
+    },
+    {
+      "id": "combo.strain-vigor-defense",
+      "nameKey": "combination.strain-vigor-defense",
+      "name": "Bulwark of the Shell",
+      "flavor": "A layered fortification that thickens as the weight of impact settles.",
+      "shape": "strain",
+      "aptitudes": [
+        "Vigor"
+      ],
+      "archetype": "defense",
+      "hostRole": "core-guard",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.arm-hardening",
+          "quantity": 1
+        },
+        {
+          "family": "atom.arm-plate",
+          "quantity": 1
+        },
+        {
+          "family": "atom.bulwark",
+          "quantity": 1
+        },
+        {
+          "family": "atom.carapace",
+          "quantity": 1
+        }
+      ],
+      "grants": [
+        "atom.shield-toughness",
+        "atom.shld-surge"
+      ]
+    },
+    {
+      "id": "combo.strain-vigor-offense",
+      "nameKey": "combination.strain-vigor-offense",
+      "name": "Fist of Vigor",
+      "flavor": "A heavy blow that converts the momentum of a collision into a sudden surge of vitality.",
+      "shape": "strain",
+      "aptitudes": [
+        "Vigor"
+      ],
+      "archetype": "offense",
+      "hostRole": "armament-primary",
+      "hostFrame": "plant",
+      "minSockets": 4,
+      "ingredients": [
+        {
+          "family": "atom.elpw-surge",
+          "quantity": 2
+        },
+        {
+          "family": "atom.ferocity",
+          "quantity": 2
+        }
+      ],
+      "grants": [
+        "atom.life-surge",
+        "atom.shld-surge"
+      ]
+    }
+  ]
+}

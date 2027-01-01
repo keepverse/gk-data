@@ -1,0 +1,35 @@
+{
+  "capacity": 24,
+  "items": {
+    "item.sword.short": {
+      "name": "Short Sword",
+      "slot": "weapon",
+      "rarity": "common",
+      "icon": "sword",
+      "description": "A plain blade. +1 attack.",
+      "stats": { "attack": 1 }
+    },
+    "item.shield.wooden": {
+      "name": "Wooden Shield",
+      "slot": "offhand",
+      "rarity": "common",
+      "icon": "shield",
+      "description": "Rough planks bound in iron.",
+      "stats": { "defense": 1 }
+    },
+    "item.potion.heal": {
+      "name": "Healing Potion",
+      "slot": "consumable",
+      "rarity": "common",
+      "icon": "potion",
+      "description": "Restores a little health."
+    },
+    "item.tome.tactics": {
+      "name": "Tome of Tactics",
+      "slot": "relic",
+      "rarity": "rare",
+      "icon": "book",
+      "description": "Notes from an old campaign."
+    }
+  }
+}

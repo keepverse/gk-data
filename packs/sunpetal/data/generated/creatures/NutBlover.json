@@ -1,0 +1,49 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 1255,
+  "magnitudes": {
+    "combat.block.strength.omni": 1132,
+    "combat.defense.omni": 679,
+    "combat.parry.strength.omni": 1132,
+    "combat.shield.capacity.omni": 24578,
+    "combat.shield.regen.omni": 291,
+    "combat.shield.toughness.omni": 1100,
+    "progression.bonus.arm1": 6037,
+    "progression.bonus.arm2": 2587,
+    "progression.bonus.defense": 4528,
+    "progression.bonus.maxHp": 3881,
+    "resource.max.hp": 28028,
+    "resource.max.hunger": 17464,
+    "resource.max.qi": 6468,
+    "resource.max.spirit": 3234,
+    "resource.max.stamina": 18972,
+    "resource.regen.hp": 43,
+    "resource.regen.hunger": 701,
+    "resource.regen.qi": 431,
+    "resource.regen.spirit": 216,
+    "resource.regen.stamina": 1023
+  },
+  "pTheta": 1078,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "NutBlover",
+  "theta": 31,
+  "traitPool": [
+    "damage-absorption",
+    "levitation",
+    "passive-regeneration"
+  ],
+  "variantCount": 3,
+  "variants": [
+    "blessed",
+    "cursed",
+    "normal"
+  ]
+}

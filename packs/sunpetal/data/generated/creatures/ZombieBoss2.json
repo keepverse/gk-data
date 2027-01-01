@@ -1,0 +1,42 @@
+{
+  "acquisition": "CaptureOnly",
+  "attackIntervalMs": 3000,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 46,
+  "magnitudes": {
+    "combat.defense.omni": 4320,
+    "progression.bonus.defense": 14400,
+    "progression.bonus.maxHp": 11520,
+    "resource.max.hp": 14400,
+    "resource.max.hunger": 14400,
+    "resource.max.qi": 8640,
+    "resource.max.spirit": 4320,
+    "resource.max.stamina": 11520,
+    "resource.regen.hp": 30,
+    "resource.regen.hunger": 432,
+    "resource.regen.qi": 576,
+    "resource.regen.spirit": 288,
+    "resource.regen.stamina": 720
+  },
+  "pTheta": 1440,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "zombie",
+  "speciesId": "ZombieBoss2",
+  "theta": 40,
+  "traitPool": [
+    "combat_phase_unlocking",
+    "conveyor_clearing",
+    "item_fusion_catalyst",
+    "vehicle_summoning"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "cursed"
+  ]
+}

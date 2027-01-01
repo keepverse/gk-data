@@ -1,0 +1,42 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": "Fire",
+  "gameTypeId": 1103,
+  "magnitudes": {
+    "combat.power.omni": 299,
+    "combat.shield.pen.omni": 374,
+    "resource.max.hp": 1122,
+    "resource.max.hunger": 935,
+    "resource.max.qi": 2618,
+    "resource.max.spirit": 561,
+    "resource.max.stamina": 1496,
+    "resource.regen.hp": 56,
+    "resource.regen.hunger": 56,
+    "resource.regen.qi": 150,
+    "resource.regen.spirit": 37,
+    "resource.regen.stamina": 94
+  },
+  "pTheta": 187,
+  "rangeCells": 5,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "MagnetCactus",
+  "theta": 4,
+  "traitPool": [
+    "aerial-priority targeting",
+    "magnetic spike projection",
+    "metallic armor exploitation",
+    "structural sabotage"
+  ],
+  "variantCount": 3,
+  "variants": [
+    "corrupted",
+    "mutated",
+    "normal"
+  ]
+}

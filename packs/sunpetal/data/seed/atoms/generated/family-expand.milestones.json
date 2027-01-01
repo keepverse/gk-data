@@ -1,0 +1,1306 @@
+{
+  "schemaVersion": 1,
+  "kind": "atom",
+  "entries": [
+    {
+      "family": "atom.enhance-bastion",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Bastion T1",
+      "params": {
+        "channel": "defense",
+        "op": "flat",
+        "amount": {
+          "min": 1,
+          "max": 1,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-bastion",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Bastion T2",
+      "params": {
+        "channel": "defense",
+        "op": "flat",
+        "amount": {
+          "min": 1,
+          "max": 3,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-bastion",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Bastion T3",
+      "params": {
+        "channel": "defense",
+        "op": "flat",
+        "amount": {
+          "min": 3,
+          "max": 5,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-bastion",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Bastion T4",
+      "params": {
+        "channel": "defense",
+        "op": "flat",
+        "amount": {
+          "min": 5,
+          "max": 9,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-bastion",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Bastion T5",
+      "params": {
+        "channel": "defense",
+        "op": "flat",
+        "amount": {
+          "min": 8,
+          "max": 16,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-edge",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Edge T1",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 2,
+          "max": 4,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-edge",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Edge T2",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 3,
+          "max": 7,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-edge",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Edge T3",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 6,
+          "max": 12,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-edge",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Edge T4",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 11,
+          "max": 21,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-edge",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Edge T5",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 19,
+          "max": 37,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-fortify",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Fortify T1",
+      "params": {
+        "channel": "maxHp",
+        "op": "increased",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-fortify",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Fortify T2",
+      "params": {
+        "channel": "maxHp",
+        "op": "increased",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-fortify",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Fortify T3",
+      "params": {
+        "channel": "maxHp",
+        "op": "increased",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-fortify",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Fortify T4",
+      "params": {
+        "channel": "maxHp",
+        "op": "increased",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-fortify",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Fortify T5",
+      "params": {
+        "channel": "maxHp",
+        "op": "increased",
+        "amount": {
+          "min": 219,
+          "max": 435,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-girth",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Girth T1",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 16,
+          "max": 32,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-girth",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Girth T2",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 28,
+          "max": 56,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-girth",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Girth T3",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 50,
+          "max": 98,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-girth",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Girth T4",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 87,
+          "max": 173,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-girth",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Girth T5",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 153,
+          "max": 303,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-might",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Might T1",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 2,
+          "max": 4,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-might",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Might T2",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 3,
+          "max": 7,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-might",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Might T3",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 6,
+          "max": 12,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-might",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Might T4",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 11,
+          "max": 21,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-might",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Might T5",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 19,
+          "max": 37,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-prowess",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Prowess T1",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 2,
+          "max": 4,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-prowess",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Prowess T2",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 3,
+          "max": 7,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-prowess",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Prowess T3",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 6,
+          "max": 12,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-prowess",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Prowess T4",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 11,
+          "max": 21,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-prowess",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Prowess T5",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 19,
+          "max": 37,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-recovery",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Recovery T1",
+      "params": {
+        "channel": "hp",
+        "op": "flat",
+        "amount": {
+          "min": 16,
+          "max": 32,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-recovery",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Recovery T2",
+      "params": {
+        "channel": "hp",
+        "op": "flat",
+        "amount": {
+          "min": 28,
+          "max": 56,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-recovery",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Recovery T3",
+      "params": {
+        "channel": "hp",
+        "op": "flat",
+        "amount": {
+          "min": 50,
+          "max": 98,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-recovery",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Recovery T4",
+      "params": {
+        "channel": "hp",
+        "op": "flat",
+        "amount": {
+          "min": 87,
+          "max": 173,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-recovery",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Recovery T5",
+      "params": {
+        "channel": "hp",
+        "op": "flat",
+        "amount": {
+          "min": 153,
+          "max": 303,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-resilience",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Resilience T1",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 16,
+          "max": 32,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-resilience",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Resilience T2",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 28,
+          "max": 56,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-resilience",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Resilience T3",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 50,
+          "max": 98,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-resilience",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Resilience T4",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 87,
+          "max": 173,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-resilience",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Resilience T5",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 153,
+          "max": 303,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-savagery",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Savagery T1",
+      "params": {
+        "channel": "atk",
+        "op": "increased",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-savagery",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Savagery T2",
+      "params": {
+        "channel": "atk",
+        "op": "increased",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-savagery",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Savagery T3",
+      "params": {
+        "channel": "atk",
+        "op": "increased",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-savagery",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Savagery T4",
+      "params": {
+        "channel": "atk",
+        "op": "increased",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-savagery",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Savagery T5",
+      "params": {
+        "channel": "atk",
+        "op": "increased",
+        "amount": {
+          "min": 219,
+          "max": 435,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-swift",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Swift T1",
+      "params": {
+        "channel": "plantMoveSpeed",
+        "op": "increased",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "utility": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-swift",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Swift T2",
+      "params": {
+        "channel": "plantMoveSpeed",
+        "op": "increased",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "utility": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-swift",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Swift T3",
+      "params": {
+        "channel": "plantMoveSpeed",
+        "op": "increased",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "utility": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-swift",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Swift T4",
+      "params": {
+        "channel": "plantMoveSpeed",
+        "op": "increased",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "utility": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-swift",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Swift T5",
+      "params": {
+        "channel": "plantMoveSpeed",
+        "op": "increased",
+        "amount": {
+          "min": 219,
+          "max": 435,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "utility": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-vigor",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Vigor T1",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 16,
+          "max": 32,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-vigor",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Vigor T2",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 28,
+          "max": 56,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-vigor",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Vigor T3",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 50,
+          "max": 98,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-vigor",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Vigor T4",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 87,
+          "max": 173,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-vigor",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Vigor T5",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 153,
+          "max": 303,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-vitality",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Vitality T1",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 16,
+          "max": 32,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-vitality",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Vitality T2",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 28,
+          "max": 56,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-vitality",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Vitality T3",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 50,
+          "max": 98,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-vitality",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Vitality T4",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 87,
+          "max": 173,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-vitality",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Vitality T5",
+      "params": {
+        "channel": "maxHp",
+        "op": "flat",
+        "amount": {
+          "min": 153,
+          "max": 303,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "defensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-zenith",
+      "tier": 1,
+      "kind": "stat.modify",
+      "name": "Enhancement Zenith T1",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 2,
+          "max": 4,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-zenith",
+      "tier": 2,
+      "kind": "stat.modify",
+      "name": "Enhancement Zenith T2",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 3,
+          "max": 7,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-zenith",
+      "tier": 3,
+      "kind": "stat.modify",
+      "name": "Enhancement Zenith T3",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 6,
+          "max": 12,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-zenith",
+      "tier": 4,
+      "kind": "stat.modify",
+      "name": "Enhancement Zenith T4",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 11,
+          "max": 21,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.enhance-zenith",
+      "tier": 5,
+      "kind": "stat.modify",
+      "name": "Enhancement Zenith T5",
+      "params": {
+        "channel": "atk",
+        "op": "flat",
+        "amount": {
+          "min": 19,
+          "max": 37,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "milestones.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    }
+  ]
+}

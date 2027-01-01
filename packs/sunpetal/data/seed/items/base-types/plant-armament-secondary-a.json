@@ -1,0 +1,1075 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-plant-thorn-a",
+    "partition": "base-types/armament-secondary/plant/a",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.3",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.plant-thorn-a-002",
+          "item.plant-thorn-a-003",
+          "item.plant-thorn-a-004",
+          "item.plant-thorn-a-006",
+          "item.plant-thorn-a-007",
+          "item.plant-thorn-a-008",
+          "item.plant-thorn-a-009",
+          "item.plant-thorn-a-011",
+          "item.plant-thorn-a-012",
+          "item.plant-thorn-a-016",
+          "item.plant-thorn-a-017",
+          "item.plant-thorn-a-018",
+          "item.plant-thorn-a-019",
+          "item.plant-thorn-a-020",
+          "item.plant-thorn-a-021",
+          "item.plant-thorn-a-022",
+          "item.plant-thorn-a-023",
+          "item.plant-thorn-a-024",
+          "item.plant-thorn-a-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.plant-thorn-a-001",
+      "nameKey": "base.fuming-thorn",
+      "name": "Fuming Thorn",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "censer",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.fuming-thorn",
+      "flavorKey": "flavor.base.fuming-thorn",
+      "flavor": "Smoke curls from the puncture. Inhale and you understand pain.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-002",
+      "nameKey": "base.vaporous-prickle",
+      "name": "Vaporous Prickle",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "censer",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.vaporous-prickle",
+      "flavorKey": "flavor.base.vaporous-prickle",
+      "flavor": "A mist guards the smallest points. What dissolves can still defend.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-003",
+      "nameKey": "base.smoking-nettle",
+      "name": "Smoking Nettle",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "censer",
+      "band": "a",
+      "implicit": {
+        "family": "atom.lifesteal",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.smoking-nettle",
+      "flavorKey": "flavor.base.smoking-nettle",
+      "flavor": "Contact feeds it. Every brush draws something back.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-004",
+      "nameKey": "base.wafting-gum",
+      "name": "Wafting Gum",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "censer",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "trivial"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.wafting-gum",
+      "flavorKey": "flavor.base.wafting-gum",
+      "flavor": "Sticky vapor hangs in the air. It does not disperse — it settles.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-005",
+      "nameKey": "base.perfumed-aculeus",
+      "name": "Perfumed Aculeus",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "censer",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.perfumed-aculeus",
+      "flavorKey": "flavor.base.perfumed-aculeus",
+      "flavor": "A Latin name for the sting. Beauty has teeth.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "vendor-stocked"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-006",
+      "nameKey": "base.aromatic-spine",
+      "name": "Aromatic Spine",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "censer",
+      "band": "a",
+      "implicit": {
+        "family": "atom.lifesteal",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.aromatic-spine",
+      "flavorKey": "flavor.base.aromatic-spine",
+      "flavor": "A scent that draws others near. Prey comes to the fragrance.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-007",
+      "nameKey": "base.seeping-bracken",
+      "name": "Seeping Bracken",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "censer",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.seeping-bracken",
+      "flavorKey": "flavor.base.seeping-bracken",
+      "flavor": "Moisture oozes from every frond. The wound will not close.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-008",
+      "nameKey": "base.dripping-spur",
+      "name": "Dripping Spur",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "censer",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.dripping-spur",
+      "flavorKey": "flavor.base.dripping-spur",
+      "flavor": "Always wet. Always ready. The fluid itself is the shield.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-009",
+      "nameKey": "base.misting-thistle",
+      "name": "Misting Thistle",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "censer",
+      "band": "a",
+      "implicit": {
+        "family": "atom.lifesteal",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.misting-thistle",
+      "flavorKey": "flavor.base.misting-thistle",
+      "flavor": "Fine particles hang in the air where it was struck. What lingers grows.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-010",
+      "nameKey": "base.sweetened-goad",
+      "name": "Sweetened Goad",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "censer",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.sweetened-goad",
+      "flavorKey": "flavor.base.sweetened-goad",
+      "flavor": "It pierces by making the target want to move closer.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "rooted",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-011",
+      "nameKey": "base.clouded-caltrop",
+      "name": "Clouded Caltrop",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "censer",
+      "band": "a",
+      "implicit": {
+        "family": "atom.retribution",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.clouded-caltrop",
+      "flavorKey": "flavor.base.clouded-caltrop",
+      "flavor": "The air thickens around the spike. Breath itself becomes an obstacle.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-012",
+      "nameKey": "base.weeping-briar",
+      "name": "Weeping Briar",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "censer",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.weeping-briar",
+      "flavorKey": "flavor.base.weeping-briar",
+      "flavor": "Thorns weep resin in constant tears. The shield is the sorrow.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-013",
+      "nameKey": "base.barbed-siphon",
+      "name": "Barbed Siphon",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.lifesteal",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.barbed-siphon",
+      "flavorKey": "flavor.base.barbed-siphon",
+      "flavor": "A hollowed, calcified vine designed to puncture skin and draw out vital fluids through capillary action.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-014",
+      "nameKey": "base.jagged-siphon",
+      "name": "Jagged Siphon",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "seedpod",
+      "band": "a",
+      "implicit": {
+        "family": "atom.lifesteal",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.jagged-siphon",
+      "flavorKey": "flavor.base.barbed-siphon",
+      "flavor": "A hollowed, calcified stem designed to puncture skin and draw out vital fluids. It serves as a conduit for the plant's hunger.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-015",
+      "nameKey": "base.spiked-siphon",
+      "name": "Spiked Siphon",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "seedpod",
+      "band": "a",
+      "implicit": {
+        "family": "atom.lifesteal",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.spiked-siphon",
+      "flavorKey": "flavor.base.barbed-siphon",
+      "flavor": "A hollowed, calcified stem designed to puncture skin and draw out vital fluids through capillary action.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-016",
+      "nameKey": "base.jagged-siphon-thorn",
+      "name": "Jagged Siphon-Thorn",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.lifesteal",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.jagged-siphon-thorn",
+      "flavorKey": "flavor.base.barbed-siphon",
+      "flavor": "A hollowed, calcified stem tipped with jagged, inward-curving needles. It is designed to puncture and drain.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-017",
+      "nameKey": "base.thorned-siphon-spike",
+      "name": "Thorned Siphon-Spike",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.lifesteal",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.thorned-siphon-spike",
+      "flavorKey": "flavor.base.barbed-siphon",
+      "flavor": "A hollowed, calcified stem tipped with jagged, inward-curving needles. It is designed to puncture and drain rather than simply strike.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-018",
+      "nameKey": "base.thorned-siphon-sprout",
+      "name": "Thorned Siphon-Sprout",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "seedpod",
+      "band": "a",
+      "implicit": {
+        "family": "atom.lifesteal",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.thorned-siphon-sprout",
+      "flavorKey": "flavor.base.barbed-siphon",
+      "flavor": "A hollowed, calcified stem designed to puncture skin and draw vital fluids into its central reservoir.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium-light"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-019",
+      "nameKey": "base.spined-siphon",
+      "name": "Spined Siphon",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.lifesteal",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.spined-siphon",
+      "flavorKey": "flavor.base.barbed-siphon",
+      "flavor": "A hollowed, calcified stem tipped with jagged, inward-curving needles. It is designed to puncture skin and draw life directly into the plant's vascular system.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-020",
+      "nameKey": "base.barbed-siphon-spike",
+      "name": "Barbed Siphon-Spike",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.lifesteal",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.barbed-siphon-spike",
+      "flavorKey": "flavor.base.barbed-siphon",
+      "flavor": "A hollowed, calcified stem tipped with jagged, inward-curving needles. It is designed to puncture and drain rather than simply strike.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-021",
+      "nameKey": "base.jagged-bramble-whip",
+      "name": "Jagged Bramble-Whip",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.retribution",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.jagged-bramble-whip",
+      "flavorKey": "flavor.base.jagged-bramble-whip",
+      "flavor": "A length of toughened, interlocking vines tipped with razor-sharp protrusions. It lashes out with a rhythmic, predatory grace.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-022",
+      "nameKey": "base.coiled-bramble-whip",
+      "name": "Coiled Bramble-Whip",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.retribution",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.coiled-bramble-whip",
+      "flavorKey": "flavor.base.coiled-bramble-whip",
+      "flavor": "A length of living, twisting vine that lashes out with rhythmic, predatory precision. It seems to pulse with a slow, rhythmic hunger.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-023",
+      "nameKey": "base.spiny-vine-thorn",
+      "name": "Spiny Vine-Thorn",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.retribution",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.spiny-vine-thorn",
+      "flavorKey": "flavor.base.jagged-bramble-whip",
+      "flavor": "A length of toughened, interlocking vines tipped with razor-sharp protrusions. It lashes out with a rhythmic, predatory grace.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-024",
+      "nameKey": "base.twisted-briar-lash",
+      "name": "Twisted Briar-Lash",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.retribution",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.twisted-briar-lash",
+      "flavorKey": "flavor.base.coiled-bramble-whip",
+      "flavor": "A length of living, twisting vine that lashes out with rhythmic, predatory intent. Its surface is perpetually slick with a caustic, stinging sap.",
+      "tags": [
+        "organic",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-025",
+      "nameKey": "base.barbed-vine-thorn",
+      "name": "Barbed Vine-Thorn",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.retribution",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.barbed-vine-thorn",
+      "flavorKey": "flavor.base.jagged-bramble-whip",
+      "flavor": "A length of toughened, interlocking vines tipped with sharpened woody protrusions. It lashes out with a rhythmic, stinging cadence.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-026",
+      "nameKey": "base.spined-vine-whip",
+      "name": "Spined Vine-Whip",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.retribution",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.spined-vine-whip",
+      "flavorKey": "flavor.base.coiled-bramble-whip",
+      "flavor": "A length of living, twisting vine that reacts to the slightest tension with a sudden, violent snap.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-027",
+      "nameKey": "base.spined-briar-lash",
+      "name": "Spined Briar-Lash",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.retribution",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.spined-briar-lash",
+      "flavorKey": "flavor.base.jagged-bramble-whip",
+      "flavor": "A length of toughened, interlocking vines tipped with razor-sharp protrusions. It lashes out with a rhythmic, predatory grace.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.plant-thorn-a-028",
+      "nameKey": "base.spiny-briar-whip",
+      "name": "Spiny Briar-Whip",
+      "frame": "plant",
+      "role": "armament-secondary",
+      "class": "lash",
+      "band": "a",
+      "implicit": {
+        "family": "atom.warded",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.spiny-briar-whip",
+      "flavorKey": "flavor.base.jagged-bramble-whip",
+      "flavor": "A length of toughened, interlocking vines tipped with razor-sharp protrusions. It lashes out with a rhythmic, predatory grace.",
+      "tags": [
+        "organic",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    }
+  ]
+}

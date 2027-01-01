@@ -1,0 +1,53 @@
+{
+  "id": "fantasy",
+  "version": 1,
+  "description": "Original-IP fantasy legion pack. Vertical-slice fixture: 7 legion units (tiers 1-7) + basic attack, semantic attributes referenced from VCMI Castle data, magnitudes derived from Keepverse tier bands (data/seed/legion/_tuning/tier-bands.v1.json).",
+  "battlefield": {
+    "terrain": "grass_hills",
+    "background": "images/CMBKGRMT.BMP.png"
+  },
+  "corpora": [
+    {
+      "path": "data/seed/legion/units.v1.json",
+      "kind": "legion-unit",
+      "consumer": "gk-core:FusionRpg.Core.Battle.Legion.LegionUnitCatalog",
+      "validator": "python -m seedsmith check gk-data/packs/fantasy/data/seed/legion --adapter fantasy"
+    },
+    {
+      "path": "data/seed/legion/actions.v1.json",
+      "kind": "legion-action",
+      "consumer": "gk-core:FusionRpg.Core.Battle.Legion.LegionUnitCatalog",
+      "validator": "python -m seedsmith check gk-data/packs/fantasy/data/seed/legion --adapter fantasy"
+    },
+    {
+      "path": "data/seed/legion/_registry/ability-vocab.v1.json",
+      "kind": "registry",
+      "consumer": "gk-core:FusionRpg.Core.Battle.Legion.LegionUnitCatalog",
+      "validator": "python -m seedsmith check gk-data/packs/fantasy/data/seed/legion --adapter fantasy"
+    },
+    {
+      "path": "data/seed/legion/_tuning/tier-bands.v1.json",
+      "kind": "tuning",
+      "consumer": "gk-core:FusionRpg.Core.Battle.Legion.LegionUnitCatalog",
+      "validator": "python -m seedsmith check gk-data/packs/fantasy/data/seed/legion --adapter fantasy"
+    },
+    {
+      "path": "data/seed/narrative/_registry",
+      "kind": "narrative-registry",
+      "consumer": "gk-core:FusionRpg.Server (LeadNamesBoot)",
+      "validator": "refused at server boot"
+    },
+    {
+      "path": "data/seed/saves",
+      "kind": "saves",
+      "consumer": "gk-core:FusionRpg.Server (NewSaveEmpires)",
+      "validator": "refused at server boot"
+    },
+    {
+      "path": "data/seed/commanders",
+      "kind": "commanders",
+      "consumer": "gk-core:FusionRpg.Server (DataCommanderDirectory)",
+      "validator": "refused at server boot"
+    }
+  ]
+}

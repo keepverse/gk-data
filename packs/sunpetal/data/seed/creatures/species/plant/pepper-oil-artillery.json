@@ -1,0 +1,93 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 2,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:02Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable",
+      "EventOnly"
+    ],
+    "aptitudePrimary": "Ferocity",
+    "aptitudeSecondary": "Composure",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "pepper-oil artillery",
+      "fire-team marshaller"
+    ],
+    "gameTypeId": 1400,
+    "posture": "Bastion",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "long",
+    "reason": "Its own damage is a thin 30 per 3s, but the 25% hot-oil shot roots for 4 seconds while granting every fire plant it touches a 50% attack boost, which swings whole fire line-ups well past a rung-2 pest.",
+    "resourceProfile": [
+      "hp",
+      "stamina",
+      "spirit",
+      "poise"
+    ],
+    "side": "plant",
+    "speciesId": "JalaCorn",
+    "targetPreference": "indiscriminate",
+    "threatBand": "pest",
+    "traits": [
+      "lobs red-hot oil chunks",
+      "applies a heat-marked (red-hot) state before damage",
+      "25% chance to lob 50-damage hot oil",
+      "roots the target for 4 seconds on hit",
+      "bursts as an equal-damage hot-chili effect",
+      "grants fire plants caught in the flame +50% attack for 6s (3s for ultimate series)",
+      "kernel-pult fused with hot pepper"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-low"
+  }
+]

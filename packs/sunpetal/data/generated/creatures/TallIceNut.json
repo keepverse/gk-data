@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 3000,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Ice",
+  "elementSecondary": null,
+  "gameTypeId": 1039,
+  "magnitudes": {
+    "combat.defense.omni": 2678,
+    "progression.bonus.defense": 8925,
+    "progression.bonus.maxHp": 7140,
+    "resource.max.hp": 13515,
+    "resource.max.hunger": 18870,
+    "resource.max.qi": 7650,
+    "resource.max.spirit": 3826,
+    "resource.max.stamina": 10200,
+    "resource.regen.hp": 325,
+    "resource.regen.hunger": 842,
+    "resource.regen.qi": 510,
+    "resource.regen.spirit": 256,
+    "resource.regen.stamina": 637
+  },
+  "pTheta": 1275,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "TallIceNut",
+  "theta": 36,
+  "traitPool": [
+    "cryogenic-texture",
+    "frost-reactive",
+    "nutrient-dense"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "normal",
+    "shiny"
+  ]
+}

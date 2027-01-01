@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "schemaVersion": 1,
+    "kind": "legion-unit",
+    "partition": "legion",
+    "authoredBy": "direct pack authoring for SC3 pack-generic control (validated by LegionUnitCatalog)",
+    "source": "Original fusion-pack control units (SC3): melee/ranged/flying archetypes mirroring tier bands, magnitudes from _tuning/tier-bands.v1.json."
+  },
+  "kind": "legion-unit",
+  "entries": [
+    {
+      "id": "fusion.pea-guard",
+      "name": "Pea Guard",
+      "tier": 1,
+      "role": "melee",
+      "size": "single",
+      "flying": false,
+      "basicAttack": "fusion.basic-attack",
+      "abilities": [
+        { "id": "legion.charge-immunity", "val": 0 }
+      ],
+      "actions": [
+        "fusion.move",
+        "fusion.basic-attack",
+        "fusion.wait",
+        "fusion.defend"
+      ]
+    },
+    {
+      "id": "fusion.spiker",
+      "name": "Spiker",
+      "tier": 2,
+      "role": "ranged",
+      "size": "single",
+      "flying": false,
+      "basicAttack": "fusion.basic-attack",
+      "abilities": [
+        { "id": "legion.shooter", "val": 0 }
+      ],
+      "actions": [
+        "fusion.move",
+        "fusion.basic-attack",
+        "fusion.wait",
+        "fusion.defend"
+      ]
+    },
+    {
+      "id": "fusion.batwing",
+      "name": "Batwing",
+      "tier": 3,
+      "role": "melee",
+      "size": "double",
+      "flying": true,
+      "basicAttack": "fusion.basic-attack",
+      "abilities": [
+        { "id": "legion.flying", "val": 0 },
+        { "id": "legion.extra-retaliation", "val": 1 }
+      ],
+      "actions": [
+        "fusion.move",
+        "fusion.basic-attack",
+        "fusion.wait",
+        "fusion.defend"
+      ]
+    }
+  ]
+}

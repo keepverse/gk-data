@@ -1,0 +1,41 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Ice",
+  "elementSecondary": "Earth",
+  "gameTypeId": 1219,
+  "magnitudes": {
+    "combat.power.omni": 90,
+    "combat.shield.pen.omni": 112,
+    "resource.max.hp": 1122,
+    "resource.max.hunger": 936,
+    "resource.max.qi": 2356,
+    "resource.max.spirit": 1084,
+    "resource.max.stamina": 1496,
+    "resource.regen.hp": 20,
+    "resource.regen.hunger": 56,
+    "resource.regen.qi": 163,
+    "resource.regen.spirit": 37,
+    "resource.regen.stamina": 93
+  },
+  "pTheta": 187,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "WaterSpruce",
+  "theta": 4,
+  "traitPool": [
+    "cryo-immunity",
+    "projectile-launcher",
+    "reactive-charging",
+    "thermal-reactive"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

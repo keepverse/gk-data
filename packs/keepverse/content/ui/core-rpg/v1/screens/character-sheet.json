@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "character.sheet",
+  "title": "Character",
+  "layer": "panel",
+  "pause": true,
+  "frame": { "side": "right", "width": "min(430px, 92vw)" },
+  "data": ["character"],
+  "root": {
+    "type": "panel",
+    "props": { "gap": "md" },
+    "children": [
+      {
+        "type": "row",
+        "props": { "gap": "md", "align": "center" },
+        "children": [
+          { "type": "portrait", "props": { "src": { "bind": "character.portrait" }, "size": "lg" } },
+          {
+            "type": "stack",
+            "props": { "gap": "xs" },
+            "children": [
+              { "type": "text", "props": { "variant": "h1", "text": { "bind": "character.name" } } },
+              {
+                "type": "text",
+                "props": {
+                  "variant": "caption",
+                  "text": { "format": "template", "args": ["Level {0} · {1}", { "bind": "character.level" }, { "bind": "character.id" }] }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "stat-bar",
+        "props": { "label": "HP", "tone": "hp", "value": { "bind": "character.hp.current" }, "max": { "bind": "character.hp.max" } }
+      },
+      {
+        "type": "stat-bar",
+        "props": { "label": "XP", "tone": "xp", "value": { "bind": "character.xp.current" }, "max": { "bind": "character.xp.next" } }
+      },
+      {
+        "type": "row",
+        "props": { "gap": "sm" },
+        "children": [
+          { "type": "badge", "props": { "text": { "format": "template", "args": ["ATK {0}", { "bind": "character.stats.attack" }] } } },
+          { "type": "badge", "props": { "text": { "format": "template", "args": ["DEF {0}", { "bind": "character.stats.defense" }] } } },
+          { "type": "badge", "props": { "text": { "format": "template", "args": ["POW {0}", { "bind": "character.stats.power" }] } } },
+          { "type": "badge", "props": { "text": { "format": "template", "args": ["KNW {0}", { "bind": "character.stats.knowledge" }] } } }
+        ]
+      },
+      {
+        "type": "tabs",
+        "props": {
+          "tabs": [
+            {
+              "id": "traits",
+              "label": "Traits",
+              "children": [
+                {
+                  "type": "list",
+                  "props": { "items": { "bind": "character.traits" }, "empty": "No traits yet" },
+                  "item": { "type": "card", "props": { "title": { "bind": "title" }, "body": { "bind": "description" } } }
+                }
+              ]
+            },
+            {
+              "id": "quests",
+              "label": "Quests",
+              "children": [
+                {
+                  "type": "list",
+                  "props": { "items": { "bind": "character.quests" }, "empty": "No quests yet" },
+                  "item": { "type": "card", "props": { "title": { "bind": "title" }, "body": { "bind": "status" } } }
+                }
+              ]
+            },
+            {
+              "id": "relations",
+              "label": "Relations",
+              "children": [
+                {
+                  "type": "list",
+                  "props": { "items": { "bind": "character.relationships" }, "empty": "No known relationships" },
+                  "item": {
+                    "type": "card",
+                    "props": {
+                      "title": { "bind": "name" },
+                      "body": { "format": "template", "args": ["Standing: {0}", { "bind": "standing" }] }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "row",
+        "props": { "justify": "end" },
+        "children": [
+          { "type": "button", "props": { "label": "Close", "variant": "secondary", "action": { "name": "ui.close" } } }
+        ]
+      }
+    ]
+  }
+}

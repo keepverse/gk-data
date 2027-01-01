@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "candidateSetHash": "0922ad0396e8948961584eee48f11f2beeedf0d31bda972fadaf00f11194660f",
+    "corpusHash": "7c7d3fbd5bf40590cb8f6008f040276d4833ad2466bdf6b84ecda584c7e4eb18",
+    "partition": "rounds",
+    "round": 1000,
+    "tuningVersion": 1
+  },
+  "entries": [
+    {
+      "id": "action.family.academic.002",
+      "promoted": true
+    },
+    {
+      "id": "action.family.academic.003",
+      "promoted": true
+    },
+    {
+      "id": "action.family.academic.004",
+      "promoted": true
+    },
+    {
+      "id": "action.family.afflicted.001",
+      "promoted": true
+    },
+    {
+      "id": "action.family.afflicted.002",
+      "promoted": true
+    },
+    {
+      "id": "action.family.afflicted.004",
+      "promoted": true
+    },
+    {
+      "id": "action.family.afflicted.005",
+      "promoted": true
+    },
+    {
+      "id": "action.family.alchemical.002",
+      "promoted": true
+    },
+    {
+      "id": "action.family.alchemical.003",
+      "promoted": true
+    },
+    {
+      "id": "action.family.allium.002",
+      "promoted": true
+    },
+    {
+      "id": "action.family.allium.003",
+      "promoted": true
+    },
+    {
+      "id": "action.general.0021",
+      "promoted": true
+    },
+    {
+      "id": "action.species.abyssswordstar.001",
+      "promoted": true
+    },
+    {
+      "id": "action.species.abyssswordstar.002",
+      "promoted": true
+    },
+    {
+      "id": "action.species.acientsunnut.001",
+      "promoted": true
+    },
+    {
+      "id": "action.species.acientsunnut.002",
+      "promoted": true
+    },
+    {
+      "id": "action.species.acientsunnut.003",
+      "promoted": true
+    },
+    {
+      "id": "action.species.acientsunnut.004",
+      "promoted": true
+    },
+    {
+      "areaShape": null,
+      "atomFamilies": [
+        "atom.bonding",
+        "atom.evd-shift"
+      ],
+      "category": "movement",
+      "id": "action.species.allpeater.005",
+      "motifsUsed": [
+        "切换"
+      ],
+      "name": "Atmospheric Displacement",
+      "pairedPayoffFamily": null,
+      "pairingRole": "none",
+      "relation": "self",
+      "rungBand": [
+        1,
+        10
+      ],
+      "scope": "species",
+      "scopeKey": "allpeater",
+      "targetMode": "rolledTarget"
+    },
+    {
+      "id": "action.species.apple.001",
+      "promoted": true
+    },
+    {
+      "id": "action.species.apple.002",
+      "promoted": true
+    }
+  ],
+  "kind": "action-seed",
+  "schemaVersion": 1
+}

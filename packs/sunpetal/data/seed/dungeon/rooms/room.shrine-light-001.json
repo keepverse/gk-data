@@ -1,0 +1,26 @@
+{
+  "climate": "light",
+  "dispositionBase": "none",
+  "encounterRef": "none",
+  "eventPool": [
+    "event.shrine-creature.allpeater-001",
+    "event.shrine-creature.allpeater-002",
+    "event.shrine-creature.ashthreepeater-001",
+    "event.shrine-creature.ashthreepeater-002",
+    "event.shrine-creature.bucketnutzombie-001",
+    "event.shrine-creature.bucketzombie-001",
+    "event.shrine-creature.cabbagepult-001",
+    "event.shrine-creature.cactus-001",
+    "event.shrine-creature.cherrypaperzombie-001",
+    "event.shrine-creature.dolldiamond-001"
+  ],
+  "flavor": "A single shaft of noon-day sun pierces the vaulted ceiling, striking a basin of polished quartz that hums with a low, golden vibration.",
+  "hazardBand": "none",
+  "kind": "shrine",
+  "name": "The Solar Font",
+  "reason": "The party discovers a relic of the Sun-King, offering a moment of respite or a ritualistic boon before the descent into darkness.",
+  "roomId": "room.shrine-light-001",
+  "secretEligible": "no",
+  "sightBand": "dim",
+  "tags": []
+}

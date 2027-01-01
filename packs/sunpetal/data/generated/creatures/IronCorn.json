@@ -1,0 +1,44 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 1211,
+  "magnitudes": {
+    "combat.defense.omni": 1949,
+    "combat.power.omni": 445,
+    "combat.shield.pen.omni": 557,
+    "progression.bonus.defense": 6496,
+    "progression.bonus.maxHp": 5197,
+    "resource.max.hp": 8166,
+    "resource.max.hunger": 7888,
+    "resource.max.qi": 7796,
+    "resource.max.spirit": 2784,
+    "resource.max.stamina": 7424,
+    "resource.regen.hp": 98,
+    "resource.regen.hunger": 279,
+    "resource.regen.qi": 483,
+    "resource.regen.spirit": 186,
+    "resource.regen.stamina": 464
+  },
+  "pTheta": 928,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "IronCorn",
+  "theta": 27,
+  "traitPool": [
+    "armor-piercing",
+    "debuff-inflicting",
+    "iron-clad",
+    "projectile-launcher"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "acquisition": "Summonable, CaptureOnly",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Dark",
+  "elementSecondary": "Light",
+  "gameTypeId": 204,
+  "magnitudes": {
+    "combat.defense.omni": 3234,
+    "progression.bonus.defense": 10780,
+    "progression.bonus.maxHp": 8624,
+    "resource.max.hp": 10780,
+    "resource.max.hunger": 10780,
+    "resource.max.qi": 6468,
+    "resource.max.spirit": 3234,
+    "resource.max.stamina": 8624,
+    "resource.regen.hp": 23,
+    "resource.regen.hunger": 323,
+    "resource.regen.qi": 431,
+    "resource.regen.spirit": 216,
+    "resource.regen.stamina": 539
+  },
+  "pTheta": 1078,
+  "rangeCells": 1,
+  "rank": "Heirloom",
+  "rarity": "Heirloom",
+  "side": "zombie",
+  "speciesId": "BlackFootball",
+  "theta": 31,
+  "traitPool": [
+    "damage-multiplier",
+    "fearless-charger",
+    "resilient",
+    "wound-exacerbating"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "cursed"
+  ]
+}

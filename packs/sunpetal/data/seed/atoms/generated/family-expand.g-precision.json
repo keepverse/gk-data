@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "kind": "atom",
+  "entries": [
+    {
+      "family": "atom.cruelty",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Cruelty T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-damage",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.cruelty",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Cruelty T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-damage",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.cruelty",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Cruelty T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-damage",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.cruelty",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Cruelty T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-damage",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.cruelty",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Cruelty T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-damage",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 219,
+          "max": 435,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.keen-edge",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Keen Edge T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-rate",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 5,
+          "max": 11,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.keen-edge",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Keen Edge T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-rate",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 9,
+          "max": 19,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.keen-edge",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Keen Edge T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-rate",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 17,
+          "max": 33,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.keen-edge",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Keen Edge T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-rate",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 29,
+          "max": 59,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.keen-edge",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Keen Edge T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-crit-rate",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 52,
+          "max": 102,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.prec-focus",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Focused Aim T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-accuracy",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 23,
+          "max": 47,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "mechanical": "1",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.prec-focus",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Focused Aim T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-accuracy",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 41,
+          "max": 81,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "mechanical": "1",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.prec-focus",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Focused Aim T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-accuracy",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 72,
+          "max": 142,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "mechanical": "1",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.prec-focus",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Focused Aim T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-accuracy",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 125,
+          "max": 249,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "mechanical": "1",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.prec-focus",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Focused Aim T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-accuracy",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "increased",
+        "amount": {
+          "min": 219,
+          "max": 435,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "mechanical": "1",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.precision",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Precision T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-accuracy",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 10,
+          "max": 20,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.precision",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Precision T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-accuracy",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 17,
+          "max": 35,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.precision",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Precision T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-accuracy",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 31,
+          "max": 61,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.precision",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Precision T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-accuracy",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 54,
+          "max": 108,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.precision",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Precision T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-accuracy",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 95,
+          "max": 189,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-precision.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    }
+  ]
+}

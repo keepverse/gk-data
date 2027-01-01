@@ -1,0 +1,605 @@
+{
+  "treeId": "leech",
+  "category": "status",
+  "gateQuantity": "status_applied.leech",
+  "shapeArchetype": "broad-and-flat",
+  "tiers": 10,
+  "branches": 2,
+  "nodesPerTier": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "catalogVersion": 1,
+  "enabled": true,
+  "name": "Sanguine Siphon",
+  "description": "Turn every wound into a source of nourishment to mend your body and grow stronger as you feast upon the essence of your enemies.",
+  "nodes": [
+    {
+      "id": "skill.leech-off-t1-n0",
+      "treeId": "leech",
+      "branch": "Off",
+      "tier": 1,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.bloodletting"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "atomTrigger"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Sanguine Siphon",
+      "flavor": "The more you bleed, the more you thrive."
+    },
+    {
+      "id": "skill.leech-off-t1-n1",
+      "treeId": "leech",
+      "branch": "Off",
+      "tier": 1,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.bloodletting"
+      ],
+      "budgetShareMilli": 9,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "branch"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Vessel of the Unending",
+      "flavor": "The more you take, the more you find."
+    },
+    {
+      "id": "skill.leech-off-t2-n0",
+      "treeId": "leech",
+      "branch": "Off",
+      "tier": 2,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.bloodletting"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Sanguine Ferocity",
+      "flavor": "The more you feast, the more violently you strike."
+    },
+    {
+      "id": "skill.leech-off-t2-n1",
+      "treeId": "leech",
+      "branch": "Off",
+      "tier": 2,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.bloodletting"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Sanguine Siphon",
+      "flavor": "The more you drink, the more you thrive."
+    },
+    {
+      "id": "skill.leech-off-t3-n0",
+      "treeId": "leech",
+      "branch": "Off",
+      "tier": 3,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.bloodletting"
+      ],
+      "budgetShareMilli": 27,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Crimson Siphon",
+      "flavor": "The wound is not a loss, but a conduit."
+    },
+    {
+      "id": "skill.leech-off-t4-n1",
+      "treeId": "leech",
+      "branch": "Off",
+      "tier": 4,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.bloodletting"
+      ],
+      "budgetShareMilli": 37,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Vascular Graft",
+      "flavor": "The flow of life becomes a constant, replenishing the vessel with every strike."
+    },
+    {
+      "id": "skill.leech-off-t5-n0",
+      "treeId": "leech",
+      "branch": "Off",
+      "tier": 5,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.bloodletting"
+      ],
+      "budgetShareMilli": 45,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Vascular Harvest",
+      "flavor": "The more you take, the more you leave behind."
+    },
+    {
+      "id": "skill.leech-off-t5-n1",
+      "treeId": "leech",
+      "branch": "Off",
+      "tier": 5,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.bloodletting"
+      ],
+      "budgetShareMilli": 46,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "branch"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Crimson Siphon",
+      "flavor": "The wound does not merely close; it feeds the soul that dealt the blow."
+    },
+    {
+      "id": "skill.leech-def-t8-n0",
+      "treeId": "leech",
+      "branch": "Def",
+      "tier": 8,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.life-graft"
+      ],
+      "budgetShareMilli": 72,
+      "atoms": [],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Callous Grafting",
+      "flavor": "The skin thickens where the life-blood has most frequently escaped."
+    }
+  ],
+  "verdict": "Fail",
+  "totalUnspentBudgetShareMilli": 1719,
+  "bound": [
+    {
+      "nodeId": "skill.leech-off-t1-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.leech-off-t1-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.leech-off-t2-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.leech-off-t2-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.leech-off-t3-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.leech-off-t4-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.leech-off-t5-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.leech-off-t5-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "leech",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.leech-def-t8-n0",
+      "atoms": []
+    }
+  ],
+  "refused": [
+    {
+      "nodeId": "skill.leech-off-t3-n1",
+      "unspentBudgetShareMilli": 28,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-off-t4-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-off-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-off-t6-n1",
+      "unspentBudgetShareMilli": 55,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-off-t7-n0",
+      "unspentBudgetShareMilli": 63,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-off-t7-n1",
+      "unspentBudgetShareMilli": 64,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-off-t8-n0",
+      "unspentBudgetShareMilli": 72,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-off-t8-n1",
+      "unspentBudgetShareMilli": 73,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-off-t9-n0",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-off-t9-n1",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-off-t10-n0",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-off-t10-n1",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t1-n0",
+      "unspentBudgetShareMilli": 9,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t1-n1",
+      "unspentBudgetShareMilli": 9,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t2-n0",
+      "unspentBudgetShareMilli": 18,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t2-n1",
+      "unspentBudgetShareMilli": 18,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t3-n0",
+      "unspentBudgetShareMilli": 27,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t3-n1",
+      "unspentBudgetShareMilli": 28,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t4-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t4-n1",
+      "unspentBudgetShareMilli": 37,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t5-n0",
+      "unspentBudgetShareMilli": 45,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t5-n1",
+      "unspentBudgetShareMilli": 46,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t6-n1",
+      "unspentBudgetShareMilli": 55,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t7-n0",
+      "unspentBudgetShareMilli": 63,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t7-n1",
+      "unspentBudgetShareMilli": 64,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t8-n1",
+      "unspentBudgetShareMilli": 73,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t9-n0",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t9-n1",
+      "unspentBudgetShareMilli": 82,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t10-n0",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.leech-def-t10-n1",
+      "unspentBudgetShareMilli": 91,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.lifesteal\u0027 does not exist in the shipped seed content"
+    }
+  ]
+}

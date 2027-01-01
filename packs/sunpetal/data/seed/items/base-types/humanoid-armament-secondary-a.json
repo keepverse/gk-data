@@ -1,0 +1,1068 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-humanoid-armament-secondary-a",
+    "partition": "base-types/armament-secondary/humanoid/a",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "classes": 2,
+      "naming": 4,
+      "tags": 4,
+      "themes": 1,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "seed-contract.md §2-6, §9; classes.v1.json implicit slates for armament-secondary; words.v1.json armament-secondary.humanoid noun pool and offhand.humanoid class rung adjective pools",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.humanoid-off-hand-a-002",
+          "item.humanoid-off-hand-a-003",
+          "item.humanoid-off-hand-a-004",
+          "item.humanoid-off-hand-a-006",
+          "item.humanoid-off-hand-a-007",
+          "item.humanoid-off-hand-a-008",
+          "item.humanoid-off-hand-a-009",
+          "item.humanoid-off-hand-a-011",
+          "item.humanoid-off-hand-a-012",
+          "item.humanoid-off-hand-a-016",
+          "item.humanoid-off-hand-a-017",
+          "item.humanoid-off-hand-a-018",
+          "item.humanoid-off-hand-a-019",
+          "item.humanoid-off-hand-a-020",
+          "item.humanoid-off-hand-a-021",
+          "item.humanoid-off-hand-a-022",
+          "item.humanoid-off-hand-a-023",
+          "item.humanoid-off-hand-a-024",
+          "item.humanoid-off-hand-a-028"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.humanoid-off-hand-a-001",
+      "nameKey": "base.reflective-lid",
+      "name": "Reflective Lid",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "focus",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.reflective-lid",
+      "flavorKey": "flavor.base.reflective-lid",
+      "flavor": "A metal lid, cleaned until it gleams. What bounces back can hurt as much as what goes forward.",
+      "tags": [
+        "light",
+        "metal",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-002",
+      "nameKey": "base.studded-tray",
+      "name": "Studded Tray",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "focus",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.studded-tray",
+      "flavorKey": "flavor.base.studded-tray",
+      "flavor": "A serving tray with nails driven through from below. Grim, but effective.",
+      "tags": [
+        "light",
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-003",
+      "nameKey": "base.printed-gazette",
+      "name": "Printed Gazette",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "focus",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "trivial"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.printed-gazette",
+      "flavorKey": "flavor.base.printed-gazette",
+      "flavor": "A month-old newspaper, rolled tight. Useless as reading material but oddly solid as a tool.",
+      "tags": [
+        "light",
+        "organic",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-004",
+      "nameKey": "base.warded-clipboard",
+      "name": "Warded Clipboard",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "focus",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.warded-clipboard",
+      "flavorKey": "flavor.base.warded-clipboard",
+      "flavor": "A clipboard reinforced with straps and bindings. Meant to hold documents; now holds the line.",
+      "tags": [
+        "light",
+        "metal",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-005",
+      "nameKey": "base.bright-flashlight",
+      "name": "Bright Flashlight",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "focus",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.bright-flashlight",
+      "flavorKey": "flavor.base.bright-flashlight",
+      "flavor": "A rechargeable torch with batteries that never seem to die. Blinds and dazzles in equal measure.",
+      "tags": [
+        "light",
+        "metal",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-006",
+      "nameKey": "base.polished-mirror",
+      "name": "Polished Mirror",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "focus",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.polished-mirror",
+      "flavorKey": "flavor.base.polished-mirror",
+      "flavor": "A hand-sized mirror buffed to a reflective shine. What it shows can hurt as much as what it catches.",
+      "tags": [
+        "light",
+        "metal",
+        "fragile",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-007",
+      "nameKey": "base.frequency-radio",
+      "name": "Frequency Radio",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "focus",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.frequency-radio",
+      "flavorKey": "flavor.base.frequency-radio",
+      "flavor": "A portable radio that broadcasts on all bands at once. The static alone can be weaponized.",
+      "tags": [
+        "light",
+        "metal",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-008",
+      "nameKey": "base.reinforced-umbrella",
+      "name": "Reinforced Umbrella",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "bulwark",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.reinforced-umbrella",
+      "flavorKey": "flavor.base.reinforced-umbrella",
+      "flavor": "An umbrella with a wooden shaft hardened in fire and a canopy of treated fabric. Blocks more than just the rain.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-009",
+      "nameKey": "base.battered-shutter",
+      "name": "Battered Shutter",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "bulwark",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.battered-shutter",
+      "flavorKey": "flavor.base.battered-shutter",
+      "flavor": "A wooden window shutter warped from years of weather and stripped of its hinges. Heavy, blocky, effective.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-010",
+      "nameKey": "base.solid-plank",
+      "name": "Solid Plank",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "bulwark",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "trivial"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base.solid-plank",
+      "flavorKey": "flavor.base.solid-plank",
+      "flavor": "A length of deck planking with a straight grain and no rot. Simple, honest, and hard enough to count.",
+      "tags": [
+        "medium-light",
+        "organic",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-011",
+      "nameKey": "base.dented-hubcap",
+      "name": "Dented Hubcap",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "bulwark",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.dented-hubcap",
+      "flavorKey": "flavor.base.dented-hubcap",
+      "flavor": "A hubcap from a sedan, hammered into an irregular dome. Light enough to hold, heavy enough to matter.",
+      "tags": [
+        "medium-light",
+        "metal",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-012",
+      "nameKey": "base.latticed-grate",
+      "name": "Latticed Grate",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "bulwark",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "trivial"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.latticed-grate",
+      "flavorKey": "flavor.base.latticed-grate",
+      "flavor": "A cast-iron storm drain grate, still caked with rust and soil. Heavier than it should be, more effective than it looks.",
+      "tags": [
+        "medium-heavy",
+        "metal",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-013",
+      "nameKey": "base.weighted-censer",
+      "name": "Weighted Censer",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.weighted-censer",
+      "flavorKey": "flavor.base.weighted-censer",
+      "flavor": "A heavy, perforated metal vessel designed to swing rhythmically to disperse thick clouds of incense or caustic salts.",
+      "tags": [
+        "metal",
+        "medium",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-014",
+      "nameKey": "base.incense-burner",
+      "name": "Incense Burner",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.incense-burner",
+      "flavorKey": "flavor.base.weighted-censer",
+      "flavor": "A heavy, perforated vessel designed to swing rhythmically to disperse thick clouds of incense or caustic vapors.",
+      "tags": [
+        "metal",
+        "medium",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-015",
+      "nameKey": "base.ritual-thurible",
+      "name": "Ritual Thurible",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.ritual-thurible",
+      "flavorKey": "flavor.base.weighted-censer",
+      "flavor": "A heavy, perforated vessel designed to swing rhythmically to disperse thick clouds of incense or caustic salts.",
+      "tags": [
+        "metal",
+        "medium",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-016",
+      "nameKey": "base.lead-bound-censer",
+      "name": "Lead-Bound Censer",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.lead-bound-censer",
+      "flavorKey": "flavor.base.weighted-censer",
+      "flavor": "A heavy, dense vessel designed to swing with significant momentum.",
+      "tags": [
+        "metal",
+        "medium",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-017",
+      "nameKey": "base.lead-lined-censer",
+      "name": "Lead-Lined Censer",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.lead-lined-censer",
+      "flavorKey": "flavor.base.weighted-censer",
+      "flavor": "A heavy, dense vessel designed to keep the smoke low and the ritual steady.",
+      "tags": [
+        "metal",
+        "utility",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-018",
+      "nameKey": "base.heavy-pendulum-censer",
+      "name": "Heavy Censer",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.heavy-pendulum-censer",
+      "flavorKey": "flavor.base.weighted-censer",
+      "flavor": "A heavy metal vessel designed to swing rhythmically, trailing thick plumes of sanctified smoke.",
+      "tags": [
+        "metal",
+        "heavy",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-019",
+      "nameKey": "base.heavy-incense-burner",
+      "name": "Ember Censer",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.heavy-incense-burner",
+      "flavorKey": "flavor.base.weighted-censer",
+      "flavor": "A heavy metal vessel designed to swing rhythmically, trailing thick plumes of incense to mask the scent of battle.",
+      "tags": [
+        "metal",
+        "medium",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-020",
+      "nameKey": "base.lead-bound-thurible",
+      "name": "Lead-Bound Thurible",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.lead-bound-thurible",
+      "flavorKey": "flavor.base.weighted-censer",
+      "flavor": "A heavy metal vessel designed to swing rhythmically, trailing thick plumes of incense to mask the scent of battle.",
+      "tags": [
+        "metal",
+        "medium",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-021",
+      "nameKey": "base.iron-bound-censer",
+      "name": "Iron-Bound Censer",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base.iron-bound-censer",
+      "flavorKey": "flavor.base.iron-bound-censer",
+      "flavor": "A heavy, perforated vessel designed to swing rhythmically to disperse incense or caustic vapors. Its weight makes it a formidable tool for crushing skulls in close quarters.",
+      "tags": [
+        "metal",
+        "heavy",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-022",
+      "nameKey": "base.silver-wrought-censer",
+      "name": "Silver-Wrought Censer",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.silver-wrought-censer",
+      "flavorKey": "flavor.base.iron-bound-censer",
+      "flavor": "A heavy, perforated vessel designed to swing rhythmically to disperse thick, choking clouds of incense or caustic salts.",
+      "tags": [
+        "metal",
+        "heavy",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-023",
+      "nameKey": "base.silver-etched-censer",
+      "name": "Silver-Etched Censer",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.silver-etched-censer",
+      "flavorKey": "flavor.base.iron-bound-censer",
+      "flavor": "A heavy, perforated vessel designed to swing rhythmically to disperse incense or caustic vapors.",
+      "tags": [
+        "metal",
+        "medium",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-024",
+      "nameKey": "base.engraved-censer",
+      "name": "Engraved Censer",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.engraved-censer",
+      "flavorKey": "flavor.base.iron-bound-censer",
+      "flavor": "A heavy, perforated vessel designed to swing rhythmically to disperse thick clouds of incense or caustic vapors.",
+      "tags": [
+        "metal",
+        "heavy",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-025",
+      "nameKey": "base.warding-censer",
+      "name": "Warding Censer",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "trivial"
+      },
+      "socketMax": 0,
+      "iconKey": "icon.base-type.warding-censer",
+      "flavorKey": "flavor.base.iron-bound-censer",
+      "flavor": "A heavy vessel designed to cast thick, protective smoke.",
+      "tags": [
+        "metal",
+        "heavy",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-026",
+      "nameKey": "base.gilded-censer",
+      "name": "Gilded Censer",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.ferocity",
+        "powerBand": "low"
+      },
+      "socketMax": 1,
+      "iconKey": "icon.base-type.gilded-censer",
+      "flavorKey": "flavor.base.iron-bound-censer",
+      "flavor": "A heavy, perforated vessel designed to swing rhythmically to disperse incense or caustic vapors.",
+      "tags": [
+        "metal",
+        "heavy",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-027",
+      "nameKey": "base.lead-weighted-baton",
+      "name": "Lead-Weighted Baton",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.lead-weighted-baton",
+      "flavorKey": "flavor.base.lead-weighted-baton",
+      "flavor": "A dense, cylindrical rod designed for quick, concussive strikes in close quarters. Its unbalanced weight makes it ideal for breaking through guard postures.",
+      "tags": [
+        "metal",
+        "offensive",
+        "medium"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-off-hand-a-028",
+      "nameKey": "base.heavy-iron-censer",
+      "name": "Iron Censer",
+      "frame": "humanoid",
+      "role": "armament-secondary",
+      "class": "blunt",
+      "band": "a",
+      "implicit": {
+        "family": "atom.might",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.heavy-iron-censer",
+      "flavorKey": "flavor.base.iron-bound-censer",
+      "flavor": "A weighted vessel designed to swing rhythmically during ritualistic chants.",
+      "tags": [
+        "metal",
+        "heavy",
+        "offensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-edge"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-keen"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-quicken"
+        }
+      ]
+    }
+  ]
+}

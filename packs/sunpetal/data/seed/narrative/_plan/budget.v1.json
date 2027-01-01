@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "gloss": {
+    "maxWords": 4,
+    "chunkSize": 20,
+    "exemplarCount": 8,
+    "temperaturePermille": 200,
+    "reviewSample": 60
+  },
+  "character": {
+    "exemplarLines": {
+      "min": 4,
+      "max": 8
+    }
+  },
+  "arc": {
+    "linkCount": {
+      "min": 3,
+      "max": 5
+    }
+  }
+}

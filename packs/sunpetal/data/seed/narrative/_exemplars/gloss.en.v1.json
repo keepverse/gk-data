@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "note": "Authored few-shot pairs for the gloss prompt. Identity only: a motif and the English phrase that carries it. Never a magnitude, never a generated row.",
+  "pairs": [
+    {
+      "motif": "火",
+      "gloss": "fire",
+      "sense": "concrete"
+    },
+    {
+      "motif": "剑",
+      "gloss": "blade",
+      "sense": "concrete"
+    },
+    {
+      "motif": "守护",
+      "gloss": "ward",
+      "sense": "action"
+    },
+    {
+      "motif": "吞噬",
+      "gloss": "devour",
+      "sense": "action"
+    },
+    {
+      "motif": "轻盈",
+      "gloss": "nimble",
+      "sense": "quality"
+    },
+    {
+      "motif": "厄运",
+      "gloss": "ill omen",
+      "sense": "abstract"
+    },
+    {
+      "motif": "生长",
+      "gloss": "growth",
+      "sense": "abstract"
+    },
+    {
+      "motif": "回响",
+      "gloss": "echo",
+      "sense": "concrete"
+    }
+  ]
+}

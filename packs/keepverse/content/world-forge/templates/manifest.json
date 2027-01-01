@@ -1,0 +1,24 @@
+{
+  "schema": "keepverse.world-forge.templates.v1",
+  "pack": "keepverse",
+  "source": "dynamic-story-studio@studio-snapshot-20261231:srcs/world-forge/templates",
+  "license": "AGPL-3.0-only (Studio-authored template content; redistributed in private gk-data)",
+  "files": {
+    "char_template.json": {
+      "bytes": 2809,
+      "sha256": "f5ca7737b03cc336781e3a75bb03de7b935ab4bdc027e9b9db1dbdc6ac7307e3"
+    },
+    "Lorebook_Template.json": {
+      "bytes": 1749,
+      "sha256": "4bb51f821ea26cdd2b39951e89d29ca45a5541b1766e9d0e0e136f16c0afa305"
+    },
+    "User_Persona_template.md": {
+      "bytes": 9789,
+      "sha256": "6a2ce0c2e603baacbfd7964fead331dd5b9de3fe2f5efb556b317929ffd78388"
+    },
+    "World_Seed_Template.md": {
+      "bytes": 107332,
+      "sha256": "509b460ff5fba952ebd002c23e74da2c786d4118027cf22c6a520734a46adcec"
+    }
+  }
+}

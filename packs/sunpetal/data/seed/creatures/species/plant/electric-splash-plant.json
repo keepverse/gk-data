@@ -1,0 +1,89 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T02:00:20Z",
+      "minorityValues": {
+        "attackTempo": "steady",
+        "elementPrimary": "light",
+        "rarity": "fused"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "Focus",
+    "attackTempo": "ponderous",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "electric-splash-plant",
+      "chain-lightning-tower",
+      "conducting-plant"
+    ],
+    "gameTypeId": 357,
+    "posture": "Force",
+    "pure": false,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "siege",
+    "reason": "At 20 damage per 1.5 seconds with only one-third-damage splash to a handful of nearby zombies, this is a chip-damage support whose real threat comes from stacking upgrades, not from its baseline output.",
+    "side": "plant",
+    "speciesId": "Tower_electricOnion",
+    "targetPreference": "indiscriminate",
+    "threatBand": "pest",
+    "traits": [
+      "conducts-and-splashes-current",
+      "chain-lightning-arcs-to-5-nearby",
+      "low-damage-fast-cadence (20/1.5s)",
+      "gains-charge-from-other-storms",
+      "same-species-charging-synergy",
+      "energised-mutant-crop"
+    ],
+    "variants": [
+      "normal",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

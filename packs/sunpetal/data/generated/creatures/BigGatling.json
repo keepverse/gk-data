@@ -1,0 +1,39 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": null,
+  "gameTypeId": 1161,
+  "magnitudes": {
+    "resource.max.hp": 4494,
+    "resource.max.hunger": 3745,
+    "resource.max.qi": 22470,
+    "resource.max.spirit": 10486,
+    "resource.max.stamina": 5992,
+    "resource.regen.hp": 16,
+    "resource.regen.hunger": 225,
+    "resource.regen.qi": 1348,
+    "resource.regen.spirit": 524,
+    "resource.regen.stamina": 375
+  },
+  "pTheta": 749,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "BigGatling",
+  "theta": 22,
+  "traitPool": [
+    "gigantic",
+    "momentum-scaling",
+    "rapid-fire",
+    "triple-barreled"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

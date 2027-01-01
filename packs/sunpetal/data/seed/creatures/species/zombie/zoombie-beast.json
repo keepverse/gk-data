@@ -1,0 +1,87 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "split",
+        "elementPrimary": "high",
+        "rarity": "deterministic-fallback",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:50:56Z",
+      "minorityValues": {
+        "deployMode": "PlantAvatar"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "none",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "dark",
+    "elementSecondary": "none",
+    "family": [
+      "zoombie-beast",
+      "colossal-elephant"
+    ],
+    "gameTypeId": 88,
+    "posture": "Force",
+    "pure": true,
+    "rank": "firstseed",
+    "rarity": "firstseed",
+    "reach": "melee",
+    "reason": "The tier-1 rung of the Black Olive war-elephant line — 18000 toughness with a single tusk attack and two immunities, no cleave, no quake, no support ability — is a durable lane-bruiser, not the worst thing on the field when its own 72000-toughness heavy sibling exists.",
+    "side": "zombie",
+    "speciesId": "ElephantZombie",
+    "targetPreference": "frontline",
+    "threatBand": "harbinger",
+    "traits": [
+      "knockback-immune",
+      "plant-crusher",
+      "gigantic",
+      "slow",
+      "stomp-pushes-allies"
+    ],
+    "variants": [
+      "normal",
+      "mutated",
+      "ancient",
+      "corrupted"
+    ],
+    "verdict": "too-low"
+  }
+]

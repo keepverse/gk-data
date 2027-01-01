@@ -1,0 +1,1062 @@
+{
+  "treeId": "wither",
+  "category": "status",
+  "gateQuantity": "status_applied.wither",
+  "shapeArchetype": "late-crown",
+  "tiers": 10,
+  "branches": 2,
+  "nodesPerTier": [
+    2,
+    2,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    6,
+    6
+  ],
+  "catalogVersion": 1,
+  "enabled": true,
+  "name": "The Rotting Bastion",
+  "description": "This path rewards those who turn the slow decay of their enemies into a hardened, life-sustaining layer of protective skin.",
+  "nodes": [
+    {
+      "id": "skill.wither-off-t1-n0",
+      "treeId": "wither",
+      "branch": "Off",
+      "tier": 1,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.rotting",
+        "atom.withering"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "element"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Decaying Aura",
+      "flavor": "The very air turns heavy with the scent of inevitable dissolution."
+    },
+    {
+      "id": "skill.wither-off-t2-n0",
+      "treeId": "wither",
+      "branch": "Off",
+      "tier": 2,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.blighting"
+      ],
+      "budgetShareMilli": 36,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "status"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Lingering Decay",
+      "flavor": "The rot does not merely touch; it takes hold and refuses to let go."
+    },
+    {
+      "id": "skill.wither-off-t3-n0",
+      "treeId": "wither",
+      "branch": "Off",
+      "tier": 3,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.blighting",
+        "atom.withering"
+      ],
+      "budgetShareMilli": 27,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Vile Saturation",
+      "flavor": "The air grows heavy with the scent of rot as the blight spreads through every pore."
+    },
+    {
+      "id": "skill.wither-off-t3-n1",
+      "treeId": "wither",
+      "branch": "Off",
+      "tier": 3,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.blighting",
+        "atom.withering"
+      ],
+      "budgetShareMilli": 28,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "status"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Withered Veins",
+      "flavor": "The rot spreads through the very marrow of the earth."
+    },
+    {
+      "id": "skill.wither-off-t4-n1",
+      "treeId": "wither",
+      "branch": "Off",
+      "tier": 4,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.blighting",
+        "atom.withering"
+      ],
+      "budgetShareMilli": 37,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "status"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Festering Veins",
+      "flavor": "The rot does not merely sit upon the skin; it seeks the pulse."
+    },
+    {
+      "id": "skill.wither-off-t5-n1",
+      "treeId": "wither",
+      "branch": "Off",
+      "tier": 5,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.blighting",
+        "atom.withering"
+      ],
+      "budgetShareMilli": 46,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Desiccating Breath",
+      "flavor": "The very air turns brittle and dry, leaching the moisture from all that remains."
+    },
+    {
+      "id": "skill.wither-off-t6-n1",
+      "treeId": "wither",
+      "branch": "Off",
+      "tier": 6,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.withering"
+      ],
+      "budgetShareMilli": 55,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "status"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Desiccated Veins",
+      "flavor": "The very essence of the target is drawn outward, leaving only brittle husks behind."
+    },
+    {
+      "id": "skill.wither-off-t7-n0",
+      "treeId": "wither",
+      "branch": "Off",
+      "tier": 7,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.blighting",
+        "atom.withering"
+      ],
+      "budgetShareMilli": 63,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Necrotic Saturation",
+      "flavor": "The air grows heavy with the scent of stagnant rot as the very essence of life is leeched from the surroundings."
+    },
+    {
+      "id": "skill.wither-off-t9-n0",
+      "treeId": "wither",
+      "branch": "Off",
+      "tier": 9,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.blighting",
+        "atom.withering"
+      ],
+      "budgetShareMilli": 54,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "element"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Vitreous Decay",
+      "flavor": "The air thickens with the scent of ancient dust and the slow, inevitable collapse of organic matter."
+    },
+    {
+      "id": "skill.wither-off-t9-n2",
+      "treeId": "wither",
+      "branch": "Off",
+      "tier": 9,
+      "nodeKey": "n2",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.withering"
+      ],
+      "budgetShareMilli": 56,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Marrow Siphon",
+      "flavor": "The rot does not merely consume; it seeks the very structure of the soul."
+    },
+    {
+      "id": "skill.wither-off-t10-n1",
+      "treeId": "wither",
+      "branch": "Off",
+      "tier": 10,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.blighting"
+      ],
+      "budgetShareMilli": 60,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "status"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Ebbing Decay",
+      "flavor": "The rot does not merely sit; it spreads, feeding on the very essence of what it consumes."
+    },
+    {
+      "id": "skill.wither-off-t10-n2",
+      "treeId": "wither",
+      "branch": "Off",
+      "tier": 10,
+      "nodeKey": "n2",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.blighting",
+        "atom.withering"
+      ],
+      "budgetShareMilli": 62,
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ],
+      "excludeProps": [
+        "status"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Lingering Blight",
+      "flavor": "The rot does not merely touch; it claims a permanent residence within the marrow."
+    },
+    {
+      "id": "skill.wither-def-t1-n0",
+      "treeId": "wither",
+      "branch": "Def",
+      "tier": 1,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.fortitude"
+      ],
+      "budgetShareMilli": 18,
+      "atoms": [],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Deep Rooted",
+      "flavor": "The decay does not merely consume; it anchors."
+    },
+    {
+      "id": "skill.wither-def-t2-n0",
+      "treeId": "wither",
+      "branch": "Def",
+      "tier": 2,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.fortitude",
+        "atom.resilience",
+        "atom.vitality"
+      ],
+      "budgetShareMilli": 36,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 576,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Nullification",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Thickened Humus",
+      "flavor": "The soil grows heavy and nutrient-rich, nourishing the roots of those who endure."
+    },
+    {
+      "id": "skill.wither-def-t3-n0",
+      "treeId": "wither",
+      "branch": "Def",
+      "tier": 3,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.fortitude",
+        "atom.resilience"
+      ],
+      "budgetShareMilli": 27,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 432,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Decaying Resilience",
+      "flavor": "The slow rot provides a layer of unyielding protection."
+    },
+    {
+      "id": "skill.wither-def-t4-n0",
+      "treeId": "wither",
+      "branch": "Def",
+      "tier": 4,
+      "nodeKey": "n0",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.mending"
+      ],
+      "budgetShareMilli": 36,
+      "atoms": [],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Sutured Bark",
+      "flavor": "The skin thickens where the rot has begun to knit itself back together."
+    },
+    {
+      "id": "skill.wither-def-t4-n1",
+      "treeId": "wither",
+      "branch": "Def",
+      "tier": 4,
+      "nodeKey": "n1",
+      "prereqNodeIds": [],
+      "nodeClass": "Magnitude",
+      "affixIds": [
+        "atom.fortitude",
+        "atom.resilience"
+      ],
+      "budgetShareMilli": 37,
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 592,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ],
+      "excludeProps": [
+        "branch"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Hardened Silt",
+      "flavor": "The very soil becomes unyielding as the rot takes hold."
+    },
+    {
+      "id": "skill.wither-def-t10-n2",
+      "treeId": "wither",
+      "branch": "Def",
+      "tier": 10,
+      "nodeKey": "n2",
+      "prereqNodeIds": [],
+      "nodeClass": "Mechanism",
+      "affixIds": [
+        "atom.life-graft"
+      ],
+      "budgetShareMilli": 62,
+      "atoms": [],
+      "excludeProps": [
+        "atomKind"
+      ],
+      "exclusionForm": "Reroute",
+      "tagsJson": null,
+      "enabled": true,
+      "retiredAtRevision": null,
+      "name": "Transfusion Root",
+      "flavor": "The rot does not merely consume; it recirculates."
+    }
+  ],
+  "verdict": "Fail",
+  "totalUnspentBudgetShareMilli": 1242,
+  "bound": [
+    {
+      "nodeId": "skill.wither-off-t1-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "rot",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-off-t2-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-off-t3-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-off-t3-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-off-t4-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-off-t5-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-off-t6-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-off-t7-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-off-t9-n0",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-off-t9-n2",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-off-t10-n1",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-off-t10-n2",
+      "atoms": [],
+      "statusAtoms": [
+        {
+          "statusId": "blight",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        },
+        {
+          "statusId": "wither",
+          "durationMs": 2000,
+          "level": 1,
+          "chancePermille": 25,
+          "trigger": "OnDamageDealt"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-def-t1-n0",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.wither-def-t2-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 576,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-def-t3-n0",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 432,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-def-t4-n0",
+      "atoms": []
+    },
+    {
+      "nodeId": "skill.wither-def-t4-n1",
+      "atoms": [
+        {
+          "kindId": "stat.modify",
+          "attachPoint": "Stat",
+          "channelId": "defense",
+          "op": "Increased",
+          "trigger": null,
+          "whenJson": null,
+          "kMicro": 592,
+          "unitClass": "GameUnits",
+          "scaleAxis": "PTheta"
+        }
+      ]
+    },
+    {
+      "nodeId": "skill.wither-def-t10-n2",
+      "atoms": []
+    }
+  ],
+  "refused": [
+    {
+      "nodeId": "skill.wither-off-t4-n0",
+      "unspentBudgetShareMilli": 36,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.dooming\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-off-t5-n0",
+      "unspentBudgetShareMilli": 45,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.dooming\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-off-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.dooming\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-off-t7-n1",
+      "unspentBudgetShareMilli": 64,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.cruelty\u0027 atom \u0027atom.cruelty.t1\u0027 channel is a pool reference (\u0027pool.element-crit-damage\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.wither-off-t8-n0",
+      "unspentBudgetShareMilli": 72,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.rot-punisher\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-off-t8-n1",
+      "unspentBudgetShareMilli": 73,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.rot-punisher\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-off-t9-n1",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.rot-punisher\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-off-t10-n0",
+      "unspentBudgetShareMilli": 60,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-glean\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-def-t3-n1",
+      "unspentBudgetShareMilli": 28,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-callus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-def-t5-n0",
+      "unspentBudgetShareMilli": 45,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.ward-harden\u0027 atom \u0027atom.ward-harden.t1\u0027 channel is a pool reference (\u0027pool.element-defense\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.wither-def-t5-n1",
+      "unspentBudgetShareMilli": 46,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.evd-harden\u0027 atom \u0027atom.evd-harden.t1\u0027 channel is a pool reference (\u0027pool.element-crit-resist\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.wither-def-t6-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-callus\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-def-t6-n1",
+      "unspentBudgetShareMilli": 55,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-grit\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-def-t7-n0",
+      "unspentBudgetShareMilli": 63,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-harvest\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-def-t7-n1",
+      "unspentBudgetShareMilli": 64,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shield-capacity\u0027 atom \u0027atom.shield-capacity.t1\u0027 channel is a pool reference (\u0027pool.element-shield-capacity\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.wither-def-t8-n0",
+      "unspentBudgetShareMilli": 72,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.gravemaking\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-def-t8-n1",
+      "unspentBudgetShareMilli": 73,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.shld-cycle\u0027 atom \u0027atom.shld-cycle.t1\u0027 channel is a pool reference (\u0027pool.element-shield-regen\u0027, count 1) \u2014 a pool resolves at roll time (spec-channel-pool.md \u00A73.2/\u00A73.4), so this bake-time binder cannot price it as one concrete channel"
+    },
+    {
+      "nodeId": "skill.wither-def-t9-n0",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-harvest\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-def-t9-n1",
+      "unspentBudgetShareMilli": 54,
+      "deliberateHole": false,
+      "reason": "a node\u0027s affixIds must be 1..3, got 0 (R6)"
+    },
+    {
+      "nodeId": "skill.wither-def-t9-n2",
+      "unspentBudgetShareMilli": 56,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.death-harvest\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-def-t10-n0",
+      "unspentBudgetShareMilli": 60,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.econ-toll\u0027 does not exist in the shipped seed content"
+    },
+    {
+      "nodeId": "skill.wither-def-t10-n1",
+      "unspentBudgetShareMilli": 60,
+      "deliberateHole": false,
+      "reason": "affix \u0027atom.sust-husk\u0027 does not exist in the shipped seed content"
+    }
+  ]
+}

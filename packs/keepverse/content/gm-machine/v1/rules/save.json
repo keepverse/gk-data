@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "save.milestone",
+      "category": "save",
+      "version": 1,
+      "priority": 8,
+      "weight": 2,
+      "when": { "eq": ["event.name", "SaveGame"] },
+      "action": "digest",
+      "reason": "rule.save.milestone",
+      "cooldown": { "ruleMs": 300000 },
+      "hints": {
+        "intent": "save_milestone",
+        "focusTypes": ["SaveGame"],
+        "tags": ["save", "milestone"]
+      }
+    }
+  ]
+}

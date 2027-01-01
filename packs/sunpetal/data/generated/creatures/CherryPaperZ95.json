@@ -1,0 +1,43 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Dark",
+  "elementSecondary": null,
+  "gameTypeId": 203,
+  "magnitudes": {
+    "combat.defense.omni": 835,
+    "progression.bonus.defense": 2784,
+    "progression.bonus.maxHp": 2227,
+    "resource.max.hp": 6682,
+    "resource.max.hunger": 6032,
+    "resource.max.qi": 21158,
+    "resource.max.spirit": 9929,
+    "resource.max.stamina": 7424,
+    "resource.regen.hp": 20,
+    "resource.regen.hunger": 279,
+    "resource.regen.qi": 1280,
+    "resource.regen.spirit": 511,
+    "resource.regen.stamina": 464
+  },
+  "pTheta": 928,
+  "rangeCells": 3,
+  "rank": "Heirloom",
+  "rarity": "Heirloom",
+  "side": "zombie",
+  "speciesId": "CherryPaperZ95",
+  "theta": 27,
+  "traitPool": [
+    "Aura of Pressure",
+    "High-velocity Cherry Burst",
+    "Status Immunity",
+    "Unstoppable Movement"
+  ],
+  "variantCount": 3,
+  "variants": [
+    "ancient",
+    "corrupted",
+    "normal"
+  ]
+}

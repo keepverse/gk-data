@@ -1,0 +1,94 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "split",
+        "deployMode": "split",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:07:37Z",
+      "minorityValues": {
+        "attackTempo": "quick",
+        "deployMode": "PlantAvatar"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "Agility",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "water-drop winter bamboo barricade",
+      "cold-hardened plant wall"
+    ],
+    "gameTypeId": 239,
+    "posture": "Force",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "short",
+    "reason": "Its entire damage output lands in a single instant when it touches its first plant — it dies immediately on contact, has no ongoing attack, and only 6000 toughness, so a bomb count of (plants touched x lanes) at 500 apiece is one board-clearing burst rather than the sustained near-cataclysm a rung 8 rating implies.",
+    "resourceProfile": [
+      "hp",
+      "qi",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "WaterJackboxJumpZombie",
+    "targetPreference": "indiscriminate",
+    "threatBand": "harbinger",
+    "traits": [
+      "a fusion of the Water Drop Aloe and the Winter Bamboo Shoot Barricade",
+      "a winter bamboo shoot barricade toughened by bitter cold, specialised for holding back frozen zombies",
+      "1500 toughness",
+      "immune to freezing and ice-locked",
+      "charges exactly like the Water Drop Aloe",
+      "while fighting zombies it can spend 1 charge to add 2 toughness",
+      "while fighting cold or frozen zombies it instead gains 1 toughness, which does not stack with the charge bonus"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-high"
+  }
+]

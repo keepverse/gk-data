@@ -1,0 +1,1086 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-humanoid-head-guard-b",
+    "partition": "base-types/head-guard/humanoid/b",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "classes": 2,
+      "tags": 4,
+      "themes": 1,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.2",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.humanoid-head-b-002",
+          "item.humanoid-head-b-003",
+          "item.humanoid-head-b-005",
+          "item.humanoid-head-b-006",
+          "item.humanoid-head-b-007",
+          "item.humanoid-head-b-009",
+          "item.humanoid-head-b-010",
+          "item.humanoid-head-b-012",
+          "item.humanoid-head-b-013",
+          "item.humanoid-head-b-014",
+          "item.humanoid-head-b-015",
+          "item.humanoid-head-b-016",
+          "item.humanoid-head-b-017",
+          "item.humanoid-head-b-018",
+          "item.humanoid-head-b-019",
+          "item.humanoid-head-b-020",
+          "item.humanoid-head-b-021",
+          "item.humanoid-head-b-022",
+          "item.humanoid-head-b-023",
+          "item.humanoid-head-b-024",
+          "item.humanoid-head-b-025",
+          "item.humanoid-head-b-026",
+          "item.humanoid-head-b-027",
+          "item.humanoid-head-b-028"
+        ]
+      },
+      {
+        "batch": "successor-edges",
+        "note": "successorOf re-stamped from the authored per-base-type edge table (_registry/successor-edges.v1.json, owner ruling 2026-09-21): the upgrade tree's successor is AUTHORED, never derived from a class ladder. Only successorOf moved; id, nameKey, name, class, band, implicit, socketMax, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-successor-edges",
+        "model": "successor-edges",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/species-gear-chain/spec-item-upgrade-tree.md#1-one-successor-source--the-authored-per-base-type-edge-owner-ruling-2026-09-21",
+        "entries": [
+          "item.humanoid-head-b-001",
+          "item.humanoid-head-b-002",
+          "item.humanoid-head-b-003",
+          "item.humanoid-head-b-005",
+          "item.humanoid-head-b-006",
+          "item.humanoid-head-b-007",
+          "item.humanoid-head-b-009",
+          "item.humanoid-head-b-010",
+          "item.humanoid-head-b-011"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.humanoid-head-b-001",
+      "nameKey": "base.tiled-crest",
+      "name": "Tiled Crest",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.tiled-crest",
+      "flavorKey": "flavor.base.tiled-crest",
+      "flavor": "Overlapping shingles lap one over another, each catching and deflecting what would pierce.",
+      "tags": [
+        "heavy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-a-013"
+    },
+    {
+      "id": "item.humanoid-head-b-002",
+      "nameKey": "base.cured-hardhat",
+      "name": "Cured Hardhat",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.cured-hardhat",
+      "flavorKey": "flavor.base.cured-hardhat",
+      "flavor": "Time and tanning have hardened it to near-wood. Sweat-stained from a thousand workdays, now repurposed.",
+      "tags": [
+        "medium",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-b-005"
+    },
+    {
+      "id": "item.humanoid-head-b-003",
+      "nameKey": "base.corrugated-pot",
+      "name": "Corrugated Pot",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.corrugated-pot",
+      "flavorKey": "flavor.base.corrugated-pot",
+      "flavor": "The ridges that held its shape for boiling now hold their own against blows.",
+      "tags": [
+        "heavy",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-a-014"
+    },
+    {
+      "id": "item.humanoid-head-b-004",
+      "nameKey": "base.galvanised-colander",
+      "name": "Galvanised Colander",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.galvanised-colander",
+      "flavorKey": "flavor.base.galvanised-colander",
+      "flavor": "Zinc-bright and industrial. Its holes were meant to strain; now they are vents for a warrior's breath.",
+      "tags": [
+        "heavy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-005",
+      "nameKey": "base.jointed-bucket",
+      "name": "Jointed Bucket",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.jointed-bucket",
+      "flavorKey": "flavor.base.jointed-bucket",
+      "flavor": "Staves bound at the seams, moving freely until impact binds them into rigidity.",
+      "tags": [
+        "medium-heavy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-a-015"
+    },
+    {
+      "id": "item.humanoid-head-b-006",
+      "nameKey": "base.boiled-helmet",
+      "name": "Boiled Helmet",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.boiled-helmet",
+      "flavorKey": "flavor.base.boiled-helmet",
+      "flavor": "Scalded and shaped in its mold, the leather has forgotten how to bend. It remembers only how to endure.",
+      "tags": [
+        "heavy",
+        "sturdy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-b-007"
+    },
+    {
+      "id": "item.humanoid-head-b-007",
+      "nameKey": "base.splinted-pylon",
+      "name": "Splinted Pylon",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.splinted-pylon",
+      "flavorKey": "flavor.base.splinted-pylon",
+      "flavor": "Bound with cord at each joint, it flexes to absorb and redirect rather than stop cold.",
+      "tags": [
+        "medium-heavy",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-a-016"
+    },
+    {
+      "id": "item.humanoid-head-b-008",
+      "nameKey": "base.immovable-kettle",
+      "name": "Immovable Kettle",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.immovable-kettle",
+      "flavorKey": "flavor.base.immovable-kettle",
+      "flavor": "Hammered into one solid form, there is nothing in it that will yield or sing under impact.",
+      "tags": [
+        "heavy",
+        "fragile"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-009",
+      "nameKey": "base.oiled-washtub",
+      "name": "Oiled Washtub",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.oiled-washtub",
+      "flavorKey": "flavor.base.oiled-washtub",
+      "flavor": "Oil keeps the leather supple and repels the worst of the rain and blood alike.",
+      "tags": [
+        "heavy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-b-010"
+    },
+    {
+      "id": "item.humanoid-head-b-010",
+      "nameKey": "base.articulated-hopper",
+      "name": "Articulated Hopper",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "scale",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.articulated-hopper",
+      "flavorKey": "flavor.base.articulated-hopper",
+      "flavor": "Each panel moves independently until the impact that locks them in place. Then it is one thing and unbreakable.",
+      "tags": [
+        "medium-heavy",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-a-017"
+    },
+    {
+      "id": "item.humanoid-head-b-011",
+      "nameKey": "base.stained-crest",
+      "name": "Stained Crest",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "leather",
+      "band": "b",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.stained-crest",
+      "flavorKey": "flavor.base.stained-crest",
+      "flavor": "Every mark tells a story — rust, rust-water, blood that never quite came clean. All proof of survival.",
+      "tags": [
+        "heavy",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ],
+      "successorOf": "item.humanoid-head-b-001"
+    },
+    {
+      "id": "item.humanoid-head-b-012",
+      "nameKey": "base.rigid-hardhat",
+      "name": "Rigid Hardhat",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.rigid-hardhat",
+      "flavorKey": "flavor.base.rigid-hardhat",
+      "flavor": "Stamped metal, tested on a factory floor before being tested in battle. It has passed both.",
+      "tags": [
+        "medium-heavy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-013",
+      "nameKey": "base.tactical-visor",
+      "name": "Tactical Visor",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.tactical-visor",
+      "flavorKey": "flavor.base.reinforced-visor",
+      "flavor": "A heavy metal plate designed to shield the eyes and brow from incoming strikes. It provides a wide field of vision while maintaining structural integrity.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-014",
+      "nameKey": "base.hardened-sight",
+      "name": "Hardened Sight",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.hardened-sight",
+      "flavorKey": "flavor.base.reinforced-visor",
+      "flavor": "A heavy metal plate designed to shield the eyes and brow from incoming strikes. It provides a rigid barrier without obstructing the wearer's field of vision.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-015",
+      "nameKey": "base.combat-goggles",
+      "name": "Combat Goggle",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.combat-goggles",
+      "flavorKey": "flavor.base.reinforced-visor",
+      "flavor": "A heavy metal plate designed to shield the eyes and brow from incoming strikes. It is built to withstand the brunt of a frontal assault.",
+      "tags": [
+        "metal",
+        "heavy",
+        "defensive"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-016",
+      "nameKey": "base.tactical-goggles",
+      "name": "Tactical Lens",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.tactical-goggles",
+      "flavorKey": "flavor.base.reinforced-visor",
+      "flavor": "A heavy metal plate designed to shield the eyes and brow from incoming strikes. It provides a rigid barrier without obstructing the wearer's vision.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-017",
+      "nameKey": "base.plated-sight-guard",
+      "name": "Plated Sight-Guard",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.plated-sight-guard",
+      "flavorKey": "flavor.base.reinforced-visor",
+      "flavor": "A heavy metal plate designed to shield the eyes and brow from incoming strikes. It provides a sturdy foundation for any guard's defensive posture.",
+      "tags": [
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-018",
+      "nameKey": "base.tactical-eyepiece",
+      "name": "Tactical Eyepiece",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.tactical-eyepiece",
+      "flavorKey": "flavor.base.reinforced-visor",
+      "flavor": "A heavy metal plate designed to shield the eyes and brow from incoming strikes. It provides a sturdy foundation for a guard's defensive posture.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-019",
+      "nameKey": "base.tactical-plasteel-visor",
+      "name": "Plasteel Visor",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.tactical-plasteel-visor",
+      "flavorKey": "flavor.base.reinforced-visor",
+      "flavor": "A heavy metal plate designed to shield the eyes and brow from incoming strikes. It is built to withstand the brunt of a frontal assault.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-020",
+      "nameKey": "base.tactical-sight-array",
+      "name": "Tactical Sight",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.tactical-sight-array",
+      "flavorKey": "flavor.base.reinforced-visor",
+      "flavor": "A heavy metal plate designed to shield the eyes and brow from incoming strikes. It provides a wide field of vision without compromising cranial protection.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-021",
+      "nameKey": "base.laminated-sallet",
+      "name": "Laminated Sallet",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.laminated-sallet",
+      "flavorKey": "flavor.base.laminated-sallet",
+      "flavor": "A series of overlapping metal plates designed to deflect downward strikes while maintaining visibility. It provides essential protection for the neck and temples.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-022",
+      "nameKey": "base.polished-sallet",
+      "name": "Polished Sallet",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.polished-sallet",
+      "flavorKey": "flavor.base.laminated-sallet",
+      "flavor": "A streamlined steel cap designed to deflect downward strikes while maintaining a clear field of vision.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-023",
+      "nameKey": "base.gilded-sallet",
+      "name": "Gilded Sallet",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.gilded-sallet",
+      "flavorKey": "flavor.base.laminated-sallet",
+      "flavor": "A reinforced steel cap designed to deflect downward strikes while maintaining a clear line of sight for the sentry.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-024",
+      "nameKey": "base.polished-steel-sallet",
+      "name": "Steel Sallet",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.polished-steel-sallet",
+      "flavorKey": "flavor.base.laminated-sallet",
+      "flavor": "A streamlined steel cap designed to deflect downward strikes while maintaining a clear field of vision.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-025",
+      "nameKey": "base.coated-steel-sallet",
+      "name": "Steelbound Sallet",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.padding",
+        "powerBand": "low"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.coated-steel-sallet",
+      "flavorKey": "flavor.base.laminated-sallet",
+      "flavor": "A sleek, overlapping arrangement of metal plates designed to deflect downward strikes while maintaining clear sightlines.",
+      "tags": [
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-026",
+      "nameKey": "base.laminated-iron-basin",
+      "name": "Iron Basin",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "low"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base-type.laminated-iron-basin",
+      "flavorKey": "flavor.base.laminated-sallet",
+      "flavor": "A streamlined steel cap designed to deflect downward strikes while maintaining a clear field of vision.",
+      "tags": [
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-027",
+      "nameKey": "base.reinforced-visor-helm",
+      "name": "Ironclad Visor",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.mending",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base-type.reinforced-visor-helm",
+      "flavorKey": "flavor.base.laminated-sallet",
+      "flavor": "A sleek, contoured helm designed to deflect downward strikes away from the neck. Its smooth surface offers little grip for an opponent's blade.",
+      "tags": [
+        "metal",
+        "defensive",
+        "sturdy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-head-b-028",
+      "nameKey": "base.laminated-visor-helm",
+      "name": "Laminated Visor",
+      "frame": "humanoid",
+      "role": "head-guard",
+      "class": "plate",
+      "band": "b",
+      "implicit": {
+        "family": "atom.immunity",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base-type.laminated-visor-helm",
+      "flavorKey": "flavor.base.laminated-sallet",
+      "flavor": "A close-fitting steel cap designed to protect the cranium from downward strikes while maintaining a clear field of vision.",
+      "tags": [
+        "metal",
+        "defensive",
+        "heavy"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-vigor"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-hardy"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-aegis"
+        }
+      ]
+    }
+  ]
+}

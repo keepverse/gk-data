@@ -1,0 +1,96 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:07Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Composure",
+    "aptitudeSecondary": "Onslaught",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "ice",
+    "elementSecondary": "fire",
+    "family": [
+      "ultimate Ice-God Doom-shroom",
+      "chargeable time-freeze bomb plant",
+      "space-time ice-stream caster"
+    ],
+    "gameTypeId": 981,
+    "posture": "Finesse",
+    "pure": false,
+    "rank": "almanac",
+    "rarity": "almanac",
+    "reach": "siege",
+    "reason": "A player-placed detonation for 10,800 ash damage that also freezes the level for ten seconds and seeds five space-time ice streams ticking 500 dps each against ground and air targets — a single charged ultimate plant, but a board-freezing one that clears a wave outright.",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateIceDoom",
+    "targetPreference": "indiscriminate",
+    "threatBand": "tyrant",
+    "traits": [
+      "an ultimate-tier Doom-shroom variant of the Ultimate Ice God Watermelon, bought as a travel-mode recipe and convertible between Melon-pult and Doom-shroom",
+      "freezes space and time, erasing enemies with continuous ice streams",
+      "it never detonates on its own — on click the player picks the self-destruct site",
+      "3600 ash damage on detonation, releasing the Doom-shroom effect and applying a 5-second teleport state, or resetting that state to a fresh 5 seconds",
+      "it briefly freezes the level, delaying the next wave's spawns, and raises5 pairs of vertical portals that last 10 seconds around the blast point",
+      "starts at energy level 1 and climbs one level per Doom-shroom card played on it",
+      "energy 1: one space-time ice stream per portal pair, 1-second level freeze",
+      "energy 2: detonation damage x3, two ice streams, 3-second level freeze",
+      "energy 3: detonation damage x3, five ice streams, 10-second level freeze, an extra 10x-attack hit against the highest-health zombie in the blast tile, and a refund of one Ultimate Ice God Watermelon card; at this stage it is wildly unstable and detonates in place after 10 seconds",
+      "each space-time ice stream deals 10 damage every 0.02 seconds to every zombie it touches, applies the cold status plus a 1-second teleport state, and adds a second to that state's elapsed wait, and it can hit air units",
+      "when the portals vanish they deal ash damage in a 1.5-tile radius and apply a 10-second freeze"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "shiny",
+      "mutated"
+    ],
+    "verdict": "agree"
+  }
+]

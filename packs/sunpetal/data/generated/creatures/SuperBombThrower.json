@@ -1,0 +1,43 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Air",
+  "elementSecondary": "Earth",
+  "gameTypeId": 206,
+  "magnitudes": {
+    "combat.block.shred.omni": 899,
+    "combat.parry.shred.omni": 899,
+    "combat.power.omni": 599,
+    "resource.max.hp": 4494,
+    "resource.max.hunger": 3745,
+    "resource.max.qi": 4494,
+    "resource.max.spirit": 2247,
+    "resource.max.stamina": 10486,
+    "resource.regen.hp": 225,
+    "resource.regen.hunger": 225,
+    "resource.regen.qi": 300,
+    "resource.regen.spirit": 150,
+    "resource.regen.stamina": 375
+  },
+  "pTheta": 749,
+  "rangeCells": 3,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "zombie",
+  "speciesId": "SuperBombThrower",
+  "theta": 22,
+  "traitPool": [
+    "clover-immunity",
+    "cold-immunity",
+    "compressed-matter",
+    "doll-drop",
+    "vulnerable-to-magnetism"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "conditions": [
+    {
+      "id": "none",
+      "argFamily": "none",
+      "usableIn": [
+        "slot"
+      ],
+      "compilesTo": "nothing",
+      "description": "An extra gate a storylet slot may carry (`none`), compiled to `nothing`.",
+      "negative": "NOT a number: an argument is a named value, never an ordinal."
+    },
+    {
+      "id": "danger-band-is",
+      "argFamily": "dangerBand",
+      "usableIn": [
+        "slot"
+      ],
+      "compilesTo": "BandIs",
+      "description": "An extra gate a storylet slot may carry (`danger-band-is`), compiled to `BandIs`.",
+      "negative": "NOT a number: an argument is a named value, never an ordinal."
+    },
+    {
+      "id": "disposition-is",
+      "argFamily": "disposition",
+      "usableIn": [
+        "slot"
+      ],
+      "compilesTo": "RelationBandAtMost",
+      "description": "An extra gate a storylet slot may carry (`disposition-is`), compiled to `RelationBandAtMost`.",
+      "negative": "NOT a number: an argument is a named value, never an ordinal."
+    },
+    {
+      "id": "character-state-is",
+      "argFamily": "characterState",
+      "usableIn": [
+        "slot"
+      ],
+      "compilesTo": "CharacterStateIs",
+      "description": "An extra gate a storylet slot may carry (`character-state-is`), compiled to `CharacterStateIs`.",
+      "negative": "NOT a number: an argument is a named value, never an ordinal."
+    },
+    {
+      "id": "story-flag-set",
+      "argFamily": "storyFlag",
+      "usableIn": [
+        "slot",
+        "eligibility"
+      ],
+      "compilesTo": "StoryFlagSet",
+      "description": "An extra gate a storylet slot may carry (`story-flag-set`), compiled to `StoryFlagSet`.",
+      "negative": "NOT a number: an argument is a named value, never an ordinal."
+    },
+    {
+      "id": "lead-level-at-least",
+      "argFamily": "levelGate",
+      "usableIn": [
+        "slot"
+      ],
+      "compilesTo": "LeadLevelAtLeast",
+      "description": "An extra gate a storylet slot may carry (`lead-level-at-least`), compiled to `LeadLevelAtLeast`.",
+      "negative": "NOT a number: an argument is a named value, never an ordinal."
+    },
+    {
+      "id": "doctrine-studying",
+      "argFamily": "none",
+      "usableIn": [
+        "eligibility"
+      ],
+      "compilesTo": "DoctrineStudying",
+      "description": "An extra gate a storylet slot may carry (`doctrine-studying`), compiled to `DoctrineStudying`.",
+      "negative": "NOT a number: an argument is a named value, never an ordinal."
+    },
+    {
+      "id": "role-cast",
+      "argFamily": "roleId",
+      "usableIn": [
+        "slot"
+      ],
+      "compilesTo": "role requirement: resolved by casting",
+      "description": "An extra gate a storylet slot may carry (`role-cast`), compiled to `role requirement: resolved by casting`.",
+      "negative": "NOT a leaf: casting decides it before eligibility is evaluated."
+    }
+  ],
+  "proposedLeaves": [
+    "RelationBandAtMost",
+    "CharacterStateIs",
+    "StoryFlagSet",
+    "LeadLevelAtLeast",
+    "DoctrineStudying",
+    "PartyCarriesTag"
+  ]
+}

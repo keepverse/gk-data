@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "skills.panel",
+  "title": "Skills",
+  "layer": "panel",
+  "pause": true,
+  "frame": { "side": "right", "width": "min(640px, 94vw)" },
+  "data": ["skills"],
+  "root": {
+    "type": "panel",
+    "props": { "gap": "md" },
+    "children": [
+      {
+        "type": "row",
+        "props": { "justify": "between", "align": "center" },
+        "children": [
+          { "type": "text", "props": { "variant": "h2", "text": "Skills" } },
+          {
+            "type": "badge",
+            "props": {
+              "icon": "star",
+              "tone": "accent",
+              "text": { "format": "template", "args": ["{0} points", { "bind": "skills.points" }] }
+            }
+          }
+        ]
+      },
+      {
+        "type": "skill-tree",
+        "props": {
+          "nodes": { "bind": "skills.nodes" },
+          "columns": 3,
+          "tiers": ["Novice", "Adept", "Expert"],
+          "onSelect": { "name": "ui.emit", "args": { "event": "skills.select" } },
+          "action": { "name": "ui.emit", "args": { "event": "skill.learn", "id": { "bind": "$event.id" } } }
+        }
+      },
+      {
+        "type": "row",
+        "props": { "justify": "end" },
+        "children": [
+          { "type": "button", "props": { "label": "Close", "variant": "secondary", "action": { "name": "ui.close" } } }
+        ]
+      }
+    ]
+  }
+}

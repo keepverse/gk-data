@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 1,
+  "kind": "set",
+  "_meta": {
+    "batch": "sets-1c",
+    "partition": "sets/verdant-graft",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-sets.md#3.2",
+    "amendments": [
+      {
+        "batch": "repair-set-roles",
+        "note": "member roles re-placed off D30's dropped hybrid roles (ward-array/head-guard/sense) onto the hosts core.v1.json's own hybridDropReason names; member baseTypes re-bound through seedfile.bind_member_base_types. No live model call \u2014 a mechanical repair, no prompt. Ids, nameKeys, names, thresholds, tags, notes and flavours preserved.",
+        "promptVersion": "n/a-mechanical-repair-set-roles",
+        "model": "repair-set-roles",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/item/ssot-sets.md#3.7",
+        "entries": [
+          {
+            "entryId": "set.verdant-graft-001",
+            "relocations": [
+              {
+                "from": "head-guard",
+                "to": "mantle"
+              }
+            ]
+          },
+          {
+            "entryId": "set.verdant-graft-002",
+            "relocations": [
+              {
+                "from": "sense",
+                "to": "manipulator"
+              }
+            ]
+          },
+          {
+            "entryId": "set.verdant-graft-005",
+            "relocations": [
+              {
+                "from": "head-guard",
+                "to": "mantle"
+              },
+              {
+                "from": "sense",
+                "to": "manipulator"
+              }
+            ]
+          },
+          {
+            "entryId": "set.verdant-graft-006",
+            "relocations": [
+              {
+                "from": "head-guard",
+                "to": "girdle"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "set.verdant-graft-001",
+      "nameKey": "set.halfgreen",
+      "name": "Halfgreen",
+      "themeKey": "theme.verdant-graft",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "mantle",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-back-a-005"
+        },
+        {
+          "role": "mantle",
+          "frame": "plant",
+          "baseType": "item.plant-canopy-a-020"
+        },
+        {
+          "role": "core-guard",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-torso-b-010"
+        },
+        {
+          "role": "core-guard",
+          "frame": "plant",
+          "baseType": "item.plant-stem-b-010"
+        },
+        {
+          "role": "manipulator",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-hands-b-007"
+        },
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-b-007"
+        },
+        {
+          "role": "footing",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-feet-b-009"
+        },
+        {
+          "role": "footing",
+          "frame": "plant",
+          "baseType": "item.plant-roots-a-003"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.gardener",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.vitality",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.might",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "signature"
+      ],
+      "notes": "All 4 roles are in the hybrid role core. Capability atom.gardener (spawn.entity, on-death spawn a plant) sits alone at the 2-piece threshold, not stat.*. The 4-piece core is vitality (maxHp Flat) + might (atk Flat) \u2014 no More-op family, no defense channel. Name is the bare atomic seed 'halfgreen' from uniqueSetSeedPools['verdant-graft'], unused by either verdant-graft unique file (verdant-graft-50/-90)."
+    },
+    {
+      "id": "set.verdant-graft-002",
+      "nameKey": "set.sapvein",
+      "name": "Sapvein",
+      "themeKey": "theme.verdant-graft",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "core-guard",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-torso-b-012"
+        },
+        {
+          "role": "core-guard",
+          "frame": "plant",
+          "baseType": "item.plant-stem-b-012"
+        },
+        {
+          "role": "jewel-major",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-neck-b-012"
+        },
+        {
+          "role": "jewel-major",
+          "frame": "plant",
+          "baseType": "item.plant-pollen-a-008"
+        },
+        {
+          "role": "girdle",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-waist-b-008"
+        },
+        {
+          "role": "girdle",
+          "frame": "plant",
+          "baseType": "item.plant-soil-b-008"
+        },
+        {
+          "role": "manipulator",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-hands-b-017"
+        },
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-b-018"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.lifesteal",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.fortitude",
+              "powerBand": "low"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.ferocity",
+              "powerBand": "medium"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "signature"
+      ],
+      "notes": "All 4 roles are in the hybrid role core; no weapon role claimed. Capability atom.lifesteal (resource.delta, OnDamageDealt) is the lone non-stat atom, at the lowest threshold. Tiers 3/4 are fortitude (maxHp Increased) and ferocity (atk Increased) only \u2014 both self-diminishing Increased, no More, no defense. Name is the bare atomic seed 'sapvein' from uniqueSetSeedPools['verdant-graft'], unused elsewhere."
+    },
+    {
+      "id": "set.verdant-graft-003",
+      "nameKey": "set.surgical-cutting",
+      "name": "Surgical Cutting",
+      "themeKey": "theme.verdant-graft",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "manipulator",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-hands-b-009"
+        },
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-b-009"
+        },
+        {
+          "role": "infusion",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-bandolier-b-007"
+        },
+        {
+          "role": "infusion",
+          "frame": "plant",
+          "baseType": "item.plant-glands-a-012"
+        },
+        {
+          "role": "mantle",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-back-b-009"
+        },
+        {
+          "role": "mantle",
+          "frame": "plant",
+          "baseType": "item.plant-canopy-b-009"
+        },
+        {
+          "role": "footing",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-feet-a-002"
+        },
+        {
+          "role": "footing",
+          "frame": "plant",
+          "baseType": "item.plant-roots-a-008"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.bonding",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.vitality",
+              "powerBand": "low"
+            },
+            {
+              "family": "atom.fortitude",
+              "powerBand": "medium"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "signature"
+      ],
+      "notes": "All 4 roles are in the hybrid role core; no weapon role claimed. Capability atom.bonding (status.apply, the literal graft-take) sits alone at 2 pieces. 4-piece core is vitality (Flat) + fortitude (Increased), no More, no defense. Name: adjective 'Surgical' (themeAdjectivePools['verdant-graft'], already paired with 'Locket' in verdant-graft-50) here paired with the invented, unregistered noun 'Cutting' (a propagation clipping \u2014 growth-stage flavor, distinct token set from any existing name)."
+    },
+    {
+      "id": "set.verdant-graft-004",
+      "nameKey": "set.unresolved-ligature",
+      "name": "Unresolved Ligature",
+      "themeKey": "theme.verdant-graft",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "armament-secondary",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-off-hand-b-010"
+        },
+        {
+          "role": "armament-secondary",
+          "frame": "plant",
+          "baseType": "item.plant-thorn-b-010"
+        },
+        {
+          "role": "jewel-major",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-neck-a-003"
+        },
+        {
+          "role": "jewel-major",
+          "frame": "plant",
+          "baseType": "item.plant-pollen-a-010"
+        },
+        {
+          "role": "retinue",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-horn-a-005"
+        },
+        {
+          "role": "retinue",
+          "frame": "plant",
+          "baseType": "item.plant-runner-b-005"
+        },
+        {
+          "role": "jewel-minor-a",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-ring-1-b-010"
+        },
+        {
+          "role": "jewel-minor-a",
+          "frame": "plant",
+          "baseType": "item.plant-graft-1-b-010"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.martyrdom",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 3,
+          "atoms": [
+            {
+              "family": "atom.might",
+              "powerBand": "low"
+            }
+          ]
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.ferocity",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "signature"
+      ],
+      "notes": "All 4 roles are in the hybrid role core; only one weapon role (armament-secondary) claimed, never both. Capability atom.martyrdom (resource.delta, OnDeath, heals allies) alone at 2 pieces. Tiers 3/4 are might (atk Flat) and ferocity (atk Increased), no More, no defense. Name: adjective 'Unresolved' (already paired with 'Cylinder' in verdant-graft-50) here paired with invented noun 'Ligature' \u2014 a surgical binding left open, echoing the theme's own instruction never to resolve which body is in control."
+    },
+    {
+      "id": "set.verdant-graft-005",
+      "nameKey": "set.rootstock-of-the-conjunction",
+      "name": "Rootstock of the Conjunction",
+      "themeKey": "theme.verdant-graft",
+      "setClass": "general",
+      "members": [
+        {
+          "role": "core-guard",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-torso-a-003"
+        },
+        {
+          "role": "core-guard",
+          "frame": "plant",
+          "baseType": "item.plant-stem-a-004"
+        },
+        {
+          "role": "mantle",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-back-a-008"
+        },
+        {
+          "role": "mantle",
+          "frame": "plant",
+          "baseType": "item.plant-canopy-a-022"
+        },
+        {
+          "role": "girdle",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-waist-b-011"
+        },
+        {
+          "role": "girdle",
+          "frame": "plant",
+          "baseType": "item.plant-soil-b-011"
+        },
+        {
+          "role": "manipulator",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-hands-b-016"
+        },
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-b-001"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.deathblast",
+            "powerBand": "low"
+          }
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.fortitude",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.vitality",
+              "powerBand": "low"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "signature"
+      ],
+      "notes": "All 4 roles are in the hybrid role core; no weapon role claimed. Capability atom.deathblast (resource.delta, OnDeath, burst on the corpse's cell) alone at 2 pieces \u2014 the graft keeps producing after the body stops. 4-piece core is fortitude (Increased) + vitality (Flat), no More, no defense. Name: Base 'Rootstock' (the horticultural term for the plant a graft is joined onto \u2014 invented, unregistered, resolves to itself) + concept 'conjunction' (conceptPools['verdant-graft'], unused by either verdant-graft unique file)."
+    },
+    {
+      "id": "set.verdant-graft-006",
+      "nameKey": "set.scaffold-of-engraftment",
+      "name": "Scaffold of Engraftment",
+      "themeKey": "theme.verdant-graft",
+      "setClass": "family",
+      "members": [
+        {
+          "role": "armament-primary",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-main-hand-b-007"
+        },
+        {
+          "role": "armament-primary",
+          "frame": "plant",
+          "baseType": "item.plant-muzzle-a-012"
+        },
+        {
+          "role": "core-guard",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-torso-a-005"
+        },
+        {
+          "role": "core-guard",
+          "frame": "plant",
+          "baseType": "item.plant-stem-a-006"
+        },
+        {
+          "role": "girdle",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-waist-b-008"
+        },
+        {
+          "role": "girdle",
+          "frame": "plant",
+          "baseType": "item.plant-soil-b-006"
+        },
+        {
+          "role": "manipulator",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-hands-b-012"
+        },
+        {
+          "role": "manipulator",
+          "frame": "plant",
+          "baseType": "item.plant-leaves-b-012"
+        },
+        {
+          "role": "mantle",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-back-b-012"
+        },
+        {
+          "role": "mantle",
+          "frame": "plant",
+          "baseType": "item.plant-canopy-b-012"
+        },
+        {
+          "role": "footing",
+          "frame": "humanoid",
+          "baseType": "item.humanoid-feet-a-005"
+        },
+        {
+          "role": "footing",
+          "frame": "plant",
+          "baseType": "item.plant-roots-a-012"
+        }
+      ],
+      "thresholds": [
+        {
+          "pieces": 2,
+          "capability": {
+            "family": "atom.warded",
+            "powerBand": "medium",
+            "params": {
+              "element": "omni"
+            }
+          }
+        },
+        {
+          "pieces": 4,
+          "atoms": [
+            {
+              "family": "atom.vitality",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.might",
+              "powerBand": "low"
+            }
+          ]
+        },
+        {
+          "pieces": 6,
+          "atoms": [
+            {
+              "family": "atom.fortitude",
+              "powerBand": "medium"
+            },
+            {
+              "family": "atom.ferocity",
+              "powerBand": "medium"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "signature"
+      ],
+      "notes": "Grand 6-piece set (rare, per ssot-sets.md#3.4) carrying thresholds at 2, 4 AND 6 as required. All 6 roles are in the hybrid role core; only one weapon role (armament-primary) claimed. Capability atom.warded (shield.grant, on hit or spawn) sits alone at 2 pieces; element is pinned to 'omni' rather than any concrete element, honoring the theme's own avoid-list ('any single dominant element'). 4- and 6-piece cores use vitality/might (Flat) and fortitude/ferocity (Increased) only, no More, no defense. Name: Base 'Scaffold' (invented, unregistered \u2014 a graft's physical support) + concept 'engraftment' (conceptPools['verdant-graft'], unused by either verdant-graft unique file)."
+    }
+  ]
+}

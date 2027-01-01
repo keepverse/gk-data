@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "kind": "unique",
+  "_meta": {
+    "partition": "uniques/earthen-bastion/70",
+    "contractVersion": 1,
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "batch": "uniques-1c",
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-uniques.md#3.7",
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    }
+  },
+  "entries": [
+    {
+      "id": "unique.earthen-bastion-70-001",
+      "nameKey": "unique.holding-thresher",
+      "name": "Holding Thresher",
+      "frame": "plant",
+      "baseType": "item.plant-muzzle-b-002",
+      "rarity": "heirloom",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.buttering",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One ability rider (a hold, not a kill) plus one modest raw-stat line; the muzzle's own throughput is unremarkable next to a heirloom-rung rare, and everything it's actually good at is the thing the stat sheet can't show."
+      },
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "signature"
+      ],
+      "iconKey": "icon.unique.holding-thresher",
+      "flavorKey": "flavor.unique.holding-thresher",
+      "flavor": "It does not spray to kill. It sprays to keep them exactly where they already made the mistake of standing.",
+      "notes": "armament-primary/control, row 1 of 8. baseType item.plant-muzzle-b-002 (role armament-primary, class nozzle, band b) resolved against data/seed/items/base-types/plant-armament-primary-b.json. atom.buttering is a shipped status.apply family (butter), used here as a control rider on a weapon role rather than the raw-damage rider a generator pool would normally weight toward that slot — a generator-level role/family preference, not a machine rule, and fixed atoms are not drawn from the pool.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.earthen-bastion-70-002",
+      "nameKey": "unique.broad-bole",
+      "name": "Broad Bole",
+      "frame": "plant",
+      "baseType": "item.plant-stem-b-008",
+      "rarity": "heirloom",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.cleansing",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The cleanse is what the slot is for; the raw-stat line under it is deliberately unremarkable so the utility rider is the whole reason to wear it, not a bonus on top of a stat stick."
+      },
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "utility",
+        "signature",
+        "sturdy"
+      ],
+      "iconKey": "icon.unique.broad-bole",
+      "flavorKey": "flavor.unique.broad-bole",
+      "flavor": "Wide enough that two zombies could not get their hands around it together, if either still had the reach to try.",
+      "notes": "core-guard/utility, row 2 of 8. baseType item.plant-stem-b-008 (role core-guard, class heartwood, band b) resolved against data/seed/items/base-types/plant-stem-b.json.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.earthen-bastion-70-003",
+      "nameKey": "unique.armature-of-the-redoubt",
+      "name": "Armature of the Redoubt",
+      "frame": "plant",
+      "baseType": "item.plant-sheath-b-004",
+      "rarity": "heirloom",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.sunbloom",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The armour's own protection is deliberately the low-band line here; the sun income is the point of the piece, and against a heirloom-rung rare's guard values this reads as a thin defensive stat line carrying an economy rider."
+      },
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "utility",
+        "signature",
+        "sturdy"
+      ],
+      "iconKey": "icon.unique.armature-of-the-redoubt",
+      "flavorKey": "flavor.unique.armature-of-the-redoubt",
+      "flavor": "Every stalk it shelters keeps producing. A wall that also pays rent.",
+      "notes": "ward-array/economy, row 3 of 8. baseType item.plant-sheath-b-004 (role ward-array, class heartwood, band b) resolved against data/seed/items/base-types/plant-ward-array-b.json. atom.sunbloom is the shipped resource.economy family (on-kill sun, capPerMatch implemented in the runner per atom-family-library.md §3.5) placed on a shoulder-armour role instead of the pool's usual economy carrier — a generator preference, not a machine rule.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.earthen-bastion-70-004",
+      "nameKey": "unique.sporangium-of-siege",
+      "name": "Sporangium of Siege",
+      "frame": "plant",
+      "baseType": "item.plant-pollen-b-009",
+      "rarity": "firstseed",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.searing-strike",
+          "powerBand": "extreme",
+          "params": {
+            "element": "earth"
+          }
+        },
+        {
+          "family": "atom.might",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.ferocity",
+        "variance": "wide"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One raw-stat line at medium band, everything else riding on the on-hit rider — against a firstseed-rung rare's tier-4/5 attack lines this is a deliberately thin stat sheet."
+      },
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "signature"
+      ],
+      "iconKey": "icon.unique.sporangium-of-siege",
+      "flavorKey": "flavor.unique.sporangium-of-siege",
+      "flavor": "It does not scatter on the wind. It waits for a face to be close enough, then answers with the whole garden bed underneath it.",
+      "notes": "jewel-major/offense, row 4 of 8. baseType item.plant-pollen-b-009 (role jewel-major, class graft, band b) resolved against data/seed/items/base-types/plant-pollen-b.json. atom.searing-strike carries element:earth to match the theme's affinity. RUNTIME HONESTY: atom.searing-strike is a resource.delta family, lawn-live and battle-unsupported today per the effect-atom authoring spec's exemplar note — this item works on the lawn and rejects in battle until battle grows a grant path for that kind.",
+      "acquisition": "source-locked"
+    },
+    {
+      "id": "unique.earthen-bastion-70-005",
+      "nameKey": "unique.involucre-of-the-berm",
+      "name": "Involucre of the Berm",
+      "frame": "plant",
+      "baseType": "item.plant-bract-b-005",
+      "rarity": "heirloom",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.regeneration",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One raw-stat line plus a periodic heal; no burst mitigation and no damage line at all, which against a heirloom-rung rare's spread reads as a survivability item that recovers slowly rather than one that refuses to take the hit."
+      },
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "signature"
+      ],
+      "iconKey": "icon.unique.involucre-of-the-berm",
+      "flavorKey": "flavor.unique.involucre-of-the-berm",
+      "flavor": "Bracts folded tight as a berm's slope, closing back over whatever they lose the moment they lose it.",
+      "notes": "sense/survivability, row 5 of 8. baseType item.plant-bract-b-005 (role sense, class heartwood, band b) resolved against data/seed/items/base-types/plant-bract-b.json. RUNTIME HONESTY: atom.regeneration is a resource.delta family (OnTimer), lawn-live and battle-unsupported today per the effect-atom authoring spec's exemplar note — this item works on the lawn and rejects in battle until battle grows a grant path for that kind.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.earthen-bastion-70-006",
+      "nameKey": "unique.tamped-holdfast",
+      "name": "Tamped Holdfast",
+      "frame": "plant",
+      "baseType": "item.plant-roots-b-001",
+      "rarity": "firstseed",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.chilling",
+          "powerBand": "extreme"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "wide"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One raw-stat line at medium band under a firstseed rung's tier-4/5 window; the slow is the entire build-around and the boots offer nothing else."
+      },
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "signature"
+      ],
+      "iconKey": "icon.unique.tamped-holdfast",
+      "flavorKey": "flavor.unique.tamped-holdfast",
+      "flavor": "Packed so hard into the bed beneath it that the ground itself slows to match its pace, which is to say: none at all.",
+      "notes": "footing/control, row 6 of 8. baseType item.plant-roots-b-001 (role footing, class heartwood, band b) resolved against data/seed/items/base-types/footing/plant/b.json — chosen deliberately over item.plant-roots-b-002 (the base type's own 'Ancient Holdfast' entry) so the unique does not sit on the one base already carrying its head noun as a name.",
+      "acquisition": "source-locked"
+    },
+    {
+      "id": "unique.earthen-bastion-70-007",
+      "nameKey": "unique.cistern-of-loam",
+      "name": "Cistern of Loam",
+      "frame": "plant",
+      "baseType": "item.plant-glands-b-003",
+      "rarity": "heirloom",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.gardener",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.mending",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "A one-shot HP top-up rather than a sustained stat line, plus an on-death spawn rider; a heirloom-rung rare's rolled affixes would beat this on raw numbers every time."
+      },
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "utility",
+        "signature",
+        "sturdy"
+      ],
+      "iconKey": "icon.unique.cistern-of-loam",
+      "flavorKey": "flavor.unique.cistern-of-loam",
+      "flavor": "Holds more than it needs, on the theory that a siege eventually asks for everything you saved.",
+      "notes": "infusion/utility, row 7 of 8. baseType item.plant-glands-b-003 (role infusion, class heartwood, band b) resolved against data/seed/items/base-types/infusion/plant/b.json.",
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.earthen-bastion-70-008",
+      "nameKey": "unique.colony-of-the-foundation",
+      "name": "Colony of the Foundation",
+      "frame": "plant",
+      "baseType": "item.plant-runner-b-006",
+      "rarity": "firstseed",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.midas",
+          "powerBand": "extreme"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "wide"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One medium-band raw-stat line under a firstseed rung's tier-4/5 window; the income rider is generous specifically because a currency drip is not a raw stat and cannot itself win a fight."
+      },
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "iconKey": "icon.unique.colony-of-the-foundation",
+      "flavorKey": "flavor.unique.colony-of-the-foundation",
+      "flavor": "Every runner it sends out comes home carrying something. That is the whole of the arrangement, and it has held for longer than anyone digging here expected.",
+      "notes": "retinue/economy, row 8 of 8. baseType item.plant-runner-b-006 (role retinue, class graft, band b) resolved against data/seed/items/base-types/plant-runner-b.json — chosen deliberately over item.plant-runner-b-012 (the base type's own 'Inseparable Colony' entry) so the unique does not sit on the one base already carrying its head noun as a name.",
+      "acquisition": "source-locked"
+    },
+    {
+      "id": "unique.earthen-bastion-70-009",
+      "nameKey": "unique.earthen-bastion-70-009",
+      "iconKey": "icon.unique.earthen-bastion-70-009",
+      "flavorKey": "flavor.unique.earthen-bastion-70-009",
+      "frame": "humanoid",
+      "powerAxis": "survivability",
+      "rarity": "firstseed",
+      "acquisition": "drop",
+      "name": "Earthen Bastion",
+      "flavor": "A dense, unyielding stone carved from the roots of the world. It pulses with a rhythmic, tectonic heartbeat that stabilizes the wearer's very essence.",
+      "baseType": "item.humanoid-neck-a-012",
+      "fixedAtoms": [
+        {
+          "family": "atom.fortitude",
+          "powerBand": "high"
+        }
+      ],
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The immense weight of the stone slows the wearer's movements significantly."
+      },
+      "tags": [
+        "heavy",
+        "mineral",
+        "defensive",
+        "signature"
+      ]
+    },
+    {
+      "id": "unique.earthen-bastion-70-010",
+      "nameKey": "unique.earthen-bastion-70-010",
+      "iconKey": "icon.unique.earthen-bastion-70-010",
+      "flavorKey": "flavor.unique.earthen-bastion-70-010",
+      "frame": "plant",
+      "powerAxis": "utility",
+      "rarity": "firstseed",
+      "acquisition": "drop",
+      "name": "Verdant Sentry",
+      "flavor": "A living staff of woven briars that pulses with the rhythm of the forest. It seeks to entangle those who disturb the sacred grove.",
+      "baseType": "item.plant-muzzle-b-010",
+      "fixedAtoms": [
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        },
+        {
+          "family": "atom.resilience",
+          "powerBand": "medium"
+        }
+      ],
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The living wood withers rapidly when exposed to intense heat."
+      },
+      "tags": [
+        "light",
+        "organic",
+        "defensive",
+        "signature"
+      ]
+    },
+    {
+      "id": "unique.earthen-bastion-70-011",
+      "nameKey": "unique.earthen-bastion-70-011",
+      "iconKey": "icon.unique.earthen-bastion-70-011",
+      "flavorKey": "flavor.unique.earthen-bastion-70-011",
+      "frame": "humanoid",
+      "powerAxis": "utility",
+      "rarity": "firstseed",
+      "acquisition": "drop",
+      "name": "Echoing Lens",
+      "flavor": "The glass vibrates with the rhythmic pulse of the world. It reveals the hidden paths of the ancient spirits.",
+      "baseType": "item.humanoid-face-a-011",
+      "fixedAtoms": [
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        }
+      ],
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "The vision becomes clouded when the user moves too quickly."
+      },
+      "tags": [
+        "light",
+        "mineral",
+        "defensive",
+        "signature"
+      ]
+    }
+  ]
+}

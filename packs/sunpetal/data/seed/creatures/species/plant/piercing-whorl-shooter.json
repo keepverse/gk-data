@@ -1,0 +1,87 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 3,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "split",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:02Z",
+      "minorityValues": {
+        "deployMode": "HypnoAlly"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Fortitude",
+    "aptitudeSecondary": "Focus",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "earth",
+    "elementSecondary": "none",
+    "family": [
+      "piercing whorl shooter",
+      "frost archer"
+    ],
+    "gameTypeId": 1220,
+    "posture": "Force",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "long",
+    "reason": "Seventy-five piercing whorls every three seconds that leave lingering high-damage burns, plus a double-damage freezing variant, is far beyond a rung-2 pest.",
+    "side": "plant",
+    "speciesId": "SuperSpruce",
+    "targetPreference": "indiscriminate",
+    "threatBand": "pest",
+    "traits": [
+      "three-part fusion of Spruce Archer, Water-Drop Aloe and Steel-Leaf Grass",
+      "fires75 whorls for 5 damage every 3 seconds",
+      "whorls carry cold and pierce one zombie before lodging in the first target they hit",
+      "a lodged whorl keeps burning for 5 damage every 0.02 seconds over 1.5 seconds",
+      "immune to freezing and ice-locked status",
+      "being hit by freeze or Snow Pea effects grants it one fifteenth of a charge, and a full charge doubles whorl damage",
+      "the charged ice whorl inflicts level 1 cold and adds freeze value on every tick"
+    ],
+    "variants": [
+      "normal",
+      "shiny"
+    ],
+    "verdict": "too-low"
+  }
+]

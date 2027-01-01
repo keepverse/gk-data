@@ -1,0 +1,36 @@
+{
+  "acquisition": "CaptureOnly",
+  "attackIntervalMs": 3000,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Ice",
+  "elementSecondary": null,
+  "gameTypeId": 56,
+  "magnitudes": {
+    "combat.power.omni": 2042,
+    "resource.max.hp": 12992,
+    "resource.max.hunger": 8352,
+    "resource.max.qi": 5568,
+    "resource.max.spirit": 2784,
+    "resource.max.stamina": 16704,
+    "resource.regen.hp": 278,
+    "resource.regen.hunger": 278,
+    "resource.regen.qi": 371,
+    "resource.regen.spirit": 186,
+    "resource.regen.stamina": 835
+  },
+  "pTheta": 928,
+  "rangeCells": 3,
+  "rank": "Chaff",
+  "rarity": "Chaff",
+  "side": "zombie",
+  "speciesId": "SnowMonsterZombie",
+  "theta": 27,
+  "traitPool": [
+    "crushing_force",
+    "frost_resistant",
+    "low_intelligence"
+  ],
+  "variantCount": 0,
+  "variants": []
+}

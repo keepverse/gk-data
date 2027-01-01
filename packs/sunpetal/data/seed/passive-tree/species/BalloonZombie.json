@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "BalloonZombie",
+  "mechanicalFavour": {
+    "aptitude": "Fortitude",
+    "element": "dark",
+    "status": "nerve.shaken"
+  },
+  "codexSummary": "Investing in this lineage grants you the resilience to endure heavy blows while leaving your enemies paralyzed with pure terror.",
+  "codexAttempts": 1,
+  "speciesUniqueNodeIds": [
+    "skill.balloonzombie-def-t10-n0",
+    "skill.balloonzombie-def-t5-n0",
+    "skill.balloonzombie-def-t7-n0",
+    "skill.balloonzombie-off-t10-n0",
+    "skill.balloonzombie-off-t4-n0",
+    "skill.balloonzombie-off-t9-n0"
+  ]
+}

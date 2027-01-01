@@ -1,0 +1,99 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 2,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "split",
+        "deployMode": "high",
+        "elementPrimary": "split",
+        "rarity": "split",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-04T01:07:25Z",
+      "minorityValues": {
+        "elementPrimary": "earth"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Composure",
+    "attackTempo": "quick",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "ice",
+    "elementSecondary": "none",
+    "family": [
+      "ultimate siren shroom",
+      "deep-sea summoner sovereign"
+    ],
+    "gameTypeId": 960,
+    "posture": "Force",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "siege",
+    "reason": "Its actual damage is modest — 300 per 1.5 seconds (900 with the three-shell trait) and a 5%-of-toughness hit against leaders — with its real threat coming from a slow 15-second drip of drowns and knockbacks, so it grinds zombies away over a long fight rather than delivering the near-calamity burst a rung 9 rating implies.",
+    "resourceProfile": [
+      "hp",
+      "qi"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateSeaShroom",
+    "targetPreference": "indiscriminate",
+    "threatBand": "cataclysm",
+    "traits": [
+      "a fusion of the Siren-shroom base with the Sea Mushroom Colony",
+      "a sturdy ruler of the ocean; the minions it summons drag zombies off and into the deep",
+      "aquatic and giant; 8000 toughness with a 200 per-hit damage cap; 300 damage every 1.5 seconds",
+      "immune to crushing and knockback",
+      "gains 1 energy per Sea Mushroom shell hit and 5 per Sea Mushroom card played",
+      "spends 1 energy to reduce one incoming hit to 1 damage",
+      "every 15 seconds knocks nearby zombies back and grants 1 waterweed value",
+      "every 15 seconds summons a Sea Mushroom thrall that targets the whole field including air; each thrall drags one zombie into the water to drown, or deals 5% of its toughness to leader zombies",
+      "playing a specific card heals 1000, grants 5 energy, refreshes it into the matching form, and summons the matching thrall 2 seconds later",
+      "Ice-shroom form: damage cap drops to 20, and refreshing into it (or landing a Sea Mushroom shell) gives every other plant in the lane a 300 point shield",
+      "Doom-shroom form: thralls hit the highest-health zombie for 0.5x toughness and release the Doom-shroom effect without leaving a crater, then it reverts",
+      "Hypno-shroom form: all Hypno zombies on the field take damage for it, and thralls exclusively hunt Hypno zombies, converting each drowned one into a Hypno Cherry Whale Battleship",
+      "trait 'Deep Sea Fear': thralls get 3 grabs, or deal (5% toughness x remaining grabs) to leader zombies, and grant 10 charge each time they drown a zombie",
+      "trait 'Group Deployment': fires 3 Sea Mushroom shells at a time"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-high"
+  }
+]

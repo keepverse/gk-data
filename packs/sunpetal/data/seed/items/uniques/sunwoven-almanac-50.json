@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "kind": "unique",
+  "_meta": {
+    "partition": "uniques/sunwoven-almanac/50",
+    "contractVersion": 1,
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "batch": "uniques-1c",
+    "model": "claude-sonnet-5",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "docs/architecture/item/ssot-uniques.md#3.7",
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 5
+    }
+  },
+  "entries": [
+    {
+      "id": "unique.sunwoven-almanac-50-001",
+      "nameKey": "unique.goldenmargin",
+      "name": "Goldenmargin",
+      "frame": "plant",
+      "baseType": "item.plant-muzzle-b-009",
+      "rarity": "fused",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.midas",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.might",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.sunbloom",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "It logs a kill in the ledger long before it ever lands one \u2014 the attack line is deliberately the almanac's weakest entry, and the margin note is the only reason to carry it."
+      },
+      "iconKey": "icon.unique.goldenmargin",
+      "flavorKey": "flavor.unique.goldenmargin",
+      "flavor": "Every seed it flings is logged in the margin first \u2014 what the field spends, what the field is owed back in sun.",
+      "tags": [
+        "heavy",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.sunwoven-almanac-50-002",
+      "nameKey": "unique.catalogued-culm",
+      "name": "Catalogued Culm",
+      "frame": "plant",
+      "baseType": "item.plant-stem-a-003",
+      "rarity": "chimeric",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.retribution",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.mending",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.ferocity",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "conditional",
+        "condition": "below-half-health",
+        "note": "The retort only fires once the reader is already losing the argument \u2014 full health gets no answer at all."
+      },
+      "iconKey": "icon.unique.catalogued-culm",
+      "flavorKey": "flavor.unique.catalogued-culm",
+      "flavor": "The almanac keeps one page on wounds: what was dealt, returned, entry for entry.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "offensive",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.sunwoven-almanac-50-003",
+      "nameKey": "unique.shroud-of-the-litany",
+      "name": "Shroud of the Litany",
+      "frame": "plant",
+      "baseType": "item.plant-sheath-b-006",
+      "rarity": "fused",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.warded",
+          "powerBand": "high"
+        },
+        {
+          "family": "atom.mending",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "drawback",
+        "severityBand": "slight",
+        "family": "atom.vitality",
+        "note": "The recitation holds the line by borrowing from the root underneath it, and the root is never repaid in full."
+      },
+      "iconKey": "icon.unique.shroud-of-the-litany",
+      "flavorKey": "flavor.unique.shroud-of-the-litany",
+      "flavor": "Recited correctly, the same shield rises twice in the same season. It has never once explained where the second one comes from.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "defensive",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.sunwoven-almanac-50-004",
+      "nameKey": "unique.indexed-stamen",
+      "name": "Indexed Stamen",
+      "frame": "plant",
+      "baseType": "item.plant-pollen-b-007",
+      "rarity": "chimeric",
+      "powerAxis": "control",
+      "fixedAtoms": [
+        {
+          "family": "atom.mesmerizing",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.withering",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.venomous",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "conditional",
+        "condition": "target-afflicted",
+        "note": "It does not confuse the healthy. The stamen only enforces an entry already written against something already failing."
+      },
+      "iconKey": "icon.unique.indexed-stamen",
+      "flavorKey": "flavor.unique.indexed-stamen",
+      "flavor": "Every affliction the garden has ever recorded is filed here, in order, waiting to be read back to whatever earns the page.",
+      "tags": [
+        "medium",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.sunwoven-almanac-50-005",
+      "nameKey": "unique.pagelight",
+      "name": "Pagelight",
+      "frame": "plant",
+      "baseType": "item.plant-bract-b-001",
+      "rarity": "fused",
+      "powerAxis": "utility",
+      "fixedAtoms": [
+        {
+          "family": "atom.gardener",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.fortitude",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "One line, and it is not a combat line \u2014 the almanac never needed this slot to fight, only to keep growing something useful nearby."
+      },
+      "iconKey": "icon.unique.pagelight",
+      "flavorKey": "flavor.unique.pagelight",
+      "flavor": "It reads by its own glow, one page at a time, and has never once needed to ask what the light outside is doing.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.sunwoven-almanac-50-006",
+      "nameKey": "unique.root-of-the-equinox",
+      "name": "Root of the Equinox",
+      "frame": "plant",
+      "baseType": "item.plant-roots-b-007",
+      "rarity": "chimeric",
+      "powerAxis": "economy",
+      "fixedAtoms": [
+        {
+          "family": "atom.sunbloom",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.vitality",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.regeneration",
+        "variance": "narrow"
+      },
+      "counterPressure": {
+        "kind": "narrow",
+        "note": "Twice a year the almanac names a day worth digging for. The rest of the year this root holds exactly the ground it already has, and nothing more."
+      },
+      "iconKey": "icon.unique.root-of-the-equinox",
+      "flavorKey": "flavor.unique.root-of-the-equinox",
+      "flavor": "The almanac names the day. The root only ever needed telling once.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "utility",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.sunwoven-almanac-50-007",
+      "nameKey": "unique.transcribed-resin",
+      "name": "Transcribed Resin",
+      "frame": "plant",
+      "baseType": "item.plant-glands-b-007",
+      "rarity": "fused",
+      "powerAxis": "offense",
+      "fixedAtoms": [
+        {
+          "family": "atom.searing-strike",
+          "powerBand": "medium",
+          "params": {
+            "element": "light"
+          }
+        },
+        {
+          "family": "atom.deathblast",
+          "powerBand": "low",
+          "params": {
+            "element": "omni"
+          }
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.ferocity",
+        "variance": "wide"
+      },
+      "counterPressure": {
+        "kind": "drawback",
+        "severityBand": "slight",
+        "family": "atom.vitality",
+        "note": "The gland does not distinguish the page from the wound \u2014 every exact copy it fires costs the plant a little of what it copied from."
+      },
+      "iconKey": "icon.unique.transcribed-resin",
+      "flavorKey": "flavor.unique.transcribed-resin",
+      "flavor": "An exact copy of a procedure meant to record a wound, applied instead to cause one. The almanac was never wrong \u2014 only ever misread on purpose.",
+      "tags": [
+        "medium-heavy",
+        "organic",
+        "rooted",
+        "offensive",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    },
+    {
+      "id": "unique.sunwoven-almanac-50-008",
+      "nameKey": "unique.longlineage",
+      "name": "Longlineage",
+      "frame": "plant",
+      "baseType": "item.plant-runner-a-011",
+      "rarity": "chimeric",
+      "powerAxis": "survivability",
+      "fixedAtoms": [
+        {
+          "family": "atom.vitality",
+          "powerBand": "medium"
+        },
+        {
+          "family": "atom.regeneration",
+          "powerBand": "low"
+        }
+      ],
+      "varianceSlot": {
+        "family": "atom.mending",
+        "variance": "normal"
+      },
+      "counterPressure": {
+        "kind": "conditional",
+        "condition": "below-half-health",
+        "note": "Every clone before this one is still counted. It only asserts itself once the original is already failing."
+      },
+      "iconKey": "icon.unique.longlineage",
+      "flavorKey": "flavor.unique.longlineage",
+      "flavor": "Cut the line at any point and the total does not change. Only which page carries it forward.",
+      "tags": [
+        "light",
+        "organic",
+        "rooted",
+        "defensive",
+        "signature"
+      ],
+      "acquisition": "source-locked",
+      "enabled": false
+    }
+  ]
+}

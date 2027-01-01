@@ -1,0 +1,45 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 900,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Air",
+  "elementSecondary": "Fire",
+  "gameTypeId": 200,
+  "magnitudes": {
+    "combat.block.strength.omni": 974,
+    "combat.defense.omni": 585,
+    "combat.parry.strength.omni": 974,
+    "combat.shield.capacity.omni": 5846,
+    "combat.shield.toughness.omni": 390,
+    "progression.bonus.arm1": 5197,
+    "progression.bonus.defense": 3898,
+    "resource.max.hp": 22457,
+    "resource.max.hunger": 13085,
+    "resource.max.qi": 5568,
+    "resource.max.spirit": 4176,
+    "resource.max.stamina": 13548,
+    "resource.regen.hp": 20,
+    "resource.regen.hunger": 604,
+    "resource.regen.qi": 371,
+    "resource.regen.spirit": 186,
+    "resource.regen.stamina": 861
+  },
+  "pTheta": 928,
+  "rangeCells": 3,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "zombie",
+  "speciesId": "SuperSubmarine",
+  "theta": 27,
+  "traitPool": [
+    "composite-armor",
+    "high-speed-ramming",
+    "hydrodynamic-propulsion"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "normal"
+  ]
+}

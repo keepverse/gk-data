@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": 1,
+  "_meta": {
+    "owner": "docs/architecture/npc-story-events/spec-counter-doctrine.md#3",
+    "note": "The doctrine list is counter-doctrine's closed reviewed vocabulary (map row 24, R13/NS6): six ward.{element} plus siegecraft and raiders. A row may carry only description, negative and the two effect families speciesElementBiasMilli.{element} / orderWeightMilli.{orderKind}; any other key is refused with doctrine.magnitude-key, which is the guard for 'never how strong'. Element ids are the shipped element table's; order kinds are WorldCommandKinds.All."
+  },
+  "doctrines": {
+    "ward.fire": {
+      "description": "The Rotwright studies the fires the Keeper keeps lighting and answers them with what fire cannot burn.",
+      "negative": "The doctrine changes what his faction fields, never how strong it is.",
+      "speciesElementBiasMilli": { "ice": 1400, "earth": 1200, "fire": 600 },
+      "orderWeightMilli": { "clear": 1100 }
+    },
+    "ward.ice": {
+      "description": "Ice walls, ice lanes — he studies the freeze and answers it with weight that does not care about the cold.",
+      "negative": "The doctrine changes what his faction fields, never how strong it is.",
+      "speciesElementBiasMilli": { "fire": 1400, "air": 1200, "ice": 600 },
+      "orderWeightMilli": { "clear": 1100 }
+    },
+    "ward.air": {
+      "description": "Scouts and skirmishers — he learns the shape of the wind and answers it with ground that will not move.",
+      "negative": "The doctrine changes what his faction fields, never how strong it is.",
+      "speciesElementBiasMilli": { "earth": 1400, "ice": 1200, "air": 600 },
+      "orderWeightMilli": { "clear": 1100 }
+    },
+    "ward.earth": {
+      "description": "Root and stone — he studies what will not be shifted and answers it with the element that cuts through it.",
+      "negative": "The doctrine changes what his faction fields, never how strong it is.",
+      "speciesElementBiasMilli": { "air": 1400, "fire": 1200, "earth": 600 },
+      "orderWeightMilli": { "clear": 1100 }
+    },
+    "ward.light": {
+      "description": "A war fought in the open — he studies the light and answers it from the dark.",
+      "negative": "The doctrine changes what his faction fields, never how strong it is.",
+      "speciesElementBiasMilli": { "dark": 1400, "fire": 1100, "light": 600 },
+      "orderWeightMilli": { "clear": 1100 }
+    },
+    "ward.dark": {
+      "description": "The Keeper's quiet work — he studies the dark and answers it with the light he hates most.",
+      "negative": "The doctrine changes what his faction fields, never how strong it is.",
+      "speciesElementBiasMilli": { "light": 1400, "ice": 1100, "dark": 600 },
+      "orderWeightMilli": { "clear": 1100 }
+    },
+    "siegecraft": {
+      "description": "He stops chasing the war and starts dismantling what the Keeper has decided to hold.",
+      "negative": "The doctrine changes what his faction fields, never how strong it is.",
+      "orderWeightMilli": { "assault": 1500, "clear": 1250, "move": 900 }
+    },
+    "raiders": {
+      "description": "He reads the Keeper's economy and sends his warbands at the seams of it instead of the walls.",
+      "negative": "The doctrine changes what his faction fields, never how strong it is.",
+      "orderWeightMilli": { "clear": 1500, "claim": 1200, "sustain": 900 }
+    }
+  }
+}

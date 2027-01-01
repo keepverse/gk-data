@@ -1,0 +1,92 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:34Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "Fortitude",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "dark",
+    "elementSecondary": "none",
+    "family": [
+      "gatling black-olive marshal",
+      "curse-pea gunner leader",
+      "mounted scythe warlord zombie"
+    ],
+    "gameTypeId": 230,
+    "posture": "Force",
+    "pure": true,
+    "rank": "cultivated",
+    "rarity": "cultivated",
+    "reach": "long",
+    "reason": "A72,000-toughness leader that cannot be frozen, rooted or knocked back pours100 damage peas ten times a second, each adding roughly eighteen curse layers and a knockback — a permanent thousand-dps barrage that both erodes and physically repels every plant on the field.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "UltimateHorse2",
+    "targetPreference": "frontline",
+    "threatBand": "calamity",
+    "traits": [
+      "a marshal who has already been thrown from his mount and still keeps a general's authority",
+      "100 damage per pea and500 bite damage",
+      "18000+18000 toughness in the class-one band",
+      "medium-fast movement",
+      "a leader unit",
+      "immune to knockback, freezing and rooting",
+      "fires one cursed iron pea every 0.1 seconds, each applying curse layers equal to 0.1% of (health plus toughness) divided by two and knocking the target back",
+      "war is branded into his body: nothing halts his advance, a blocking wall only makes him shoot without tiring, his troops failing means he fights on alone, and his mount falling means he takes the ground himself on foot",
+      "the scythe in his hand is both his weapon and the grave marker he reserved for his beloved mount"
+    ],
+    "variants": [
+      "normal",
+      "shiny"
+    ],
+    "verdict": "agree"
+  }
+]

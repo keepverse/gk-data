@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 1,
+  "kind": "base-type",
+  "_meta": {
+    "batch": "base-retinue-humanoid-b",
+    "partition": "base-types/retinue/humanoid/b",
+    "contractVersion": 1,
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 2,
+      "naming": 4,
+      "words": 4
+    },
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "claude-haiku-4-5-20251001",
+    "authoredUtc": "2026-08-22T00:00:00Z",
+    "sourceRef": "ssot-item-categories.md#5.3",
+    "amendments": [
+      {
+        "batch": "resocket",
+        "note": "socketMax re-stamped through base-types-gen's ONE resolver (resolve_socket_max(role, band, seq)) under the current sockets revision. Only socketMax moved; id, nameKey, name, class, band, implicit, enhanceTrack, tags and flavor are preserved. No live model call — a mechanical re-stamp, no prompt.",
+        "promptVersion": "n/a-mechanical-resocket",
+        "model": "resocket",
+        "authoredUtc": "1970-01-01T00:00:00Z",
+        "sourceRef": "docs/architecture/strain-splice-host/spec-circuit-topology.md#5",
+        "entries": [
+          "item.humanoid-horn-b-001",
+          "item.humanoid-horn-b-002",
+          "item.humanoid-horn-b-003",
+          "item.humanoid-horn-b-004",
+          "item.humanoid-horn-b-005",
+          "item.humanoid-horn-b-006",
+          "item.humanoid-horn-b-008",
+          "item.humanoid-horn-b-009",
+          "item.humanoid-horn-b-011",
+          "item.humanoid-horn-b-012"
+        ]
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "item.humanoid-horn-b-001",
+      "nameKey": "base.absolute-alarm",
+      "name": "Absolute Alarm",
+      "frame": "humanoid",
+      "role": "retinue",
+      "class": "seal",
+      "band": "b",
+      "implicit": {
+        "family": "atom.summoner",
+        "powerBand": "high"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.absolute-alarm",
+      "flavorKey": "flavor.base.absolute-alarm",
+      "flavor": "A final judgment, sounded at maximum volume. Everything stops to listen.",
+      "tags": [
+        "heavy",
+        "utility",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-edge"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-horn-b-002",
+      "nameKey": "base.unbreakable-siren",
+      "name": "Unbreakable Siren",
+      "frame": "humanoid",
+      "role": "retinue",
+      "class": "seal",
+      "band": "b",
+      "implicit": {
+        "family": "atom.dooming",
+        "powerBand": "high"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.unbreakable-siren",
+      "flavorKey": "flavor.base.unbreakable-siren",
+      "flavor": "It wails in enduring pitch, and what grows survives any counter.",
+      "tags": [
+        "heavy",
+        "utility",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-edge"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-horn-b-003",
+      "nameKey": "base.irrevocable-drum",
+      "name": "Irrevocable Drum",
+      "frame": "humanoid",
+      "role": "retinue",
+      "class": "seal",
+      "band": "b",
+      "implicit": {
+        "family": "atom.volley",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.irrevocable-drum",
+      "flavorKey": "flavor.base.irrevocable-drum",
+      "flavor": "A contract drummed in thunder. Once the beat is struck, the cascade cannot be recalled.",
+      "tags": [
+        "heavy",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-edge"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-horn-b-004",
+      "nameKey": "base.official-boombox",
+      "name": "Official Boombox",
+      "frame": "humanoid",
+      "role": "retinue",
+      "class": "seal",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cherry-bloom",
+        "powerBand": "high"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.official-boombox",
+      "flavorKey": "flavor.base.official-boombox",
+      "flavor": "Authorized to play only the gravest anthems. Flowers break ground in rhythm with the bass.",
+      "tags": [
+        "heavy",
+        "utility",
+        "mechanical",
+        "organic"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-edge"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-horn-b-005",
+      "nameKey": "base.certified-klaxon",
+      "name": "Certified Klaxon",
+      "frame": "humanoid",
+      "role": "retinue",
+      "class": "seal",
+      "band": "b",
+      "implicit": {
+        "family": "atom.dooming",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.certified-klaxon",
+      "flavorKey": "flavor.base.certified-klaxon",
+      "flavor": "A sanctioned blare that darkens the field where it sounds.",
+      "tags": [
+        "medium-heavy",
+        "utility",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-edge"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-horn-b-006",
+      "nameKey": "base.filed-gong",
+      "name": "Filed Gong",
+      "frame": "humanoid",
+      "role": "retinue",
+      "class": "seal",
+      "band": "b",
+      "implicit": {
+        "family": "atom.firelining",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.filed-gong",
+      "flavorKey": "flavor.base.filed-gong",
+      "flavor": "Its strike records itself in flame. Every ally remembers the moment it was recorded.",
+      "tags": [
+        "heavy",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-edge"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-horn-b-007",
+      "nameKey": "base.endorsed-bell",
+      "name": "Endorsed Bell",
+      "frame": "humanoid",
+      "role": "retinue",
+      "class": "seal",
+      "band": "b",
+      "implicit": {
+        "family": "atom.dooming",
+        "powerBand": "high"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.endorsed-bell",
+      "flavorKey": "flavor.base.endorsed-bell",
+      "flavor": "Officially cleared to freeze. The ground locks tight where it rings, approved and binding.",
+      "tags": [
+        "heavy",
+        "utility",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-edge"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-horn-b-008",
+      "nameKey": "base.final-intercom",
+      "name": "Final Intercom",
+      "frame": "humanoid",
+      "role": "retinue",
+      "class": "seal",
+      "band": "b",
+      "implicit": {
+        "family": "atom.firelining",
+        "powerBand": "medium"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.final-intercom",
+      "flavorKey": "flavor.base.final-intercom",
+      "flavor": "The last broadcast will be transmitted. Graves open where its signal carries.",
+      "tags": [
+        "heavy",
+        "utility",
+        "necrotic",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-edge"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-horn-b-009",
+      "nameKey": "base.polished-horn",
+      "name": "Polished Horn",
+      "frame": "humanoid",
+      "role": "retinue",
+      "class": "torc",
+      "band": "b",
+      "implicit": {
+        "family": "atom.cherry-bloom",
+        "powerBand": "high"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.polished-horn",
+      "flavorKey": "flavor.base.polished-horn",
+      "flavor": "Bright and commanding. Deep paths open beneath the ground in response to its call.",
+      "tags": [
+        "medium-light",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-edge"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-horn-b-010",
+      "nameKey": "base.knurled-buzzer",
+      "name": "Knurled Buzzer",
+      "frame": "humanoid",
+      "role": "retinue",
+      "class": "torc",
+      "band": "b",
+      "implicit": {
+        "family": "atom.summoner",
+        "powerBand": "medium"
+      },
+      "socketMax": 2,
+      "iconKey": "icon.base.knurled-buzzer",
+      "flavorKey": "flavor.base.knurled-buzzer",
+      "flavor": "A textured whine that reshapes the earth. The ground remembers where it vibrated.",
+      "tags": [
+        "light",
+        "utility",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-edge"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-horn-b-011",
+      "nameKey": "base.substantial-megaphone",
+      "name": "Substantial Megaphone",
+      "frame": "humanoid",
+      "role": "retinue",
+      "class": "torc",
+      "band": "b",
+      "implicit": {
+        "family": "atom.summoner",
+        "powerBand": "high"
+      },
+      "socketMax": 3,
+      "iconKey": "icon.base.substantial-megaphone",
+      "flavorKey": "flavor.base.substantial-megaphone",
+      "flavor": "Heavy and resonant. Its amplified call brings the army in numbers.",
+      "tags": [
+        "medium-light",
+        "utility",
+        "mechanical"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-edge"
+        }
+      ]
+    },
+    {
+      "id": "item.humanoid-horn-b-012",
+      "nameKey": "base.worked-chime",
+      "name": "Worked Chime",
+      "frame": "humanoid",
+      "role": "retinue",
+      "class": "torc",
+      "band": "b",
+      "implicit": {
+        "family": "atom.volley",
+        "powerBand": "medium"
+      },
+      "socketMax": 4,
+      "iconKey": "icon.base.worked-chime",
+      "flavorKey": "flavor.base.worked-chime",
+      "flavor": "Carefully crafted to call in perfect unison. The allies arrive as a single unified force.",
+      "tags": [
+        "light",
+        "utility"
+      ],
+      "enhanceTrack": [
+        {
+          "atLevel": 4,
+          "family": "atom.enhance-savagery"
+        },
+        {
+          "atLevel": 12,
+          "family": "atom.enhance-recovery"
+        },
+        {
+          "atLevel": 20,
+          "family": "atom.enhance-edge"
+        }
+      ]
+    }
+  ]
+}

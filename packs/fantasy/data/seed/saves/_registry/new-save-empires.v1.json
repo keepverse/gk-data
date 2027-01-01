@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "comment": "Authored, never generated. Which empires a new save on this pack gets: exactly one human row. The two ids are fixed in the engine (EmpireId.Dave / EmpireId.Zomboss) and are never shown to a player.",
+  "empires": [
+    { "empireId": "dave", "controller": "human" },
+    { "empireId": "zomboss", "controller": "ai" }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "kind": "atom",
+  "entries": [
+    { "family": "atom.aura-might", "variant": "", "tier": 1, "kind": "stat.derived",
+      "name": "Might aura (power)", "icdKey": "aura.might",
+      "params": { "channel": "combat.power.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Might.combat.power.omni" } } },
+
+    { "family": "atom.aura-fortitude", "variant": "", "tier": 1, "kind": "stat.derived",
+      "name": "Fortitude aura (defense)", "icdKey": "aura.fortitude",
+      "params": { "channel": "combat.defense.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Fortitude.combat.defense.omni" } } },
+
+    { "family": "atom.aura-vigor", "variant": "", "tier": 1, "kind": "stat.derived",
+      "name": "Vigor aura (shield capacity)", "icdKey": "aura.vigor",
+      "params": { "channel": "combat.shield.capacity.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Vigor.combat.shield.capacity.omni" } } },
+
+    { "family": "atom.aura-onslaught", "variant": "block-break", "tier": 1, "kind": "stat.derived",
+      "name": "Onslaught aura (block break)", "icdKey": "aura.onslaught",
+      "params": { "channel": "combat.block.break.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Onslaught.combat.block.break.omni" } } },
+    { "family": "atom.aura-onslaught", "variant": "parry-break", "tier": 1, "kind": "stat.derived",
+      "name": "Onslaught aura (parry break)", "icdKey": "aura.onslaught",
+      "params": { "channel": "combat.parry.break.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Onslaught.combat.parry.break.omni" } } },
+
+    { "family": "atom.aura-agility", "variant": "", "tier": 1, "kind": "stat.derived",
+      "name": "Agility aura (dodge)", "icdKey": "aura.agility",
+      "params": { "channel": "combat.dodge.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Agility.combat.dodge.omni" } } },
+
+    { "family": "atom.aura-composure", "variant": "crit-resist", "tier": 1, "kind": "stat.derived",
+      "name": "Composure aura (crit resist)", "icdKey": "aura.composure",
+      "params": { "channel": "combat.crit.resist.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Composure.combat.crit.resist.omni" } } },
+    { "family": "atom.aura-composure", "variant": "crit-resist-damage", "tier": 1, "kind": "stat.derived",
+      "name": "Composure aura (crit resist damage)", "icdKey": "aura.composure",
+      "params": { "channel": "combat.crit.resist.damage.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Composure.combat.crit.resist.damage.omni" } } },
+
+    { "family": "atom.aura-pierce", "variant": "", "tier": 1, "kind": "stat.derived",
+      "name": "Pierce aura (shield pen)", "icdKey": "aura.pierce",
+      "params": { "channel": "combat.shield.pen.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Pierce.combat.shield.pen.omni" } } },
+
+    { "family": "atom.aura-bulwark", "variant": "block-rate", "tier": 1, "kind": "stat.derived",
+      "name": "Bulwark aura (block rate)", "icdKey": "aura.bulwark",
+      "params": { "channel": "combat.block.rate.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Bulwark.combat.block.rate.omni" } } },
+    { "family": "atom.aura-bulwark", "variant": "parry-rate", "tier": 1, "kind": "stat.derived",
+      "name": "Bulwark aura (parry rate)", "icdKey": "aura.bulwark",
+      "params": { "channel": "combat.parry.rate.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Bulwark.combat.parry.rate.omni" } } },
+
+    { "family": "atom.aura-retribution", "variant": "", "tier": 1, "kind": "stat.derived",
+      "name": "Retribution aura (reflect damage)", "icdKey": "aura.retribution",
+      "params": { "channel": "combat.reflect.damage.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Retribution.combat.reflect.damage.omni" } } },
+
+    { "family": "atom.aura-precision", "variant": "", "tier": 1, "kind": "stat.derived",
+      "name": "Precision aura (accuracy)", "icdKey": "aura.precision",
+      "params": { "channel": "combat.accuracy.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Precision.combat.accuracy.omni" } } },
+
+    { "family": "atom.aura-ferocity", "variant": "crit-rate", "tier": 1, "kind": "stat.derived",
+      "name": "Ferocity aura (crit rate)", "icdKey": "aura.ferocity",
+      "params": { "channel": "combat.crit.rate.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Ferocity.combat.crit.rate.omni" } } },
+    { "family": "atom.aura-ferocity", "variant": "crit-damage", "tier": 1, "kind": "stat.derived",
+      "name": "Ferocity aura (crit damage)", "icdKey": "aura.ferocity",
+      "params": { "channel": "combat.crit.damage.omni", "op": "flat", "amount": { "externalRef": "aura.magnitude.Ferocity.combat.crit.damage.omni" } } }
+  ]
+}

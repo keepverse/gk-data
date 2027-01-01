@@ -1,0 +1,46 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Ice",
+  "elementSecondary": "Earth",
+  "gameTypeId": 947,
+  "magnitudes": {
+    "combat.block.strength.omni": 281,
+    "combat.defense.omni": 168,
+    "combat.parry.strength.omni": 281,
+    "combat.shield.capacity.omni": 1683,
+    "combat.shield.toughness.omni": 112,
+    "progression.bonus.arm1": 1496,
+    "progression.bonus.defense": 1122,
+    "resource.max.hp": 5984,
+    "resource.max.hunger": 3366,
+    "resource.max.qi": 1122,
+    "resource.max.spirit": 561,
+    "resource.max.stamina": 2618,
+    "resource.regen.hp": 4,
+    "resource.regen.hunger": 150,
+    "resource.regen.qi": 75,
+    "resource.regen.spirit": 37,
+    "resource.regen.stamina": 168
+  },
+  "pTheta": 187,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "UltimateSpruce",
+  "theta": 4,
+  "traitPool": [
+    "cryo-kinetic",
+    "energy-accumulator",
+    "frost-immune",
+    "shield-generator"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "mutated",
+    "normal"
+  ]
+}

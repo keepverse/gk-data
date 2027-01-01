@@ -1,0 +1,15 @@
+{
+  "--hud-bg": "rgba(12, 13, 18, 0.86)",
+  "--hud-surface": "rgba(22, 24, 32, 0.95)",
+  "--hud-surface-2": "rgba(35, 38, 50, 0.92)",
+  "--hud-border": "rgba(255, 255, 255, 0.14)",
+  "--hud-fg": "#f4f4f5",
+  "--hud-muted": "#a1a1aa",
+  "--hud-primary": "#d4a64a",
+  "--hud-primary-fg": "#1a1408",
+  "--hud-danger": "#ef4444",
+  "--hud-success": "#22c55e",
+  "--hud-accent": "#60a5fa",
+  "--hud-radius": "12px",
+  "--hud-font": "Inter, 'Segoe UI', sans-serif"
+}

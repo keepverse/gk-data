@@ -1,0 +1,39 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Fire",
+  "elementSecondary": null,
+  "gameTypeId": 30,
+  "magnitudes": {
+    "resource.max.hp": 7356,
+    "resource.max.hunger": 15938,
+    "resource.max.qi": 3678,
+    "resource.max.spirit": 1839,
+    "resource.max.stamina": 4904,
+    "resource.regen.hp": 490,
+    "resource.regen.hunger": 920,
+    "resource.regen.qi": 245,
+    "resource.regen.spirit": 123,
+    "resource.regen.stamina": 307
+  },
+  "pTheta": 613,
+  "rangeCells": 3,
+  "rank": "Heirloom",
+  "rarity": "Heirloom",
+  "side": "zombie",
+  "speciesId": "SuperJackboxZombie",
+  "theta": 18,
+  "traitPool": [
+    "gift-box explosion",
+    "increased mobility",
+    "post-mortem transformation",
+    "self-detonating"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "cursed",
+    "normal"
+  ]
+}

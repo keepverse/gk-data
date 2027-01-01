@@ -1,0 +1,88 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "high",
+        "attackTempo": "high",
+        "deployMode": "high",
+        "elementPrimary": "high",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:45:59Z",
+      "minorityValues": {},
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Onslaught",
+    "aptitudeSecondary": "Focus",
+    "attackTempo": "flurry",
+    "basis": "observed",
+    "deployMode": "PlantAvatar",
+    "elementPrimary": "ice",
+    "elementSecondary": "none",
+    "family": [
+      "annihilating ice-shroom",
+      "reactive frost synergy amplifier",
+      "ice-burst proc plant"
+    ],
+    "gameTypeId": 995,
+    "posture": "Force",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "short",
+    "reason": "Every hit by any ice plant triggers a 300-damage radius-1.5 blast on a 0.1-second cooldown, so alongside a real frost team it chains area explosions many times a second and scales its own attack with the whole team's extreme-cold stacks — well past the marauder tier.",
+    "resourceProfile": [
+      "hp"
+    ],
+    "side": "plant",
+    "speciesId": "UltimateIceShroom2",
+    "targetPreference": "indiscriminate",
+    "threatBand": "marauder",
+    "traits": [
+      "a subspecies of the cold-silent ice-shroom line, drawn from a travel-mode gacha recipe",
+      "convertible between the Ice-shroom and the Doom-shroom",
+      "300 damage per coordinated blast",
+      "it never acquires targets on its own — whenever any ice-type plant hits a zombie it joins in with a radius-1.5 area blast that applies the cold status, then goes on a 0.1-second cooldown",
+      "after a coordinated attack it gains an attack bonus equal to the total extreme-cold power stacks divided by the number of Annihilating Ice-shrooms on the lawn, and that bonus cannot stack",
+      "its frost detonations chain off the whole ice team's hits like a glacier blizzard echoing through the field"
+    ],
+    "variants": [
+      "normal",
+      "shiny"
+    ],
+    "verdict": "too-low"
+  }
+]

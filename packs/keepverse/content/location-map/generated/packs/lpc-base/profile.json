@@ -1,0 +1,737 @@
+{
+  "schemaVersion": 1,
+  "id": "lpc-base",
+  "projection": "top-down-3/4",
+  "tile": {
+    "width": 32,
+    "height": 32
+  },
+  "atlas": {
+    "image": "atlas.png"
+  },
+  "tiles": {
+    "terrain.ground": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "terrain.grass": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "terrain.street": {
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "terrain.square": {
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "terrain.field": {
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "terrain.path": {
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "terrain.water": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "terrain.bridge": {
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "terrain.rock": {
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "terrain.dirt": {
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "building.roof": {
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "building.wall": {
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "building.door": {
+      "frame": {
+        "x": 64,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "prop.tree": {
+      "frame": {
+        "x": 128,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "prop.well": {
+      "frame": {
+        "x": 192,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "prop.stall": {
+      "frame": {
+        "x": 256,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "prop.chest": {
+      "frame": {
+        "x": 320,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "prop.crate": {
+      "frame": {
+        "x": 384,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "prop.sign": {
+      "frame": {
+        "x": 448,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "prop.exit": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "prop.torch": {
+      "frame": {
+        "x": 64,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "dungeon.rock": {
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "dungeon.floor": {
+      "frame": {
+        "x": 128,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "dungeon.wall": {
+      "frame": {
+        "x": 192,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "dungeon.liquid": {
+      "frame": {
+        "x": 256,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "dungeon.prop.0": {
+      "frame": {
+        "x": 192,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "dungeon.prop.1": {
+      "frame": {
+        "x": 320,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "dungeon.prop.2": {
+      "frame": {
+        "x": 256,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "dungeon.prop.3": {
+      "frame": {
+        "x": 320,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "dungeon.prop.4": {
+      "frame": {
+        "x": 384,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "dungeon.prop.5": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "dungeon.prop.6": {
+      "frame": {
+        "x": 448,
+        "y": 128,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "dungeon.prop.7": {
+      "frame": {
+        "x": 0,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "interior.wall": {
+      "frame": {
+        "x": 64,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "interior.floor": {
+      "frame": {
+        "x": 128,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "interior.door": {
+      "frame": {
+        "x": 64,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furniture.bed": {
+      "frame": {
+        "x": 192,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furniture.table": {
+      "frame": {
+        "x": 256,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furniture.chair": {
+      "frame": {
+        "x": 320,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furniture.counter": {
+      "frame": {
+        "x": 384,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furniture.shelf": {
+      "frame": {
+        "x": 448,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furniture.chest": {
+      "frame": {
+        "x": 320,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furniture.crate": {
+      "frame": {
+        "x": 384,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furniture.barrel": {
+      "frame": {
+        "x": 192,
+        "y": 64,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furniture.hearth": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 32,
+        "h": 32
+      }
+    }
+  },
+  "actors": {
+    "actor.party": {
+      "anchor": "bottom-center",
+      "footprintCells": 1,
+      "frames": {
+        "n": [
+          {
+            "x": 64,
+            "y": 256,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 128,
+            "y": 256,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 192,
+            "y": 256,
+            "w": 64,
+            "h": 64
+          }
+        ],
+        "w": [
+          {
+            "x": 256,
+            "y": 256,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 320,
+            "y": 256,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 384,
+            "y": 256,
+            "w": 64,
+            "h": 64
+          }
+        ],
+        "s": [
+          {
+            "x": 448,
+            "y": 256,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 0,
+            "y": 320,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 64,
+            "y": 320,
+            "w": 64,
+            "h": 64
+          }
+        ],
+        "e": [
+          {
+            "x": 128,
+            "y": 320,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 192,
+            "y": 320,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 256,
+            "y": 320,
+            "w": 64,
+            "h": 64
+          }
+        ]
+      }
+    },
+    "actor.guard": {
+      "anchor": "bottom-center",
+      "footprintCells": 1,
+      "frames": {
+        "n": [
+          {
+            "x": 320,
+            "y": 320,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 384,
+            "y": 320,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 448,
+            "y": 320,
+            "w": 64,
+            "h": 64
+          }
+        ],
+        "w": [
+          {
+            "x": 0,
+            "y": 384,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 64,
+            "y": 384,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 128,
+            "y": 384,
+            "w": 64,
+            "h": 64
+          }
+        ],
+        "s": [
+          {
+            "x": 192,
+            "y": 384,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 256,
+            "y": 384,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 320,
+            "y": 384,
+            "w": 64,
+            "h": 64
+          }
+        ],
+        "e": [
+          {
+            "x": 384,
+            "y": 384,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 448,
+            "y": 384,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 0,
+            "y": 448,
+            "w": 64,
+            "h": 64
+          }
+        ]
+      }
+    },
+    "actor.villager": {
+      "anchor": "bottom-center",
+      "footprintCells": 1,
+      "frames": {
+        "n": [
+          {
+            "x": 64,
+            "y": 448,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 128,
+            "y": 448,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 192,
+            "y": 448,
+            "w": 64,
+            "h": 64
+          }
+        ],
+        "w": [
+          {
+            "x": 256,
+            "y": 448,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 320,
+            "y": 448,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 384,
+            "y": 448,
+            "w": 64,
+            "h": 64
+          }
+        ],
+        "s": [
+          {
+            "x": 448,
+            "y": 448,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 0,
+            "y": 512,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 64,
+            "y": 512,
+            "w": 64,
+            "h": 64
+          }
+        ],
+        "e": [
+          {
+            "x": 128,
+            "y": 512,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 192,
+            "y": 512,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 256,
+            "y": 512,
+            "w": 64,
+            "h": 64
+          }
+        ]
+      }
+    },
+    "actor.merchant": {
+      "anchor": "bottom-center",
+      "footprintCells": 1,
+      "frames": {
+        "n": [
+          {
+            "x": 320,
+            "y": 512,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 384,
+            "y": 512,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 448,
+            "y": 512,
+            "w": 64,
+            "h": 64
+          }
+        ],
+        "w": [
+          {
+            "x": 0,
+            "y": 576,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 64,
+            "y": 576,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 128,
+            "y": 576,
+            "w": 64,
+            "h": 64
+          }
+        ],
+        "s": [
+          {
+            "x": 192,
+            "y": 576,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 256,
+            "y": 576,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 320,
+            "y": 576,
+            "w": 64,
+            "h": 64
+          }
+        ],
+        "e": [
+          {
+            "x": 384,
+            "y": 576,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 448,
+            "y": 576,
+            "w": 64,
+            "h": 64
+          },
+          {
+            "x": 0,
+            "y": 640,
+            "w": 64,
+            "h": 64
+          }
+        ]
+      }
+    }
+  },
+  "fallback": {
+    "mode": "flat-color"
+  },
+  "license": "GPL-3.0-or-later OR CC-BY-SA-3.0; some assets also OGA-BY-3.0; see location-map/assets/licenses/lpc_base_assets-CREDITS.TXT",
+  "source": "Liberated Pixel Cup Base Assets (OpenGameArt), 32x32 tiles + 4-direction 64x64 walkcycles",
+  "sourceArchives": [
+    {
+      "name": "Liberated Pixel Cup (LPC) Base Assets",
+      "sourceArchive": "location-map/assets/packs/lpc_base_assets.zip",
+      "bytes": 712926,
+      "sha256": "69efec8a26ef20b26cfd7a8de370e87d0e667136eba2d00392dde13d2ac52465",
+      "license": "GPL-3.0-or-later OR CC-BY-SA-3.0",
+      "source_url": "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+      "creator": "LPC contributors; see licenses/lpc_base_assets-CREDITS.TXT"
+    }
+  ],
+  "generatedBy": "location-map/tools/import-pack.mjs"
+}

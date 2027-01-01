@@ -1,0 +1,39 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 1500,
+  "attackIntervalSource": "classified",
+  "deployMode": "PlantAvatar",
+  "elementPrimary": "Earth",
+  "elementSecondary": "Air",
+  "gameTypeId": 1088,
+  "magnitudes": {
+    "resource.max.hp": 12936,
+    "resource.max.hunger": 28028,
+    "resource.max.qi": 6468,
+    "resource.max.spirit": 3234,
+    "resource.max.stamina": 8624,
+    "resource.regen.hp": 862,
+    "resource.regen.hunger": 1617,
+    "resource.regen.qi": 431,
+    "resource.regen.spirit": 216,
+    "resource.regen.stamina": 539
+  },
+  "pTheta": 1078,
+  "rangeCells": 3,
+  "rank": "Fused",
+  "rarity": "Fused",
+  "side": "plant",
+  "speciesId": "CactusPumpkin",
+  "theta": 31,
+  "traitPool": [
+    "bite-back",
+    "reactive-thorns",
+    "thistle-skin"
+  ],
+  "variantCount": 3,
+  "variants": [
+    "cursed",
+    "mutated",
+    "normal"
+  ]
+}

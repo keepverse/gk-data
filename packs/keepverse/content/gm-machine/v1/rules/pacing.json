@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "pacing.player_blocked_drop",
+      "category": "pacing",
+      "version": 1,
+      "priority": 3,
+      "weight": 100,
+      "when": { "eq": ["event.name", "PlayerBlocked"] },
+      "action": "drop",
+      "reason": "rule.pacing.player_blocked_drop"
+    },
+    {
+      "id": "pacing.combat_noise_fold",
+      "category": "pacing",
+      "version": 1,
+      "priority": 1,
+      "weight": 100,
+      "when": {
+        "in": [
+          "event.name",
+          [
+            "BattleAttack",
+            "BattleStackMoved",
+            "BattleLogMessage",
+            "StartAction",
+            "EndAction",
+            "MakeAction",
+            "BattleSetActiveStack",
+            "ChangeObjectVisitors",
+            "SetResources",
+            "SetAvailableCreatures",
+            "SetAvailableHero",
+            "SaveLocalState",
+            "QuestionAnswer",
+            "RemoveObject",
+            "SetObjectProperty"
+          ]
+        ]
+      },
+      "action": "fold",
+      "reason": "rule.pacing.combat_noise_fold"
+    }
+  ]
+}

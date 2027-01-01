@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "kind": "atom",
+  "entries": [
+    {
+      "family": "atom.elemental-power",
+      "tier": 1,
+      "kind": "stat.derived",
+      "name": "Elemental Power T1",
+      "params": {
+        "channel": {
+          "pool": "pool.element-power",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 2,
+          "max": 4,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-elem-power.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.elemental-power",
+      "tier": 2,
+      "kind": "stat.derived",
+      "name": "Elemental Power T2",
+      "params": {
+        "channel": {
+          "pool": "pool.element-power",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 3,
+          "max": 7,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-elem-power.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.elemental-power",
+      "tier": 3,
+      "kind": "stat.derived",
+      "name": "Elemental Power T3",
+      "params": {
+        "channel": {
+          "pool": "pool.element-power",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 6,
+          "max": 12,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-elem-power.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.elemental-power",
+      "tier": 4,
+      "kind": "stat.derived",
+      "name": "Elemental Power T4",
+      "params": {
+        "channel": {
+          "pool": "pool.element-power",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 11,
+          "max": 21,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-elem-power.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    },
+    {
+      "family": "atom.elemental-power",
+      "tier": 5,
+      "kind": "stat.derived",
+      "name": "Elemental Power T5",
+      "params": {
+        "channel": {
+          "pool": "pool.element-power",
+          "count": 1,
+          "allowRepeat": false
+        },
+        "op": "flat",
+        "amount": {
+          "min": 19,
+          "max": 37,
+          "roll": "onApply"
+        }
+      },
+      "tags": {
+        "generatedFrom": "g-elem-power.json",
+        "generator": "E43",
+        "offensive": "1"
+      }
+    }
+  ]
+}

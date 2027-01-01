@@ -1,0 +1,91 @@
+[
+  {
+    "_derived": [
+      "basis",
+      "posture",
+      "pure",
+      "rank",
+      "speciesKind"
+    ],
+    "_provenance": {
+      "attempts": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      },
+      "auditVerdict": null,
+      "basis": "observed",
+      "confidence": {
+        "aptitudePrimary": "split",
+        "attackTempo": "high",
+        "deployMode": "split",
+        "elementPrimary": "split",
+        "rarity": "high",
+        "threatBand": "scored"
+      },
+      "dumpHash": "aaef31b5c6e5fa2f47b63b9d898922e7b2d91772268ac1f277b735a4bce6456a",
+      "emittedUtc": "2026-10-03T16:46:34Z",
+      "minorityValues": {
+        "deployMode": "PlantAvatar"
+      },
+      "promptVersions": {
+        "aptitude-primary": 1,
+        "aptitude-secondary": 1,
+        "deployment": 1,
+        "element-primary": 1,
+        "element-secondary": 1,
+        "identity": 1,
+        "kit-shape": 1,
+        "threat-audit": 1
+      }
+    },
+    "acquisition": [
+      "Summonable"
+    ],
+    "aptitudePrimary": "Might",
+    "aptitudeSecondary": "Agility",
+    "attackTempo": "slow",
+    "basis": "observed",
+    "deployMode": "HypnoAlly",
+    "elementPrimary": "fire",
+    "elementSecondary": "none",
+    "family": [
+      "bowling-ball zombie",
+      "wall-nut rolling zombie"
+    ],
+    "gameTypeId": 89,
+    "posture": "Force",
+    "pure": false,
+    "rank": "fused",
+    "rarity": "fused",
+    "reach": "melee",
+    "reason": "It is a 1350-toughness ball that rolls at moderate-fast speed dealing only 100 damage per contact and bouncing to a new lane, immune only to garlic poison, immobilisation and lane changes — a cheap mid-lane nuisance, not a rung 5 warden.",
+    "resourceProfile": [
+      "hp",
+      "poise"
+    ],
+    "side": "zombie",
+    "speciesId": "ZombieLoonNut",
+    "targetPreference": "indiscriminate",
+    "threatBand": "warden",
+    "traits": [
+      "a Wall-nut bitten on the wrong day that came back as a rolling bowling-ball zombie craving brains",
+      "1350 toughness dealing 100 damage on contact with a plant, at moderately fast speed",
+      "accelerates on slopes, so ramps make it hit harder",
+      "immune to garlic poison, immobilisation and lane changes",
+      "damages the plant it touches and then switches lanes, working its way across the whole lawn rather than committing to one line",
+      "the plants' own legend holds that peas could not destroy these once-immobile zombies — they only set them rolling everywhere"
+    ],
+    "variants": [
+      "normal",
+      "ancient",
+      "mutated"
+    ],
+    "verdict": "too-high"
+  }
+]

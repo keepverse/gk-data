@@ -1,0 +1,38 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Ice",
+  "elementSecondary": "Fire",
+  "gameTypeId": 51,
+  "magnitudes": {
+    "resource.max.hp": 3678,
+    "resource.max.hunger": 3065,
+    "resource.max.qi": 7356,
+    "resource.max.spirit": 4291,
+    "resource.max.stamina": 4904,
+    "resource.regen.hp": 13,
+    "resource.regen.hunger": 184,
+    "resource.regen.qi": 552,
+    "resource.regen.spirit": 123,
+    "resource.regen.stamina": 307
+  },
+  "pTheta": 613,
+  "rangeCells": 5,
+  "rank": "Cultivated",
+  "rarity": "Cultivated",
+  "side": "zombie",
+  "speciesId": "SnowDrownZombie",
+  "theta": 18,
+  "traitPool": [
+    "cryogenic-projectile",
+    "frost-infusion",
+    "trident-wielder"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "corrupted",
+    "normal"
+  ]
+}

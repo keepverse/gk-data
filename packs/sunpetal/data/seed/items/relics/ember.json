@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "kind": "relic",
+  "_meta": {
+    "batch": "relics-1a",
+    "partition": "relics/ember",
+    "contractVersion": 1,
+    "exemplarVersion": 1,
+    "promptVersion": 1,
+    "model": "hand-authored",
+    "authoredUtc": "2026-09-15T00:00:00Z",
+    "sourceRef": "docs/architecture/loam-relics-and-wonders/spec-relic-item-kind.md §Design 1",
+    "registryVersions": {
+      "core": 2,
+      "bands": 1,
+      "themes": 1,
+      "tags": 4,
+      "classes": 5,
+      "naming": 7,
+      "words": 5
+    }
+  },
+  "entries": [
+    {
+      "id": "relic.ember-001",
+      "nameKey": "relic.ember-sigil",
+      "name": "Ember Sigil",
+      "flavorKey": "relic.ember-sigil-flavor",
+      "flavor": "A coal that never cools. The bearer carries it as proof of a debt the soil remembers.",
+      "acquisition": "drop",
+      "enabled": true
+    },
+    {
+      "id": "relic.ember-002",
+      "nameKey": "relic.ember-brand",
+      "name": "Ember Brand",
+      "flavorKey": "relic.ember-brand-flavor",
+      "flavor": "A mark burned into iron that was never heated. It opens no door but is asked for at every gate.",
+      "acquisition": "drop",
+      "enabled": true
+    },
+    {
+      "id": "relic.ember-003",
+      "nameKey": "relic.ember-seal",
+      "name": "Ember Seal",
+      "flavorKey": "relic.ember-seal-flavor",
+      "flavor": "A wax seal that survived its letter. Whatever it once closed is gone, but the seal still binds.",
+      "acquisition": "drop",
+      "enabled": true
+    }
+  ]
+}

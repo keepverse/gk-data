@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "comment": "Authored, never generated. The two default commanders of a save on this pack. Ids and scope keys are fixed in the engine and are never shown to a player; display names are this pack's own.",
+  "commanders": [
+    {
+      "stableId": "commander:dave",
+      "empireId": "dave",
+      "displayName": "Commander",
+      "displayFromPlayer": true,
+      "scopeKeyTemplate": "player:{id}"
+    },
+    {
+      "stableId": "commander:zomboss",
+      "empireId": "zomboss",
+      "displayName": "{lead_antagonist}",
+      "displayFromPlayer": false,
+      "scopeKeyTemplate": "zomboss:{id}"
+    }
+  ]
+}

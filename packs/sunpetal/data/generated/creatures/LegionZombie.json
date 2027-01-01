@@ -1,0 +1,42 @@
+{
+  "acquisition": "Summonable",
+  "attackIntervalMs": 2400,
+  "attackIntervalSource": "classified",
+  "deployMode": "HypnoAlly",
+  "elementPrimary": "Dark",
+  "elementSecondary": null,
+  "gameTypeId": 226,
+  "magnitudes": {
+    "combat.defense.omni": 2678,
+    "progression.bonus.defense": 8925,
+    "progression.bonus.maxHp": 7140,
+    "resource.max.hp": 13515,
+    "resource.max.hunger": 18870,
+    "resource.max.qi": 7650,
+    "resource.max.spirit": 3826,
+    "resource.max.stamina": 10200,
+    "resource.regen.hp": 325,
+    "resource.regen.hunger": 842,
+    "resource.regen.qi": 510,
+    "resource.regen.spirit": 256,
+    "resource.regen.stamina": 637
+  },
+  "pTheta": 1275,
+  "rangeCells": 3,
+  "rank": "Heirloom",
+  "rarity": "Heirloom",
+  "side": "zombie",
+  "speciesId": "LegionZombie",
+  "theta": 36,
+  "traitPool": [
+    "battle_hymn_resonance",
+    "death_defying_resurgence",
+    "immunity_to_charm",
+    "tactical_duo"
+  ],
+  "variantCount": 2,
+  "variants": [
+    "blessed",
+    "normal"
+  ]
+}
