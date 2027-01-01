@@ -8,5 +8,5 @@
   { "id": "vigour", "name": "Vigour", "text": "More health. Ward and healing grow with it.",
     "perPoint": [{ "number": "hp", "op": "more", "amount": 8 }] },
   { "id": "command", "name": "Command", "text": "Your troops hit harder and last longer.",
-    "perPoint": [{ "number": "troop:damage", "op": "more", "amount": 4 }, { "number": "troop:hp", "op": "more", "amount": 4 }] }
+    "perPoint": [{ "number": "troop:damage", "op": "more", "amount": 9 }, { "number": "troop:hp", "op": "more", "amount": 9 }] }
 ]
