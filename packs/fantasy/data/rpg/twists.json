@@ -1,0 +1,7 @@
+[
+  { "id": "twist.short-candle", "name": "Short Candle", "text": "At the end of round 3 the rim of the field catches fire for good. Each round after, the next ring.", "ring": { "round": 3, "ground": "ground.ember" } },
+  { "id": "twist.second-bell", "name": "Second Bell", "text": "One more stack arrives at round 3.", "late": { "round": 3, "budget": 2 } },
+  { "id": "twist.shared-blood", "name": "Shared Blood", "text": "40% of the damage an enemy takes goes to its friends instead.", "to": "enemy", "gifts": [{ "number": "shared", "op": "flat", "amount": 40 }] },
+  { "id": "twist.still-air", "name": "Still Air", "text": "Cooldowns only count down when a body falls.", "to": "all", "gifts": [{ "tag": "Stilled" }] },
+  { "id": "twist.your-shadow", "name": "Your Shadow", "text": "The elite has your tree nodes.", "mirror": true }
+]

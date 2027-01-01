@@ -54,6 +54,12 @@
       "kind": "display",
       "consumer": "gk-web:fusion-rpg-web (wonderDisplayFold)",
       "validator": "gk-web build"
+    },
+    {
+      "path": "data/rpg",
+      "kind": "rpg",
+      "consumer": "gk-core:Keepverse.Rpg.RpgContent",
+      "validator": "refused at load"
     }
   ]
 }

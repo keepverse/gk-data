@@ -1,0 +1,6 @@
+[
+  { "id": "Fire", "name": "Fire", "text": "Sets the target Burning. Burns Brush, melts Ice.", "status": "status.burning", "changes": { "ground.brush": "ground.ember", "ground.ice": "ground.water" } },
+  { "id": "Frost", "name": "Frost", "text": "Chills the target. Freezes Water, puts out Ember.", "status": "status.chilled", "changes": { "ground.water": "ground.ice", "ground.ember": "ground.open" } },
+  { "id": "Storm", "name": "Storm", "text": "Leaves the target Charged. In Water it strikes everyone else there at half.", "status": "status.charged", "conducts": "ground.water", "conductShare": 50 },
+  { "id": "Iron", "name": "Iron", "text": "Plain steel." }
+]

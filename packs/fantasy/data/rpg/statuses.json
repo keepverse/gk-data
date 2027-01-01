@@ -1,0 +1,10 @@
+[
+  { "id": "status.burning", "name": "Burning", "text": "Takes damage when its turn starts. Ignores armour. Up to 3 at once.", "tag": "Fire", "bad": true, "turns": 2, "max": 3, "stacking": "separate", "startTick": 0.3 },
+  { "id": "status.bleeding", "name": "Bleeding", "text": "Takes damage for every hex it moves or is moved. Ignores armour.", "tag": "Iron", "bad": true, "turns": 3, "max": 1, "stacking": "stronger", "hexTick": 0.2 },
+  { "id": "status.chilled", "name": "Chilled", "text": "Moves 1 less for each. At 3 it loses its next turn.", "tag": "Frost", "bad": true, "turns": 1, "max": 3, "stacking": "count", "freezeAt": 3,
+    "gifts": [{ "number": "move", "op": "flat", "amount": -1 }] },
+  { "id": "status.charged", "name": "Charged", "text": "The next hit that is not Storm hits harder.", "tag": "Storm", "bad": true, "turns": 2, "max": 1, "stacking": "stronger", "hitMore": 35, "hitMoreMax": 100 },
+  { "id": "status.staggered", "name": "Staggered", "text": "No armour, and no parting blow, brace or riposte.", "bad": true, "turns": 1, "max": 1, "stacking": "stronger",
+    "gifts": [{ "number": "armour", "op": "more", "amount": -100 }, { "tag": "Reeling" }] },
+  { "id": "status.ward", "name": "Ward", "text": "Absorbs damage until the end of next round.", "bad": false, "rounds": 1, "max": 1, "stacking": "stronger", "absorbs": true }
+]

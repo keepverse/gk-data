@@ -1,0 +1,77 @@
+{
+  "curves": {
+    "edge": [1, 0.27, 0.03],
+    "hide": [1, 0.20, 0.012],
+    "gear": [1, 0.15, 0],
+    "drill": [1, 0.30, 0]
+  },
+  "scaling": {
+    "warband": { "hp": "hide", "armour": "hide", "power": "drill" },
+    "enemy": { "hp": "edge", "armour": "edge", "power": "hide" }
+  },
+  "base": { "taken": 1, "mains": 1, "pincer": 25 },
+  "hero": {
+    "gifts": [
+      { "tag": "Hero" },
+      { "number": "hp", "op": "flat", "amount": 55, "scale": "gear" },
+      { "number": "move", "op": "flat", "amount": 3 },
+      { "number": "speed", "op": "flat", "amount": 8 },
+      { "number": "bodies", "op": "flat", "amount": 1 }
+    ],
+    "skills": [
+      "skill.strike", "skill.cinder-sweep", "skill.rime-lance", "skill.forked-spark", "skill.shoulder-charge",
+      "skill.hookline", "skill.slipstep", "skill.stone-oath", "skill.rally", "skill.red-thread"
+    ],
+    "armour": "base.coat"
+  },
+  "troop": {
+    "gifts": [{ "tag": "Troop" }],
+    "bodies": 3
+  },
+  "elite": {
+    "gifts": [
+      { "tag": "Elite" },
+      { "number": "hp", "op": "more", "amount": 100 },
+      { "number": "power", "op": "more", "amount": 40 },
+      { "number": "pushed", "op": "flat", "amount": -1 },
+      { "number": "stacks", "op": "flat", "amount": -1, "for": ["Frost"] }
+    ],
+    "cost": 3,
+    "names": ["Oda Kettle", "Brannoch", "Sister Vane", "Tamsin Rook"]
+  },
+  "hit": { "leastShare": 0.25, "partingBlow": 50, "momentumHexes": 3 },
+  "push": { "impactCoef": 0.4, "impactSteps": 4, "maxHexes": 8, "status": "status.staggered" },
+  "cooldown": { "main": 0, "quick": 1 },
+  "rounds": 10,
+  "chainReach": 2,
+  "mind": { "ownLoss": 1, "distance": 3 },
+  "level": { "cap": 10, "xp": 100, "xpStep": 75, "points": 2, "nodes": 1 },
+  "creation": { "points": 5, "max": 4 },
+  "contract": {
+    "xp": 80, "xpPerLevel": 20, "xpPerTwist": 20, "lossShare": 50,
+    "budget": 4, "budgetPerLevel": 0.6, "maxBodies": 5,
+    "actors": [{ "from": 1, "count": 2 }, { "from": 3, "count": 3 }, { "from": 7, "count": 4 }],
+    "eliteFrom": 3, "eliteChance": 50, "championFrom": 7, "championChance": 50,
+    "mirrorFrom": 10, "drops": 3, "dropsHeroFell": 2, "fabledWin": 3
+  },
+  "offers": [
+    { "id": "safe", "name": "Safe", "levels": -1, "twists": [], "eliteSure": false, "least": "plain" },
+    { "id": "even", "name": "Even", "levels": 0, "twists": [6], "eliteSure": false, "least": "plain" },
+    { "id": "bold", "name": "Bold", "levels": 1, "twists": [3, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
+  ],
+  "drop": {
+    "fabled": 2, "fabledPerLevel": 1, "wrought": 20, "wroughtPerLevel": 5, "sameWeapon": 50,
+    "affixes": { "plain": 1, "wrought": 3, "fabled": 1 }, "tiers": 4, "levelsPerTier": 3
+  },
+  "starts": {
+    "hero": [-3, 2],
+    "troop": [-3, 1],
+    "melee": [[2, -1], [2, -3], [2, 1], [1, 1]],
+    "ranged": [[4, -2], [4, -3], [4, -1]]
+  },
+  "board": {
+    "stone": "ground.stone", "stones": [2, 3], "stoneWithin": 2,
+    "grounds": ["ground.brush", "ground.ember", "ground.water", "ground.ice"],
+    "first": [4, 6], "second": [3, 5], "secondWithin": 1, "tries": 20
+  }
+}

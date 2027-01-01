@@ -1,0 +1,8 @@
+[
+  { "id": "ground.open", "name": "Open", "text": "Nothing here.", "plain": true },
+  { "id": "ground.brush", "name": "Brush", "text": "Blocks sight. Ranged hits from 2 or more hexes away deal 30% less to whoever stands here. Burns.", "blocksSight": true, "cover": 30, "coverFrom": 2 },
+  { "id": "ground.ember", "name": "Ember", "text": "Entering or starting a turn here sets you Burning. Spreads to Brush, then goes out.", "grants": "status.burning", "grantShare": 8, "lasts": 3, "spreadsTo": "ground.brush" },
+  { "id": "ground.water", "name": "Water", "text": "Costs 2 to enter and puts out Burning. Carries Storm. Freezes.", "tag": "Water", "cost": 2, "clears": "status.burning" },
+  { "id": "ground.ice", "name": "Ice", "text": "Anyone pushed across it slides 1 further. Melts.", "slides": 1 },
+  { "id": "ground.stone", "name": "Stone", "text": "Blocks movement and sight. Breaks when someone is thrown into it.", "blocksMove": true, "blocksSight": true, "breaks": true }
+]
