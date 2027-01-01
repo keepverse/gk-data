@@ -1,13 +1,14 @@
 {
   "curves": {
-    "edge": [1, 0.27, 0.03],
+    "edge": [1, 0.27, 0.014],
     "hide": [1, 0.20, 0.012],
     "gear": [1, 0.15, 0],
-    "drill": [1, 0.02, 0.037]
+    "drill": [1, 0.02, 0.037],
+    "fang": [1, 0.27, 0.027]
   },
   "scaling": {
     "warband": { "hp": "hide", "armour": "hide", "power": "drill" },
-    "enemy": { "hp": "edge", "armour": "edge", "power": "hide" }
+    "enemy": { "hp": "edge", "armour": "edge", "power": "fang" }
   },
   "base": { "taken": 1, "mains": 1, "pincer": 25 },
   "hero": {
@@ -36,7 +37,7 @@
       { "number": "pushed", "op": "flat", "amount": -1 },
       { "number": "stacks", "op": "flat", "amount": -1, "for": ["Frost"] }
     ],
-    "cost": 3,
+    "cost": 2,
     "names": ["Oda Kettle", "Brannoch", "Sister Vane", "Tamsin Rook"]
   },
   "hit": { "leastShare": 0.25, "partingBlow": 50, "momentumHexes": 3 },
@@ -44,20 +45,20 @@
   "cooldown": { "main": 0, "quick": 1 },
   "rounds": 10,
   "chainReach": 2,
-  "mind": { "ownLoss": 1, "distance": 3 },
+  "mind": { "ownLoss": 1, "distance": 3, "alone": 60 },
   "level": { "cap": 10, "xp": 100, "xpStep": 75, "points": 2, "nodes": 1 },
   "creation": { "points": 5, "max": 4 },
   "contract": {
     "xp": 80, "xpPerLevel": 20, "xpPerTwist": 20, "lossShare": 50,
-    "budget": 4, "budgetPerLevel": 1.06, "maxBodies": 5,
-    "actors": [{ "from": 1, "count": 2 }, { "from": 3, "count": 3 }, { "from": 7, "count": 4 }],
-    "eliteFrom": 3, "eliteChance": 65, "championFrom": 7, "championChance": 50,
-    "mirrorFrom": 10, "drops": 3, "dropsHeroFell": 2, "fabledWin": 3
+    "budget": 3.5, "budgetPerLevel": 1.2, "maxBodies": 5,
+    "actors": [{ "from": 1, "count": 2 }, { "from": 3, "count": 3 }, { "from": 8, "count": 4 }],
+    "eliteFrom": 3, "eliteChance": 100, "championFrom": 7, "championChance": 50,
+    "mirrorFrom": 10, "mirrorCost": 2, "drops": 3, "dropsHeroFell": 2, "fabledWin": 3
   },
   "offers": [
-    { "id": "safe", "name": "Safe", "levels": -1, "twists": [], "eliteSure": false, "least": "plain" },
-    { "id": "even", "name": "Even", "levels": 0, "twists": [6], "eliteSure": false, "least": "plain" },
-    { "id": "bold", "name": "Bold", "levels": 1, "twists": [3, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
+    { "id": "safe", "name": "Safe", "levels": -1, "budget": 0, "twists": [], "eliteSure": false, "least": "plain" },
+    { "id": "even", "name": "Even", "levels": 0, "budget": 2, "twists": [6], "eliteSure": false, "least": "plain" },
+    { "id": "bold", "name": "Bold", "levels": 1, "budget": 0.5, "twists": [4, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
   ],
   "drop": {
     "fabled": 2, "fabledPerLevel": 1, "wrought": 20, "wroughtPerLevel": 5, "sameWeapon": 50,
@@ -65,9 +66,7 @@
   },
   "starts": {
     "hero": [-3, 2],
-    "troop": [-3, 1],
-    "melee": [[2, -1], [2, -3], [2, 1], [1, 1]],
-    "ranged": [[4, -2], [4, -3], [4, -1]]
+    "troop": [-3, 1]
   },
   "board": {
     "stone": "ground.stone", "stones": [2, 3], "stoneWithin": 2,
