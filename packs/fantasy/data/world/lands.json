@@ -1,0 +1,7 @@
+[
+  { "id": "land.birch-hollow", "name": "The Birch Hollow", "text": "Brush to the knee, water in every dip, and something that lives in both.", "only": "is the first one sees",
+    "wide": 32, "high": 20, "zones": ["camp", "safe", "even", "bold", "bold", "bold"], "spare": "some", "ridges": "mixed", "brush": "some", "water": "some", "stone": "some",
+    "wild": [{ "what": "species.bramble-boar", "zone": 1 }],
+    "things": [{ "what": "thing.rubbing-stone", "zone": 1 }, { "what": "thing.rubbing-stone", "zone": 2 }, { "what": "thing.rubbing-stone", "zone": 3 }],
+    "names": ["Widow's Ford", "the Old Coppice", "Gallow Hill", "Tanner's Gate", "the Drowned Field", "Crow Acre", "the Salt Lick", "Mother's Chair", "the Long Ditch", "Bell Meadow"] }
+]
