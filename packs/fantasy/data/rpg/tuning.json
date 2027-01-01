@@ -28,9 +28,9 @@
     "mirrorFrom": 10, "mirrorCost": 0, "drops": 3, "dropsHeroFell": 2, "fabledWin": 3
   },
   "offers": [
-    { "id": "safe", "name": "Safe", "wild": { "stacks": 2, "worth": 90 }, "levels": -1, "budget": 0, "twists": [], "eliteSure": false, "least": "plain" },
-    { "id": "even", "name": "Even", "wild": { "stacks": 3, "worth": 140 }, "levels": 0, "budget": 1.2, "budgetPerLevel": 0, "twists": [6], "eliteSure": false, "least": "plain" },
-    { "id": "bold", "name": "Bold", "wild": { "stacks": 4, "worth": 180 }, "levels": 1, "budget": -0.6, "budgetPerLevel": 0.6, "twists": [4, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
+    { "id": "safe", "name": "Safe", "wild": { "stacks": 2, "worth": 120 }, "levels": -1, "budget": 0, "twists": [], "eliteSure": false, "least": "plain" },
+    { "id": "even", "name": "Even", "wild": { "stacks": 4, "worth": 230 }, "levels": 0, "budget": 1.2, "budgetPerLevel": 0, "twists": [6], "eliteSure": false, "least": "plain" },
+    { "id": "bold", "name": "Bold", "wild": { "stacks": 5, "worth": 290 }, "levels": 1, "budget": -0.6, "budgetPerLevel": 0.6, "twists": [4, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
   ],
   "drop": {
     "fabled": 2, "fabledPerLevel": 1, "wrought": 20, "wroughtPerLevel": 5, "sameWeapon": 50,

@@ -1,4 +1,6 @@
 [
   { "id": "recipe.tusk-ram", "name": "Tusk Ram", "text": "Six tusks on one beam.", "only": "asks for whole tusks", "makes": "base.tusk-ram", "needs": { "good.boar-tusk": 6 } },
-  { "id": "recipe.bramble-coat", "name": "Bramble Coat", "text": "Sewn with the thorns outside.", "only": "asks for hides no fire has touched", "makes": "base.bramble-coat", "needs": { "good.boar-hide": 6 } }
+  { "id": "recipe.split-ram", "name": "Split Ram", "text": "The same beam, with the splinters outward.", "only": "asks for tusks that were run down", "makes": "base.split-ram", "after": "recipe.tusk-ram", "needs": { "good.split-tusk": 5 } },
+  { "id": "recipe.bramble-coat", "name": "Bramble Coat", "text": "Sewn with the thorns outside.", "only": "asks for hides no fire has touched", "makes": "base.bramble-coat", "needs": { "good.boar-hide": 6 } },
+  { "id": "recipe.bled-coat", "name": "Bled Coat", "text": "Lined with what will not stop drinking.", "only": "asks for hides that bled out", "makes": "base.bled-coat", "after": "recipe.bramble-coat", "needs": { "good.bled-hide": 4 } }
 ]
