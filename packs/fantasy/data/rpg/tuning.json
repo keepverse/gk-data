@@ -39,6 +39,7 @@
   "control": { "least": 10, "late": 75, "wild": 50, "leaderless": "status.leaderless" },
   "starts": {
     "hero": [-5, 3],
+    "commanders": [[-5, 2], [-5, 4], [-5, 1], [-5, 5]],
     "stacks": [[-4, 2], [-4, 3], [-4, 1], [-4, 4], [-4, 0], [-4, 5], [-4, -1], [-4, -2]]
   },
   "board": {
