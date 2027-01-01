@@ -39,7 +39,8 @@
     "thwarted": { "name": "Thrown off", "text": "A prepared blow is lost when its owner freezes, and a charge also when its owner is moved from where it took aim." },
     "astray": { "name": "Goes its own way", "text": "It is not fully led, so now and then a turn is its own: it walks to the nearest enemy and strikes." },
     "leaderless": { "name": "Leader fallen", "text": "Whoever led them lies dead." },
-    "unled": { "name": "Too little leadership", "text": "Some of its bodies have nobody who can lead them, so it obeys less." }
+    "unled": { "name": "Too little leadership", "text": "Some of its bodies have nobody who can lead them, so it obeys less." },
+    "unrest": { "name": "Unrest", "text": "There are some in the legion whom nobody can lead, and the others feel it." }
   },
   "titles": {
     "first": ["Smoke", "Trouble", "Silence", "Bad Water", "Lanterns", "Debts", "Crows", "A Quarrel", "Broken Bread", "Steel", "A Long Night", "Footprints"],
