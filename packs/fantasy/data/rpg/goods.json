@@ -1,0 +1,4 @@
+[
+  { "id": "good.boar-tusk", "name": "Boar Tusk", "text": "Breaks when its owner is thrown or runs into something. Fire does it no harm.", "only": "splits what does not give way", "from": "species.bramble-boar", "spoils": ["Impact"] },
+  { "id": "good.boar-hide", "name": "Bramble Hide", "text": "The hedge has grown into it. Fire leaves nothing of it.", "only": "holds its thorns", "from": "species.bramble-boar", "spoils": ["Fire"] }
+]
