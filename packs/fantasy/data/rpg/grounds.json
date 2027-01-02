@@ -6,5 +6,6 @@
   { "id": "ground.bramble", "name": "Bramble", "text": "Blocks movement and sight. Burns, and gives way when someone is thrown into it.", "only": "is a wall that burns", "blocksMove": true, "blocksSight": true, "breaks": true },
   { "id": "ground.water", "name": "Water", "text": "Costs 2 to enter and puts out Burning. Carries Storm. Freezes.", "only": "carries Storm", "tag": "Water", "cost": 2, "clears": "status.burning" },
   { "id": "ground.ice", "name": "Ice", "text": "Anyone pushed across it slides 1 further. Melts.", "only": "multiplies push", "slides": 1 },
-  { "id": "ground.stone", "name": "Stone", "text": "Blocks movement and sight. Breaks when someone is thrown into it.", "only": "is a wall you can spend", "blocksMove": true, "blocksSight": true, "breaks": true }
+  { "id": "ground.stone", "name": "Stone", "text": "Blocks movement and sight. Breaks when someone is thrown into it.", "only": "is a wall you can spend", "blocksMove": true, "blocksSight": true, "breaks": true },
+  {"id": "ground.pit", "name": "Pit", "text": "Whoever steps or is thrown in is Stuck, and loses its next turn climbing out.", "only": "holds whoever comes", "grants": "status.stuck", "grantShare": 0}
 ]

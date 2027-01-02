@@ -4,6 +4,12 @@
     "wild": [{ "what": "species.bramble-boar", "zone": 1 }, { "what": "species.bramble-boar", "zone": 2 }, { "what": "species.gryphon", "zone": 3, "beside": "ground.stone" }, { "what": "species.ash-hart", "zone": 1, "later": true }],
     "things": [{ "what": "thing.lookout", "zone": 0, "near": true }, { "what": "thing.rubbing-stone", "zone": 1 }, { "what": "thing.lookout", "zone": 2, "near": true }, { "what": "thing.rubbing-stone", "zone": 2 },
       { "what": "thing.lookout", "zone": 3 }, { "what": "thing.rubbing-stone", "zone": 3 },
-      { "what": "thing.dam", "zone": 2, "beside": "ground.water" }, { "what": "thing.pitch-pool", "zone": 2, "beside": "ground.brush" }],
-    "names": ["Widow's Ford", "the Old Coppice", "Gallow Hill", "Tanner's Gate", "the Drowned Field", "Crow Acre", "the Salt Lick", "Mother's Chair", "the Long Ditch", "Bell Meadow"] }
+      { "what": "thing.dam", "zone": 2, "beside": "ground.water" }, { "what": "thing.pitch-pool", "zone": 2, "beside": "ground.brush" }, { "what": "thing.herb-bed", "zone": 1 }, { "what": "thing.ore-vein", "zone": 3, "beside": "ground.stone" }, { "what": "thing.lost-wagon", "zone": 3 }],
+    "names": ["Widow's Ford", "the Old Coppice", "Gallow Hill", "Tanner's Gate", "the Drowned Field", "Crow Acre", "the Salt Lick", "Mother's Chair", "the Long Ditch", "Bell Meadow"] },
+  { "id": "land.sinking-mere", "name": "The Sinking Mere", "text": "More water than ground, and the ground moves.", "only": "is crossed from island to island", "wide": 32, "high": 20,
+    "zones": ["camp", "safe", "even", "even", "bold", "bold"], "spare": "many", "ridges": "streams", "gates": "some", "brush": "much", "water": "much", "stone": "little",
+    "wild": [{ "what": "species.bramble-boar", "zone": 1 }, { "what": "species.bramble-boar", "zone": 3 }, { "what": "species.gryphon", "zone": 2 }, { "what": "species.ash-hart", "zone": 1, "later": true }],
+    "things": [{ "what": "thing.lookout", "zone": 0, "near": true }, { "what": "thing.old-oak", "zone": 1 }, { "what": "thing.rubbing-stone", "zone": 1 }, { "what": "thing.dam", "zone": 2, "beside": "ground.water" }, { "what": "thing.old-oak", "zone": 2 }, { "what": "thing.lookout", "zone": 3 }, { "what": "thing.rubbing-stone", "zone": 3 }, { "what": "thing.pitch-pool", "zone": 2, "beside": "ground.brush" }, { "what": "thing.salt-crust", "zone": 1, "beside": "ground.water" }, { "what": "thing.herb-bed", "zone": 3 }, { "what": "thing.lost-wagon", "zone": 2 }],
+    "opens": { "land": "land.birch-hollow", "parts": 4 },
+    "names": ["Lantern Isle", "the Soft Ground", "Nine Stakes", "Heron's Table", "the Lost Causeway", "Eel Market", "Drowned Chapel", "the Slow Mouth", "Reed Gate", "Nobody's Landing"] }
 ]
