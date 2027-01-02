@@ -1,11 +1,11 @@
 [
   { "id": "species.korrin", "name": "Korrin", "text": "Stone-boned. Nothing can push or pull them, and their Impacts hit harder.", "only": "cannot be displaced",
-    "hp": 88, "armour": 0, "move": 3, "speed": 8, "blow": {"power": 10, "range": 1, "tags": ["Iron"]}, "cost": 2, "tier": 3, "rarity": "heirloom", "foe": {"from": 5}, "skills": ["skill.strike", "skill.heave"],
+    "hp": 88, "armour": 0, "move": 3, "speed": 8, "blow": {"power": 10, "range": 1, "tags": ["Iron"]}, "cost": 2, "tier": 5, "rarity": "heirloom", "foe": {"from": 5}, "skills": ["skill.strike", "skill.heave"],
     "share": {"might": 600, "vigour": 400}, "traits": ["trait.regenerator", "trait.guardian", "trait.soul-eater"],
     "gifts": [{"tag": "Rooted"}, {"number": "damage", "op": "more", "amount": 25, "for": ["Impact"]}],
     "mind": {"about": "throws others about", "damage": 1, "kill": 15, "lone": 5, "status": 0, "heal": 0, "friends": 2, "keep": 1} },
   { "id": "species.ashling", "name": "Ashling", "text": "Ember-blooded. When they fell a burning enemy, its hex becomes Ember and its Burning leaps to enemies beside it.", "only": "spreads fire by killing",
-    "hp": 88, "armour": 0, "move": 3, "speed": 8, "blow": {"power": 9, "range": 1, "tags": ["Fire"]}, "cost": 2, "tier": 3, "rarity": "heirloom", "foe": {"from": 6}, "skills": ["skill.strike", "skill.light"],
+    "hp": 88, "armour": 0, "move": 3, "speed": 8, "blow": {"power": 9, "range": 1, "tags": ["Fire"]}, "cost": 2, "tier": 5, "rarity": "heirloom", "foe": {"from": 6}, "skills": ["skill.strike", "skill.light"],
     "share": {"wits": 600, "might": 400}, "traits": ["trait.swift", "trait.soul-eater", "trait.steadfast"],
     "gifts": [
       {"trigger": "BodyFell", "effect": "MakeGround", "what": "ground.ember", "at": "other", "if": {"otherHad": "status.burning"}},
@@ -41,7 +41,7 @@
     "gifts": [{"number": "pushed", "op": "flat", "amount": -1}, {"number": "shelter", "op": "flat", "amount": 20}],
     "mind": {"about": "guards friends", "damage": 1, "kill": 10, "lone": 0, "status": 0, "heal": 0, "friends": 12, "keep": 1} },
   { "id": "species.lancer", "name": "Lancers", "one": "Lancer", "text": "Shoulder Charge. Hit 15% harder for each hex travelled this turn, up to 3.", "only": "hits by the distance it ran",
-    "hp": 61, "armour": 3, "move": 4, "speed": 11, "blow": {"power": 13, "range": 1, "tags": ["Iron"]}, "cost": 2, "tier": 4, "rarity": "cultivated", "foe": {"from": 3}, "skills": ["skill.strike", "skill.shoulder-charge", "skill.wheel"],
+    "hp": 61, "armour": 3, "move": 4, "speed": 11, "blow": {"power": 13, "range": 1, "tags": ["Iron"]}, "cost": 2, "tier": 5, "rarity": "cultivated", "foe": {"from": 3}, "skills": ["skill.strike", "skill.shoulder-charge", "skill.wheel"],
     "share": {"might": 700, "vigour": 300}, "traits": ["trait.steadfast", "trait.swift", "trait.soul-eater"],
     "gifts": [{"number": "momentum", "op": "flat", "amount": 15}],
     "mind": {"about": "wants a run-up", "damage": 1.2, "kill": 20, "lone": 10, "status": 0, "heal": 0, "friends": 0, "keep": 1} },
