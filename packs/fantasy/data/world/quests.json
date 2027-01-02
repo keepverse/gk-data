@@ -1,0 +1,8 @@
+[
+  { "id": "quest.too-many", "name": "Too Many of Them", "text": "They come closer to the tents every night. Somebody has to see to it that there are fewer.", "only": "pays for those who fall",
+    "asks": "fell", "share": 60, "days": 12, "pays": [{ "good": "good.gryphon-pinion", "count": 3 }, { "good": "good.gryphon-talon", "count": 3 }, { "good": "good.boar-tusk", "count": 4 }, { "good": "good.boar-hide", "count": 4 }] },
+  { "id": "quest.what-they-carry", "name": "What They Carry", "text": "Winter comes, and no trader does. Whoever brings this has made friends who can hold a spear.", "only": "pays for parts with people",
+    "asks": "bring", "share": 50, "days": 14, "pays": [{ "joins": "species.spearman", "count": 4 }, { "joins": "species.bowman", "count": 3 }, { "joins": "species.swordsman", "count": 2 }] },
+  { "id": "quest.before-it-comes", "name": "Before It Comes", "text": "Everybody knows what is coming, and where it will begin. Change that place before it does.", "only": "pays for what did not happen",
+    "asks": "ward", "days": 4, "pays": [{ "good": "good.star-iron", "count": 1 }, { "good": "good.moon-cap", "count": 1 }] }
+]
