@@ -126,6 +126,48 @@
           ]
         }
       ]
+    },
+    {
+      "id": "set.wyrm",
+      "name": "The Wyrm's Own",
+      "text": "Tooth and plate of one that came up through the rock.",
+      "only": "reaches further than anybody stands",
+      "kind": "species.quarry-wyrm",
+      "pieces": [
+        {
+          "of": [
+            "base.wyrm-maul"
+          ]
+        },
+        {
+          "of": [
+            "base.quarry-mail"
+          ]
+        }
+      ],
+      "feeds": {
+        "good.wyrm-tooth": 1,
+        "good.wyrm-plate": 1
+      },
+      "texts": [
+        "What strikes several at once reaches 1 hex further.",
+        "What strikes several at once reaches 2 hexes further.",
+        "What strikes several at once reaches 3 hexes further."
+      ],
+      "gifts": [
+        {
+          "number": "range",
+          "op": "flat",
+          "amount": [
+            1,
+            2,
+            3
+          ],
+          "for": [
+            "Area"
+          ]
+        }
+      ]
     }
   ]
 }
