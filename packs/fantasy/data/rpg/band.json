@@ -1,23 +1,27 @@
 {
   "levels": [
     { "id": "burden.light", "name": "Light", "text": "It hardly feels its pack.", "only": "costs nothing", "upTo": 50 },
-    { "id": "burden.laden", "name": "Laden", "text": "Its pack is heavy enough that it acts later and strikes a little weaker.", "only": "costs a little and takes nothing away", "upTo": 80, "gifts": [{ "number": "speed", "op": "flat", "amount": -4 }, { "number": "damage", "op": "more", "amount": -10 }] },
-    { "id": "burden.heavy", "name": "Heavy", "text": "Its pack is as much as it can bear. It acts much later, strikes weaker, has no run-up and cannot fly.", "only": "costs strength, and what is done at a run or on the wing", "upTo": 100,
-      "gifts": [{ "number": "speed", "op": "flat", "amount": -8 }, { "number": "damage", "op": "more", "amount": -30 }, { "number": "momentum", "op": "more", "amount": -100 }, { "tag": "Grounded" }] }
+    { "id": "burden.laden", "name": "Laden", "text": "Its pack is heavy enough that it acts later, strikes a little weaker and tires sooner.", "only": "costs a little and takes nothing away", "upTo": 80, "gifts": [{ "number": "speed", "op": "flat", "amount": -4 }, { "number": "damage", "op": "more", "amount": -10 }, { "number": "tires", "op": "more", "amount": 30 }] },
+    { "id": "burden.heavy", "name": "Heavy", "text": "Its pack is as much as it can bear. It acts much later, strikes weaker, has no run-up and cannot fly, and a day's march wears it out.", "only": "costs strength, and what is done at a run or on the wing", "upTo": 100,
+      "gifts": [{ "number": "speed", "op": "flat", "amount": -8 }, { "number": "damage", "op": "more", "amount": -30 }, { "number": "momentum", "op": "more", "amount": -100 }, { "tag": "Grounded" }, { "number": "tires", "op": "more", "amount": 80 }] }
   ],
   "spareGear": {
     "weapon": { "weight": 4, "perSlot": 1, "tags": ["Long"] }, "armour": { "weight": 5, "perSlot": 1, "tags": ["Dense"] }, "charm": { "weight": 1, "perSlot": 2, "tags": ["Fine"] },
     "worth": { "plain": 20, "wrought": 42, "fabled": 96, "perLevel": 30 }
   },
   "bodyWorth": 48,
+  "food": { "pool": "hunger", "without": 25, "finds": { "camp": 40, "land": 25, "contract": 25 }, "start": { "good": "good.grain", "days": 4 }, "first": 3 },
+  "water": { "pool": "stamina", "without": 15, "finds": { "camp": 100, "land": 25, "contract": 100 }, "start": { "good": "good.water", "days": 3 }, "first": 2 },
+  "rested": 150,
   "foes": {
     "fills": [40, 50], "twoKinds": 50, "worthPerPoint": 10,
-    "goods": { "good.ore": 3, "good.hides": 3, "good.timber": 3, "good.salt": 3, "good.herbs": 3, "good.amber": 2, "good.cloth": 2, "good.tools": 2, "good.oil": 2 }
+    "goods": { "good.ore": 3, "good.hides": 3, "good.timber": 3, "good.salt": 3, "good.herbs": 3, "good.amber": 2, "good.cloth": 2, "good.tools": 2, "good.oil": 2 },
+    "rations": { "goods": { "good.grain": 2, "good.meat": 1 }, "days": [1, 2] }
   },
   "found": ["good.moon-cap", "good.star-iron"],
   "peddler": {
     "every": 3, "kinds": 3, "craved": 180, "enough": 50, "step": [4, 8], "tires": 90, "least": 20, "asks": 125, "takes": 20,
-    "gear": 3, "peoples": 1, "belowTier": 5, "bodies": [2, 4],
+    "sells": { "good.grain": [4, 8], "good.skin": [1, 3] }, "gear": 3, "peoples": 1, "belowTier": 5, "bodies": [2, 4],
     "names": ["Hob Cartwright", "Maren Saltfoot", "Dorrin Half-ear", "Widow Pash", "Jory Lantern", "Nan Brindle", "Tobin Crate", "Sela Longroad"]
   }
 }

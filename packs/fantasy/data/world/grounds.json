@@ -1,6 +1,6 @@
 [
   { "id": "ground.open", "tracks": true, "cost": 2, "sign": ".", "on": { "deed.dig": "ground.pit" } },
-  { "id": "ground.brush", "tracks": true, "cost": 3, "hides": true, "sign": "\"", "on": { "deed.burn": "ground.ember", "deed.work": "ground.open" } },
+  { "id": "ground.brush", "tracks": true, "cost": 3, "hides": true, "sign": "\"", "on": { "deed.burn": "ground.ember", "deed.work": "ground.open" }, "gives": { "deed.work": { "good.grain": 2 } } },
   { "id": "ground.water", "cost": 6, "sign": "~", "on": { "deed.freeze": "ground.ice" } },
   { "id": "ground.stone", "hides": true, "sign": "#", "on": { "deed.smash": "ground.open" } },
   { "id": "ground.bramble", "hides": true, "sign": "&", "spreads": { "over": ["ground.ash"], "to": "ground.bramble", "chance": 0, "wet": 12 }, "on": { "deed.burn": "ground.ember", "deed.smash": "ground.brush", "deed.work": "ground.open" }, "gives": { "deed.work": { "good.timber": 6 } } },
