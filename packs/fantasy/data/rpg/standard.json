@@ -23,8 +23,8 @@
         },
         {
           "number": "speed",
-          "op": "flat",
-          "amount": -3
+          "op": "more",
+          "amount": -18
         }
       ]
     },
@@ -41,8 +41,8 @@
       "gifts": [
         {
           "number": "speed",
-          "op": "flat",
-          "amount": 3
+          "op": "more",
+          "amount": 18
         },
         {
           "number": "momentum",

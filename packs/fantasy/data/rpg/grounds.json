@@ -1,11 +1,11 @@
 [
   { "id": "ground.open", "name": "Open", "text": "Nothing here.", "only": "does nothing, so everything else can", "plain": true },
   { "id": "ground.brush", "name": "Brush", "text": "Blocks sight. Ranged hits from 2 or more hexes away deal 30% less to whoever stands here. Burns.", "only": "hides", "blocksSight": true, "cover": 30, "coverFrom": 2 },
-  { "id": "ground.ember", "name": "Ember", "text": "Entering or starting a turn here sets you Burning. Spreads to Brush, then goes out.", "only": "spreads", "grants": "status.burning", "grantShare": 8, "lasts": 3, "spreadsTo": "ground.brush" },
+  { "id": "ground.ember", "name": "Ember", "text": "Entering, or being here when a round ends, sets you Burning. Spreads to Brush, then goes out.", "only": "spreads", "grants": "status.burning", "grantShare": 8, "lasts": 3, "spreadsTo": "ground.brush" },
   { "id": "ground.ash", "name": "Ash", "text": "Nobody hides here. Ranged hits from 2 or more hexes away deal 20% more to whoever stands on it. It does not burn.", "only": "exposes", "cover": -20, "coverFrom": 2 },
   { "id": "ground.bramble", "name": "Bramble", "text": "Blocks movement and sight. Burns, and gives way when someone is thrown into it.", "only": "is a wall that burns", "blocksMove": true, "blocksSight": true, "breaks": true },
   { "id": "ground.water", "name": "Water", "text": "Costs 2 to enter and puts out Burning. Carries Storm. Freezes.", "only": "carries Storm", "tag": "Water", "cost": 2, "clears": "status.burning" },
   { "id": "ground.ice", "name": "Ice", "text": "Anyone pushed across it slides 1 further. Melts.", "only": "multiplies push", "slides": 1 },
   { "id": "ground.stone", "name": "Stone", "text": "Blocks movement and sight. Breaks when someone is thrown into it.", "only": "is a wall you can spend", "blocksMove": true, "blocksSight": true, "breaks": true },
-  {"id": "ground.pit", "name": "Pit", "text": "Whoever steps or is thrown in is Stuck, and loses its next turn climbing out.", "only": "holds whoever comes", "grants": "status.stuck", "grantShare": 0}
+  {"id": "ground.pit", "name": "Pit", "text": "Whoever steps or is thrown in is Stuck, and can do nothing for a round but climb out.", "only": "holds whoever comes", "grants": "status.stuck", "grantShare": 0}
 ]

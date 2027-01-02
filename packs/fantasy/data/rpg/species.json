@@ -55,7 +55,7 @@
     "share": { "focus": 500, "composure": 300, "precision": 200 }, "traits": ["trait.swift", "trait.regenerator", "trait.guardian"],
     "gifts": [{"number": "load", "op": "flat", "amount": 7}, {"number": "slots", "op": "flat", "amount": 4}, {"number": "heft", "op": "more", "amount": -60, "for": ["Liquid"]}, {"number": "fits", "op": "increased", "amount": 100, "for": ["Liquid"]}, {"name": "Flood", "trigger": "Hit", "effect": "MakeGround", "what": "ground.water", "at": "other", "for": ["Strike"], "if": {"ground": ["ground.open"]}}],
     "mind": {"about": "shapes the ground", "damage": 1, "kill": 10, "lone": 20, "status": 8, "heal": 0, "friends": 0, "keep": 3, "packs": 40} },
-  { "id": "species.cleric", "name": "Clerics", "one": "Cleric", "text": "Red Thread every other turn.", "only": "heals its friends",
+  { "id": "species.cleric", "name": "Clerics", "one": "Cleric", "text": "Red Thread every other round.", "only": "heals its friends",
     "hp": 42, "armour": 1, "move": 3, "speed": 8, "blow": {"power": 8, "range": 3, "tags": ["Iron"]}, "cost": 1.5, "tier": 3, "rarity": "cultivated", "foe": {"from": 4, "support": true}, "skills": ["skill.strike", "skill.red-thread", "skill.wash"],
     "share": { "composure": 600, "fortitude": 400 }, "traits": ["trait.guardian", "trait.steadfast", "trait.swift"],
     "gifts": [{"number": "load", "op": "flat", "amount": 8}, {"number": "slots", "op": "flat", "amount": 4}, {"number": "cooldown", "op": "flat", "amount": -2, "for": ["Guard"]}],
