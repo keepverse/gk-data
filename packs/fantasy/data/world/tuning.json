@@ -2,6 +2,9 @@
   "effort": 16, "fight": 5, "sight": 5, "creepSight": 7, "creepCost": 2, "crouch": 2, "detour": 6, "fallBack": 4, "landmarks": 2, "signDays": 4,
   "ridge": "ground.stone", "stream": "ground.water", "thicket": "ground.brush", "gate": "ground.bramble",
   "words": {
+    "eager": { "joins": 50, "leaves": 30, "flees": 10, "attacks": 10 }, "open": { "joins": 30, "leaves": 40, "flees": 20, "attacks": 10 },
+    "wary": { "joins": 12, "leaves": 38, "flees": 35, "attacks": 15 }, "hostile": { "joins": 3, "leaves": 17, "flees": 20, "attacks": 60 },
+    "strength": { "near": 15, "far": 40 }, "notice": { "base": 2, "bodies": 8, "most": 6, "creeps": 2 },
     "spare": { "none": 0, "some": 35, "many": 70 },
     "ridges": { "streams": 20, "mixed": 60, "walls": 90 },
     "gates": { "none": 0, "some": 40, "most": 75 },
