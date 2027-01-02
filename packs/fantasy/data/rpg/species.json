@@ -61,7 +61,7 @@
     "gifts": [{"tag": "Flying"}, {"name": "Mark", "trigger": "ActivationEnd", "effect": "DelayedHit", "what": "skill.judgement", "at": "lone"}],
     "mind": {"about": "passes judgement", "damage": 1.1, "kill": 20, "lone": 15, "status": 0, "heal": 0, "friends": 0, "keep": 1} },
   { "id": "species.mighty-dragon", "name": "Mighty Dragons", "one": "Mighty Dragon", "text": "Flies. Breathes fire down a line and beats away whoever crowds it. One is worth fifty spears, and asks a lord who could lead a thousand.", "only": "a whole army in one body",
-    "hp": 550, "armour": 10, "move": 5, "speed": 10, "blow": {"power": 45, "range": 1, "tags": ["Fire"]}, "cost": 50, "tier": 9, "rarity": "sunwoven", "foe": {"from": 7}, "skills": ["skill.strike", "skill.dragonfire", "skill.wing-beat"],
+    "hp": 550, "armour": 10, "move": 5, "speed": 10, "blow": {"power": 45, "range": 1, "tags": ["Fire"]}, "cost": 50, "tier": 9, "rarity": "sunwoven", "foe": {"from": 7, "chance": 20}, "skills": ["skill.strike", "skill.dragonfire", "skill.wing-beat"],
     "share": {"might": 1000}, "traits": ["trait.steadfast", "trait.guardian", "trait.soul-eater"],
     "gifts": [{"tag": "Flying"}, {"number": "pushed", "op": "flat", "amount": -2}, {"number": "crowd", "op": "flat", "amount": 20}, {"number": "sweep", "op": "flat", "amount": 5}],
     "mind": {"about": "burns whoever stands in a row", "damage": 1.2, "kill": 15, "lone": 5, "status": 0, "heal": 0, "friends": 0, "keep": 1} },
