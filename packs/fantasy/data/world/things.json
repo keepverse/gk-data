@@ -39,5 +39,25 @@
       "standing": { "name": "It leans", "text": "Whoever fells it closes everything beside it, until somebody cuts a way through.",
         "on": [{ "with": "deed.smash", "to": "felled", "lays": { "over": ["ground.open", "ground.brush"], "to": "ground.bramble", "within": 1 } }, { "with": "deed.work", "to": "felled", "lays": { "over": ["ground.open", "ground.brush"], "to": "ground.bramble", "within": 1 } }] },
       "felled": { "name": "Felled", "text": "Its crown lies over the way." }
+    } },
+  { "id": "thing.herb-bed", "name": "Herb Bed", "text": "Somebody planted it, and nobody came back for it.", "only": "gives much that weighs little, again and again", "start": "in-leaf",
+    "states": {
+      "in-leaf": { "name": "In leaf", "text": "An armful for everybody who bends down.", "on": [{ "with": "hand", "to": "cut", "effort": 2, "gives": { "good.herbs": 12 } }] },
+      "cut": { "name": "Cut", "text": "It grows again, in days.", "after": { "days": 9, "to": "in-leaf" } }
+    } },
+  { "id": "thing.ore-vein", "name": "Ore Vein", "text": "A red line in the grey, as broad as a hand.", "only": "gives the heaviest there is, to who can break it out", "start": "glitters",
+    "states": {
+      "glitters": { "name": "It glitters", "text": "It has to be broken out, and then it has to be carried.", "on": [{ "with": "deed.smash", "to": "spent", "gives": { "good.ore": 10 } }, { "with": "deed.work", "to": "spent", "gives": { "good.ore": 10 } }] },
+      "spent": { "name": "Spent", "text": "Nothing is left but the hole." }
+    } },
+  { "id": "thing.salt-crust", "name": "Salt Crust", "text": "Where the water has been and gone, the ground is white.", "only": "comes back with the water", "start": "white",
+    "states": {
+      "white": { "name": "White", "text": "It comes off in blocks.", "on": [{ "with": "hand", "to": "scraped", "effort": 3, "gives": { "good.salt": 10 } }] },
+      "scraped": { "name": "Scraped off", "text": "The water brings it again, in days.", "after": { "days": 12, "to": "white" } }
+    } },
+  { "id": "thing.lost-wagon", "name": "Lost Wagon", "text": "One wheel is missing, and so is whoever drove it.", "only": "gives what somebody has made", "start": "loaded",
+    "states": {
+      "loaded": { "name": "Still loaded", "text": "Bolts under a cover, and a chest that rattles.", "on": [{ "with": "hand", "to": "empty", "effort": 4, "gives": { "good.cloth": 6, "good.tools": 4 } }] },
+      "empty": { "name": "Empty", "text": "Somebody has been here before you, and it was you." }
     } }
 ]
