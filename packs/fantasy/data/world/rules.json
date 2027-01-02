@@ -1,0 +1,10 @@
+[
+  { "id": "rule.wildfire", "name": "Wildfire", "text": "It has been dry, and it will stay so. The thickest of the brush smells of smoke already, and it will burn from here, as far as more of it grows.", "only": "empties a thicket nobody has thinned",
+    "when": { "weather": "dry", "days": 1 }, "stays": true, "chance": 60, "rest": 14, "warns": 4, "harms": true, "ground": "ground.brush", "lays": "ground.ember", "within": 1 },
+  { "id": "rule.thorns", "name": "Thorns", "text": "All this rain has set the thorns growing. What is a thicket here will be a wall.", "only": "closes ways that were open",
+    "when": { "weather": "wet", "days": 2 }, "chance": 30, "rest": 10, "warns": 3, "harms": true, "ground": "ground.brush", "beside": "ground.stone", "lays": "ground.bramble", "within": 2 },
+  { "id": "rule.moon-caps", "name": "Moon Caps", "text": "It has rained through the night, and something pale has come up beside the water.", "only": "feeds whoever finds them first",
+    "when": { "weather": "wet", "days": 1 }, "chance": 60, "rest": 10, "warns": 0, "ground": "ground.open", "beside": "ground.water", "puts": "thing.moon-cap" },
+  { "id": "rule.falling-star", "name": "Falling Star", "text": "The night was clear, and everybody saw where it came down.", "only": "is seen by everybody",
+    "when": { "weather": "dry", "days": 2 }, "chance": 30, "rest": 12, "warns": 0, "shows": true, "ground": "ground.open", "puts": "thing.fallen-star" }
+]

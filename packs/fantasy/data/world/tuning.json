@@ -1,7 +1,11 @@
 {
-  "effort": 16, "fight": 5, "sight": 5, "creepSight": 7, "creepCost": 2, "crouch": 2, "detour": 6, "fallBack": 4, "landmarks": 2,
+  "effort": 16, "fight": 4, "sight": 5, "creepSight": 7, "creepCost": 2, "crouch": 1, "detour": 6, "fallBack": 4, "landmarks": 2, "signDays": 4, "harmGap": 8, "away": 3, "nearer": 2, "told": 12,
   "ridge": "ground.stone", "stream": "ground.water", "thicket": "ground.brush", "gate": "ground.bramble",
   "words": {
+    "dry": { "least": 4, "most": 8 }, "wet": { "least": 2, "most": 4 },
+    "eager": { "joins": 40, "leaves": 20, "flees": 35, "attacks": 5, "asks": 40 }, "open": { "joins": 20, "leaves": 35, "flees": 30, "attacks": 15, "asks": 60 },
+    "wary": { "joins": 8, "leaves": 37, "flees": 35, "attacks": 20, "asks": 80 }, "hostile": { "joins": 2, "leaves": 13, "flees": 20, "attacks": 65, "asks": 100 },
+    "strength": { "near": 15, "far": 40 }, "notice": { "base": 2, "bodies": 8, "most": 6, "creeps": 2 },
     "spare": { "none": 0, "some": 35, "many": 70 },
     "ridges": { "streams": 20, "mixed": 60, "walls": 90 },
     "gates": { "none": 0, "some": 40, "most": 75 },

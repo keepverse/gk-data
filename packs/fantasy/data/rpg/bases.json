@@ -1,29 +1,39 @@
 [
   { "id": "base.hook-axe", "name": "Hook-axe", "text": "Shoves with every Strike.", "only": "shoves with every Strike", "slot": "weapon",
     "gifts": [
-      { "number": "power", "op": "flat", "amount": 15, "scale": "level" }, { "number": "range", "op": "flat", "amount": 1, "for": ["Strike"] },
+      { "number": "power", "op": "flat", "amount": 24, "scale": "level" }, { "number": "range", "op": "flat", "amount": 1, "for": ["Strike"] },
       { "tag": "Melee", "for": ["Strike"] }, { "tag": "Iron", "for": ["Strike"] }, { "number": "push", "op": "flat", "amount": 1, "for": ["Strike"] }
     ] },
   { "id": "base.long-bow", "name": "Long-bow", "text": "Strikes from 4 hexes away.", "only": "reaches 4", "slot": "weapon",
     "gifts": [
-      { "number": "power", "op": "flat", "amount": 12, "scale": "level" }, { "number": "range", "op": "flat", "amount": 4, "for": ["Strike"] },
+      { "number": "power", "op": "flat", "amount": 19, "scale": "level" }, { "number": "range", "op": "flat", "amount": 4, "for": ["Strike"] },
       { "tag": "Ranged", "for": ["Strike"] }, { "tag": "Iron", "for": ["Strike"] }
     ] },
   { "id": "base.ember-staff", "name": "Ember-staff", "text": "Strikes burn.", "only": "burns with Strike", "slot": "weapon",
     "gifts": [
-      { "number": "power", "op": "flat", "amount": 12, "scale": "level" }, { "number": "range", "op": "flat", "amount": 3, "for": ["Strike"] },
+      { "number": "power", "op": "flat", "amount": 19, "scale": "level" }, { "number": "range", "op": "flat", "amount": 3, "for": ["Strike"] },
       { "tag": "Ranged", "for": ["Strike"] }, { "tag": "Fire", "for": ["Strike"] }, { "number": "status", "op": "increased", "amount": 25 }
     ] },
   { "id": "base.plate", "name": "Plate", "text": "Twice the armour of a coat, and slow.", "only": "doubles armour", "slot": "armour",
     "gifts": [{ "number": "armour", "op": "flat", "amount": 4, "scale": "level" }, { "number": "speed", "op": "flat", "amount": -4 }] },
   { "id": "base.coat", "name": "Coat", "text": "Light enough to run in.", "only": "adds Move", "slot": "armour",
     "gifts": [{ "number": "armour", "op": "flat", "amount": 2, "scale": "level" }, { "number": "move", "op": "flat", "amount": 1 }] },
+  { "id": "base.pack-coat", "name": "Pack Coat", "text": "All straps and pockets. You carry as much as three, and it stops little.", "only": "makes room on your own back", "slot": "armour",
+    "gifts": [{ "number": "armour", "op": "flat", "amount": 1, "scale": "level" }, { "number": "load", "op": "flat", "amount": 20 }, { "number": "slots", "op": "flat", "amount": 8 }] },
   { "id": "base.drum", "name": "Drum", "text": "Your stacks go into the fight with more bodies.", "only": "adds bodies", "slot": "charm",
     "gifts": [{ "number": "troop:bodies", "op": "increased", "amount": 20 }] },
   { "id": "base.lens", "name": "Lens", "text": "Elemental Main skills return a turn sooner.", "only": "lets Sweep repeat and Lance freeze", "slot": "charm",
     "gifts": [{ "number": "cooldown", "op": "flat", "amount": -1, "for": ["Element", "Main"] }] },
+  { "id": "base.yokes", "name": "Yokes", "text": "One for each of your troops. All of them carry half as much again.", "only": "makes room on every back but yours", "slot": "charm",
+    "gifts": [{ "number": "troop:load", "op": "increased", "amount": 50 }, { "number": "troop:slots", "op": "increased", "amount": 50 }] },
   {"id": "base.tusk-ram", "name": "Tusk Ram", "text": "You learn the Boar's Run: down a whole line, when you act again.", "only": "lets you run down a whole line", "slot": "charm", "made": true, "gifts": [{"action": "skill.boars-run"}]},
   {"id": "base.split-ram", "name": "Split Ram", "text": "You learn the Boar's Run. A charge that fells someone gives your action back, once a round.", "only": "lets one run follow another", "slot": "charm", "made": true, "gifts": [{"action": "skill.boars-run"}, {"trigger": "BodyFell", "effect": "RegainMain", "amount": 1, "at": "self", "for": ["Travel"], "limit": "round"}]},
   {"id": "base.bramble-coat", "name": "Bramble Coat", "text": "Whoever comes next to you bleeds, and what you leave on someone is twice as strong.", "only": "hurts those who come close, and more when they are shoved", "slot": "armour", "made": true, "gifts": [{"number": "armour", "op": "flat", "amount": 3, "scale": "level"}, {"number": "status", "op": "increased", "amount": 100}, {"name": "Thorns", "trigger": "EnemyAdjacent", "effect": "ApplyStatus", "what": "status.bleeding", "at": "other", "limit": "none"}]},
-  {"id": "base.bled-coat", "name": "Bled Coat", "text": "Whoever comes next to you bleeds, and so does whoever hits you. What you leave on someone is twice as strong.", "only": "hurts those who shoot you", "slot": "armour", "made": true, "gifts": [{"number": "armour", "op": "flat", "amount": 3, "scale": "level"}, {"number": "status", "op": "increased", "amount": 100}, {"name": "Thorns", "trigger": "EnemyAdjacent", "effect": "ApplyStatus", "what": "status.bleeding", "at": "other", "limit": "none"}, {"trigger": "HitTaken", "effect": "ApplyStatus", "what": "status.bleeding", "at": "other", "limit": "none"}]}
+  {"id": "base.bled-coat", "name": "Bled Coat", "text": "Whoever comes next to you bleeds, and so does whoever hits you. What you leave on someone is twice as strong.", "only": "hurts those who shoot you", "slot": "armour", "made": true, "gifts": [{"number": "armour", "op": "flat", "amount": 3, "scale": "level"}, {"number": "status", "op": "increased", "amount": 100}, {"name": "Thorns", "trigger": "EnemyAdjacent", "effect": "ApplyStatus", "what": "status.bleeding", "at": "other", "limit": "none"}, {"trigger": "HitTaken", "effect": "ApplyStatus", "what": "status.bleeding", "at": "other", "limit": "none"}]},
+  {"id": "base.pinion-mantle", "name": "Pinion Mantle", "text": "You fly over everything and everyone.", "only": "lets you fly", "slot": "armour", "made": true, "gifts": [{"number": "armour", "op": "flat", "amount": 1, "scale": "level"}, {"tag": "Flying"}]},
+  {"id": "base.talon-grip", "name": "Talon Grip", "text": "You learn to Break Off: strike, and be gone before anyone can answer.", "only": "teaches how to get away", "slot": "charm", "made": true, "gifts": [{"action": "skill.break-off"}]},
+  { "id": "base.moonlit-mantle", "name": "Moonlit Mantle", "text": "You fly over everything and everyone, and heal 6% of your health at the start of each turn.", "only": "lets you fly until you are well", "slot": "armour", "made": true, "gifts": [{ "number": "armour", "op": "flat", "amount": 1, "scale": "level" }, { "tag": "Flying" }, { "trigger": "ActivationStart", "effect": "Heal", "amount": 6, "at": "self" }] },
+  { "id": "base.star-grip", "name": "Star Grip", "text": "You learn to Break Off. Whoever you hit in melee is Charged: the next hit that is not Storm hits harder.", "only": "leaves a spark for whoever hits next", "slot": "charm", "made": true, "gifts": [{ "action": "skill.break-off" }, { "trigger": "Hit", "effect": "ApplyStatus", "what": "status.charged", "amount": 100, "at": "other", "for": ["Melee"] }] },
+  { "id": "base.antler-brand", "name": "Antler Brand", "text": "Strikes burn, as far as your arm reaches. On the land, whoever holds it can set fire to what grows.", "only": "burns at arm's length", "slot": "weapon", "made": true, "gifts": [{ "number": "power", "op": "flat", "amount": 24, "scale": "level" }, { "number": "range", "op": "flat", "amount": 1, "for": ["Strike"] }, { "tag": "Melee", "for": ["Strike"] }, { "tag": "Fire", "for": ["Strike"] }] },
+  { "id": "base.ash-cloak", "name": "Ash Cloak", "text": "No fire hurts you, and you never burn.", "only": "lets you stand in the fire", "slot": "armour", "made": true, "gifts": [{ "number": "armour", "op": "flat", "amount": 3, "scale": "level" }, { "number": "taken", "op": "more", "amount": -100, "for": ["Fire"] }, { "number": "stacks", "op": "flat", "amount": -3, "for": ["Fire"] }] }
 ]
