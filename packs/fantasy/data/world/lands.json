@@ -1,7 +1,7 @@
 [
   { "id": "land.birch-hollow", "name": "The Birch Hollow", "text": "Brush to the knee, water in every dip, and something that lives in both.", "only": "is the first one sees",
     "wide": 32, "high": 20, "zones": ["camp", "safe", "even", "bold", "bold", "bold"], "spare": "some", "ridges": "mixed", "gates": "some", "brush": "some", "water": "some", "stone": "some",
-    "wild": [{ "what": "species.bramble-boar", "zone": 1 }, { "what": "species.bramble-boar", "zone": 2 }, { "what": "species.gryphon", "zone": 3, "beside": "ground.stone" }, { "what": "species.ash-hart", "zone": 1, "later": true }],
+    "wild": [{ "what": "species.bramble-boar", "zone": 1 }, { "what": "species.bramble-boar", "zone": 2 }, { "what": "species.gryphon", "zone": 3, "beside": "ground.stone" }, { "what": "species.ash-hart", "zone": 1, "later": true }, { "what": "species.quarry-wyrm", "zone": 3, "later": true }],
     "things": [{ "what": "thing.lookout", "zone": 0, "near": true }, { "what": "thing.rubbing-stone", "zone": 1 }, { "what": "thing.lookout", "zone": 2, "near": true }, { "what": "thing.rubbing-stone", "zone": 2 },
       { "what": "thing.lookout", "zone": 3 }, { "what": "thing.rubbing-stone", "zone": 3 },
       { "what": "thing.dam", "zone": 2, "beside": "ground.water" }, { "what": "thing.pitch-pool", "zone": 2, "beside": "ground.brush" }, { "what": "thing.herb-bed", "zone": 1 }, { "what": "thing.ore-vein", "zone": 3, "beside": "ground.stone" }, { "what": "thing.lost-wagon", "zone": 3 }],
