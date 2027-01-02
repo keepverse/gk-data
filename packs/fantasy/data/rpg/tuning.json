@@ -18,7 +18,7 @@
   "push": { "impactCoef": 0.42, "impactSteps": 4, "maxHexes": 8, "status": "status.staggered" },
   "cooldown": { "main": 0, "quick": 1 },
   "rounds": 10,
-  "chainReach": 2,
+  "chainReach": 2, "chainDepth": 6,
   "mind": { "ownLoss": 1, "distance": 3, "alone": 60, "outlook": 0.5, "prepared": 0.8 },
   "level": { "xp": 100, "xpStep": 75 },
   "point": { "xp": 50, "worth": 10 },
