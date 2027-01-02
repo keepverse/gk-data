@@ -1,9 +1,9 @@
 {
   "levels": [
     { "id": "burden.light", "name": "Light", "text": "It hardly feels its pack.", "only": "costs nothing", "upTo": 50 },
-    { "id": "burden.laden", "name": "Laden", "text": "Its pack is heavy enough to act later.", "only": "costs speed alone", "upTo": 80, "gifts": [{ "number": "speed", "op": "flat", "amount": -4 }] },
+    { "id": "burden.laden", "name": "Laden", "text": "Its pack is heavy enough that it acts later and strikes a little weaker.", "only": "costs a little and takes nothing away", "upTo": 80, "gifts": [{ "number": "speed", "op": "flat", "amount": -4 }, { "number": "damage", "op": "more", "amount": -10 }] },
     { "id": "burden.heavy", "name": "Heavy", "text": "Its pack is as much as it can bear. It acts much later, strikes weaker, has no run-up and cannot fly.", "only": "costs strength, and what is done at a run or on the wing", "upTo": 100,
-      "gifts": [{ "number": "speed", "op": "flat", "amount": -8 }, { "number": "damage", "op": "more", "amount": -20 }, { "number": "momentum", "op": "more", "amount": -100 }, { "tag": "Grounded" }] }
+      "gifts": [{ "number": "speed", "op": "flat", "amount": -8 }, { "number": "damage", "op": "more", "amount": -30 }, { "number": "momentum", "op": "more", "amount": -100 }, { "tag": "Grounded" }] }
   ],
   "spareGear": {
     "weapon": { "weight": 4, "perSlot": 1, "tags": ["Long"] }, "armour": { "weight": 5, "perSlot": 1, "tags": ["Dense"] }, "charm": { "weight": 1, "perSlot": 2, "tags": ["Fine"] },
