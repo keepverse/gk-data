@@ -1,7 +1,7 @@
 [
   { "id": "deed.burn", "name": "Burn", "text": "What grows here burns tonight, and the fire goes on where more of it grows.", "only": "goes on by itself", "effort": 3, "from": ["Fire"] },
   { "id": "deed.freeze", "name": "Freeze", "text": "Water bears everybody for two days. Then it melts.", "only": "makes a way that closes again", "effort": 3, "from": ["Frost"] },
-  { "id": "deed.smash", "name": "Smash", "text": "Stone breaks and is gone. What has grown over a way is beaten down and stays as cover.", "only": "opens stone", "effort": 4, "from": ["Dash", "Charge"] },
+  { "id": "deed.smash", "name": "Smash", "text": "Stone breaks and is gone. What has grown over a way is beaten down and stays as cover.", "only": "opens stone", "effort": 4, "from": ["Dash", "Charge", "skill.fault-line"] },
   { "id": "deed.work", "name": "Clear", "text": "Cut what grows here. The more hands there are, the quicker it goes.", "only": "needs no skill, only hands", "effort": 40, "shared": true },
   { "id": "deed.dig", "name": "Dig a pit", "text": "Herds that go over it are held there for a day. In a fight, whoever steps or is thrown in is Stuck.", "only": "waits for whoever comes", "effort": 24, "shared": true }
 ]
