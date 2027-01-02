@@ -1,0 +1,131 @@
+{
+  "sets": [
+    {
+      "id": "set.boar",
+      "name": "The Boar's Own",
+      "text": "Ram and coat of one herd.",
+      "only": "throws further whoever is run down",
+      "kind": "species.bramble-boar",
+      "pieces": [
+        {
+          "of": [
+            "base.tusk-ram",
+            "base.split-ram"
+          ]
+        },
+        {
+          "of": [
+            "base.bramble-coat",
+            "base.bled-coat"
+          ]
+        }
+      ],
+      "feeds": {
+        "good.boar-tusk": 3,
+        "good.boar-hide": 3
+      },
+      "texts": [
+        "Whoever you run down is thrown 1 hex further.",
+        "Whoever you run down is thrown 2 hexes further.",
+        "Whoever you run down is thrown 3 hexes further."
+      ],
+      "gifts": [
+        {
+          "number": "push",
+          "op": "flat",
+          "amount": [
+            1,
+            2,
+            3
+          ],
+          "for": [
+            "Travel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "set.gryphon",
+      "name": "The Gryphon's Own",
+      "text": "Feathers and claws of one nest.",
+      "only": "flies further than anybody walks",
+      "kind": "species.gryphon",
+      "pieces": [
+        {
+          "of": [
+            "base.pinion-mantle",
+            "base.moonlit-mantle"
+          ]
+        },
+        {
+          "of": [
+            "base.talon-grip",
+            "base.star-grip"
+          ]
+        }
+      ],
+      "feeds": {
+        "good.gryphon-pinion": 2,
+        "good.gryphon-talon": 2
+      },
+      "texts": [
+        "You move 1 hex further.",
+        "You move 2 hexes further.",
+        "You move 3 hexes further."
+      ],
+      "gifts": [
+        {
+          "number": "move",
+          "op": "flat",
+          "amount": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "set.hart",
+      "name": "The Hart's Own",
+      "text": "Antler and pelt of one that ran through fire.",
+      "only": "makes every fire of yours a worse one",
+      "kind": "species.ash-hart",
+      "pieces": [
+        {
+          "of": [
+            "base.antler-brand"
+          ]
+        },
+        {
+          "of": [
+            "base.ash-cloak"
+          ]
+        }
+      ],
+      "feeds": {
+        "good.ash-antler": 2,
+        "good.ash-pelt": 2
+      },
+      "texts": [
+        "What you set on fire burns 40% stronger.",
+        "What you set on fire burns 80% stronger.",
+        "What you set on fire burns 120% stronger."
+      ],
+      "gifts": [
+        {
+          "number": "status",
+          "op": "increased",
+          "amount": [
+            40,
+            80,
+            120
+          ],
+          "for": [
+            "Fire"
+          ]
+        }
+      ]
+    }
+  ]
+}
