@@ -1,5 +1,5 @@
 {
-  "effort": 16, "fight": 4, "sight": 5, "creepSight": 7, "creepCost": 2, "crouch": 1, "detour": 6, "fallBack": 4, "landmarks": 2, "signDays": 4, "harmGap": 8, "away": 3, "nearer": 2,
+  "effort": 16, "fight": 4, "sight": 5, "creepSight": 7, "creepCost": 2, "crouch": 1, "detour": 6, "fallBack": 4, "landmarks": 2, "signDays": 4, "harmGap": 8, "away": 3, "nearer": 2, "told": 12,
   "ridge": "ground.stone", "stream": "ground.water", "thicket": "ground.brush", "gate": "ground.bramble",
   "words": {
     "dry": { "least": 4, "most": 8 }, "wet": { "least": 2, "most": 4 },
