@@ -1,0 +1,29 @@
+{
+  "tiers": [
+    {
+      "id": "wound.light",
+      "name": "Hurt",
+      "text": "A day's rest mends it.",
+      "health": 15,
+      "rests": 1
+    },
+    {
+      "id": "wound.grave",
+      "name": "Gravely hurt",
+      "text": "Another fall would kill.",
+      "health": 30,
+      "rests": 2
+    },
+    {
+      "id": "wound.mortal",
+      "name": "Near death",
+      "text": "Another fall would kill, and so would being left alone with it.",
+      "health": 50,
+      "rests": 3
+    }
+  ],
+  "below": 35,
+  "fell": 2,
+  "worsens": 3,
+  "tend": 150
+}
