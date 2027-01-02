@@ -4,15 +4,15 @@
       "id": "rite.open",
       "name": "The Open Rite",
       "text": "Whoever hears it may come.",
-      "one": 300,
-      "ten": 2700
+      "one": 200,
+      "ten": 1800
     },
     {
       "id": "rite.leaning",
       "name": "The Leaning Rite",
       "text": "Leans to one element, and turns to the next after some contracts.",
-      "one": 360,
-      "ten": 3240,
+      "one": 240,
+      "ten": 2160,
       "leans": 3
     }
   ],
@@ -122,5 +122,17 @@
     "the Unlucky",
     "Brightwater",
     "the Steady"
-  ]
+  ],
+  "rungs": {
+    "chaff": "Chaff",
+    "sprout": "Sprout",
+    "grafted": "Grafted",
+    "cultivated": "Cultivated",
+    "fused": "Fused",
+    "chimeric": "Chimeric",
+    "heirloom": "Heirloom",
+    "firstseed": "Firstseed",
+    "sunwoven": "Sunwoven",
+    "almanac": "Almanac"
+  }
 }
