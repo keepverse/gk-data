@@ -30,7 +30,7 @@
     "attribute.each": "{0} for each point"
   },
   "rules": {
-    "packs": { "name": "Packs on the ground", "text": "An enemy that ends its turn on one spoils three quarters of every good in it. Whoever wins takes what is left; whoever loses leaves it there." },
+    "packs": { "name": "Packs on the ground", "text": "An enemy that ends its turn on one takes it and makes for the rim. Over the rim it is gone, even if you win; fell the thief, and it lies there again. Nobody gets at a pack while somebody stands on it. Win, and you pick up what lies there; lose, and all of it is gone." },
     "crowd": { "name": "Crowd", "text": "Only so many bodies can get at one. The others stand behind them." },
     "pincer": { "name": "Pincer", "text": "A friend stands on the other side of the target, so a melee hit lands harder." },
     "momentum": { "name": "Run-up", "text": "Every hex travelled this turn makes the hit harder." },

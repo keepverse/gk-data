@@ -37,7 +37,7 @@
     "fabled": 2, "fabledPerLevel": 1, "wrought": 20, "wroughtPerLevel": 5, "sameWeapon": 50,
     "affixes": { "plain": 1, "wrought": 3, "fabled": 1 }, "tiers": 4, "levelsPerTier": 3
   },
-  "piles": { "spoils": 75, "near": 0.25 },
+  "piles": { "status": "status.burdened", "near": 0.5 },
   "control": { "least": 10, "late": 75, "wild": 50, "leaderless": "status.leaderless" },
   "starts": {
     "hero": [-5, 3],
