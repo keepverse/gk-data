@@ -16,6 +16,8 @@
   { "id": "node.bone-to-blade", "name": "Bone to Blade", "text": "Strike gains damage equal to 5% of your health, 8% from Vigour 13 and 14% from 20.", "only": "turns health into damage", "arm": "vigour", "x": 285, "y": -93, "links": ["node.answer-back"], "need": { "vigour": 7 },
     "gifts": [{ "number": "brawn", "op": "flat", "amount": 5, "for": ["Strike"] }, { "number": "brawn", "op": "flat", "amount": 3, "for": ["Strike"], "need": { "vigour": 13 } },
       { "number": "brawn", "op": "flat", "amount": 6, "for": ["Strike"], "need": { "vigour": 20 } }] },
+  { "id": "node.ore-back", "name": "Ore Back", "text": "Dense goods weigh half on your back: ore, salt, tools and tusks.", "only": "makes heavy things light", "x": 300, "y": 12, "links": ["node.answer-back"], "need": { "vigour": 4 },
+    "gifts": [{ "number": "heft", "op": "more", "amount": -50, "for": ["Dense"] }] },
   { "id": "node.shared-scar", "name": "Shared Scar", "text": "Ward and healing you receive also reach your troops, at half.", "only": "shares protection", "x": 219, "y": 71, "links": ["node.answer-back", "node.quick-march"], "need": { "vigour": 3, "command": 3 },
     "gifts": [{ "number": "spill", "op": "flat", "amount": 50 }] },
   { "id": "node.drilled", "name": "Drilled", "text": "Once each round, when an enemy hits you, troops that can reach it Strike it at 70%.", "only": "makes your troops avenge you", "arm": "command", "x": 59, "y": 81, "links": ["centre"],
