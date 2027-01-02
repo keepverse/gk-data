@@ -18,5 +18,20 @@
     "states": {
       "still": { "name": "Still", "text": "One spark, and everything that grows within three hexes burns tonight.", "on": [{ "with": "deed.burn", "to": "burnt", "lays": { "over": ["ground.brush", "ground.bramble"], "to": "ground.ember", "within": 3 } }] },
       "burnt": { "name": "Burnt out", "text": "It fills again, in days.", "after": { "days": 9, "to": "still" } }
+    } },
+  { "id": "thing.moon-cap", "name": "Moon Cap", "text": "A pale ring of them, each as wide as a shield. They come up after rain.", "only": "makes one boar outlast a herd", "start": "grown",
+    "states": {
+      "grown": { "name": "Full grown", "text": "Cut it, or wait and see who else likes it.", "on": [{ "with": "hand", "to": "gone", "effort": 2, "gives": { "good.moon-cap": 1 } }],
+        "finds": { "by": ["species.bramble-boar"], "draws": 9, "within": 2, "chance": 50, "to": "eaten", "makes": "trait.moonfed", "leaves": { "good.moon-cap": 2 } }, "after": { "days": 10 } },
+      "eaten": { "name": "Eaten", "text": "Hooves all around it, and the earth turned over. One of them will not be like the others.", "after": { "days": 8 } },
+      "gone": { "name": "Cut", "text": "Nothing is left but the ring in the grass.", "after": { "days": 2 } }
+    } },
+  { "id": "thing.fallen-star", "name": "Fallen Star", "text": "It lies in a hole of its own making, and it hums.", "only": "makes whoever lies on it bite back", "start": "warm",
+    "states": {
+      "warm": { "name": "Still warm", "text": "It has to be broken out of the ground. Until then, whatever likes the warmth will come and lie on it.",
+        "on": [{ "with": "deed.smash", "to": "hollow", "gives": { "good.star-iron": 1 } }, { "with": "deed.work", "to": "hollow", "gives": { "good.star-iron": 1 } }],
+        "finds": { "by": ["species.gryphon", "species.bramble-boar"], "draws": 9, "within": 2, "chance": 40, "to": "slept-on", "makes": "trait.star-struck", "leaves": { "good.star-iron": 2 } }, "after": { "days": 14 } },
+      "slept-on": { "name": "Cold", "text": "Something heavy has lain here, and its hair stood on end. What was in the star is in that one now.", "after": { "days": 8 } },
+      "hollow": { "name": "A hole in the ground", "text": "Somebody has broken out what there was.", "after": { "days": 2 } }
     } }
 ]

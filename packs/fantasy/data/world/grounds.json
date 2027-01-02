@@ -1,10 +1,10 @@
 [
-  { "id": "ground.open", "cost": 2, "sign": "." },
-  { "id": "ground.brush", "cost": 3, "hides": true, "sign": "\"", "on": { "deed.burn": "ground.ember", "deed.work": "ground.open" } },
+  { "id": "ground.open", "tracks": true, "cost": 2, "sign": "." },
+  { "id": "ground.brush", "tracks": true, "cost": 3, "hides": true, "sign": "\"", "on": { "deed.burn": "ground.ember", "deed.work": "ground.open" } },
   { "id": "ground.water", "cost": 6, "sign": "~", "on": { "deed.freeze": "ground.ice" } },
   { "id": "ground.stone", "hides": true, "sign": "#", "on": { "deed.smash": "ground.open" } },
   { "id": "ground.bramble", "hides": true, "sign": "&", "on": { "deed.burn": "ground.ember", "deed.smash": "ground.brush", "deed.work": "ground.open" } },
-  { "id": "ground.ember", "sign": "*", "on": { "deed.freeze": "ground.open" }, "after": { "days": 1, "to": "ground.ash" }, "spreads": { "over": ["ground.brush", "ground.bramble"], "to": "ground.ember", "chance": 55 } },
-  { "id": "ground.ash", "cost": 2, "sign": ",", "after": { "days": 12, "to": "ground.brush" } },
+  { "id": "ground.ember", "sign": "*", "on": { "deed.freeze": "ground.open" }, "after": { "days": 1, "to": "ground.ash" }, "spreads": { "over": ["ground.brush", "ground.bramble"], "to": "ground.ember", "chance": 80, "wet": 8 } },
+  { "id": "ground.ash", "tracks": true, "cost": 2, "sign": ",", "after": { "days": 12, "to": "ground.brush" } },
   { "id": "ground.ice", "cost": 2, "sign": "=", "after": { "days": 2, "to": "ground.water" }, "on": { "deed.burn": "ground.water" } }
 ]
