@@ -1,0 +1,992 @@
+{
+  "places": {
+    "path": "Path",
+    "arms": "Arms",
+    "coats": "Coats",
+    "kit": "Kit"
+  },
+  "pathFrom": 5,
+  "outfits": [
+    {
+      "id": "path.pikewall",
+      "name": "Pikewall",
+      "text": "They stand shoulder to shoulder: nothing moves them, and they move slowly.",
+      "only": "holds the line",
+      "place": "path",
+      "species": "species.spearman",
+      "per": 5,
+      "asks": {
+        "good.timber": 1
+      },
+      "gifts": [
+        {
+          "number": "pushed",
+          "op": "flat",
+          "amount": -2
+        },
+        {
+          "number": "armour",
+          "op": "flat",
+          "amount": 2
+        },
+        {
+          "number": "move",
+          "op": "flat",
+          "amount": -1
+        },
+        {
+          "number": "pincer",
+          "op": "flat",
+          "amount": -15
+        }
+      ]
+    },
+    {
+      "id": "path.harpooners",
+      "name": "Harpooners",
+      "text": "They throw a barbed line and pull whoever it catches.",
+      "only": "pulls",
+      "place": "path",
+      "species": "species.spearman",
+      "per": 5,
+      "asks": {
+        "good.ore": 1,
+        "good.hides": 1
+      },
+      "gifts": [
+        {
+          "action": "skill.hookline"
+        },
+        {
+          "number": "hp",
+          "op": "more",
+          "amount": -10
+        }
+      ]
+    },
+    {
+      "id": "path.longbows",
+      "name": "Longbows",
+      "text": "They shoot further, and need longer for it.",
+      "only": "shoots furthest",
+      "place": "path",
+      "species": "species.bowman",
+      "per": 5,
+      "asks": {
+        "good.timber": 1
+      },
+      "gifts": [
+        {
+          "number": "range",
+          "op": "flat",
+          "amount": 2,
+          "for": [
+            "Strike"
+          ]
+        },
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": -4
+        }
+      ]
+    },
+    {
+      "id": "path.skirmishers",
+      "name": "Skirmishers",
+      "text": "Quick on their feet: they shoot and are gone.",
+      "only": "shoots and leaves",
+      "place": "path",
+      "species": "species.bowman",
+      "per": 5,
+      "asks": {
+        "good.cloth": 1
+      },
+      "gifts": [
+        {
+          "action": "skill.break-off"
+        },
+        {
+          "number": "move",
+          "op": "flat",
+          "amount": 1
+        },
+        {
+          "number": "damage",
+          "op": "more",
+          "amount": -12
+        }
+      ]
+    },
+    {
+      "id": "path.shieldbearers",
+      "name": "Shieldbearers",
+      "text": "Whoever stands beside them is hit far less.",
+      "only": "shelters most",
+      "place": "path",
+      "species": "species.swordsman",
+      "per": 5,
+      "asks": {
+        "good.timber": 1,
+        "good.hides": 1
+      },
+      "gifts": [
+        {
+          "number": "shelter",
+          "op": "flat",
+          "amount": 20
+        },
+        {
+          "number": "armour",
+          "op": "flat",
+          "amount": 1
+        },
+        {
+          "number": "damage",
+          "op": "more",
+          "amount": -15
+        }
+      ]
+    },
+    {
+      "id": "path.greatswords",
+      "name": "Greatswords",
+      "text": "Each swings at two at once, and leaves the shield at home.",
+      "only": "cuts two at once",
+      "place": "path",
+      "species": "species.swordsman",
+      "per": 5,
+      "asks": {
+        "good.ore": 2
+      },
+      "gifts": [
+        {
+          "number": "sweep",
+          "op": "flat",
+          "amount": 1
+        },
+        {
+          "number": "armour",
+          "op": "flat",
+          "amount": -2
+        },
+        {
+          "number": "shelter",
+          "op": "flat",
+          "amount": -10
+        }
+      ]
+    },
+    {
+      "id": "path.storm-nest",
+      "name": "Storm Nest",
+      "text": "They strike from far above, and fall harder when they are caught.",
+      "only": "falls out of the sky",
+      "place": "path",
+      "species": "species.gryphon",
+      "per": 3,
+      "asks": {
+        "good.gryphon-talon": 1
+      },
+      "gifts": [
+        {
+          "number": "momentum",
+          "op": "flat",
+          "amount": 8
+        },
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": 2
+        },
+        {
+          "number": "hp",
+          "op": "more",
+          "amount": -12
+        }
+      ]
+    },
+    {
+      "id": "path.old-nest",
+      "name": "Old Nest",
+      "text": "Broad and patient. They stay beside their friends.",
+      "only": "guards from above",
+      "place": "path",
+      "species": "species.gryphon",
+      "per": 3,
+      "asks": {
+        "good.gryphon-pinion": 1
+      },
+      "gifts": [
+        {
+          "number": "hp",
+          "op": "increased",
+          "amount": 20
+        },
+        {
+          "number": "shelter",
+          "op": "flat",
+          "amount": 15
+        },
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "path.wedge",
+      "name": "Wedge",
+      "text": "They ride in one line, and the last hex counts most.",
+      "only": "rides hardest",
+      "place": "path",
+      "species": "species.lancer",
+      "per": 3,
+      "asks": {
+        "good.ore": 1,
+        "good.hides": 1
+      },
+      "gifts": [
+        {
+          "number": "momentum",
+          "op": "flat",
+          "amount": 10
+        },
+        {
+          "number": "push",
+          "op": "flat",
+          "amount": 1,
+          "for": [
+            "Travel"
+          ]
+        },
+        {
+          "number": "armour",
+          "op": "flat",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "path.outriders",
+      "name": "Outriders",
+      "text": "Light harness. They are everywhere, and never for long.",
+      "only": "rides furthest",
+      "place": "path",
+      "species": "species.lancer",
+      "per": 3,
+      "asks": {
+        "good.hides": 2
+      },
+      "gifts": [
+        {
+          "number": "move",
+          "op": "flat",
+          "amount": 2
+        },
+        {
+          "action": "skill.break-off"
+        },
+        {
+          "number": "hp",
+          "op": "more",
+          "amount": -10
+        }
+      ]
+    },
+    {
+      "id": "path.drowners",
+      "name": "Drowners",
+      "text": "Water obeys them from further off, and holds who stands in it.",
+      "only": "floods from afar",
+      "place": "path",
+      "species": "species.reed-witch",
+      "per": 5,
+      "asks": {
+        "good.moon-cap": 1
+      },
+      "gifts": [
+        {
+          "number": "range",
+          "op": "flat",
+          "amount": 1
+        },
+        {
+          "number": "status",
+          "op": "increased",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "path.ice-singers",
+      "name": "Ice Singers",
+      "text": "They sing a whole line of the field cold.",
+      "only": "freezes a line",
+      "place": "path",
+      "species": "species.reed-witch",
+      "per": 5,
+      "asks": {
+        "good.salt": 2
+      },
+      "gifts": [
+        {
+          "action": "skill.rime-lance"
+        },
+        {
+          "number": "hp",
+          "op": "more",
+          "amount": -10
+        }
+      ]
+    },
+    {
+      "id": "path.almoners",
+      "name": "Almoners",
+      "text": "They mend more often, and never raise a hand.",
+      "only": "mends most",
+      "place": "path",
+      "species": "species.cleric",
+      "per": 5,
+      "asks": {
+        "good.herbs": 3
+      },
+      "gifts": [
+        {
+          "number": "cooldown",
+          "op": "flat",
+          "amount": -1,
+          "for": [
+            "Main"
+          ]
+        },
+        {
+          "number": "damage",
+          "op": "more",
+          "amount": -50
+        }
+      ]
+    },
+    {
+      "id": "path.oathkeepers",
+      "name": "Oathkeepers",
+      "text": "They put a Ward on whoever needs it, and can take a blow.",
+      "only": "wards",
+      "place": "path",
+      "species": "species.cleric",
+      "per": 5,
+      "asks": {
+        "good.salt": 1,
+        "good.herbs": 1
+      },
+      "gifts": [
+        {
+          "action": "skill.stone-oath"
+        },
+        {
+          "number": "hp",
+          "op": "increased",
+          "amount": 15
+        },
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "path.hill-guard",
+      "name": "Hill Guard",
+      "text": "They hold what they stand on, and throw what comes near.",
+      "only": "cannot be moved",
+      "place": "path",
+      "species": "species.korrin",
+      "per": 2,
+      "asks": {
+        "good.star-iron": 1
+      },
+      "gifts": [
+        {
+          "number": "pushed",
+          "op": "flat",
+          "amount": -2
+        },
+        {
+          "number": "armour",
+          "op": "flat",
+          "amount": 3
+        },
+        {
+          "number": "move",
+          "op": "flat",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "path.avalanche",
+      "name": "Avalanche",
+      "text": "They go in running, and everybody goes with them.",
+      "only": "runs them down",
+      "place": "path",
+      "species": "species.korrin",
+      "per": 2,
+      "asks": {
+        "good.ore": 3
+      },
+      "gifts": [
+        {
+          "action": "skill.shoulder-charge"
+        },
+        {
+          "number": "momentum",
+          "op": "flat",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "path.cinder-dancers",
+      "name": "Cinder Dancers",
+      "text": "They light a whole arc, and dance in it.",
+      "only": "burns an arc",
+      "place": "path",
+      "species": "species.ashling",
+      "per": 2,
+      "asks": {
+        "good.oil": 2
+      },
+      "gifts": [
+        {
+          "action": "skill.cinder-sweep"
+        },
+        {
+          "number": "hp",
+          "op": "more",
+          "amount": -10
+        }
+      ]
+    },
+    {
+      "id": "path.hearth-wardens",
+      "name": "Hearth Wardens",
+      "text": "Their fire burns longer, and does not touch them.",
+      "only": "burns longest",
+      "place": "path",
+      "species": "species.ashling",
+      "per": 2,
+      "asks": {
+        "good.ash-antler": 1
+      },
+      "gifts": [
+        {
+          "number": "status",
+          "op": "increased",
+          "amount": 60
+        },
+        {
+          "number": "taken",
+          "op": "more",
+          "amount": -60,
+          "for": [
+            "Fire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "path.reed-walkers",
+      "name": "Reed Walkers",
+      "text": "No ground slows them, and nobody sees them come.",
+      "only": "walks on anything",
+      "place": "path",
+      "species": "species.fenner",
+      "per": 3,
+      "asks": {
+        "good.herbs": 2
+      },
+      "gifts": [
+        {
+          "number": "cost",
+          "op": "flat",
+          "amount": -1
+        },
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "path.deep-wards",
+      "name": "Deep Wards",
+      "text": "They trade places twice as often, and can take what comes of it.",
+      "only": "takes their place",
+      "place": "path",
+      "species": "species.fenner",
+      "per": 3,
+      "asks": {
+        "good.salt": 2
+      },
+      "gifts": [
+        {
+          "number": "cooldown",
+          "op": "flat",
+          "amount": -1,
+          "for": [
+            "Quick"
+          ]
+        },
+        {
+          "number": "hp",
+          "op": "increased",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "path.choir",
+      "name": "The Choir",
+      "text": "They stand among their friends, and little gets through.",
+      "only": "shelters from above",
+      "place": "path",
+      "species": "species.seraph",
+      "per": 2,
+      "asks": {
+        "good.amber": 3
+      },
+      "gifts": [
+        {
+          "number": "shelter",
+          "op": "flat",
+          "amount": 25
+        },
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "path.verdict",
+      "name": "The Verdict",
+      "text": "They fall on one, and it is over.",
+      "only": "ends one",
+      "place": "path",
+      "species": "species.seraph",
+      "per": 2,
+      "asks": {
+        "good.star-iron": 1
+      },
+      "gifts": [
+        {
+          "number": "momentum",
+          "op": "flat",
+          "amount": 12
+        },
+        {
+          "number": "crowd",
+          "op": "flat",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "path.sire",
+      "name": "Sire",
+      "text": "Older than the hills. It strikes whole ranks at once.",
+      "only": "strikes whole ranks",
+      "place": "path",
+      "species": "species.mighty-dragon",
+      "per": 1,
+      "asks": {
+        "good.star-iron": 2
+      },
+      "gifts": [
+        {
+          "number": "sweep",
+          "op": "flat",
+          "amount": 3
+        },
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "path.furnace",
+      "name": "Furnace",
+      "text": "Its breath is ready again before the smoke has gone.",
+      "only": "breathes most",
+      "place": "path",
+      "species": "species.mighty-dragon",
+      "per": 1,
+      "asks": {
+        "good.oil": 4,
+        "good.ash-antler": 1
+      },
+      "gifts": [
+        {
+          "number": "cooldown",
+          "op": "flat",
+          "amount": -1,
+          "for": [
+            "Main"
+          ]
+        },
+        {
+          "number": "armour",
+          "op": "flat",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "path.thicket",
+      "name": "Thicket",
+      "text": "The hedge has won. Whoever runs into it is sorry.",
+      "only": "is a hedge",
+      "place": "path",
+      "species": "species.bramble-boar",
+      "per": 3,
+      "asks": {
+        "good.boar-hide": 1
+      },
+      "gifts": [
+        {
+          "number": "armour",
+          "op": "flat",
+          "amount": 2
+        },
+        {
+          "number": "hp",
+          "op": "increased",
+          "amount": 15
+        },
+        {
+          "number": "move",
+          "op": "flat",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "path.breakers",
+      "name": "Breakers",
+      "text": "They never turn round, and never run away.",
+      "only": "never runs",
+      "place": "path",
+      "species": "species.bramble-boar",
+      "per": 3,
+      "asks": {
+        "good.boar-tusk": 1
+      },
+      "gifts": [
+        {
+          "number": "momentum",
+          "op": "flat",
+          "amount": 10
+        },
+        {
+          "number": "flees",
+          "op": "flat",
+          "amount": -30
+        }
+      ]
+    },
+    {
+      "id": "path.smoke-herd",
+      "name": "Smoke Herd",
+      "text": "Gone before the fire is.",
+      "only": "cannot be caught",
+      "place": "path",
+      "species": "species.ash-hart",
+      "per": 3,
+      "asks": {
+        "good.ash-pelt": 1
+      },
+      "gifts": [
+        {
+          "action": "skill.break-off"
+        },
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": 3
+        },
+        {
+          "number": "hp",
+          "op": "more",
+          "amount": -10
+        }
+      ]
+    },
+    {
+      "id": "path.pyre-herd",
+      "name": "Pyre Herd",
+      "text": "They stay, and the field burns.",
+      "only": "stays in the fire",
+      "place": "path",
+      "species": "species.ash-hart",
+      "per": 3,
+      "asks": {
+        "good.ash-antler": 1
+      },
+      "gifts": [
+        {
+          "number": "status",
+          "op": "increased",
+          "amount": 50
+        },
+        {
+          "number": "flees",
+          "op": "flat",
+          "amount": -60
+        },
+        {
+          "number": "hp",
+          "op": "increased",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "path.bedrock",
+      "name": "Bedrock",
+      "text": "It has lain in the quarry so long that the quarry has grown on it.",
+      "only": "is stone",
+      "place": "path",
+      "species": "species.quarry-wyrm",
+      "per": 1,
+      "asks": {
+        "good.star-iron": 2
+      },
+      "gifts": [
+        {
+          "number": "armour",
+          "op": "flat",
+          "amount": 5
+        },
+        {
+          "number": "move",
+          "op": "flat",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "path.deep-borer",
+      "name": "Deep Borer",
+      "text": "It breaks the ground again before the dust has settled.",
+      "only": "breaks most ground",
+      "place": "path",
+      "species": "species.quarry-wyrm",
+      "per": 1,
+      "asks": {
+        "good.ore": 6
+      },
+      "gifts": [
+        {
+          "number": "cooldown",
+          "op": "flat",
+          "amount": -1,
+          "for": [
+            "Main"
+          ]
+        },
+        {
+          "number": "armour",
+          "op": "flat",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "outfit.broad-heads",
+      "name": "Broad Heads",
+      "text": "Blades and arrowheads wide enough to matter.",
+      "only": "cuts deepest",
+      "place": "arms",
+      "per": 5,
+      "asks": {
+        "good.ore": 1
+      },
+      "gifts": [
+        {
+          "number": "damage",
+          "op": "increased",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "id": "outfit.hooked-heads",
+      "name": "Hooked Heads",
+      "text": "Whoever they hit is thrown a step.",
+      "only": "throws",
+      "place": "arms",
+      "per": 5,
+      "asks": {
+        "good.ore": 1,
+        "good.timber": 1
+      },
+      "gifts": [
+        {
+          "number": "push",
+          "op": "flat",
+          "amount": 1,
+          "for": [
+            "Strike"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outfit.soaked-wicks",
+      "name": "Tarred Wicks",
+      "text": "What they leave on someone is stronger.",
+      "only": "feeds what ails",
+      "place": "arms",
+      "per": 5,
+      "asks": {
+        "good.oil": 1
+      },
+      "gifts": [
+        {
+          "number": "status",
+          "op": "increased",
+          "amount": 35
+        }
+      ]
+    },
+    {
+      "id": "outfit.quilted-coats",
+      "name": "Quilted Coats",
+      "text": "Warm, thick, and worth a second blow.",
+      "only": "lasts longest",
+      "place": "coats",
+      "per": 5,
+      "asks": {
+        "good.cloth": 1
+      },
+      "gifts": [
+        {
+          "number": "hp",
+          "op": "increased",
+          "amount": 12
+        }
+      ]
+    },
+    {
+      "id": "outfit.scale-coats",
+      "name": "Scale Coats",
+      "text": "Heavy. Small blows do nothing to them.",
+      "only": "stops small blows",
+      "place": "coats",
+      "per": 5,
+      "asks": {
+        "good.ore": 1,
+        "good.hides": 1
+      },
+      "gifts": [
+        {
+          "number": "armour",
+          "op": "flat",
+          "amount": 2
+        },
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "outfit.wet-hides",
+      "name": "Wet Hides",
+      "text": "Fire hisses on them and goes out.",
+      "only": "does not burn",
+      "place": "coats",
+      "per": 5,
+      "asks": {
+        "good.hides": 2
+      },
+      "gifts": [
+        {
+          "number": "taken",
+          "op": "more",
+          "amount": -40,
+          "for": [
+            "Fire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outfit.nailed-boots",
+      "name": "Nailed Boots",
+      "text": "They stand where they stand.",
+      "only": "stands",
+      "place": "kit",
+      "per": 5,
+      "asks": {
+        "good.hides": 1
+      },
+      "gifts": [
+        {
+          "number": "pushed",
+          "op": "flat",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "outfit.marching-shoes",
+      "name": "Marching Shoes",
+      "text": "One step more, every time.",
+      "only": "walks further",
+      "place": "kit",
+      "per": 5,
+      "asks": {
+        "good.hides": 1,
+        "good.cloth": 1
+      },
+      "gifts": [
+        {
+          "number": "move",
+          "op": "flat",
+          "amount": 1
+        },
+        {
+          "number": "hp",
+          "op": "more",
+          "amount": -5
+        }
+      ]
+    },
+    {
+      "id": "outfit.bone-whistles",
+      "name": "Bone Whistles",
+      "text": "One blows, and all of them move.",
+      "only": "moves first",
+      "place": "kit",
+      "per": 5,
+      "asks": {
+        "good.amber": 1
+      },
+      "gifts": [
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": 3
+        }
+      ]
+    }
+  ]
+}
