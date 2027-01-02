@@ -1,0 +1,9 @@
+{
+  "seal": "status.sealed",
+  "chance": 50,
+  "perRung": 3,
+  "perStatus": 10,
+  "perFailure": 15,
+  "least": 10,
+  "most": 95
+}

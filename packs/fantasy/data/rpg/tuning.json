@@ -4,7 +4,7 @@
   },
   "base": { "taken": 1, "mains": 1, "pincer": 25, "control": 100, "crowd": 5, "sweep": 1 },
   "learn": [
-    "skill.strike", "skill.cinder-sweep", "skill.rime-lance", "skill.forked-spark", "skill.shoulder-charge",
+    "skill.seal", "skill.strike", "skill.cinder-sweep", "skill.rime-lance", "skill.forked-spark", "skill.shoulder-charge",
     "skill.hookline", "skill.slipstep", "skill.stone-oath", "skill.rally", "skill.red-thread"
   ],
   "start": { "armour": "base.coat", "stacks": ["species.swordsman", "species.bowman", "species.spearman"], "worth": 6.5 },
