@@ -9,7 +9,7 @@
     "skill.hookline", "skill.slipstep", "skill.stone-oath", "skill.rally", "skill.red-thread"
   ],
   "start": { "armour": "base.coat", "stacks": ["species.swordsman", "species.bowman", "species.spearman"], "worth": 6.5 },
-  "wild": { "watch": 3, "outgrown": 2, "names": ["Old Patience", "The Tithe", "Three-Toes", "White Ear", "Grandmother Ruin", "The Long Hunger", "Halfmoon", "Nobody's Friend", "The Toll", "Left-Eye", "The Quiet One", "Bell-Eater", "Kingless", "The Debt", "Hollow-Tooth", "The Second Winter", "Mudsaint", "The Old Quarrel", "Torn Ear", "The Ferryman's Loss"] },
+  "wild": { "budget": -1.9, "budgetPerLevel": 1.4, "watch": 3, "outgrown": 2, "names": ["Old Patience", "The Tithe", "Three-Toes", "White Ear", "Grandmother Ruin", "The Long Hunger", "Halfmoon", "Nobody's Friend", "The Toll", "Left-Eye", "The Quiet One", "Bell-Eater", "Kingless", "The Debt", "Hollow-Tooth", "The Second Winter", "Mudsaint", "The Old Quarrel", "Torn Ear", "The Ferryman's Loss"] },
   "elite": { "leaning": 30,
     "cost": 3, "levels": 1, "names": ["Oda Kettle", "Brannoch", "Sister Vane", "Tamsin Rook", "Hask the Younger", "Mother Quill", "Perrin Ashdown", "The Lame Duke", "Ysolde Marr", "Crook-nose Bel", "Old Tam", "Ivo Redhand",
       "Wenna Salt", "The Tall Widow", "Garrick Thorne", "Ember Joan", "Two-Hounds", "Lady Merle", "Osk of the Ferry", "Dame Corvin", "Hob the Lesser", "Silent Aud", "Captain Brine", "Ruddoc Vale", "Gilda Ironpot", "The Pale Cousin", "Jory Blackthumb", "Mistress Ash", "Ulf Half-Cloak", "Needle Nan", "Brother Cord", "Sable Finch", "Hollis Graymane", "The Miller's Son", "Agda Stormcrow", "Rook Tallow"], "heirs": ["{0}'s Heir", "{0}'s Sworn Blade", "{0}'s Shadow"]
@@ -21,20 +21,20 @@
   "chainReach": 2,
   "mind": { "ownLoss": 1, "distance": 3, "alone": 60, "outlook": 0.5, "prepared": 0.8 },
   "level": { "xp": 100, "xpStep": 75 },
-  "point": { "xp": 50, "worth": 10 },
+  "point": { "xp": 50, "worth": 4 },
   "nodesOfOthers": 1,
   "learning": { "first": 95, "perLevel": 5, "perTwist": 20, "there": 25, "beneath": 20, "passed": 25 },
   "creation": { "points": 12, "max": 6 },
   "contract": {
-    "budget": -1.9, "budgetPerLevel": 1.4, "stackWorth": 16, "dearestShare": 80,
+    "stackWorth": 16, "dearestShare": 80,
     "actors": [{ "from": 1, "count": 2 }, { "from": 3, "count": 3 }, { "from": 8, "count": 4 }],
     "eliteFrom": 3, "eliteChance": 100, "eliteEvery": 2, "championFrom": 7, "championChance": 50,
     "mirrorFrom": 10, "mirrorCost": 0, "drops": 3, "dropsHeroFell": 2, "fabledWin": 3
   },
   "offers": [
-    { "id": "safe", "name": "Safe", "wild": { "stacks": 2, "worth": 180 }, "share": 80, "levels": -1, "budget": 1.8, "twists": [], "eliteSure": false, "eliteFrom": 6, "least": "plain" },
-    { "id": "even", "name": "Even", "wild": { "stacks": 4, "worth": 230 }, "share": 112, "levels": 0, "budget": 1.6, "budgetPerLevel": 0.3, "twists": [6], "eliteSure": false, "least": "plain" },
-    { "id": "bold", "name": "Bold", "wild": { "stacks": 5, "worth": 290 }, "share": 135, "levels": 1, "budget": -1.2, "budgetPerLevel": 0.9, "twists": [4, 9], "eliteSure": true, "least": "wrought", "mirrors": true }
+    { "id": "safe", "name": "Safe", "wild": { "stacks": 2, "worth": 180, "share": 80, "budget": 1.8, "budgetPerLevel": 0 }, "share": 40, "levels": -1, "twists": [], "eliteSure": false, "eliteFrom": 6, "least": "plain" },
+    { "id": "even", "name": "Even", "wild": { "stacks": 4, "worth": 230, "share": 112, "budget": 1.6, "budgetPerLevel": 0.3 }, "share": 60, "levels": 0, "twists": [6], "eliteSure": false, "least": "plain" },
+    { "id": "bold", "name": "Bold", "wild": { "stacks": 5, "worth": 290, "share": 135, "budget": -1.2, "budgetPerLevel": 0.9 }, "share": 80, "levels": 1, "twists": [4, 9], "eliteSure": true, "least": "wrought", "mirrors": true }
   ],
   "drop": {
     "fabled": 2, "fabledPerLevel": 1, "wrought": 20, "wroughtPerLevel": 5, "sameWeapon": 50,
