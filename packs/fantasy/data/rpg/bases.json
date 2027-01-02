@@ -1,17 +1,17 @@
 [
   { "id": "base.hook-axe", "name": "Hook-axe", "text": "Shoves with every Strike.", "only": "shoves with every Strike", "slot": "weapon",
     "gifts": [
-      { "number": "power", "op": "flat", "amount": 15, "scale": "level" }, { "number": "range", "op": "flat", "amount": 1, "for": ["Strike"] },
+      { "number": "power", "op": "flat", "amount": 24, "scale": "level" }, { "number": "range", "op": "flat", "amount": 1, "for": ["Strike"] },
       { "tag": "Melee", "for": ["Strike"] }, { "tag": "Iron", "for": ["Strike"] }, { "number": "push", "op": "flat", "amount": 1, "for": ["Strike"] }
     ] },
   { "id": "base.long-bow", "name": "Long-bow", "text": "Strikes from 4 hexes away.", "only": "reaches 4", "slot": "weapon",
     "gifts": [
-      { "number": "power", "op": "flat", "amount": 12, "scale": "level" }, { "number": "range", "op": "flat", "amount": 4, "for": ["Strike"] },
+      { "number": "power", "op": "flat", "amount": 19, "scale": "level" }, { "number": "range", "op": "flat", "amount": 4, "for": ["Strike"] },
       { "tag": "Ranged", "for": ["Strike"] }, { "tag": "Iron", "for": ["Strike"] }
     ] },
   { "id": "base.ember-staff", "name": "Ember-staff", "text": "Strikes burn.", "only": "burns with Strike", "slot": "weapon",
     "gifts": [
-      { "number": "power", "op": "flat", "amount": 12, "scale": "level" }, { "number": "range", "op": "flat", "amount": 3, "for": ["Strike"] },
+      { "number": "power", "op": "flat", "amount": 19, "scale": "level" }, { "number": "range", "op": "flat", "amount": 3, "for": ["Strike"] },
       { "tag": "Ranged", "for": ["Strike"] }, { "tag": "Fire", "for": ["Strike"] }, { "number": "status", "op": "increased", "amount": 25 }
     ] },
   { "id": "base.plate", "name": "Plate", "text": "Twice the armour of a coat, and slow.", "only": "doubles armour", "slot": "armour",
