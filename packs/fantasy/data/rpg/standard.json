@@ -1,0 +1,265 @@
+{
+  "patterns": [
+    {
+      "id": "pattern.wall",
+      "name": "The Wall",
+      "text": "Broad and heavy. Whoever fights under it stands, and is slow to go anywhere.",
+      "only": "stands",
+      "asks": {
+        "good.cloth": 2,
+        "good.timber": 2
+      },
+      "gifts": [
+        {
+          "number": "armour",
+          "op": "flat",
+          "amount": 1
+        },
+        {
+          "number": "pushed",
+          "op": "flat",
+          "amount": -1
+        },
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "pattern.hunt",
+      "name": "The Hunt",
+      "text": "Long and light. They are there first, and bleed for it.",
+      "only": "is there first",
+      "asks": {
+        "good.cloth": 2,
+        "good.amber": 2
+      },
+      "gifts": [
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": 3
+        },
+        {
+          "number": "momentum",
+          "op": "flat",
+          "amount": 4
+        },
+        {
+          "number": "hp",
+          "op": "more",
+          "amount": -8
+        }
+      ]
+    },
+    {
+      "id": "pattern.caravan",
+      "name": "The Caravan",
+      "text": "Patched from sacks. They carry more, and strike less.",
+      "only": "carries",
+      "asks": {
+        "good.cloth": 2,
+        "good.hides": 2
+      },
+      "gifts": [
+        {
+          "number": "load",
+          "op": "increased",
+          "amount": 25
+        },
+        {
+          "number": "slots",
+          "op": "increased",
+          "amount": 25
+        },
+        {
+          "number": "damage",
+          "op": "more",
+          "amount": -8
+        }
+      ]
+    },
+    {
+      "id": "pattern.host",
+      "name": "The Host",
+      "text": "Seen from every corner of the field. Whoever wavers looks up, and the small ones look away.",
+      "only": "holds them together",
+      "asks": {
+        "good.cloth": 3,
+        "good.ore": 1
+      },
+      "gifts": [
+        {
+          "number": "control",
+          "op": "flat",
+          "amount": 12
+        },
+        {
+          "number": "shelter",
+          "op": "flat",
+          "amount": -5
+        }
+      ]
+    }
+  ],
+  "ribbons": [
+    {
+      "id": "ribbon.white",
+      "name": "White Ribbon",
+      "text": "For every field on which nobody was lost.",
+      "only": "nobody was lost",
+      "deed": "whole",
+      "every": 2,
+      "ranks": 5,
+      "asks": {
+        "good.cloth": 1,
+        "good.herbs": 1
+      },
+      "gifts": [
+        {
+          "number": "hp",
+          "op": "increased",
+          "amount": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ribbon.red",
+      "name": "Red Ribbon",
+      "text": "For every captain brought down.",
+      "only": "captains fell",
+      "deed": "captain",
+      "every": 2,
+      "ranks": 5,
+      "asks": {
+        "good.cloth": 1,
+        "good.amber": 1
+      },
+      "gifts": [
+        {
+          "number": "damage",
+          "op": "increased",
+          "amount": [
+            2,
+            4,
+            6,
+            8,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ribbon.black",
+      "name": "Black Ribbon",
+      "text": "For the days on which few came back, and it was won.",
+      "only": "few came back",
+      "deed": "narrow",
+      "every": 1,
+      "ranks": 5,
+      "asks": {
+        "good.cloth": 1,
+        "good.ore": 1
+      },
+      "gifts": [
+        {
+          "number": "armour",
+          "op": "flat",
+          "amount": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ribbon.gold",
+      "name": "Gold Ribbon",
+      "text": "For every enemy who should have been too much.",
+      "only": "too much for them",
+      "deed": "above",
+      "every": 3,
+      "ranks": 5,
+      "asks": {
+        "good.cloth": 1,
+        "good.oil": 1
+      },
+      "gifts": [
+        {
+          "number": "status",
+          "op": "increased",
+          "amount": [
+            5,
+            10,
+            15,
+            20,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ribbon.blue",
+      "name": "Blue Ribbon",
+      "text": "For going on when the one who led them had fallen.",
+      "only": "went on alone",
+      "deed": "leaderless",
+      "every": 1,
+      "ranks": 5,
+      "asks": {
+        "good.cloth": 1,
+        "good.salt": 1
+      },
+      "gifts": [
+        {
+          "number": "control",
+          "op": "flat",
+          "amount": [
+            4,
+            8,
+            12,
+            16,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ribbon.green",
+      "name": "Green Ribbon",
+      "text": "For every fight that was won.",
+      "only": "was won",
+      "deed": "won",
+      "every": 4,
+      "ranks": 5,
+      "asks": {
+        "good.cloth": 1,
+        "good.timber": 1
+      },
+      "gifts": [
+        {
+          "number": "speed",
+          "op": "flat",
+          "amount": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ]
+}
