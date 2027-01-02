@@ -12,42 +12,57 @@
     "almanac": 10
   },
   "atFive": 40,
-  "starPrice": 50,
   "rise": {
-    "chaff": 150,
-    "sprout": 185,
-    "grafted": 220,
-    "cultivated": 320,
-    "fused": 450,
-    "chimeric": 620,
-    "heirloom": 820,
-    "firstseed": 1000,
-    "sunwoven": 1000,
-    "almanac": 1000
-  },
-  "recipe": {
-    "chaff": 150,
-    "sprout": 150,
-    "grafted": 150,
-    "cultivated": 150,
-    "fused": 220,
-    "chimeric": 320,
-    "heirloom": 450,
-    "firstseed": 620,
-    "sunwoven": 820,
-    "almanac": 1000
+    "chaff": {
+      "good.moon-cap": 1
+    },
+    "sprout": {
+      "good.moon-cap": 1
+    },
+    "grafted": {
+      "good.moon-cap": 2
+    },
+    "cultivated": {
+      "good.star-iron": 1,
+      "good.moon-cap": 1
+    },
+    "fused": {
+      "good.star-iron": 1,
+      "good.moon-cap": 2
+    },
+    "chimeric": {
+      "good.star-iron": 2,
+      "good.moon-cap": 2
+    },
+    "heirloom": {
+      "good.star-iron": 2,
+      "good.moon-cap": 3
+    },
+    "firstseed": {
+      "good.star-iron": 3,
+      "good.moon-cap": 3
+    },
+    "sunwoven": {
+      "good.star-iron": 4,
+      "good.moon-cap": 4
+    }
   },
   "pick": {
-    "chaff": 150,
-    "sprout": 150,
-    "grafted": 150,
-    "cultivated": 150,
-    "fused": 220,
-    "chimeric": 320,
-    "heirloom": 450,
-    "firstseed": 620,
-    "sunwoven": 820,
-    "almanac": 1000
+    "trait.swift": {
+      "good.gryphon-pinion": 2
+    },
+    "trait.steadfast": {
+      "good.boar-hide": 2
+    },
+    "trait.guardian": {
+      "good.bled-hide": 2
+    },
+    "trait.regenerator": {
+      "good.ash-antler": 2
+    },
+    "trait.soul-eater": {
+      "good.ash-pelt": 2
+    }
   },
   "traits": {
     "chaff": 1,
