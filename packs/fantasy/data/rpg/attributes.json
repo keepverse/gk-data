@@ -1,12 +1,12 @@
 [
   { "id": "might", "name": "Might", "text": "Heavier melee blows, Impact included.",
-    "perPoint": [{ "number": "damage", "op": "more", "amount": 6, "for": ["Melee"] }, { "number": "most.stamina", "op": "flat", "amount": 2 }] },
+    "perPoint": [{ "number": "damage", "op": "more", "amount": 6, "for": ["Melee"] }, { "number": "most", "op": "flat", "amount": 2, "for": ["Stamina"] }] },
   { "id": "finesse", "name": "Finesse", "text": "Stronger ranged hits, and you act sooner.",
-    "perPoint": [{ "number": "damage", "op": "more", "amount": 6, "for": ["Ranged"] }, { "number": "speed", "op": "flat", "amount": 1 }, { "number": "most.stamina", "op": "flat", "amount": 2 }] },
+    "perPoint": [{ "number": "damage", "op": "more", "amount": 6, "for": ["Ranged"] }, { "number": "speed", "op": "flat", "amount": 1 }, { "number": "most", "op": "flat", "amount": 2, "for": ["Stamina"] }] },
   { "id": "wits", "name": "Wits", "text": "Stronger elements, and much stronger burns, bleeds and charges.",
-    "perPoint": [{ "number": "damage", "op": "more", "amount": 6, "for": ["Element"] }, { "number": "status", "op": "more", "amount": 10 }, { "number": "most.stamina", "op": "flat", "amount": 1 }] },
+    "perPoint": [{ "number": "damage", "op": "more", "amount": 6, "for": ["Element"] }, { "number": "status", "op": "more", "amount": 10 }, { "number": "most", "op": "flat", "amount": 1, "for": ["Stamina"] }] },
   { "id": "vigour", "name": "Vigour", "text": "More health, and a longer breath. Ward and healing grow with the health.",
-    "perPoint": [{ "number": "hp", "op": "more", "amount": 8 }, { "number": "most.stamina", "op": "flat", "amount": 4 }, { "number": "back.stamina", "op": "flat", "amount": 2 }] },
+    "perPoint": [{ "number": "hp", "op": "more", "amount": 8 }, { "number": "most", "op": "flat", "amount": 4, "for": ["Stamina"] }, { "number": "back", "op": "flat", "amount": 2, "for": ["Stamina"] }] },
   { "id": "command", "name": "Command", "text": "Your troops hit harder and last longer.",
-    "perPoint": [{ "number": "troop:damage", "op": "more", "amount": 9 }, { "number": "troop:hp", "op": "more", "amount": 9 }, { "number": "most.stamina", "op": "flat", "amount": 1 }] }
+    "perPoint": [{ "number": "troop:damage", "op": "more", "amount": 9 }, { "number": "troop:hp", "op": "more", "amount": 9 }, { "number": "most", "op": "flat", "amount": 1, "for": ["Stamina"] }] }
 ]
