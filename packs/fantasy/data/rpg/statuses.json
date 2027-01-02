@@ -11,5 +11,6 @@
     "gifts": [{ "number": "control", "op": "more", "amount": -15 }] },
   {"id": "status.set-spears", "name": "Spears Set", "text": "Strikes everyone who steps next to it, at 50%, until its next turn.", "only": "waits for whoever comes", "bad": false, "max": 1, "stacking": "stronger", "untilTurn": true, "gifts": [{"name": "Spears", "trigger": "EnemyAdjacent", "effect": "Strike", "amount": 50, "at": "other"}]},
   {"id": "status.pinned", "name": "Pinned", "text": "Moves 2 less in its next turn.", "only": "shortens one walk", "bad": true, "turns": 1, "max": 1, "stacking": "stronger", "gifts": [{"number": "move", "op": "flat", "amount": -2}]},
-  {"id": "status.covered", "name": "Covered", "text": "Hits on it land on the friend who covers it, while they stand side by side.", "only": "hands hits to someone else", "bad": false, "max": 1, "stacking": "stronger", "untilTurn": true, "redirects": true}
+  {"id": "status.covered", "name": "Covered", "text": "Hits on it land on the friend who covers it, while they stand side by side.", "only": "hands hits to someone else", "bad": false, "max": 1, "stacking": "stronger", "untilTurn": true, "redirects": true},
+  {"id": "status.stuck", "name": "Stuck", "text": "Loses its next turn climbing out. Then it cannot be caught again for a turn.", "only": "costs a turn, once", "bad": true, "turns": 1, "max": 1, "stacking": "count", "freezeAt": 1}
 ]
