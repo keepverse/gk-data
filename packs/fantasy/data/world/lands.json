@@ -10,5 +10,6 @@
     "zones": ["camp", "safe", "even", "even", "bold", "bold"], "spare": "many", "ridges": "streams", "gates": "some", "brush": "much", "water": "much", "stone": "little",
     "wild": [{ "what": "species.bramble-boar", "zone": 1 }, { "what": "species.bramble-boar", "zone": 3 }, { "what": "species.gryphon", "zone": 2 }, { "what": "species.ash-hart", "zone": 1, "later": true }],
     "things": [{ "what": "thing.lookout", "zone": 0, "near": true }, { "what": "thing.old-oak", "zone": 1 }, { "what": "thing.rubbing-stone", "zone": 1 }, { "what": "thing.dam", "zone": 2, "beside": "ground.water" }, { "what": "thing.old-oak", "zone": 2 }, { "what": "thing.lookout", "zone": 3 }, { "what": "thing.rubbing-stone", "zone": 3 }, { "what": "thing.pitch-pool", "zone": 2, "beside": "ground.brush" }],
+    "opens": { "land": "land.birch-hollow", "parts": 4 },
     "names": ["Lantern Isle", "the Soft Ground", "Nine Stakes", "Heron's Table", "the Lost Causeway", "Eel Market", "Drowned Chapel", "the Slow Mouth", "Reed Gate", "Nobody's Landing"] }
 ]
