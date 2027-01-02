@@ -3,5 +3,9 @@
     "states": {
       "strewn": { "name": "Tusks lie around it", "text": "Whoever stands beside it can pick them up.", "on": [{ "with": "hand", "to": "bare", "effort": 2, "gives": { "good.boar-tusk": 2 } }] },
       "bare": { "name": "Bare", "text": "They will come again, in days.", "after": { "days": 6, "to": "strewn" } }
+    } },
+  { "id": "thing.lookout", "name": "Lookout Tree", "text": "Taller than all the others, with footholds cut into it.", "only": "shows what lies behind brush and ridges", "start": "standing",
+    "states": {
+      "standing": { "name": "It can be climbed", "text": "From the top one sees eight hexes in every direction, over everything.", "on": [{ "with": "hand", "to": "standing", "effort": 3, "sees": 8 }] }
     } }
 ]
