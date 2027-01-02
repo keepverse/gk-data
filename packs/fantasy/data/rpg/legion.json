@@ -5,5 +5,5 @@
   "stacks": 8, "splitOff": 10,
   "leaves": { "below": 50, "perPoint": 2 },
   "unrest": 75,
-  "yields": 40
+  "yields": 15
 }

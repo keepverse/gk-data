@@ -49,7 +49,7 @@
   },
   "souls": {
     "perCost": 20,
-    "body": 3,
+    "body": 5,
     "promote": 10
   },
   "turns": 5,

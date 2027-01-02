@@ -19,7 +19,7 @@
   "rounds": 10,
   "chainReach": 2,
   "mind": { "ownLoss": 1, "distance": 3, "alone": 60, "outlook": 0.5, "prepared": 0.8 },
-  "level": { "cap": 10, "xp": 100, "xpStep": 75, "points": 2, "nodes": 1 },
+  "level": { "cap": 10, "behind": 25, "xp": 100, "xpStep": 75, "points": 2, "nodes": 1 },
   "creation": { "points": 5, "max": 4 },
   "contract": {
     "xp": 80, "xpPerLevel": 20, "xpPerTwist": 20, "lossShare": 50,
