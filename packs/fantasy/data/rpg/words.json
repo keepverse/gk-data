@@ -6,6 +6,8 @@
     "momentum": "% damage per hex travelled", "shared": "% of damage passed to friends", "spill": "% of Ward and healing passed to troops", "march": "hexes marched before an order",
     "brawn": "% of health added to damage",
     "flees": "% of health left when it runs",
+    "sweep": "bodies struck at once",
+    "crowd": "bodies that can get at one",
     "control": "% control"
   },
   "phrases": {
@@ -27,6 +29,7 @@
     "attribute.each": "{0} for each point"
   },
   "rules": {
+    "crowd": { "name": "Crowd", "text": "Only so many bodies can get at one. The others stand behind them." },
     "pincer": { "name": "Pincer", "text": "A friend stands on the other side of the target, so a melee hit lands harder." },
     "momentum": { "name": "Run-up", "text": "Every hex travelled this turn makes the hit harder." },
     "parting-blow": { "name": "Parting blow", "text": "Walking away from an enemy lets it Strike at half, once each round." },
