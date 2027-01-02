@@ -10,14 +10,14 @@
     {
       "id": "wound.grave",
       "name": "Gravely hurt",
-      "text": "Another fall would kill.",
+      "text": "Another fall would bring them to death's door.",
       "health": 30,
       "rests": 2
     },
     {
       "id": "wound.mortal",
       "name": "Near death",
-      "text": "Another fall would kill, and so would being left alone with it.",
+      "text": "Another fall kills, and so does being left alone with it.",
       "health": 50,
       "rests": 3
     }
