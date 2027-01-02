@@ -33,5 +33,11 @@
         "finds": { "by": ["species.gryphon", "species.bramble-boar"], "draws": 9, "within": 2, "chance": 40, "to": "slept-on", "makes": "trait.star-struck", "leaves": { "good.star-iron": 2 } }, "after": { "days": 14 } },
       "slept-on": { "name": "Cold", "text": "Something heavy has lain here, and its hair stood on end. What was in the star is in that one now.", "after": { "days": 8 } },
       "hollow": { "name": "A hole in the ground", "text": "Somebody has broken out what there was.", "after": { "days": 2 } }
+    } },
+  { "id": "thing.old-oak", "name": "Old Oak", "text": "Half dead, and it leans over the way.", "only": "closes a way behind you, or in front of somebody", "start": "standing",
+    "states": {
+      "standing": { "name": "It leans", "text": "Whoever fells it closes everything beside it, until somebody cuts a way through.",
+        "on": [{ "with": "deed.smash", "to": "felled", "lays": { "over": ["ground.open", "ground.brush"], "to": "ground.bramble", "within": 1 } }, { "with": "deed.work", "to": "felled", "lays": { "over": ["ground.open", "ground.brush"], "to": "ground.bramble", "within": 1 } }] },
+      "felled": { "name": "Felled", "text": "Its crown lies over the way." }
     } }
 ]
