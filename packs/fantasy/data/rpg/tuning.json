@@ -29,7 +29,7 @@
     "mirrorFrom": 10, "mirrorCost": 0, "drops": 3, "dropsHeroFell": 2, "fabledWin": 3
   },
   "offers": [
-    { "id": "safe", "name": "Safe", "wild": { "stacks": 2, "worth": 120 }, "share": 80, "levels": -1, "budget": 1.8, "twists": [], "eliteSure": false, "least": "plain" },
+    { "id": "safe", "name": "Safe", "wild": { "stacks": 2, "worth": 180 }, "share": 80, "levels": -1, "budget": 1.8, "twists": [], "eliteSure": false, "least": "plain" },
     { "id": "even", "name": "Even", "wild": { "stacks": 4, "worth": 230 }, "share": 112, "levels": 0, "budget": 1.6, "budgetPerLevel": 0.5, "twists": [6], "eliteSure": false, "least": "plain" },
     { "id": "bold", "name": "Bold", "wild": { "stacks": 5, "worth": 290 }, "share": 135, "levels": 1, "budget": -1.2, "budgetPerLevel": 1.3, "twists": [4, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
   ],
