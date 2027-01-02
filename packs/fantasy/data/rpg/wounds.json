@@ -3,7 +3,7 @@
     {
       "id": "wound.light",
       "name": "Hurt",
-      "text": "A day's rest mends it.",
+      "text": "Three nights in camp mend it.",
       "health": 15,
       "rests": 3
     },

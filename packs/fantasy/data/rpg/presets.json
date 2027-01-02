@@ -1,5 +1,5 @@
 [
   { "id": "preset.ram", "name": "Ram", "text": "Shove them into walls and into each other.", "species": "species.korrin", "weapon": "base.hook-axe", "stack": "species.swordsman", "scores": { "might": 4, "finesse": 1, "wits": 1, "vigour": 3, "command": 1 } },
-  { "id": "preset.kiln", "name": "Kiln", "text": "Burn groups and let the fire finish them. No Quick skill until level 2.", "species": "species.ashling", "weapon": "base.ember-staff", "stack": "species.bowman", "scores": { "might": 3, "finesse": 1, "wits": 4, "vigour": 1, "command": 1 } },
+  { "id": "preset.kiln", "name": "Kiln", "text": "Burn groups and let the fire finish them. No Quick skill but the Seal until level 2.", "species": "species.ashling", "weapon": "base.ember-staff", "stack": "species.bowman", "scores": { "might": 3, "finesse": 1, "wits": 4, "vigour": 1, "command": 1 } },
   { "id": "preset.captain", "name": "Captain", "text": "Give the orders. Your troops do the work.", "species": "species.fenner", "weapon": "base.long-bow", "stack": "species.spearman", "scores": { "might": 1, "finesse": 3, "wits": 1, "vigour": 1, "command": 4 } }
 ]
