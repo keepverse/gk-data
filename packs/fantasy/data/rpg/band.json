@@ -1,0 +1,22 @@
+{
+  "levels": [
+    { "id": "burden.light", "name": "Light", "text": "It hardly feels its pack.", "only": "costs nothing", "upTo": 50 },
+    { "id": "burden.laden", "name": "Laden", "text": "Its pack is heavy enough to act later.", "only": "costs speed alone", "upTo": 80, "gifts": [{ "number": "speed", "op": "flat", "amount": -4 }] },
+    { "id": "burden.heavy", "name": "Heavy", "text": "Its pack is as much as it can bear. It acts much later, strikes weaker and has no run-up.", "only": "costs strength, and what is done at a run", "upTo": 100,
+      "gifts": [{ "number": "speed", "op": "flat", "amount": -8 }, { "number": "damage", "op": "more", "amount": -20 }, { "number": "momentum", "op": "more", "amount": -100 }, { "tag": "Grounded" }] }
+  ],
+  "spareGear": {
+    "weapon": { "weight": 4, "perSlot": 1, "tags": ["Long"] }, "armour": { "weight": 5, "perSlot": 1, "tags": ["Dense"] }, "charm": { "weight": 1, "perSlot": 2, "tags": ["Fine"] },
+    "worth": { "plain": 30, "wrought": 60, "fabled": 120, "perLevel": 15 }
+  },
+  "bodyWorth": 20,
+  "foes": {
+    "fills": [25, 50], "twoKinds": 50,
+    "goods": { "good.ore": 3, "good.hides": 3, "good.timber": 3, "good.salt": 3, "good.herbs": 3, "good.amber": 2, "good.cloth": 2, "good.tools": 2, "good.oil": 2 }
+  },
+  "peddler": {
+    "every": 3, "kinds": 3, "craved": 180, "enough": 50, "step": [4, 8], "tires": 90, "least": 20, "asks": 125,
+    "gear": 3, "peoples": 2, "bodies": [2, 4],
+    "names": ["Hob Cartwright", "Maren Saltfoot", "Dorrin Half-ear", "Widow Pash", "Jory Lantern", "Nan Brindle", "Tobin Crate", "Sela Longroad"]
+  }
+}
