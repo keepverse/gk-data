@@ -8,5 +8,7 @@
   { "id": "trait.soul-eater", "name": "Soul Eater", "text": "Heals 15% of its health when it fells a body.", "only": "feeds on the fallen",
     "gifts": [{ "trigger": "BodyFell", "effect": "Heal", "amount": 15, "at": "self" }] },
   { "id": "trait.guardian", "name": "Guardian", "text": "Friends beside it take 15% less from hits.", "only": "covers whoever stands with it",
-    "gifts": [{ "number": "shelter", "op": "flat", "amount": 15 }] }
+    "gifts": [{ "number": "shelter", "op": "flat", "amount": 15 }] },
+  { "id": "trait.moonfed", "name": "Moonfed", "text": "Heals a tenth of its health at the start of each turn, and those with it are a quarter tougher.", "only": "makes a whole herd outlast you", "gifts": [{ "trigger": "ActivationStart", "effect": "Heal", "amount": 10, "at": "self" }, { "number": "troop:hp", "op": "increased", "amount": 25 }] },
+  { "id": "trait.star-struck", "name": "Star-struck", "text": "Whoever hits it is Charged, and those with it move 1 further.", "only": "turns your first hit against you", "gifts": [{ "name": "Sparks", "trigger": "HitTaken", "effect": "ApplyStatus", "what": "status.charged", "amount": 100, "at": "other", "limit": "none" }, { "number": "troop:move", "op": "flat", "amount": 1 }] }
 ]

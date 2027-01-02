@@ -4,5 +4,7 @@
   { "id": "recipe.bramble-coat", "name": "Bramble Coat", "text": "Sewn with the thorns outside.", "only": "asks for hides no fire has touched", "makes": "base.bramble-coat", "needs": { "good.boar-hide": 6 } },
   { "id": "recipe.bled-coat", "name": "Bled Coat", "text": "Lined with what will not stop drinking.", "only": "asks for hides that bled out", "makes": "base.bled-coat", "after": "recipe.bramble-coat", "needs": { "good.bled-hide": 4 } },
   { "id": "recipe.pinion-mantle", "name": "Pinion Mantle", "text": "Forty feathers, sewn so that they open.", "only": "asks for feathers no fire has touched", "makes": "base.pinion-mantle", "needs": { "good.gryphon-pinion": 5 } },
-  { "id": "recipe.talon-grip", "name": "Talon Grip", "text": "Two claws on one strap.", "only": "asks for claws that were not broken", "makes": "base.talon-grip", "needs": { "good.gryphon-talon": 5 } }
+  { "id": "recipe.talon-grip", "name": "Talon Grip", "text": "Two claws on one strap.", "only": "asks for claws that were not broken", "makes": "base.talon-grip", "needs": { "good.gryphon-talon": 5 } },
+  { "id": "recipe.moonlit-mantle", "name": "Moonlit Mantle", "text": "The same feathers, with moon caps sewn in between.", "only": "asks for what grows after rain", "makes": "base.moonlit-mantle", "after": "recipe.pinion-mantle", "needs": { "good.moon-cap": 2, "good.gryphon-pinion": 3 } },
+  { "id": "recipe.star-grip", "name": "Star Grip", "text": "The same claws, tipped with what fell from the sky.", "only": "asks for a fallen star", "makes": "base.star-grip", "after": "recipe.talon-grip", "needs": { "good.star-iron": 2, "good.gryphon-talon": 3 } }
 ]
