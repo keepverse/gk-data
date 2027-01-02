@@ -1,0 +1,6 @@
+[
+  { "id": "rule.wildfire", "name": "Wildfire", "text": "It has been dry for days, and the thickest of the brush smells of smoke. It will burn from here, as far as more of it grows.", "only": "empties a thicket nobody has thinned",
+    "when": { "weather": "dry", "days": 4 }, "chance": 45, "rest": 14, "warns": 2, "harms": true, "ground": "ground.brush", "lays": "ground.ember" },
+  { "id": "rule.thorns", "name": "Thorns", "text": "All this rain has set the thorns growing. What is a thicket here will be a wall.", "only": "closes ways that were open",
+    "when": { "weather": "wet", "days": 2 }, "chance": 30, "rest": 10, "warns": 3, "harms": true, "ground": "ground.brush", "beside": "ground.stone", "lays": "ground.bramble" }
+]
