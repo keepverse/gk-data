@@ -3,7 +3,7 @@
     "level": [1, 0.15, 0]
   },
   "base": { "taken": 1, "mains": 1, "pincer": 25, "control": 100, "crowd": 5, "sweep": 1 },
-  "skillPlaces": 5, "againPrice": 50,
+  "skillPlaces": 5, "savedBuilds": 32, "againPrice": 50,
   "learn": [
     "skill.seal", "skill.strike", "skill.cinder-sweep", "skill.rime-lance", "skill.forked-spark", "skill.shoulder-charge",
     "skill.hookline", "skill.slipstep", "skill.stone-oath", "skill.rally", "skill.red-thread"
@@ -20,10 +20,12 @@
   "rounds": 10,
   "chainReach": 2,
   "mind": { "ownLoss": 1, "distance": 3, "alone": 60, "outlook": 0.5, "prepared": 0.8 },
-  "level": { "cap": 10, "behind": 25, "xp": 100, "xpStep": 75, "points": 2, "nodes": 1 },
-  "creation": { "points": 5, "max": 4 },
+  "level": { "xp": 100, "xpStep": 75 },
+  "point": { "xp": 50, "worth": 10 },
+  "nodesOfOthers": 1,
+  "learning": { "first": 95, "perLevel": 5, "perTwist": 20, "there": 25, "beneath": 20, "passed": 25 },
+  "creation": { "points": 12, "max": 6 },
   "contract": {
-    "xp": 80, "xpPerLevel": 20, "xpPerTwist": 20, "lossShare": 50,
     "budget": -1.9, "budgetPerLevel": 1.4, "stackWorth": 16, "dearestShare": 80,
     "actors": [{ "from": 1, "count": 2 }, { "from": 3, "count": 3 }, { "from": 8, "count": 4 }],
     "eliteFrom": 3, "eliteChance": 100, "eliteEvery": 2, "championFrom": 7, "championChance": 50,
@@ -32,7 +34,7 @@
   "offers": [
     { "id": "safe", "name": "Safe", "wild": { "stacks": 2, "worth": 180 }, "share": 80, "levels": -1, "budget": 1.8, "twists": [], "eliteSure": false, "eliteFrom": 6, "least": "plain" },
     { "id": "even", "name": "Even", "wild": { "stacks": 4, "worth": 230 }, "share": 112, "levels": 0, "budget": 1.6, "budgetPerLevel": 0.3, "twists": [6], "eliteSure": false, "least": "plain" },
-    { "id": "bold", "name": "Bold", "wild": { "stacks": 5, "worth": 290 }, "share": 135, "levels": 1, "budget": -1.2, "budgetPerLevel": 0.9, "twists": [4, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
+    { "id": "bold", "name": "Bold", "wild": { "stacks": 5, "worth": 290 }, "share": 135, "levels": 1, "budget": -1.2, "budgetPerLevel": 0.9, "twists": [4, 9], "eliteSure": true, "least": "wrought", "mirrors": true }
   ],
   "drop": {
     "fabled": 2, "fabledPerLevel": 1, "wrought": 20, "wroughtPerLevel": 5, "sameWeapon": 50,
