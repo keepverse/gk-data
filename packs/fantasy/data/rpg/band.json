@@ -7,16 +7,16 @@
   ],
   "spareGear": {
     "weapon": { "weight": 4, "perSlot": 1, "tags": ["Long"] }, "armour": { "weight": 5, "perSlot": 1, "tags": ["Dense"] }, "charm": { "weight": 1, "perSlot": 2, "tags": ["Fine"] },
-    "worth": { "plain": 12, "wrought": 26, "fabled": 60 }
+    "worth": { "plain": 12, "wrought": 26, "fabled": 60, "perLevel": 100 }
   },
-  "bodyWorth": 12, "worthPerLevel": 100,
+  "bodyWorth": 30,
   "foes": {
     "fills": [25, 50], "twoKinds": 50,
     "goods": { "good.ore": 3, "good.hides": 3, "good.timber": 3, "good.salt": 3, "good.herbs": 3, "good.amber": 2, "good.cloth": 2, "good.tools": 2, "good.oil": 2 }
   },
   "peddler": {
     "every": 3, "kinds": 3, "craved": 180, "enough": 50, "step": [4, 8], "tires": 90, "least": 20, "asks": 125,
-    "gear": 3, "peoples": 2, "bodies": [2, 4],
+    "gear": 3, "peoples": 2, "belowTier": 5, "bodies": [2, 4],
     "names": ["Hob Cartwright", "Maren Saltfoot", "Dorrin Half-ear", "Widow Pash", "Jory Lantern", "Nan Brindle", "Tobin Crate", "Sela Longroad"]
   }
 }
