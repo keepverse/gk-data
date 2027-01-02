@@ -22,7 +22,7 @@
     ],
     "mind": {"about": "keeps to the water", "damage": 1, "kill": 15, "lone": 8, "status": 0, "heal": 0, "friends": 0, "keep": 2} },
   { "id": "species.spearman", "name": "Spearmen", "one": "Spearman", "text": "Brace: the first enemy each round to move next to them is Struck at 50%.", "only": "punishes walking up to it",
-    "hp": 51, "armour": 2, "move": 3, "speed": 9, "blow": {"power": 12, "range": 1, "tags": ["Iron"]}, "cost": 1, "tier": 1, "rarity": "chaff", "foe": {"from": 1}, "skills": ["skill.strike", "skill.set-spears"],
+    "hp": 52, "armour": 2, "move": 3, "speed": 9, "blow": {"power": 12, "range": 1, "tags": ["Iron"]}, "cost": 1, "tier": 1, "rarity": "chaff", "foe": {"from": 1}, "skills": ["skill.strike", "skill.set-spears"],
     "share": {"might": 600, "vigour": 400}, "traits": ["trait.steadfast", "trait.guardian", "trait.regenerator"],
     "gifts": [{"name": "Brace", "trigger": "EnemyAdjacent", "effect": "Strike", "amount": 50, "at": "other", "limit": "round"}],
     "mind": {"about": "holds the line", "damage": 1, "kill": 15, "lone": 5, "status": 0, "heal": 0, "friends": 6, "keep": 1} },
