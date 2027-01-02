@@ -30,13 +30,14 @@
   },
   "offers": [
     { "id": "safe", "name": "Safe", "wild": { "stacks": 2, "worth": 180 }, "share": 80, "levels": -1, "budget": 1.8, "twists": [], "eliteSure": false, "least": "plain" },
-    { "id": "even", "name": "Even", "wild": { "stacks": 4, "worth": 230 }, "share": 112, "levels": 0, "budget": 1.6, "budgetPerLevel": 0.5, "twists": [6], "eliteSure": false, "least": "plain" },
+    { "id": "even", "name": "Even", "wild": { "stacks": 4, "worth": 230 }, "share": 112, "levels": 0, "budget": 1.6, "budgetPerLevel": 0.3, "twists": [6], "eliteSure": false, "least": "plain" },
     { "id": "bold", "name": "Bold", "wild": { "stacks": 5, "worth": 290 }, "share": 135, "levels": 1, "budget": -1.2, "budgetPerLevel": 0.9, "twists": [4, 9], "eliteSure": true, "least": "wrought", "climbs": true, "mirrors": true }
   ],
   "drop": {
     "fabled": 2, "fabledPerLevel": 1, "wrought": 20, "wroughtPerLevel": 5, "sameWeapon": 50,
     "affixes": { "plain": 1, "wrought": 3, "fabled": 1 }, "tiers": 4, "levelsPerTier": 3
   },
+  "piles": { "spoils": 75, "near": 0.25 },
   "control": { "least": 10, "late": 75, "wild": 50, "leaderless": "status.leaderless" },
   "starts": {
     "hero": [-5, 3],

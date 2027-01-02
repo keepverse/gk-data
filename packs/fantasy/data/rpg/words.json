@@ -8,6 +8,7 @@
     "flees": "% of health left when it runs",
     "sweep": "bodies struck at once",
     "crowd": "bodies that can get at one",
+    "pack": "% of its back is full",
     "control": "% control"
   },
   "phrases": {
@@ -29,6 +30,7 @@
     "attribute.each": "{0} for each point"
   },
   "rules": {
+    "packs": { "name": "Packs on the ground", "text": "An enemy that ends its turn on one spoils three quarters of every good in it. Whoever wins takes what is left; whoever loses leaves it there." },
     "crowd": { "name": "Crowd", "text": "Only so many bodies can get at one. The others stand behind them." },
     "pincer": { "name": "Pincer", "text": "A friend stands on the other side of the target, so a melee hit lands harder." },
     "momentum": { "name": "Run-up", "text": "Every hex travelled this turn makes the hit harder." },
