@@ -8,9 +8,9 @@
     "skill.hookline", "skill.slipstep", "skill.stone-oath", "skill.rally", "skill.red-thread"
   ],
   "start": { "armour": "base.coat", "stacks": ["species.swordsman", "species.bowman", "species.spearman"], "worth": 6.5 },
+  "wild": { "watch": 3, "outgrown": 2, "names": ["Old Patience", "The Tithe", "Three-Toes", "White Ear", "Grandmother Ruin", "The Long Hunger", "Halfmoon", "Nobody's Friend", "The Toll", "Left-Eye", "The Quiet One", "Bell-Eater", "Kingless", "The Debt", "Hollow-Tooth", "The Second Winter", "Mudsaint", "The Old Quarrel", "Torn Ear", "The Ferryman's Loss"] },
   "elite": { "leaning": 30,
-    "cost": 3, "levels": 1,
-    "wild": ["Old Patience", "The Tithe", "Three-Toes", "White Ear", "Grandmother Ruin", "The Long Hunger", "Halfmoon", "Nobody's Friend", "The Toll", "Left-Eye", "The Quiet One", "Bell-Eater", "Kingless", "The Debt", "Hollow-Tooth", "The Second Winter", "Mudsaint", "The Old Quarrel", "Torn Ear", "The Ferryman's Loss"], "names": ["Oda Kettle", "Brannoch", "Sister Vane", "Tamsin Rook", "Hask the Younger", "Mother Quill", "Perrin Ashdown", "The Lame Duke", "Ysolde Marr", "Crook-nose Bel", "Old Tam", "Ivo Redhand",
+    "cost": 3, "levels": 1, "names": ["Oda Kettle", "Brannoch", "Sister Vane", "Tamsin Rook", "Hask the Younger", "Mother Quill", "Perrin Ashdown", "The Lame Duke", "Ysolde Marr", "Crook-nose Bel", "Old Tam", "Ivo Redhand",
       "Wenna Salt", "The Tall Widow", "Garrick Thorne", "Ember Joan", "Two-Hounds", "Lady Merle", "Osk of the Ferry", "Dame Corvin", "Hob the Lesser", "Silent Aud", "Captain Brine", "Ruddoc Vale", "Gilda Ironpot", "The Pale Cousin", "Jory Blackthumb", "Mistress Ash", "Ulf Half-Cloak", "Needle Nan", "Brother Cord", "Sable Finch", "Hollis Graymane", "The Miller's Son", "Agda Stormcrow", "Rook Tallow"]
   },
   "hit": { "leastShare": 0.25, "partingBlow": 50, "momentumHexes": 3 },
