@@ -1,5 +1,5 @@
 {
-  "effort": 16, "fight": 5, "sight": 5, "creepSight": 7, "creepCost": 2, "fallBack": 4, "landmarks": 2, "rumourDays": 3,
+  "effort": 16, "fight": 5, "sight": 5, "creepSight": 7, "creepCost": 2, "crouch": 2, "detour": 6, "fallBack": 4, "landmarks": 2,
   "ridge": "ground.stone", "stream": "ground.water", "thicket": "ground.brush",
   "words": {
     "spare": { "none": 0, "some": 35, "many": 70 },
