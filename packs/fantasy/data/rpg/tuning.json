@@ -2,7 +2,7 @@
   "curves": {
     "level": [1, 0.15, 0]
   },
-  "base": { "taken": 1, "mains": 1, "pincer": 25, "control": 100 },
+  "base": { "taken": 1, "mains": 1, "pincer": 25, "control": 100, "crowd": 5, "sweep": 1 },
   "learn": [
     "skill.strike", "skill.cinder-sweep", "skill.rime-lance", "skill.forked-spark", "skill.shoulder-charge",
     "skill.hookline", "skill.slipstep", "skill.stone-oath", "skill.rally", "skill.red-thread"
@@ -22,9 +22,9 @@
   "creation": { "points": 5, "max": 4 },
   "contract": {
     "xp": 80, "xpPerLevel": 20, "xpPerTwist": 20, "lossShare": 50,
-    "budget": -1.9, "budgetPerLevel": 1.4, "stackWorth": 16,
+    "budget": -1.9, "budgetPerLevel": 1.4, "stackWorth": 16, "dearestShare": 80,
     "actors": [{ "from": 1, "count": 2 }, { "from": 3, "count": 3 }, { "from": 8, "count": 4 }],
-    "eliteFrom": 3, "eliteChance": 100, "championFrom": 7, "championChance": 50,
+    "eliteFrom": 3, "eliteChance": 100, "eliteEvery": 2, "championFrom": 7, "championChance": 50,
     "mirrorFrom": 10, "mirrorCost": 0, "drops": 3, "dropsHeroFell": 2, "fabledWin": 3
   },
   "offers": [
