@@ -3,6 +3,7 @@
     "wide": 32, "high": 20, "zones": ["camp", "safe", "even", "bold", "bold", "bold"], "spare": "some", "ridges": "mixed", "gates": "some", "brush": "some", "water": "some", "stone": "some",
     "wild": [{ "what": "species.bramble-boar", "zone": 1 }, { "what": "species.bramble-boar", "zone": 2 }],
     "things": [{ "what": "thing.lookout", "zone": 0, "near": true }, { "what": "thing.rubbing-stone", "zone": 1 }, { "what": "thing.lookout", "zone": 2, "near": true }, { "what": "thing.rubbing-stone", "zone": 2 },
-      { "what": "thing.lookout", "zone": 3 }, { "what": "thing.rubbing-stone", "zone": 3 }],
+      { "what": "thing.lookout", "zone": 3 }, { "what": "thing.rubbing-stone", "zone": 3 },
+      { "what": "thing.dam", "zone": 2, "beside": "ground.water" }, { "what": "thing.pitch-pool", "zone": 2, "beside": "ground.brush" }],
     "names": ["Widow's Ford", "the Old Coppice", "Gallow Hill", "Tanner's Gate", "the Drowned Field", "Crow Acre", "the Salt Lick", "Mother's Chair", "the Long Ditch", "Bell Meadow"] }
 ]
