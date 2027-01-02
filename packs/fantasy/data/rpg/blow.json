@@ -1,12 +1,17 @@
 {
   "steps": [
-    { "id": "taken", "step": "scale", "channel": "taken", "on": ["Hit", "Impact", "Tick"] },
+    { "id": "dodged", "step": "chance", "whose": "struck", "number": "dodge", "against": "accuracy", "most": 60, "half": 60, "decided": "pity", "leaves": 0, "moment": "Evaded", "on": ["Hit"],
+      "name": "Dodged", "text": "It was not where the blow landed. The likelier, the more Dodge it has above the Accuracy of whoever strikes; each time it fails, the next is likelier." },
     { "id": "momentum", "step": "runUp", "most": 3, "on": ["Hit"] },
     { "id": "pincer", "step": "pincer", "on": ["Hit"] },
     { "id": "harder", "step": "harder", "on": ["Hit"] },
     { "id": "shelter", "step": "shelter", "on": ["Hit"] },
     { "id": "cover", "step": "cover", "on": ["Hit"] },
-    { "id": "armour", "step": "armour", "leastShare": 0.25, "on": ["Hit"] },
+    { "id": "armour", "step": "armour", "hardness": 0.9, "against": "penetration", "half": 20, "on": ["Hit"],
+      "name": "Pierced", "text": "The blow went through part of the armour." },
+    { "id": "critical", "step": "chance", "whose": "striker", "number": "crit", "against": "critResist", "most": 75, "half": 60, "decided": "pity", "leaves": 150, "more": "critDamage", "less": "critDamageResist", "moment": "StruckHome", "on": ["Hit"],
+      "name": "Struck home", "text": "A blow that lands where it hurts: half as much again, and more with what Ferocity adds. Composure stands against how often and how hard." },
+    { "id": "taken", "step": "scale", "channel": "taken", "on": ["Hit", "Impact", "Tick"] },
     { "id": "crowd", "step": "bodies", "on": ["Hit", "Impact"] }
   ]
 }

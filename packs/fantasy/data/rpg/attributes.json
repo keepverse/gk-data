@@ -8,11 +8,11 @@
   { "id": "onslaught", "name": "Onslaught", "text": "Their guard stops mattering.", "posture": "force",
     "perPoint": [{"number": "hp", "op": "increased", "amount": 4}, {"number": "damage", "op": "increased", "amount": 3}, {"number": "push", "op": "flat", "amount": 0.05}, {"number": "status", "op": "increased", "amount": 3}] },
   { "id": "agility", "name": "Agility", "text": "Be somewhere else.", "posture": "finesse",
-    "perPoint": [{"number": "hp", "op": "increased", "amount": 4}, {"number": "damage", "op": "increased", "amount": 2}, {"number": "speed", "op": "increased", "amount": 2}, {"number": "move", "op": "flat", "amount": 0.05}, {"number": "status", "op": "increased", "amount": 2}] },
+    "perPoint": [{"number": "dodge", "op": "flat", "amount": 1}, {"number": "hp", "op": "increased", "amount": 4}, {"number": "damage", "op": "increased", "amount": 2}, {"number": "speed", "op": "increased", "amount": 2}, {"number": "move", "op": "flat", "amount": 0.05}, {"number": "status", "op": "increased", "amount": 2}] },
   { "id": "composure", "name": "Composure", "text": "Nothing lands clean on you.", "posture": "finesse",
-    "perPoint": [{"number": "hp", "op": "increased", "amount": 5}, {"number": "damage", "op": "increased", "amount": 1}, {"number": "armour", "op": "flat", "amount": 0.1}, {"number": "status", "op": "increased", "amount": 1}] },
+    "perPoint": [{"number": "critResist", "op": "flat", "amount": 1}, {"number": "critDamageResist", "op": "flat", "amount": 1}, {"number": "hp", "op": "increased", "amount": 5}, {"number": "damage", "op": "increased", "amount": 1}, {"number": "armour", "op": "flat", "amount": 0.1}, {"number": "status", "op": "increased", "amount": 1}] },
   { "id": "pierce", "name": "Pierce", "text": "Armour stops mattering.", "posture": "finesse",
-    "perPoint": [{"number": "hp", "op": "increased", "amount": 4}, {"number": "damage", "op": "increased", "amount": 5}, {"number": "status", "op": "increased", "amount": 1}] },
+    "perPoint": [{"number": "penetration", "op": "flat", "amount": 1}, {"number": "hp", "op": "increased", "amount": 4}, {"number": "damage", "op": "increased", "amount": 5}, {"number": "status", "op": "increased", "amount": 1}] },
   { "id": "focus", "name": "Focus", "text": "Do it again, sooner, cheaper.", "posture": "finesse",
     "perPoint": [{"number": "hp", "op": "increased", "amount": 4}, {"number": "damage", "op": "increased", "amount": 2}, {"number": "cooldown", "op": "increased", "amount": -2}, {"number": "status", "op": "increased", "amount": 2}] },
   { "id": "bulwark", "name": "Bulwark", "text": "Stop it outright, sometimes.", "posture": "bastion",
@@ -20,7 +20,7 @@
   { "id": "retribution", "name": "Retribution", "text": "Hitting you costs them.", "posture": "bastion",
     "perPoint": [{"number": "hp", "op": "increased", "amount": 6}, {"number": "damage", "op": "increased", "amount": 2}, {"number": "status", "op": "increased", "amount": 2}] },
   { "id": "precision", "name": "Precision", "text": "They cannot dodge.", "posture": "bastion",
-    "perPoint": [{"number": "hp", "op": "increased", "amount": 4}, {"number": "damage", "op": "increased", "amount": 4}, {"number": "status", "op": "increased", "amount": 4}] },
+    "perPoint": [{"number": "accuracy", "op": "flat", "amount": 1}, {"number": "hp", "op": "increased", "amount": 4}, {"number": "damage", "op": "increased", "amount": 4}, {"number": "status", "op": "increased", "amount": 4}] },
   { "id": "ferocity", "name": "Ferocity", "text": "Sometimes it is much worse.", "posture": "bastion",
-    "perPoint": [{"number": "hp", "op": "increased", "amount": 4}, {"number": "damage", "op": "increased", "amount": 5}, {"number": "status", "op": "increased", "amount": 6}] }
+    "perPoint": [{"number": "crit", "op": "flat", "amount": 1}, {"number": "critDamage", "op": "flat", "amount": 1}, {"number": "hp", "op": "increased", "amount": 4}, {"number": "damage", "op": "increased", "amount": 5}, {"number": "status", "op": "increased", "amount": 6}] }
 ]

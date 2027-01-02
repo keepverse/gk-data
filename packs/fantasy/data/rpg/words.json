@@ -9,7 +9,8 @@
     "sweep": "bodies struck at once",
     "crowd": "bodies that can get at one",
     "pack": "% of its back is full",
-    "control": "% control"
+    "control": "% control",
+    "dodge": "dodge", "accuracy": "accuracy", "crit": "striking home", "critResist": "guard against striking home", "critDamage": "harm of striking home", "critDamageResist": "guard against its harm", "penetration": "piercing"
   },
   "phrases": {
     "gift.flat": "{0} {1}", "gift.increased": "{0}% increased {1}", "gift.reduced": "{0}% reduced {1}", "gift.more": "{0}% more {1}", "gift.less": "{0}% less {1}",
