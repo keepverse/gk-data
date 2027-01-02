@@ -20,7 +20,7 @@
   },
   "found": ["good.moon-cap", "good.star-iron"],
   "peddler": {
-    "every": 3, "kinds": 3, "craved": 180, "enough": 50, "step": [4, 8], "tires": 90, "least": 20, "asks": 125, "takes": 20,
+    "every": 3, "kinds": 3, "craved": 180, "enough": 50, "step": [4, 8], "tires": 90, "least": 20, "asks": 125, "takes": 20, "takesMade": 60,
     "sells": { "good.grain": [4, 8], "good.skin": [1, 3] }, "gear": 3, "peoples": 1, "belowTier": 5, "bodies": [2, 4],
     "names": ["Hob Cartwright", "Maren Saltfoot", "Dorrin Half-ear", "Widow Pash", "Jory Lantern", "Nan Brindle", "Tobin Crate", "Sela Longroad"]
   }
