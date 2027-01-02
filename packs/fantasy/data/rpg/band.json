@@ -11,7 +11,7 @@
   },
   "bodyWorth": 30,
   "foes": {
-    "fills": [25, 50], "twoKinds": 50,
+    "fills": [25, 50], "twoKinds": 50, "worthPerPoint": 5,
     "goods": { "good.ore": 3, "good.hides": 3, "good.timber": 3, "good.salt": 3, "good.herbs": 3, "good.amber": 2, "good.cloth": 2, "good.tools": 2, "good.oil": 2 }
   },
   "peddler": {
