@@ -2,7 +2,7 @@
   "curves": {
     "level": [1, 0.15, 0]
   },
-  "base": { "taken": 1, "mains": 1, "pincer": 25, "control": 100, "crowd": 5, "sweep": 1, "tires": 40 },
+  "base": { "taken": 1, "mains": 1, "pincer": 25, "control": 100, "crowd": 5, "sweep": 1, "tires": 44 },
   "skillPlaces": 5, "savedBuilds": 32, "againPrice": 50,
   "learn": [
     "skill.seal", "skill.strike", "skill.cinder-sweep", "skill.rime-lance", "skill.forked-spark", "skill.shoulder-charge",
