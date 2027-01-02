@@ -1,0 +1,141 @@
+{
+  "stars": {
+    "chaff": 6,
+    "sprout": 6,
+    "grafted": 6,
+    "cultivated": 8,
+    "fused": 8,
+    "chimeric": 8,
+    "heirloom": 10,
+    "firstseed": 10,
+    "sunwoven": 10,
+    "almanac": 10
+  },
+  "atFive": 15,
+  "starPrice": 50,
+  "rise": {
+    "chaff": 150,
+    "sprout": 185,
+    "grafted": 220,
+    "cultivated": 320,
+    "fused": 450,
+    "chimeric": 620,
+    "heirloom": 820,
+    "firstseed": 1000,
+    "sunwoven": 1000,
+    "almanac": 1000
+  },
+  "recipe": {
+    "chaff": 150,
+    "sprout": 150,
+    "grafted": 150,
+    "cultivated": 150,
+    "fused": 220,
+    "chimeric": 320,
+    "heirloom": 450,
+    "firstseed": 620,
+    "sunwoven": 820,
+    "almanac": 1000
+  },
+  "pick": {
+    "chaff": 150,
+    "sprout": 150,
+    "grafted": 150,
+    "cultivated": 150,
+    "fused": 220,
+    "chimeric": 320,
+    "heirloom": 450,
+    "firstseed": 620,
+    "sunwoven": 820,
+    "almanac": 1000
+  },
+  "traits": {
+    "chaff": 1,
+    "sprout": 1,
+    "grafted": 1,
+    "cultivated": 2,
+    "fused": 2,
+    "chimeric": 2,
+    "heirloom": 2,
+    "firstseed": 3,
+    "sunwoven": 3,
+    "almanac": 3
+  },
+  "rungs": {
+    "chaff": "Chaff",
+    "sprout": "Sprout",
+    "grafted": "Grafted",
+    "cultivated": "Cultivated",
+    "fused": "Fused",
+    "chimeric": "Chimeric",
+    "heirloom": "Heirloom",
+    "firstseed": "Firstseed",
+    "sunwoven": "Sunwoven",
+    "almanac": "Almanac"
+  },
+  "recipes": [
+    {
+      "makes": "species.fenner",
+      "of": [
+        "species.bowman",
+        "species.bramble-boar"
+      ]
+    },
+    {
+      "makes": "species.gryphon",
+      "of": [
+        "species.bramble-boar",
+        "species.spearman"
+      ]
+    },
+    {
+      "makes": "species.lancer",
+      "of": [
+        "species.spearman",
+        "species.swordsman"
+      ]
+    },
+    {
+      "makes": "species.reed-witch",
+      "of": [
+        "species.bowman",
+        "species.spearman"
+      ]
+    },
+    {
+      "makes": "species.cleric",
+      "of": [
+        "species.swordsman",
+        "species.bowman"
+      ]
+    },
+    {
+      "makes": "species.korrin",
+      "of": [
+        "species.lancer",
+        "species.cleric"
+      ]
+    },
+    {
+      "makes": "species.ashling",
+      "of": [
+        "species.reed-witch",
+        "species.gryphon"
+      ]
+    },
+    {
+      "makes": "species.seraph",
+      "of": [
+        "species.cleric",
+        "species.ashling"
+      ]
+    },
+    {
+      "makes": "species.mighty-dragon",
+      "of": [
+        "species.korrin",
+        "species.ashling"
+      ]
+    }
+  ]
+}
