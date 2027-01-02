@@ -1,0 +1,10 @@
+[
+  { "id": "hp", "name": "Health", "text": "Whoever has none left has fallen. A night gives back all of it.", "only": "is the one that kills", "most": "hp", "back": 100000, "inFight": 0 },
+  { "id": "stamina", "name": "Stamina", "text": "Marching takes it, and more of it under a heavy pack. A night gives it back.", "only": "is spent by going anywhere", "most": 100, "back": 40, "inFight": 10,
+    "low": { "below": 50, "status": "status.tired" }, "empty": { "status": "status.worn-out" } },
+  { "id": "hunger", "name": "Nourishment", "text": "As much as four days' food. Only eating fills it.", "only": "is filled by food and by nothing else", "most": 100, "back": 25, "inFight": 0,
+    "low": { "below": 50, "status": "status.hungry" }, "empty": { "status": "status.starving" } },
+  { "id": "spirit", "name": "Spirit", "text": "What bears up when something ails them. Nothing asks for it yet.", "only": "is for what is done to them", "most": 100, "back": 100, "inFight": 0 },
+  { "id": "qi", "name": "Qi", "text": "What feeds whatever has an element. Nothing asks for it yet.", "only": "is for what is not done with the hands", "most": 100, "back": 100, "inFight": 0 },
+  { "id": "poise", "name": "Poise", "text": "What holds a guard up. Nothing asks for it yet.", "only": "is for not being moved", "most": 100, "back": 100, "inFight": 0 }
+]

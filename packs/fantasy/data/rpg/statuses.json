@@ -15,5 +15,13 @@
   {"id": "status.sealed", "name": "Sealed", "text": "If it falls while the seal holds, it may be taken alive.", "only": "asks for a last blow soon", "bad": true, "turns": 2, "max": 1, "stacking": "stronger"},
   {"id": "status.pinned", "name": "Pinned", "text": "Moves 2 less in its next turn.", "only": "shortens one walk", "bad": true, "turns": 1, "max": 1, "stacking": "stronger", "gifts": [{"number": "move", "op": "flat", "amount": -2}]},
   {"id": "status.covered", "name": "Covered", "text": "Hits on it land on the friend who covers it, while they stand side by side.", "only": "hands hits to someone else", "bad": false, "max": 1, "stacking": "stronger", "untilTurn": true, "redirects": true},
+  { "id": "status.tired", "name": "Tired", "text": "Less than half of its stamina is left. It acts later.", "only": "slows, and comes from the road", "bad": true, "max": 1, "stacking": "stronger",
+    "gifts": [{ "number": "speed", "op": "flat", "amount": -3 }] },
+  { "id": "status.worn-out", "name": "Worn out", "text": "It has nothing left. It acts much later, moves 1 less and strikes weaker.", "only": "shortens every walk", "bad": true, "max": 1, "stacking": "stronger",
+    "gifts": [{ "number": "speed", "op": "flat", "amount": -6 }, { "number": "move", "op": "flat", "amount": -1 }, { "number": "damage", "op": "more", "amount": -15 }] },
+  { "id": "status.hungry", "name": "Hungry", "text": "It has not had its fill for days. It strikes a little weaker and bears less.", "only": "takes from what it can carry", "bad": true, "max": 1, "stacking": "stronger",
+    "gifts": [{ "number": "damage", "op": "more", "amount": -10 }, { "number": "load", "op": "more", "amount": -10 }] },
+  { "id": "status.starving", "name": "Starving", "text": "It has had nothing for as long as it can go without. It strikes much weaker and bears a quarter less.", "only": "weakens more than any pack", "bad": true, "max": 1, "stacking": "stronger",
+    "gifts": [{ "number": "damage", "op": "more", "amount": -25 }, { "number": "load", "op": "more", "amount": -25 }] },
   {"id": "status.stuck", "name": "Stuck", "text": "Loses its next turn climbing out. Then it cannot be caught again for a turn.", "only": "costs a turn, once", "bad": true, "turns": 1, "max": 1, "stacking": "count", "freezeAt": 1}
 ]
